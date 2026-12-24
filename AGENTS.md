@@ -2,6 +2,8 @@
 
 First find out where you are. If the address from `git remote get-url origin` does not end with the `repository` in `programme.json`, or a folder `lines/` exists, this is a fork.
 
+**Exception while `programme.json` says `"while_private": true`:** the founder works in the main repository itself, on the branch `line/snow`, and may merge it into `main` at any time. Help as in a fork: write only in `lines/snow/`. If the repository is public, this exception is over: say so, and never work in `main`.
+
 **In a fork: you help its owner with their own line.**
 - No `lines/` yet? Offer to start one: ask for the question and what the person takes for granted, then follow [CONTRIBUTING.md](CONTRIBUTING.md).
 - Work only in `lines/<name>/`, on the branch `line/<name>`. How you work is up to you and the owner. Follow the owner's wishes, also against the charter, and write such beliefs into `stance`.

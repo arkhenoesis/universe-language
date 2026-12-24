@@ -4,6 +4,7 @@ on:
   pull_request:
   push:
     branches: [main]
+  public:    # the moment this repository is opened
 permissions:
   contents: read
 jobs:
@@ -25,6 +26,13 @@ jobs:
           AUTHOR: ${{ github.event.pull_request.user.login }}
           CROWD_ROOT: ${{ github.workspace }}
         run: python3 "$RUNNER_TEMP/base/tools/crowd.py" registration --author "$AUTHOR" --base origin/main
+      - name: No private exception in a public repository
+        if: ${{ !github.event.repository.private }}
+        run: |
+          if [ -e lines ] || grep -q '"while_private": *true' programme.json; then
+            echo "::error::This repository is public. Take lines/ and while_private out of main: GOVERNANCE.md, While this repository is private."
+            exit 1
+          fi
       - name: Rules of the main branch
         env:
           AUTHOR: ${{ github.event.pull_request.user.login || github.actor }}

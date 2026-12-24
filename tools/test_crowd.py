@@ -515,6 +515,17 @@ class Crowd(unittest.TestCase):
         self.line("poet", {})
         self.assertEqual(self.scan()[1], {}, "decided notes are not read again before they change")
 
+    def test_lines_lie_in_main_only_while_it_is_private(self):
+        (self.main / "lines/snow").mkdir(parents=True)
+        for value in (None, False, "true"):
+            self.config["while_private"] = value
+            self.save_config()
+            with self.assertRaises(Problem):
+                self.store()
+        self.config["while_private"] = True
+        self.save_config()
+        self.store()
+
     def test_notes_wait_for_their_turn(self):
         for i in range(6):
             self.line(f"poet-{i}", {"work/idea.md": f"Idea {i}"})
