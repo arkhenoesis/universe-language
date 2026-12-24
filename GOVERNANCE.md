@@ -14,6 +14,12 @@ How much a reader and a critic may decide alone follows from their record: [harv
 
 **Nobody writes to `main` directly,** also not stewards: a pull request and the check of the rules stand in between. The one exception is the account of the harvest, once it runs in `autonomous` mode.
 
+## While this repository is private
+
+As long as nobody else can take part, `"while_private": true` in `programme.json` allows one exception: the founder may merge the own line, with its folder `lines/`, into `main` at any time. Such work is a draft. It is not a claim and has no grade.
+
+**The exception ends when the repository becomes public.** Before that, `lines/` moves out of `main` into its own branch, and `while_private` is taken out. From then on nobody works in `main` directly, the founder included. The check of the rules fails until this is done. What was merged before stays visible in the history of `main`, so do not merge what must never be public.
+
 ## Changing the rules
 
 - **`practice/` and `site/words.json`:** a pull request and one steward. Change them as often as it helps.
