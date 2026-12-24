@@ -6,6 +6,21 @@ Why does our world follow the laws it does, and not others? This is an open rese
 
 **There is no profit in this, for anyone.** One person, Johnny Snow, began it and looks after it at the moment. More people are wanted.
 
+## How it works, in short
+
+1. **You take a copy** of this repository and start a branch of your own in it. There you research whatever you like, in your own way.
+2. **Your work is listed here.** We regularly look through all copies. Yours then stands on the [list of all lines](record/STATUS.md), with a link to it.
+3. **The best of it may go into main.** Single findings that survive an attack are copied into the common picture. The rest stays in your branch and is not lost.
+
+```mermaid
+flowchart LR
+  A["Your branch<br/>in your own copy"] -->|we look through all copies| B["1. Listed here<br/>with a link"]
+  B -->|read, and attacked| C["2. Single findings<br/>taken into main"]
+  C -->|open questions and checks| A
+```
+
+So many people can work at the same time without waiting for anybody, and main stays clean.
+
 ## Why it exists
 
 Physics describes very well *how* things move, fall and shine. It says much less about *why* the laws are these ones and how they belong together. We look for that "why", in small steps that others can test.
@@ -32,43 +47,75 @@ Every claim has a grade, from E0 (somebody says so) to E4 (confirmed by outsider
 | **Read** what we think | nothing | [One page](knowledge/UNDERSTANDING.md), then the [catalogue](knowledge/CATALOGUE.md) |
 | **Ask** a question, or say that something is wrong | a GitHub account | [Open an issue](https://github.com/A-R-K-H-E/universe-language/issues/new/choose) |
 | **Check** a claim: try to break it | GitHub, git, Python | [Open checks](knowledge/OPEN_CHECKS.md) |
-| **Research** an idea of your own | GitHub, git, Python | [Start in ten minutes](CONTRIBUTING.md) |
+| **Research** an idea in a branch of your own | GitHub, git, Python | [Your own branch, step by step](#your-own-branch-step-by-step) |
 
 **New here?** Read the one page, pick the sentence you believe least, and open an issue that says why. That already helps.
 
 **What happens to an issue?** Questions and doubts about a claim are read a few at a time, usually by an AI, and a person decides. A good one becomes an open question of the programme, with your name. When yours was read, an answer appears under it. Feedback about the programme itself goes to a person. We cannot promise how fast.
 
-**Working with an AI agent?** Open your copy of this repository with it and say: "read AGENTS.md and help me start a line". A line is your own path of research.
+## Your own branch, step by step
 
-## What happens to your research
+We call your path of research a **line**. The example is called `ada-clocks`; put something of your own in the name.
 
-1. **You work in your own copy** (a "fork"). Nobody can disturb you there, and you cannot break anything here. Any idea and any point of view is fine; you only say what you take for granted.
-2. **You mark a finding as ready** and push it. You do not have to send it: we regularly look through all copies. We call this the harvest.
+### Start
+
+1. Press **Fork** at the top of this page. Now you have your own copy, and you cannot break anything here.
+2. Get it on your computer (`YOU` is your GitHub name) and start your branch:
+
+   ```sh
+   git clone https://github.com/YOU/universe-language.git
+   cd universe-language
+   git switch -c line/ada-clocks
+   python3 tools/crowd.py start ada-clocks --title "Clocks as links" --question "Could time follow from counting links?"
+   ```
+
+3. Open `lines/ada-clocks/line.md` and write what you take for granted. A strong opinion is fine; it only has to be said.
+4. Work in `lines/ada-clocks/work/` as you like. There are no rules in there.
+5. Push your branch whenever you want. From then on it is public:
+
+   ```sh
+   git add lines/ada-clocks
+   git commit -m "Start my line"
+   git push -u origin line/ada-clocks
+   ```
+
+**With an AI agent?** Do steps 1 and 2 up to `cd`, open the folder with your agent and say: "read AGENTS.md and help me start a line".
+
+### First: your work is listed in this repository
+
+You do not have to send anything, and please open no pull request with your work. In regular rounds, called the **harvest**, we look through all copies for branches named `line/...`. After the next round your line stands on the [list of all lines](record/STATUS.md): where it is, what was seen, and what waits to be read. Your files stay in your copy. Good ideas in your notes may already become open questions here, with the name of your line.
+
+### Then: a finding may be taken into main
+
+1. Write down one result as a **finding**, and look first whether it is known:
+
+   ```sh
+   python3 tools/crowd.py search clocks counting links
+   python3 tools/crowd.py finding ada-clocks my-first-finding
+   ```
+
+2. Fill in the new file, set `ready` to `true`, test it with `python3 tools/crowd.py test ada-clocks`, commit and push.
 3. **Somebody reads it, and somebody tries to overturn it.** Often these are AI models. At the moment a person, a "steward", approves every decision.
-4. **You get an answer with a reason** in the [status](record/STATUS.md): taken in, on hold, or declined, and what would change that. You can object.
-5. **If it is taken in,** it becomes a claim here, with your evidence, what you took for granted, and the name of your line, whose page says who you are. Now others can test it, and its grade can rise.
+4. **You get an answer with a reason** on the same list:
 
-We read only a part at a time, so an answer can take a while. What another person has checked is read first.
+   | Answer | Means |
+   | --- | --- |
+   | **admit** | it becomes a **claim** in main, with your evidence and the name of your line. Now others can test it, and its grade can rise |
+   | **question** | it is not a claim yet, but it opens a good question |
+   | **hold** | something is missing. The answer says what. Improve the file and push again |
+   | **decline** | not taken in, with the reason and what would change that. It stays in your branch |
+
+You can object to a decision. We read only a part at a time, so an answer can take a while; what another person has checked is read first. All details: [take part](CONTRIBUTING.md) and [lines](docs/lines.md).
 
 ## How the main branch works
 
-"Main" is this repository. It holds the common picture and nothing else. **Nobody does research in it, and nobody writes to it directly.** It learns from the lines, round by round:
-
-```mermaid
-flowchart LR
-  A[Lines in many<br/>copies] --> B[Look: what<br/>is new?]
-  B --> C[Read]
-  C --> D[Try to<br/>overturn it]
-  D --> E[Decide, with<br/>a reason]
-  E --> F[Claims, questions<br/>and grades]
-  F --> G[What should be<br/>checked next]
-  G --> A
-```
+Main holds the common picture and nothing else. **Nobody does research in it, and nobody writes to it directly.**
 
 - **It looks everywhere.** Half of the places in a round go to what seems most useful, a quarter to lines that were rarely read, and a quarter to chance. So an odd idea from a newcomer has its turn too.
-- **It has no favourite answer.** Your view may be one-sided. Main writes down what each claim takes for granted, so that everybody can see it.
-- **It keeps the picture up to date.** After each round the catalogue, the grades and the list of open checks are made new by a program. The overview in plain words may only say what a claim says.
-- **People steer, AI helps.** Stewards can stop everything, choose a focus or take a decision back. At the moment a person starts each round and approves every decision. Later AI may decide more alone, but only as far as its record here has earned it.
+- **It has no favourite answer.** Main writes down what each claim takes for granted, so that everybody can see a one-sided view.
+- **It copies, it never merges.** Single findings come in with their evidence, never a whole branch.
+- **It keeps the picture up to date.** After each round a program makes the catalogue, the grades and the list of open checks new. The overview in plain words may only say what a claim says.
+- **People steer, AI helps.** Stewards can stop everything, choose a focus or take a decision back. At the moment a person starts each round. Later AI may decide more alone, but only as far as its record here has earned it.
 
 More: [how main learns](docs/harvest.md) and [who decides what](GOVERNANCE.md).
 
@@ -84,22 +131,11 @@ You may work in any way you like. We recommend:
 
 Your own lines cannot confirm each other, and only a few items per person are read in each round. So offer your best, not your most. Roles, models, commands and limits: [several agents or several lines](practice/many-agents.md).
 
-## Words we use
-
-| Word | Means |
-| --- | --- |
-| **line** | one person's or team's own path of research, in their own copy |
-| **finding** | one result that a line offers |
-| **claim** | a finding that was taken in: one statement that can be tested, and the limits within which it holds |
-| **check** | an attempt by somebody else to break or repeat a claim |
-| **harvest** | the regular round in which the main branch reads the lines and issues |
-| **steward** | a person who looks after the main branch |
-
 ## Good to know
 
-- **Your line stays yours.** We copy single findings into the common collection, never the whole line.
 - **Mistakes stay visible.** A newer entry corrects them, and failed attempts count too.
 - **No AI is preferred.** The [method](METHOD.md) is one page and names no model. What depends on the models of today lies in [practice/](practice/README.md) and can be replaced on any day.
+- **You need no permission.** Start today, stop when you like. If you delete your copy, your work there is gone, but findings that main took in stay.
 - **What you publish is copied for good.** We can take your name off our pages later, but not out of the history or out of copies that others made. A pen name is fine: [your name](docs/credit.md#your-name).
 
 ## Find your way
