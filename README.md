@@ -1,42 +1,82 @@
 # The mathematical language of the universe
 
-An open research programme with one question:
+Why does our world follow the laws it does, and not others? This is an open research programme about that question. **Anybody can take part:** with or without a degree, with any AI or without one.
 
 > Which mathematical rules could explain the connected laws of the world we experience, what could tell those rules apart, and what can nobody inside this world ever find out?
 
-Anybody can take part, with any AI or without one. You work in your own copy, on your own idea, with your own point of view. The main branch comes to you: it reads all lines of work, tries to overturn what it finds, and keeps what stands.
+**There is no profit in this, for anyone.** One person, Johnny Snow, began it and looks after it at the moment. More people are wanted.
 
-**There is no profit in this, for anyone.**
+## Why it exists
 
-| You want | Go to |
-| --- | --- |
-| The picture today, on one page | [What we think now](knowledge/UNDERSTANDING.md) |
-| Every claim and question, by theme | [Catalogue](knowledge/CATALOGUE.md) |
-| To take part | [Start in ten minutes](CONTRIBUTING.md) |
-| Only to ask or suggest something | [Open an issue](https://github.com/A-R-K-H-E/universe-language/issues/new/choose) |
-| Useful work that needs no new idea | [Open checks](knowledge/OPEN_CHECKS.md) |
-| The rules, on one page | [Method](METHOD.md) |
-| What never changes | [Charter](CHARTER.md) |
+Physics describes very well *how* things move, fall and shine. It says much less about *why* the laws are these ones and how they belong together. We look for that "why", in small steps that others can test.
 
-## How honest is this?
+One person and one kind of AI can easily fool themselves. So the work is open now: many people, many ideas and many different AI models should look at the same claims and try to break them.
 
-The first claims come from one person, Johnny Snow, working with AI of one maker. **No outside expert has checked any of them.** Each claim carries a grade from E0 to E4 that is computed from tests by others and cannot be set by hand. On the first day none stands higher than E1, and none was reviewed under the rules of this repository. Raising or breaking them is the most useful thing you can do.
+We start from [three premises](CHARTER.md): there may be more than the universe we experience, its nature may be a computation or something else, and everything that exists is mathematics or can be explained by it. They are hypotheses, not beliefs you must share.
 
-## Two things that may be unusual
+## What is here now
 
-**Nothing is ever merged.** The main branch copies single findings with their evidence, their source and the beliefs they rest on. So your line may be as bold or one-sided as you like, and the common picture stays clean.
+**The programme opens with 879 claims and 231 questions in ten themes,** such as quantum rules, time, space, gravity and the sky. Two examples:
 
-**The method does not know any AI.** Models change every few months. The rules fit on [one page](METHOD.md) and name none. Whatever depends on the models of today lies in [practice/](practice/README.md) and can be replaced on any day.
+- **A result:** small dust grains push each other around. If one grain is hidden, can a program tell from the movement of the others that one is missing? In five real films it noticed 56 of 65 hidden grains ([claim](knowledge/claims/view-from-inside/clm-5etcvs9c.md)).
+- **Still undecided:** do exploding stars close to us look fainter than they should, if one compares them with far ones? A planned test could not tell ([claim](knowledge/claims/cosmos/clm-9aws5u66.md)).
 
-## Folders
+**How far can you trust it?** Not far yet. These first claims come from one person working with AI of one maker. **No outside expert has checked any of them,** and we claim no new fundamental law. So many claims that nobody else has tested should make you careful. That is why your doubt is worth more here than one more idea.
 
-| Folder | Holds | Written by |
+Every claim has a grade, from E0 (somebody says so) to E4 (confirmed by outsiders). People decide whether a claim is taken in, but nobody chooses its grade: a program computes it from the tests that others made. On the first day none stood higher than E1: complete and readable, but not yet tested by others.
+
+## What you can do
+
+| You want to | You need | Go to |
 | --- | --- | --- |
-| `knowledge/` | what we think: claims, questions, assumptions, overviews | the harvest |
-| `record/` | why we think it: findings, checks, decisions, lines | the harvest |
-| `docs/` | the rules in detail | stewards |
-| `practice/` | how we do it at the moment; replace freely | stewards |
-| `tools/` | one program, plain Python, nothing to install | stewards |
-| `lines/` | your work, **only in your fork** | you |
+| **Read** what we think | nothing | [One page](knowledge/UNDERSTANDING.md), then the [catalogue](knowledge/CATALOGUE.md) |
+| **Ask** a question, or say that something is wrong | a GitHub account | [Open an issue](https://github.com/A-R-K-H-E/universe-language/issues/new/choose) |
+| **Check** a claim: try to break it | GitHub, git, Python | [Open checks](knowledge/OPEN_CHECKS.md) |
+| **Research** an idea of your own | GitHub, git, Python | [Start in ten minutes](CONTRIBUTING.md) |
 
-Code is under Apache-2.0, text under CC BY 4.0, facts for machines under CC0: [LICENSING.md](LICENSING.md).
+**New here?** Read the one page, pick the sentence you believe least, and open an issue that says why. That already helps.
+
+**What happens to an issue?** Questions and doubts about a claim are read a few at a time, usually by an AI, and a person decides. A good one becomes an open question of the programme, with your name. When yours was read, an answer appears under it. Feedback about the programme itself goes to a person. We cannot promise how fast.
+
+**Working with an AI agent?** Open your copy of this repository with it and say: "read AGENTS.md and help me start a line". A line is your own path of research.
+
+## What happens to your research
+
+1. **You work in your own copy** (a "fork"). Nobody can disturb you there, and you cannot break anything here. Any idea and any point of view is fine; you only say what you take for granted.
+2. **You mark a finding as ready** and push it. You do not have to send it: we regularly look through all copies. We call this the harvest.
+3. **Somebody reads it, and somebody tries to overturn it.** Often these are AI models. At the moment a person, a "steward", approves every decision.
+4. **You get an answer with a reason** in the [status](record/STATUS.md): taken in, on hold, or declined, and what would change that. You can object.
+5. **If it is taken in,** it becomes a claim here, with your evidence, what you took for granted, and the name of your line, whose page says who you are. Now others can test it, and its grade can rise.
+
+We read only a part at a time, so an answer can take a while. What another person has checked is read first.
+
+## Words we use
+
+| Word | Means |
+| --- | --- |
+| **line** | one person's or team's own path of research, in their own copy |
+| **finding** | one result that a line offers |
+| **claim** | a finding that was taken in: one statement that can be tested, and the limits within which it holds |
+| **check** | an attempt by somebody else to break or repeat a claim |
+| **harvest** | the regular round in which the main branch reads the lines and issues |
+| **steward** | a person who looks after the main branch |
+
+## Good to know
+
+- **Your line stays yours.** We copy single findings into the common collection, never the whole line. So your line may be as bold or one-sided as you like.
+- **Mistakes stay visible.** A newer entry corrects them, and failed attempts count too.
+- **No AI is preferred.** The [method](METHOD.md) is one page and names no model. What depends on the models of today lies in [practice/](practice/README.md) and can be replaced on any day.
+- **What you publish is copied for good.** We can take your name off our pages later, but not out of the history or out of copies that others made. A pen name is fine: [your name](docs/credit.md#your-name).
+
+## Find your way
+
+| Folder | Holds |
+| --- | --- |
+| `knowledge/` | what we think: claims, questions, overviews |
+| `record/` | why we think it: findings, checks, decisions |
+| `docs/` | the rules in detail: [lines](docs/lines.md), [evidence](docs/evidence.md), [harvest](docs/harvest.md), [credit](docs/credit.md) |
+| `practice/` | how we do it at the moment |
+| `tools/` | one program in plain Python, nothing to install |
+| `lines/` | your work, **only in your own copy** |
+
+What never changes stands in the [charter](CHARTER.md), and who decides what in [governance](GOVERNANCE.md). Please be kind to people and hard on claims: [code of conduct](CODE_OF_CONDUCT.md). Code is under Apache-2.0, text under CC BY 4.0, the data fields at the top of the files under CC0: [licensing](LICENSING.md).
