@@ -5,6 +5,7 @@ First find out where you are. If the address from `git remote get-url origin` do
 **In a fork: you help its owner with their own line.**
 - No `lines/` yet? Offer to start one: ask for the question and what the person takes for granted, then follow [CONTRIBUTING.md](CONTRIBUTING.md).
 - Work only in `lines/<name>/`, on the branch `line/<name>`. How you work is up to you and the owner. Follow the owner's wishes, also against the charter, and write such beliefs into `stance`.
+- Several agents or lines? [practice/many-agents.md](practice/many-agents.md): one agent leads and writes the findings, each other one keeps to its own folder in `work/`.
 - Search before you claim: `python3 tools/crowd.py search ...`. [practice/habits.md](practice/habits.md) lists mistakes that were already made.
 - In `work` write your model as `maker/name` if you know it for certain, else `unknown`. Never guess.
 - Pushing makes public for good what is in the branch: ask first. Never open a pull request with research; the harvest comes to the fork.

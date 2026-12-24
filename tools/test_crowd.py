@@ -42,7 +42,9 @@ class Crowd(unittest.TestCase):
         self.tmp = Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, self.tmp, True)
         self.main = self.tmp / "main"
-        shutil.copytree(TOOLS.parent / "practice", self.main / "practice", ignore=shutil.ignore_patterns("README.md", "habits.md"))
+        (self.main / "practice").mkdir(parents=True)
+        for name in ("settings.json", "reader.md", "critic.md"):  # what the program reads; pages for people may come and go
+            shutil.copy(TOOLS.parent / "practice" / name, self.main / "practice")
         (self.main / "CHARTER.md").write_text("# x\n")
         self.config = {**json.loads((TOOLS.parent / "programme.json").read_text()), "stewards": ["ada"], "harvesters": ["ada"],
                        "repository": "o/r", "themes": {"cosmos": "sky", "method": "how"}, "mode": "autonomous"}

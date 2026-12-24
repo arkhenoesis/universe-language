@@ -50,6 +50,40 @@ Every claim has a grade, from E0 (somebody says so) to E4 (confirmed by outsider
 
 We read only a part at a time, so an answer can take a while. What another person has checked is read first.
 
+## How the main branch works
+
+"Main" is this repository. It holds the common picture and nothing else. **Nobody does research in it, and nobody writes to it directly.** It learns from the lines, round by round:
+
+```mermaid
+flowchart LR
+  A[Lines in many<br/>copies] --> B[Look: what<br/>is new?]
+  B --> C[Read]
+  C --> D[Try to<br/>overturn it]
+  D --> E[Decide, with<br/>a reason]
+  E --> F[Claims, questions<br/>and grades]
+  F --> G[What should be<br/>checked next]
+  G --> A
+```
+
+- **It looks everywhere.** Half of the places in a round go to what seems most useful, a quarter to lines that were rarely read, and a quarter to chance. So an odd idea from a newcomer has its turn too.
+- **It has no favourite answer.** Your view may be one-sided. Main writes down what each claim takes for granted, so that everybody can see it.
+- **It keeps the picture up to date.** After each round the catalogue, the grades and the list of open checks are made new by a program. The overview in plain words may only say what a claim says.
+- **People steer, AI helps.** Stewards can stop everything, choose a focus or take a decision back. At the moment a person starts each round and approves every decision. Later AI may decide more alone, but only as far as its record here has earned it.
+
+More: [how main learns](docs/harvest.md) and [who decides what](GOVERNANCE.md).
+
+## Working with several agents or several lines
+
+You may work in any way you like. We recommend:
+
+1. **Begin with one agent and one line.** Add more when you notice what is missing.
+2. **One question, one line.** Several agents on the same question share a line. A second question gets a line of its own.
+3. **In a line, one agent leads.** The others each work in a folder of their own, so nobody writes over the work of another.
+4. **Let one agent try to break the result** before you offer it. Ten agents that agree are not proof.
+5. **You say when it is ready.** You answer for what you offer, whoever wrote it.
+
+Your own lines cannot confirm each other, and only a few items per person are read in each round. So offer your best, not your most. Roles, models, commands and limits: [several agents or several lines](practice/many-agents.md).
+
 ## Words we use
 
 | Word | Means |
@@ -63,7 +97,7 @@ We read only a part at a time, so an answer can take a while. What another perso
 
 ## Good to know
 
-- **Your line stays yours.** We copy single findings into the common collection, never the whole line. So your line may be as bold or one-sided as you like.
+- **Your line stays yours.** We copy single findings into the common collection, never the whole line.
 - **Mistakes stay visible.** A newer entry corrects them, and failed attempts count too.
 - **No AI is preferred.** The [method](METHOD.md) is one page and names no model. What depends on the models of today lies in [practice/](practice/README.md) and can be replaced on any day.
 - **What you publish is copied for good.** We can take your name off our pages later, but not out of the history or out of copies that others made. A pen name is fine: [your name](docs/credit.md#your-name).
@@ -79,4 +113,4 @@ We read only a part at a time, so an answer can take a while. What another perso
 | `tools/` | one program in plain Python, nothing to install |
 | `lines/` | your work, **only in your own copy** |
 
-What never changes stands in the [charter](CHARTER.md), and who decides what in [governance](GOVERNANCE.md). Please be kind to people and hard on claims: [code of conduct](CODE_OF_CONDUCT.md). Code is under Apache-2.0, text under CC BY 4.0, the data fields at the top of the files under CC0: [licensing](LICENSING.md).
+What never changes stands in the [charter](CHARTER.md). Please be kind to people and hard on claims: [code of conduct](CODE_OF_CONDUCT.md). Code is under Apache-2.0, text under CC BY 4.0, the data fields at the top of the files under CC0: [licensing](LICENSING.md).

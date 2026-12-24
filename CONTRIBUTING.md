@@ -31,6 +31,8 @@ You need a GitHub account, git and Python 3.9 or newer. Nothing to install. Any 
 
 That is all. **Do not open a pull request with your work.** The harvest looks through the forks for branches named `line/...`. What it saw and decided about your line, why, and what to do next stands in the [status](record/STATUS.md) of the main repository.
 
+Several agents, or several lines at once? See [our advice](practice/many-agents.md).
+
 ## Only a question or a remark?
 
 [Open an issue](https://github.com/A-R-K-H-E/universe-language/issues/new/choose). No line, no Python. Good questions are taken into the programme with your name.
