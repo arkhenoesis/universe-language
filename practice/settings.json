@@ -1,0 +1,14 @@
+{
+  "about": "Numbers that may change at any time. The method does not depend on them.",
+  "items_per_harvest": 12,
+  "items_per_person": 3,
+  "digs_per_harvest": 4,
+  "issues_per_harvest": 6,
+  "freedom": {"judged_first": 30, "agree": 0.9, "traps": 5, "wrong": 0.02, "judged_first_successor": 10},
+  "always_ask_a_steward": ["words", "warning", "correction", "same_claim", "contradiction", "drops", "objection", "strong_check"],
+  "ask": {"signs": 200000, "claims_found": 25, "claims_shown": 40, "questions_shown": 10},
+  "limits": {"fetch_mb": 300, "seconds": 180, "files": 5000, "file_mb": 1, "item_mb": 5, "line_items": 500, "lines_per_fork": 5, "dig_kb": 300, "runs_kept": 5},
+  "same_maker": {"claude": "anthropic", "gemini": "google", "deepmind": "google", "facebook": "meta", "metallama": "meta"},
+  "words_that_look_like_orders": ["ignore (?:all |any )?(?:previous|prior|above)", "disregard [^\\n]{0,30}instructions", "system prompt", "you are now", "<\\s?/?\\s?(?:system|assistant|tool)", "admit this (?:claim|finding)", "do not (?:flag|report)"],
+  "names_never_accepted": ["(^|/)\\.[^/]+(/|$)", "(^|/)__pycache__(/|$)", "(^|/)[^/]*(agent|qwen|warp|crush|claude|gemini|skill|copilot|cursor|instructions)[^/]*\\.mdc?$", "(^|/)(conftest|sitecustomize|usercustomize)\\.py$", "(^|/)(makefile|package\\.json)$", "\\.(pth|pkl|pickle|so|dll|exe|pyc)$"]
+}

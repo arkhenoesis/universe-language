@@ -1,0 +1,7 @@
+name: Feedback on the programme
+description: The method, the tools, the documents, or how you were treated
+labels: [stewards]
+body:
+  - type: textarea
+    attributes: {label: "What should change", description: "What did you want to do, and what stood in the way?"}
+    validations: {required: true}

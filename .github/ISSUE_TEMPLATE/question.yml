@@ -1,0 +1,10 @@
+name: Suggest a question
+description: Something the programme should ask. No line, no Python, no proof needed
+body:
+  - type: textarea
+    attributes: {label: "The question", description: "One question. What would be different in the world, or in a calculation, if the answer were yes?"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: "Why it matters", description: "What made you think of it? Links are welcome"}
+  - type: markdown
+    attributes: {value: "Read by the next harvests, a few in each; the thumbs of others bring it forward. A good one becomes an open question with your name. What you write here is public and may be taken over as LICENSING.md says."}

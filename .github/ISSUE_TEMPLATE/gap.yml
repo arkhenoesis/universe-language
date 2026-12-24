@@ -1,0 +1,11 @@
+name: I found a gap in a claim
+description: No line and no Python needed
+body:
+  - type: input
+    attributes: {label: "Claim", placeholder: "clm-xxxxxxxx"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: "The gap", description: "A counterexample, a wrong number, a hidden condition, or who said it before"}
+    validations: {required: true}
+  - type: markdown
+    attributes: {value: "To make it count for the grade of the claim, send it as a check from a line of your own: see CONTRIBUTING.md. Otherwise somebody may take it up."}

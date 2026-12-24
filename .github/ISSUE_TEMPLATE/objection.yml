@@ -1,0 +1,10 @@
+name: Object to a decision
+description: A decision of the harvest is wrong
+labels: [stewards]
+body:
+  - type: input
+    attributes: {label: "Decision", placeholder: "dec-xxxxxxxx"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: "What is wrong", description: "The point somebody else can check"}
+    validations: {required: true}

@@ -1,0 +1,26 @@
+{
+  "name": "The mathematical language of the universe",
+  "repository": "A-R-K-H-E/universe-language",
+  "origins": "https://github.com/A-R-K-H-E/origins/blob/6d27725c751e2a31547e59e2c26be8edc2fa1fec/",
+  "hosts": [
+    "github.com",
+    "gitlab.com",
+    "codeberg.org"
+  ],
+  "stewards": ["joaomgneves"],
+  "harvesters": ["joaomgneves"],
+  "mode": "shadow",
+  "focus": [],
+  "themes": {
+    "why-quantum": "Why does nature follow quantum rules, and why with complex numbers?",
+    "quantum-links": "What do networks, loops and shared references of quantum things reveal or hide?",
+    "records-and-time": "Memory, the arrow of time, what makes a fact final, what a look costs.",
+    "space-from-links": "Can shape, nearness, dimension or a common now come from links?",
+    "gravity-and-clocks": "Laws of gravity tested with orbits, light and clocks.",
+    "cosmos": "Exploding stars, sky surveys, dark energy, redshifts.",
+    "matter-and-constants": "Nuclei, atoms, constants of nature, pure numbers.",
+    "view-from-inside": "What can somebody inside a closed system find out about it?",
+    "living-and-complex": "Brains, a worm, dunes and other many-part systems.",
+    "method": "How we fool ourselves, and what helped."
+  }
+}

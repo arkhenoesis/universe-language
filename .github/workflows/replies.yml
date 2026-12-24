@@ -1,0 +1,38 @@
+# Tells people what became of their issue. Runs only for what is already on main, and writes only fixed words and links.
+name: replies
+on:
+  push:
+    branches: [main]
+    paths: ["record/decisions/**"]
+permissions:
+  contents: read
+  issues: write
+jobs:
+  reply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          case "$BEFORE" in *[!0]*) ;; *) exit 0 ;; esac    # the very first push
+          python3 tools/crowd.py replies --since "$BEFORE" > "$RUNNER_TEMP/rows"
+          failed=0
+          while read -r row; do
+            {
+            number=$(jq -r .number <<< "$row")
+            jq -r .text <<< "$row" | gh issue comment "$number" --body-file - &&
+            case $(jq -r .verdict <<< "$row") in
+              question) gh issue close "$number" --reason completed < /dev/null ;;
+              decline) gh issue close "$number" --reason "not planned" < /dev/null ;;
+              hold) gh issue edit "$number" --add-label stewards < /dev/null ;;
+            esac
+            } || failed=1
+          done < "$RUNNER_TEMP/rows"
+          exit $failed

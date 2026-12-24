@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite the release you used and the number of the claim (clm-...)."
+title: "The mathematical language of the universe: an open research programme"
+type: dataset
+authors:
+  - given-names: "Johnny"
+    family-names: "Snow"
+  - name: "Contributors of the programme"
+license: CC-BY-4.0
