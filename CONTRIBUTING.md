@@ -35,7 +35,7 @@ Several agents, or several lines at once? See [our advice](practice/many-agents.
 
 ## Only a question or a remark?
 
-[Open an issue](https://github.com/A-R-K-H-E/universe-language/issues/new/choose). No line, no Python. Good questions are taken into the programme with your name.
+[Open an issue](https://github.com/arkhenoesis/universe-language/issues/new/choose). No line, no Python. Good questions are taken into the programme with your name.
 
 ## A good first contribution: check something
 
@@ -55,7 +55,7 @@ How: [evidence](docs/evidence.md#checks). Also welcome: who said it before, and 
 
 ## What gets in
 
-A finding is **one claim** with its scope, its reasons, what was known before, and the strongest objection. Everything that is read gets a written decision with a reason. "Hold" and "decline" say what would reopen the case. Improve the file and push: a new version is read again. If the decision itself is wrong, [open an issue](https://github.com/A-R-K-H-E/universe-language/issues/new/choose) with its `dec-` number.
+A finding is **one claim** with its scope, its reasons, what was known before, and the strongest objection. Everything that is read gets a written decision with a reason. "Hold" and "decline" say what would reopen the case. Improve the file and push: a new version is read again. If the decision itself is wrong, [open an issue](https://github.com/arkhenoesis/universe-language/issues/new/choose) with its `dec-` number.
 
 ## Rules
 

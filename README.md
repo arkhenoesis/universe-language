@@ -45,7 +45,7 @@ Every claim has a grade, from E0 (somebody says so) to E4 (confirmed by outsider
 | You want to | You need | Go to |
 | --- | --- | --- |
 | **Read** what we think | nothing | [One page](knowledge/UNDERSTANDING.md), then the [catalogue](knowledge/CATALOGUE.md) |
-| **Ask** a question, or say that something is wrong | a GitHub account | [Open an issue](https://github.com/A-R-K-H-E/universe-language/issues/new/choose) |
+| **Ask** a question, or say that something is wrong | a GitHub account | [Open an issue](https://github.com/arkhenoesis/universe-language/issues/new/choose) |
 | **Check** a claim: try to break it | GitHub, git, Python | [Open checks](knowledge/OPEN_CHECKS.md) |
 | **Research** an idea in a branch of your own | GitHub, git, Python | [Your own branch, step by step](#your-own-branch-step-by-step) |
 

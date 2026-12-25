@@ -18,7 +18,7 @@ lines/ada-clocks/
 **Update your fork** to see new claims, on GitHub with "Sync fork", or:
 
 ```sh
-git remote add programme https://github.com/A-R-K-H-E/universe-language.git    # once
+git remote add programme https://github.com/arkhenoesis/universe-language.git    # once
 git pull --no-rebase programme main
 ```
 

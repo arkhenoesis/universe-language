@@ -94,7 +94,7 @@ Steering decides what is looked at first. It never decides what is true: a stewa
 
 ## Issues
 
-Anybody can [open an issue](https://github.com/A-R-K-H-E/universe-language/issues/new/choose), without a line or Python.
+Anybody can [open an issue](https://github.com/arkhenoesis/universe-language/issues/new/choose), without a line or Python.
 
 - **A question or a gap in a claim** is read by the harvest like free notes: a few each time, half by the thumbs of others, half by age, one per person. A good one becomes an open question that names who asked. It never becomes a claim, because nobody has signed one. Reader, critic and record are the same as for everything else.
 - **Feedback on the programme and objections to decisions** carry the label `stewards` and are not read by the harvest. Now and then, let an AI sum them up with [feedback.md](../practice/feedback.md). It may write the pull request; a steward merges it.
