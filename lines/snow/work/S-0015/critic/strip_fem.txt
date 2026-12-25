@@ -1,0 +1,19 @@
+even sheet, v on two grids (exact 1): 1.000621 1.000155
+PAIRED TEST. slack = distance of ln v to the nearer bound, on two grids; below 0 = violation
+  mixed             25 sheets, below 0: 0, of these still below 0 on the finer grid: 0   three least +5.6e-01 +8.8e-01 +8.9e-01 -> finer +5.6e-01 +8.9e-01 +8.8e-01
+  two values        25 sheets, below 0: 0, of these still below 0 on the finer grid: 0   three least +1.6e-03 +5.6e-02 +1.1e-01 -> finer +1.5e-03 +5.5e-02 +1.1e-01
+  better spot       25 sheets, below 0: 1, of these still below 0 on the finer grid: 0   three least -4.0e-09 +1.2e-06 +1.8e-06 -> finer +2.9e-08 +6.8e-07 +2.3e-06
+  worse spot        25 sheets, below 0: 3, of these still below 0 on the finer grid: 1   three least -5.7e-05 -4.8e-06 -3.8e-06 -> finer +5.6e-04 +2.6e-06 -8.2e-08
+      grids 3, 8, 16, 24: -3.8e-06 -8.2e-08 +3.7e-07 +4.5e-07
+  thin bridge       25 sheets, below 0: 5, of these still below 0 on the finer grid: 1   three least -7.5e-03 -3.5e-04 -2.9e-04 -> finer +1.2e-02 -9.8e-06 +5.6e-04
+      grids 3, 8, 16, 24: -3.5e-04 -9.8e-06 +3.1e-05 +3.9e-05
+  chess at contact  25 sheets, below 0: 0, of these still below 0 on the finer grid: 0   three least +5.7e-01 +7.7e-01 +9.5e-01 -> finer +5.9e-01 +8.3e-01 +1.0e+00
+STEP 4 AND 5 with rough T on the strip, contrast 1e3
+  D kept: 0.8333333333 0.8333333333
+  exact line, largest relative error 2.6e-07
+  grid 4: cells with p_w or q_w below 0: 314 of 46080, worst value / median -4.0e+02, farthest from its own contact: 82.6 cells
+  grid 8: cells with p_w or q_w below 0: 152 of 184320, worst value / median -6.3e+02, farthest from its own contact: 166.7 cells
+  lumped elements, grid 8, same sheets: below 0: 0 of 184320
+CLAIM "in an uneven sheet a better spot can lower v": raise one block tenfold
+  v fell in 8 of 40; strongest: change of ln v -8.77e-03, finer grid -9.70e-03
+time 27 s

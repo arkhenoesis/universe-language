@@ -22,18 +22,21 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 | [S-0012](S-0012/record.md) | A real switch shows no arrow in its record. What may we conclude? | closed at the gate, no data opened | very little without a bound on the speed of the hidden flips; a real channel with a known drive was silent |
 | [S-0013](S-0013/record.md) | Can clouds foretell an eclipse? | closed at the gate, no data opened | the design could not name the winner, and no specialist would defend the rival; lesson: begin with a quarrel in print |
 | [S-0014](S-0014/record.md) | Do aftershock sizes bend at the size of the quake that set them off? | closed at the gate, no data opened | both sides now share a law half as strong; for that one our lists are too small; lesson: read the newest paper of each side before the choice |
+| [S-0015](S-0015/record.md) | None of five quarrels was good enough; make the sheet finding ready for an outsider | done; proof attacked, no fault found | a two-page note with full proof, a program that tries to break it, three questions; waits for the owner's yes to a contact |
 
 ## Who does what now
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: the choice of S-0015,** by a fresh main worker. Two candidates came from S-0014: does something keep the north and south of the Earth equally bright, or is it chance; and wide star pairs. **Due after S-0015:** a page that looks back over S-0010 to S-0015 (LOOKBACK-3).
+**Now: the search before the choice of S-0016.** Candidate: a push without an answer gives a hidden engine away ([dreamer](S-0015/creative/page.md), clue 1). First somebody reads arXiv 2507.07295 in full. The view back over S-0010 to S-0015: [LOOKBACK-3.md](LOOKBACK-3.md).
+
+**Waits for the owner:** whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
 
 **Closed until a lock:** the quake lists of New Zealand and Alaska, all years, and of California after March 2022.
 
 **Nobody opens station records of the eclipses of 2023 and 2024, or the sealed file in S-0005, before a plan is locked.**
 
-Usage at the start of S-0015: 48 percent of the week (S-0014: 47 to 48) (reset 27 December, 18:00 UTC).
+Usage at the start of S-0016: 49 percent of the week (S-0015: 48 to 49) (reset 27 December, 18:00 UTC).
 
 ## For a new session
 

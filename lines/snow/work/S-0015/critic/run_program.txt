@@ -1,0 +1,27 @@
+PART 1. Can the program be trusted?
+ a) Even sheet, conductance 1. The exact value is 1.
+    v = 0.999929 +- 0.000880
+    v = 0.999781 +- 0.002701
+    420 sets of contacts on 6 rectangles: largest true error 7.6e-04; true error / stated error at most 0.15
+ b) Uneven sheets: is the stated error honest? Compared with a grid four times finer.
+    8 sheets, 40 sets of contacts: difference / stated error at most 0.45
+ c) Could a violation be seen? Things that are known to leave the bounds:
+  one single resistance (even sheet / this one)        1.732434 +- 0.083411   least 0.1, largest 1   OUTSIDE
+  v of the same sheet                                  0.907360 +- 0.002217   least 0.1, largest 1   inside
+  v of a sheet with a hole, hole not counted           0.248325 +- 0.001223   least 1, largest 1   OUTSIDE
+  v, hole in the middle, metal island near a corner    0.568922 +- 0.003895   least 1, largest 1   OUTSIDE
+  v, the two in each other's place                     2.428131 +- 0.037771   least 1, largest 1   OUTSIDE
+  All tests passed.
+PART 2. Your sheet
+  v                                                    1.483424 +- 0.001507   least 0.2, largest 5   inside
+PART 3. Random search for a violation (start number 1, 25 seconds)
+  85 random sheets, 70 sets of contacts each
+  control, the same test on one single resistance instead of v: outside in 1486 of 5950
+  4 climbs with 46 steps (one block changed, kept if v comes closer to a bound)
+  values v tested: 9170   outside: 0   closer to a bound than the error, undecided: 1285   no v: 0
+  closest decided one: v = 1.000119 +- 0.000115, least 1.000000, largest 52.537290
+  RESULT: no violation found. This is not a proof.
+
+LOG of the search: values 9170  undecided 1285  point value below m: 147  above M: 24
+stated error / v: median 3.3e-03, 90% 1.6e-02, largest 2.7e-01
+largest distance outside, relative: 2.6e-03

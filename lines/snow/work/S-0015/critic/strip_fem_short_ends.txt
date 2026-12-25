@@ -1,0 +1,14 @@
+even sheet, v on two grids (exact 1): 1.000621 1.000155
+PAIRED TEST. slack = distance of ln v to the nearer bound, on two grids; below 0 = violation
+  mixed             25 sheets, below 0: 0   least slack +5.57e-01, same sheet finer +5.59e-01
+  two values        25 sheets, below 0: 0   least slack +1.56e-03, same sheet finer +1.54e-03
+  better spot       25 sheets, below 0: 1   least slack -4.14e-09, same sheet finer +2.09e-08
+  worse spot        25 sheets, below 0: 3   least slack -2.87e-05, same sheet finer -2.21e-05
+  thin bridge       25 sheets, below 0: 5   least slack -7.13e-03, same sheet finer +1.56e-02
+  chess at contact  25 sheets, below 0: 0   least slack +5.71e-01, same sheet finer +5.95e-01
+STEP 4 AND 5 with rough T on the strip, contrast 1e3
+  D kept: 0.8333333333 0.8333333333
+  exact line, largest relative error 2.3e-07; cells with p_w or q_w below 0: 229 of 186624
+CLAIM "in an uneven sheet a better spot can lower v": raise one block tenfold
+  v fell in 12 of 40; strongest: change of ln v -4.17e-03, finer grid -3.64e-03
+time 14 s

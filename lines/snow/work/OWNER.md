@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0015: is our result on uneven sheets ready for an expert? (done, 25 December 2026)
+
+**No new question** was good enough; we looked at five. So we prepared one of our eight results for one person outside.
+
+**It says:** the usual way to measure a thin sheet always gives a value between its worst and its best spot.
+
+**Ready:** two pages with the proof, a program that tries to break the rule, three short questions. A critic found no fault in the proof. No human expert has seen it, and it may be known already.
+
+**Your decision:** shall one expert read it, and who writes: you, or a letter that we prepare for you? Nothing is sent without your yes.
+
+**You can help:** two papers refuse our programs. Koon 2013 (doi 10.1063/1.4826490) and Tang 2026 (zenodo.org/records/25023290).
+
+[All of it](S-0015/record.md).
+
 ## S-0014: does an earthquake know the size of the one that set it off? (stopped at the gate, 25 December 2026)
 
 **Stopped.** Four weeks ago one researcher from each side printed a law together, half as strong as the one we wanted to test. For that weaker law New Zealand has too few quakes, and gaps in its list could fake the result. No earthquake data were opened. [Why](S-0014/record.md). A new main worker is choosing again.

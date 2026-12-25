@@ -7,7 +7,7 @@ assumes: []
 depends: []
 corrects: []
 answers: []
-evidence: ["work/S-0006/theorem.md", "work/S-0006/orchestrator/exact_line.py", "work/S-0006/orchestrator/exact_line.txt", "work/S-0006/critic/critique.md", "work/S-0006/critic/critique_v2.md", "work/S-0006/critic/attack6.py", "work/S-0006/critic/attack6.out", "work/S-0006/critic/lab_check.py", "work/S-0006/critic/lab_check.out", "work/S-0006/orchestrator/flagged_sheet.py", "work/S-0006/orchestrator/flagged_sheet.txt", "work/S-0006/rebuilder/rebuild.md", "work/S-0006/rebuilder/sheet.py", "work/S-0006/rebuilder/attack.py", "work/S-0007/creative/scripts/certificate.txt", "work/S-0007/creative/scripts/hall_break.txt", "work/S-0006/digger/prior_art_min_max.md", "work/S-0006/digger/prior_art_tools.md"]
+evidence: ["work/S-0015/package/note.md", "work/S-0015/package/try_to_break_it.py", "work/S-0015/package/try_to_break_it.txt", "work/S-0015/critic/critique_package.md", "work/S-0015/orchestrator/README.md", "work/S-0006/theorem.md", "work/S-0006/orchestrator/exact_line.py", "work/S-0006/orchestrator/exact_line.txt", "work/S-0006/critic/critique.md", "work/S-0006/critic/critique_v2.md", "work/S-0006/critic/attack6.py", "work/S-0006/critic/attack6.out", "work/S-0006/critic/lab_check.py", "work/S-0006/critic/lab_check.out", "work/S-0006/orchestrator/flagged_sheet.py", "work/S-0006/orchestrator/flagged_sheet.txt", "work/S-0006/rebuilder/rebuild.md", "work/S-0006/rebuilder/sheet.py", "work/S-0006/rebuilder/attack.py", "work/S-0007/creative/scripts/certificate.txt", "work/S-0007/creative/scripts/hall_break.txt", "work/S-0006/digger/prior_art_min_max.md", "work/S-0006/digger/prior_art_tools.md"]
 plan: null
 work: [{"part": "conjecture, first proof, attack by computer", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "second proof, writing, own check", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "critic, repairs for rough sheets and holes", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "search of the literature", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "blind rebuild by computer", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}]
 ---
@@ -30,7 +30,7 @@ Use in a laboratory: some spot conducts at most as well as the lowest measured v
 4. A critical point inside a sheet needs two sources and two sinks. With three contacts there is none. From this p_w and q_w are positive everywhere. So better spots only (T >= 1) give v >= 1, worse spots only give v <= 1.
 5. Sheets with jumps follow by a limit with bounds that depend on m, M and the places of the contacts.
 
-Wrong if: one sheet without holes, with point contacts on the rim, had v outside its local values. Searches with one exact formula and several separate solvers found none. A blind rebuild from the statement alone (420 varied sheets, 25,999 discs with closed formulas) found none either; its one suspect was round-off.
+Wrong if: one sheet without holes, with point contacts on the rim, had v outside its local values. Searches with one exact formula and several separate solvers found none. A blind rebuild from the statement alone (420 varied sheets, 25,999 discs with closed formulas) found none either; its one suspect was round-off. The [note](../work/S-0015/package/note.md) holds the whole proof on two pages, with a direct argument for rough sheets; a further attack found no fault in it.
 
 ## Known before
 

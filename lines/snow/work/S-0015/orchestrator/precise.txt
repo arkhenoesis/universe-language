@@ -1,0 +1,8 @@
+H=4 grid=16: R_a 5.144173e-10 / 5.144173e-10  R_b 6.569143e+00 / 6.569143e+00 (unrefined 6.569143e+00)  slack to m +9.6977e+00  to M +1.8455e-02  (unrefined, to m +9.7002e+00)
+H=4 grid=3: R_a 3.982725e-10 / 3.982725e-10  R_b 6.462874e+00 / 6.462874e+00 (unrefined 6.462874e+00)  slack to m +9.7233e+00  to M -7.1022e-03  (unrefined, to m +9.7233e+00)
+H=4 grid=8: R_a 5.127123e-10 / 5.127123e-10  R_b 6.549886e+00 / 6.549886e+00 (unrefined 6.549886e+00)  slack to m +9.7004e+00  to M +1.5715e-02  (unrefined, to m +9.7010e+00)
+H=6 grid=3: R_a 3.982725e-10 / 3.982725e-10  R_b 6.462874e+00 / 6.462874e+00 (unrefined 6.462874e+00)  slack to m +9.7233e+00  to M -7.1022e-03  (unrefined, to m +9.7237e+00)
+H=6 grid=8: R_a 5.127122e-10 / 5.127122e-10  R_b 6.549886e+00 / 6.549886e+00 (unrefined 6.549886e+00)  slack to m +9.7004e+00  to M +1.5715e-02  (unrefined, to m +9.7037e+00)
+H=8 grid=16: R_a 5.144172e-10 / 5.144172e-10  R_b 6.569143e+00 / 6.569143e+00 (unrefined 6.569143e+00)  slack to m +9.6977e+00  to M +1.8455e-02  (unrefined, to m +9.7841e+00)
+H=8 grid=3: R_a 3.982725e-10 / 3.982725e-10  R_b 6.462874e+00 / 6.462874e+00 (unrefined 6.462874e+00)  slack to m +9.7233e+00  to M -7.1022e-03  (unrefined, to m +9.7245e+00)
+H=8 grid=8: R_a 5.127122e-10 / 5.127122e-10  R_b 6.549886e+00 / 6.549886e+00 (unrefined 6.549886e+00)  slack to m +9.7004e+00  to M +1.5715e-02  (unrefined, to m +9.7108e+00)

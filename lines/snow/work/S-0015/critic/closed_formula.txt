@@ -1,0 +1,6 @@
+contrast up to 1e2                             R > 0: True   least S(m)-1: +3.6e-11   largest S(M)-1: -1.7e-10
+contrast up to 1e8                             R > 0: True   least S(m)-1: +2.6e-08   largest S(M)-1: -3.0e-15
+one contact on the jump, contrast up to 1e2    R > 0: True   least S(m)-1: +3.6e-08   largest S(M)-1: -1.2e-09
+one contact on the jump, contrast up to 1e8    R > 0: True   least S(m)-1: +5.3e-10   largest S(M)-1: -4.7e-13
+two contacts nearly touching                   R > 0: True   least S(m)-1: +3.6e-14   largest S(M)-1: +2.7e-15
+nearly touching, one of them on the jump       R > 0: True   least S(m)-1: +3.0e-11   largest S(M)-1: -9.8e-15
