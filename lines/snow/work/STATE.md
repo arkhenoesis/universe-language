@@ -27,8 +27,8 @@ The new roles are in force ([STRATEGY.md](STRATEGY.md)). **The comparison with a
 | --- | --- |
 | Main worker | rests; wrote [PAGE_signs.md](PAGE_signs.md), a page for readers that closes the first half of the subject; the critic's changes are in |
 | Creative researcher | rests; free choice |
-| Digger | S-0012/digger/prior_art_swallow.md: is the case "plus and minus kept, one third sign swallows both" known? (Ryden 1996 is closed and should be read by somebody with library access) |
-| Critic (one; the agent called critic2) | rests; [read PAGE_signs.md](S-0012/critic/critique_page_signs.md) |
+| Digger | rests; [search on the swallowing sign](S-0012/digger/prior_art_swallow.md) done: follows from known facts. (Ryden 1996 is closed and should be read by somebody with library access) |
+| Critic (one; the agent called critic2) | attacks [swallow.md](S-0012/orchestrator/swallow.md), a shorter proof with fewer conditions. If it stands, it goes into the finding and PAGE_signs.md |
 
 ## For a new session
 
