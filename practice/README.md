@@ -9,7 +9,8 @@ How we do it at the moment. Everything in this folder may be changed or thrown a
 | [feedback.md](feedback.md) | what we ask of somebody who sums up the feedback on the programme itself |
 | [harvest.sh](harvest.sh) | one harvest without a hand |
 | [habits.md](habits.md) | what we learned from our mistakes |
-| [many-agents.md](many-agents.md) | how to work with several agents or several lines |
+| [way.md](way.md) | **the default way of working in a line,** and how you change it for yourself |
+| [many-agents.md](many-agents.md) | which models, several lines, several people |
 
 ## A new model appears
 

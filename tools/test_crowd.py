@@ -14,6 +14,7 @@ from pathlib import Path
 TOOLS = Path(__file__).resolve().parent
 sys.path.insert(0, str(TOOLS))
 sys.dont_write_bytecode = True
+import crowd  # noqa: E402
 import harvest  # noqa: E402
 import report  # noqa: E402
 import webpage  # noqa: E402
@@ -516,6 +517,17 @@ class Crowd(unittest.TestCase):
         self.line("poet", {})
         self.assertEqual(self.scan()[1], {}, "decided notes are not read again before they change")
 
+    def test_lines_lie_in_main_only_while_it_is_private(self):
+        (self.main / "lines/snow").mkdir(parents=True)
+        for value in (None, False, "true"):
+            self.config["while_private"] = value
+            self.save_config()
+            with self.assertRaises(Problem):
+                self.store()
+        self.config["while_private"] = True
+        self.save_config()
+        self.store()
+
     def test_notes_wait_for_their_turn(self):
         for i in range(6):
             self.line(f"poet-{i}", {"work/idea.md": f"Idea {i}"})
@@ -666,6 +678,187 @@ class Crowd(unittest.TestCase):
         self.assertEqual({k: d["verdict"] for k, d in made.items()}, {"good": "admit", "bad": "hold"})
         self.assertIn("The critic disagreed", made["bad"]["body"])
         self.assertEqual(crowd("validate").returncode, 0)
+
+    # ------------------------------------------------ the way of working
+
+    def copy(self, origin="https://example.org/ada/r.git", branch="line/ada-clocks"):
+        repo = self.tmp / f"copy-{len(list(self.tmp.iterdir()))}"
+        shutil.copytree(self.main, repo)
+        shutil.copy(TOOLS.parent / "practice/way.md", repo / "practice")
+        shutil.copy(TOOLS.parent / ".gitignore", repo)
+        self.git(repo, "init", "-q", "-b", branch)
+        if origin:
+            self.git(repo, "remote", "add", "origin", origin)
+
+        def tool(*args):
+            r = subprocess.run([sys.executable, str(TOOLS / "crowd.py"), *args], env={**GIT, "CROWD_ROOT": str(repo)}, capture_output=True, text=True)
+            return r.stdout + r.stderr
+        return repo, tool
+
+    def test_everybody_begins_in_the_default_way_and_changes_only_the_own(self):
+        repo, tool = self.copy()
+        self.assertIn("Begin with: python3 tools/crowd.py start ada-clocks", tool("way"))
+        self.assertIn("No line has been started here yet", self.copy(branch="main")[1]("way"))
+        tool("start", "ada-clocks")
+        tool("start", "bob-dust")
+        default = (repo / "practice/way.md").read_bytes()
+        out = tool("way")
+        self.assertIn("You are in the line ada-clocks", out)
+        self.assertIn("Nothing changed: the default holds.", out)
+        self.assertIn("  Goes on alone: yes", out)
+        mine = repo / "lines/ada-clocks/WAY.md"
+        text = mine.read_text()
+        row = next(x for x in text.splitlines() if x.startswith("| Goes on alone |"))
+        mine.write_text(text.replace(row, row[: -len("| |")] + "| no, ask me \\| each time |") + "Speak Portuguese with me.\n")
+        out = tool("way")
+        self.assertIn("* Goes on alone: no, ask me | each time   [WAY.md; default: yes", out)
+        self.assertIn("Changed by the person: 1", out)
+        self.assertIn("WAY.md holds more than the table", out)
+        self.assertIn("Nothing changed", tool("way", "bob-dust"), "a line never feels the way of another")
+        self.assertEqual((repo / "practice/way.md").read_bytes(), default)
+        self.assertIn("exists already", tool("way", "ada-clocks", "--own"), "nobody's own way is written over")
+        self.assertIn("error", tool("way", "nobody"))
+
+    def test_what_is_private_wins_and_never_leaves_the_computer(self):
+        repo, tool = self.copy()
+        tool("start", "ada-clocks")
+        private = repo / "lines/ada-clocks/WAY.local.md"
+        private.write_text("| Setting | Mine |\n| --- | --- |\n| usage | stop at 50 percent |\n| My computer | 4 cores |\n")
+        out = tool("way")
+        self.assertIn("* Usage: stop at 50 percent   [WAY.local.md;", out)
+        self.assertIn("* My computer: 4 cores   [WAY.local.md; default: none]", out)
+        self.assertNotIn("warning", out)
+        self.git(repo, "add", "-A")
+        self.assertNotIn("WAY.local.md", self.git(repo, "ls-files"))
+        self.assertIn("lines/ada-clocks/WAY.md", self.git(repo, "ls-files"))
+        (repo / ".gitignore").write_text("")
+        self.assertIn("warning: git does not leave out", tool("way"))
+        self.assertTrue(AUTOLOAD.search("lines/ada-clocks/WAY.local.md"))
+
+    def test_a_new_default_reaches_a_line_but_its_own_way_stays(self):
+        repo, tool = self.copy()
+        tool("start", "ada-clocks")
+        mine = repo / "lines/ada-clocks/WAY.md"
+        mine.write_text(mine.read_text().replace("your language | |", "your language | long letters |"))
+        before = mine.read_bytes()
+        page = repo / "practice/way.md"
+        page.write_text(page.read_text().replace("when 80 percent of your week is used", "when 60 percent of your week is used"))
+        out = tool("way")
+        self.assertIn("  Usage: begins no new question when 60 percent", out)
+        self.assertIn("Either the default has changed, or the person wrote a wish there. Ask", out)
+        self.assertIn("* Reports: long letters", out)
+        self.assertEqual(mine.read_bytes(), before)
+
+    def test_a_wish_is_never_lost_in_silence(self):
+        repo, tool = self.copy()
+        tool("start", "ada-clocks")
+        mine = repo / "lines/ada-clocks/WAY.md"
+        fresh = mine.read_text()
+        row = next(x for x in fresh.splitlines() if x.startswith("| Goes on alone |"))
+        self.assertIn("Ask before you change it", (mine.write_text(fresh.replace(row, "| Goes on alone | no, ask me | |")), tool("way"))[1])
+        own = fresh.replace("your language | |", "your language | short |")
+        for name, text in {
+            "a blank line in the table": own.replace("| Reports |", "\n| Reports |"),
+            "another head": own.replace("| Setting | Default | Mine |", "| **setting** | default | MINE |"),
+            "a bold name": own.replace("| Reports |", "| **Reports** |"),
+            "marks of an editor": "\ufeff" + own.replace("\n", "\r\n"),
+            "a column more": own.replace("| Setting | Default | Mine |", "| Setting | Default | Mine | Why |").replace("| short |", "| short | I read on the phone |"),
+        }.items():
+            mine.write_bytes(text.encode())
+            self.assertIn("* Reports: short   [WAY.md;", tool("way"), name)
+        mine.write_text(fresh.replace("your language | |", "your language | short | but clear |"))
+        self.assertIn("* Reports: short | but clear", tool("way"))
+        mine.write_text(fresh.replace("## In my own words", "Never work on Sundays.\n\n## In my own words"))
+        self.assertIn("Read it; it counts too", tool("way"))
+        mine.write_text(fresh + "\n| Day | Hours |\n| --- | --- |\n| Monday | 2 |\n")
+        self.assertIn("Read it; it counts too", tool("way"))
+        mine.write_bytes("Fran\xe7ais".encode("latin-1"))
+        self.assertIn("lines/ada-clocks/WAY.md cannot be read; save it as UTF-8", tool("way"))
+
+    def test_who_comes_back_finds_the_line(self):
+        repo, tool = self.copy()
+        tool("start", "ada-clocks")
+        self.git(repo, "add", "-A")
+        self.git(repo, "commit", "-q", "-m", "x")
+        self.git(repo, "switch", "-q", "-c", "main")
+        self.git(repo, "rm", "-rq", "lines")
+        self.git(repo, "commit", "-q", "-m", "main has no lines")
+        self.assertIn("ada-clocks: git switch line/ada-clocks", tool("way"))
+        self.git(repo, "clone", "-q", str(repo), str(self.tmp / "second"))
+        out = subprocess.run([sys.executable, str(TOOLS / "crowd.py"), "way"], env={**GIT, "CROWD_ROOT": str(self.tmp / "second")}, capture_output=True, text=True).stdout
+        self.assertIn("ada-clocks: git switch line/ada-clocks", out)
+        self.assertNotIn("No line has been started", out)
+
+    def test_private_things_stay_out_of_a_repository_of_its_own(self):
+        _, tool = self.copy()
+        own = self.tmp / "dunes"
+        own.mkdir()
+        self.git(own, "init", "-q")
+        (own / ".gitignore").write_text("*.tmp")
+        tool("way", str(own), "--own")
+        (own / "WAY.local.md").write_text("my budget")
+        self.git(own, "add", "-A")
+        self.assertEqual(set(self.git(own, "ls-files").split()), {".gitignore", "WAY.md"})
+        self.assertEqual((own / ".gitignore").read_text(), "*.tmp\n*.local.md\n")
+
+    def test_the_founders_line_survives_the_opening(self):
+        """GOVERNANCE.md, While this repository is private: the one command that keeps the folder in the line."""
+        self.assertIn("git merge -s ours", (TOOLS.parent / "GOVERNANCE.md").read_text())
+        repo, tool = self.copy(branch="main")
+        self.git(repo, "add", "-A")
+        self.git(repo, "commit", "-q", "-m", "main")
+        self.git(repo, "switch", "-q", "-c", "line/snow")
+        tool("start", "snow")
+        self.git(repo, "add", "-A")
+        self.git(repo, "commit", "-q", "-m", "line")
+        self.git(repo, "switch", "-q", "main")
+        self.git(repo, "merge", "-q", "--no-ff", "-m", "while private", "line/snow")
+        self.git(repo, "rm", "-rq", "lines")
+        self.git(repo, "commit", "-q", "-m", "opening")
+        self.git(repo, "switch", "-q", "line/snow")
+        self.git(repo, "merge", "-q", "-s", "ours", "-m", "keep the line", "main")
+        self.git(repo, "switch", "-q", "main")
+        (repo / "CHARTER.md").write_text("# newer\n")
+        self.git(repo, "commit", "-qam", "later")
+        self.git(repo, "switch", "-q", "line/snow")
+        self.git(repo, "merge", "-q", "-m", "update", "main")
+        self.assertTrue((repo / "lines/snow/line.md").is_file())
+        self.assertEqual((repo / "CHARTER.md").read_text(), "# newer\n")
+
+    def test_main_does_not_work_in_the_way_of_a_line(self):
+        for origin in ("https://github.com/o/r.git", "git@github.com:O/r", "https://github.com/o/r/"):
+            repo, tool = self.copy(origin, "main")
+            self.assertIn("You are in the main repository", tool("way"), origin)
+        for origin in ("https://github.com/ada/r.git", "https://github.com/no/r-o/r2", "https://github.com/foo/r", None):
+            repo, tool = self.copy(origin, "main")
+            self.assertIn("You are in a copy", tool("way"), origin)
+        repo, tool = self.copy("https://github.com/o/r.git", "line/snow")  # the founder, while the repository is private
+        tool("start", "snow")
+        self.assertIn("You are in the line snow", tool("way"))
+        repo, tool = self.copy(branch="main")
+        tool("start", "ada-clocks")
+        self.assertIn("note: the branch of this line is line/ada-clocks", tool("way", "ada-clocks"))
+        self.assertNotIn("You are in the line", tool("way"), "a folder alone is no reason to work in it")
+
+    def test_the_harvest_does_not_read_how_somebody_works(self):
+        self.line("poet", {"WAY.md": "| Setting | Mine |\n| --- | --- |\n| Reports | in rhymes |\n", "WAY.local.md": "my budget"})
+        self.assertEqual(self.scan()[1], {})
+        self.line("poet", {"work/idea.md": "Dunes may remember the wind."})
+        q = self.scan()[1]
+        self.assertEqual(len(q), 1)
+        text = "".join(p.read_text() for p in next(iter(q.values()))["folder"].rglob("*") if p.is_file())
+        self.assertIn("Dunes", text)
+        self.assertNotIn("in rhymes", text)
+        self.assertNotIn("my budget", text)
+
+    def test_the_pages_agree_about_the_way(self):
+        rules, page = (TOOLS.parent / "AGENTS.md").read_text(), (TOOLS.parent / "practice/way.md").read_text()
+        for x in ("crowd.py way", "practice/way.md", "WAY.md", "WAY.local.md"):
+            self.assertIn(x, rules)
+        rows = crowd.settings(page)[0]
+        self.assertGreater(len(rows), 10)
+        self.assertTrue(all(v["default"] for v in rows.values()), "each setting has a default")
+        self.assertTrue(re.search(r"^Version \S+", page, re.MULTILINE))
 
     # ------------------------------------------------ hostile material
 

@@ -454,7 +454,7 @@ def read_line(git, store, t, head, history, settled, run):
     for path, (_, size) in files.items():
         if path.startswith(at + "plans/") and size <= limits["file_mb"] * 2**20 and len(seen["plans"]) < 200 and Path(path).name != ".gitkeep":
             seen["plans"][path[len(at):]] = digest(git.read(files[path][0]))
-    free = {p: x for p, x in files.items() if p not in taken and READABLE.search(p) and not p.endswith("/line.md")}
+    free = {p: x for p, x in files.items() if p not in taken and READABLE.search(p) and not re.search(r"(^|/)(line|WAY|[^/]+\.local)\.md$", p)}  # how somebody works, and what is private, is not material
     if not free:
         return seen, items, None
     seen["notes"] = digest(json.dumps([t["url"], line, sorted((p, x[0]) for p, x in free.items())]))

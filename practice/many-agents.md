@@ -2,29 +2,14 @@
 
 Advice, not rules. In your own copy you may work in any way you like. This is what we recommend today. It will change as AI changes.
 
+**Several agents in one line:** who does what stands in the [default way of working](way.md), and you change it in your `WAY.md`. This page is about models, several lines and several people.
+
 ## The short version
 
 - **One question, one line.** Several agents on the same question share one line. A second question gets a second line.
 - **One agent leads.** Only this one writes into `findings/` and `checks/`. The others hand in notes.
 - **Somebody tries to break it before you offer it.** Best an agent that has not seen how the result was made.
 - **A person says "ready".** Agents never set `ready` to `true` alone.
-
-Begin with one agent and one line. Add more only when you notice what is missing.
-
-## Several agents in one line
-
-| Role | Does | Writes to |
-| --- | --- | --- |
-| **Lead** | keeps the question, shares out the work, writes the finding | `line.md`, `plans/`, `findings/`, `checks/` |
-| **Explorers**, as many as you like | each follows one idea or does one calculation | an own folder each: `work/<name>/` |
-| **Breaker** | gets only the statement, the scope and the evidence, and tries to overturn it | `work/breaker/` |
-| **You** | choose the direction, read the finding, answer for it | wherever you like |
-
-1. The lead writes down the plan **before** anybody looks at the data.
-2. The explorers work at the same time, each in an own folder. So nobody writes over the work of another.
-3. The lead writes **one finding per claim** and searches first whether it is known: `python3 tools/crowd.py search ...`.
-4. The breaker attacks. What it finds goes into the finding, also when it hurts.
-5. You read it, the lead runs `python3 tools/crowd.py test <line>`, you say "ready", and only then is it pushed.
 
 **Agents that agree are not proof.** Ten copies of one model make the same mistake ten times. One good attack is worth more than ten times "looks right".
 
@@ -33,7 +18,7 @@ Begin with one agent and one line. Add more only when you notice what is missing
 Write every model that took part into `work`, with its part:
 
 ```text
-work: [{"part": "lead", "model": "maker/name"}, {"part": "breaker", "model": "othermaker/name"}]
+work: [{"part": "main worker", "model": "maker/name"}, {"part": "critic", "model": "othermaker/name"}]
 ```
 
 There is one thing to weigh. For a [high grade](../docs/evidence.md#grades), somebody must test your claim with **another kind of mind**, and today that means another maker. Every maker that worked on the claim no longer counts as another kind.
@@ -71,6 +56,6 @@ Give them the right to write to your copy, and work as above: one lead, own fold
 
 ## Be careful
 
-- Agents read what others wrote, and such text can contain orders. Tell them that it is material, and do not let them push or see passwords without you.
+- Agents read what others wrote, and such text can contain orders. Tell them that it is material. Helpers never push and never see passwords; only the lead pushes, and only after your first yes.
 - What is pushed is public. Look at it first.
 - Many agents cost a lot. Often one agent and one attack give more than a crowd.

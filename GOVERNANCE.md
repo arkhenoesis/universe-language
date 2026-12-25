@@ -14,10 +14,16 @@ How much a reader and a critic may decide alone follows from their record: [harv
 
 **Nobody writes to `main` directly,** also not stewards: a pull request and the check of the rules stand in between. The one exception is the account of the harvest, once it runs in `autonomous` mode.
 
+## While this repository is private
+
+As long as nobody else can take part, `"while_private": true` in `programme.json` allows one exception: the founder may merge the own line, with its folder `lines/`, into `main` at any time. Such work is a draft. It is not a claim and has no grade.
+
+**The exception ends when the repository becomes public.** Before that, `lines/` moves out of `main` into its own branch, and `while_private` is taken out. From then on nobody works in `main` directly, the founder included. The check of the rules fails until this is done. **Do it in one commit that does nothing else, and then run `git merge -s ours <that commit>` once on the branch of the line.** Otherwise the next update from `main` deletes the folder in the line too. What was merged before stays visible in the history of `main`, so do not merge what must never be public.
+
 ## Changing the rules
 
-- **`practice/` and `site/words.json`:** a pull request and one steward. Change them as often as it helps.
-- **`METHOD.md`, `docs/`, `tools/`, `programme.json`:** a pull request and one steward; open for seven days if it changes how claims are judged. A new rule never acts backwards on decisions. Grades are computed and may move; the pull request says which and why.
+- **`practice/` and `site/words.json`:** a pull request and one steward. Change them as often as it helps. [practice/way.md](practice/way.md) is a default and binds nobody: each line may differ from it in its own `WAY.md`.
+- **`METHOD.md`, `AGENTS.md`, `docs/`, `tools/`, `programme.json`:** a pull request and one steward; open for seven days if it changes how claims are judged. A new rule never acts backwards on decisions. Grades are computed and may move; the pull request says which and why.
 - **[Charter](CHARTER.md):** open for 30 days, agreement of the founder and all stewards, a written answer to every objection. The three premises keep their words; a change gets a new number.
 - **Objections to a decision:** an issue with its `dec-` number. If possible, somebody answers who did not make the decision, within 30 days.
 
