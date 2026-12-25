@@ -58,12 +58,13 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 | [S-0048](S-0048/record.md) | Does the sign of the arrow show which way hidden heat flows (clm-ue63838s, a conjecture)? | exact calculation, proof for one part, counterexamples in fractions; draft check | false in general; true for one hidden part; **clm-7s9sqd2y had said so already**, seen too late |
 | [S-0049](S-0049/record.md) | The same station, without any published limit? | proof by hand, read by the lead; explicit real model | T <= 6 for the station, 6.828 for a real model: it cannot refute with this score |
 | [S-0050](S-0050/record.md) | Do two demands leave only the short list of worlds (clm-6v35xrfv, core)? | two readers, every step and every quoted theorem; lead the key steps; draft check | holds, with one demand more in words |
+| [S-0051](S-0051/record.md) | Do pebbles in space break up in their last days before the Earth? And: is the list of S-0050 in print? | two designs on invented data; three papers and one preprint read | dropped before the data: the likeliest answer would teach little; the geometric half of the list is in print since 15 December 2026 |
 
 ## Who does what now
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: S-0051:** back to nature: a question that public data can answer, chosen by the main worker after a search in our own claims. Beside it the digger looks whether the list of S-0050 is in print. Last look back: [LOOKBACK-10.md](LOOKBACK-10.md); next one after S-0055.
+**Now: S-0052:** are some of 16 printed groups of meteors one meteor listed several times? [Plan](S-0052/orchestrator/plan.md); the critic attacks it, then it is locked. Beside it the dreamer writes a free page. Last look back: [LOOKBACK-10.md](LOOKBACK-10.md); next one after S-0055.
 
 **Waits for the owner:** whether corrected pages get a line "Corrected by ..." from the tool (S-0027; a change in `main`); whether the public website says "a missing perfect copy makes it final" (`site/words.json`, now without "perfect"); whether the trade question (S-0022) may be followed; whether we write corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records become public; whether an outside expert is asked, about which proof first (the lead says: [gentle filters](S-0041/package/note.md), then the [network test](S-0046/package/note.md) and the [package on the sheet](S-0015/package/note.md)), and whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
 

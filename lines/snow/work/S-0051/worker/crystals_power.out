@@ -1,0 +1,6 @@
+P41 of P41+P43           51.7% of 2418, 1.6 errors from half
+P3121 of P3121+P3221     55.1% of 2239, 4.8 errors from half
+both                     53.3% of 4657, 4.5 errors from half
+COD, both pairs, all                                      about 1780; power for 55.1% against 50%: 0.99, for 53.3%: 0.80
+COD, both pairs, molecule without a hand (guess 30%)      about  534; power for 55.1% against 50%: 0.65, for 53.3%: 0.33
+COD, both pairs, and hand really measured (guess half)    about  267; power for 55.1% against 50%: 0.38, for 53.3%: 0.19

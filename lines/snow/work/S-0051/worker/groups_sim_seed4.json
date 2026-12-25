@@ -1,0 +1,214 @@
+{
+ "n": [
+  676042,
+  198736,
+  85222
+ ],
+ "stations_median": 3.0,
+ "four_or_more": 0.46324895833333335,
+ "tight": {
+  "true": [
+   [
+    0,
+    0
+   ],
+   [
+    27,
+    0
+   ],
+   [
+    1118,
+    145
+   ]
+  ],
+  "jitter": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    19.167,
+    0.167
+   ],
+   [
+    1172.917,
+    134.333
+   ]
+  ]
+ },
+ "narrow": {
+  "true": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    28,
+    1
+   ]
+  ],
+  "jitter": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.417,
+    0.0
+   ],
+   [
+    34.0,
+    0.583
+   ]
+  ]
+ },
+ "printed": {
+  "true": [
+   [
+    1,
+    0
+   ],
+   [
+    777,
+    78
+   ],
+   [
+    10187,
+    4193
+   ]
+  ]
+ },
+ "chance pairs 30-200 km, 10 s": 4943,
+ "double 0.01 guard False": [
+  [
+   1513,
+   9
+  ],
+  [
+   504,
+   4
+  ],
+  [
+   1467,
+   229
+  ]
+ ],
+ "double 0.01 guard True": [
+  [
+   0,
+   0
+  ],
+  [
+   27,
+   0
+  ],
+  [
+   1134,
+   148
+  ]
+ ],
+ "double entries added 0.01": 16840,
+ "double 0.05 guard False": [
+  [
+   7783,
+   187
+  ],
+  [
+   2507,
+   73
+  ],
+  [
+   2908,
+   588
+  ]
+ ],
+ "double 0.05 guard True": [
+  [
+   1,
+   0
+  ],
+  [
+   29,
+   1
+  ],
+  [
+   1189,
+   159
+  ]
+ ],
+ "double entries added 0.05": 83466,
+ "found printed-like tight loss 0.0": [
+  0.598,
+  0.285
+ ],
+ "found printed-like tight loss 0.3": [
+  0.437,
+  0.145
+ ],
+ "found printed-like tight loss 0.6": [
+  0.25,
+  0.062
+ ],
+ "found printed-like narrow loss 0.0": [
+  0.299,
+  0.082
+ ],
+ "found printed-like narrow loss 0.3": [
+  0.169,
+  0.035
+ ],
+ "found printed-like narrow loss 0.6": [
+  0.063,
+  0.007
+ ],
+ "end to end: share of 300 planted groups found (3+, 4+)": [
+  0.56,
+  0.253
+ ],
+ "breakup chips": {
+  "lookback_days_3": 0.31631069396201317,
+  "lookback_days_4": 0.17293622053063337,
+  "seen": 214,
+  "age_days": [
+   2.95,
+   6.5,
+   14.32
+  ],
+  "parting_m_s": [
+   0.05,
+   0.19,
+   0.66
+  ],
+  "parent_mag": [
+   -3.54,
+   -1.05,
+   0.71
+  ],
+  "of_all_parents": 0.0017833333333333334
+ },
+ "breakup four equal": {
+  "lookback_days_3": 1.5493271875696975,
+  "lookback_days_4": 0.40294401903204224,
+  "seen": 1042,
+  "age_days": [
+   3.39,
+   11.24,
+   18.23
+  ],
+  "parting_m_s": [
+   0.05,
+   0.16,
+   0.53
+  ],
+  "parent_mag": [
+   -0.89,
+   0.93,
+   2.1
+  ],
+  "of_all_parents": 0.008683333333333333
+ }
+}

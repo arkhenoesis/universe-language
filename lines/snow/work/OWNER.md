@@ -2,6 +2,16 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0051: do pebbles in space break up shortly before the Earth? (dropped, 25 December 2026)
+
+**Question.** If they do, the pieces arrive as groups of shooting stars. A public camera network has millions of records. Are there such groups?
+
+**Answer.** Not asked in the end. The first test did not fit its own forecast. The second one worked on invented data. But the known lifetimes of pebbles forecast at most about one group, so "none seen" would have told us little. We opened no data.
+
+**What is left.** In an older list of 16 such groups, five last exactly 0.864 seconds: one step of a rounded clock. Perhaps some are one shooting star written down several times. That is the next question, small and sharp.
+
+[All of it](S-0051/record.md).
+
 ## S-0050: do two simple rules leave only a short list of worlds? (done, 25 December 2026)
 
 **Question.** One of our main pages says: if each answer can be made certain in exactly one way, and each quantity can be read with one question, then only quantum worlds with four kinds of numbers, simple two-answer things and classical choices remain. Is the ten-page proof right?

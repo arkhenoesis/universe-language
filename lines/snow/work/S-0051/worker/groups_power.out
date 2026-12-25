@@ -1,0 +1,51 @@
+chance groups per invented year of 960,000 (12 jittered clocks, 4 years) | true order, nothing planted
+  tight   outside showers          3+     0.00 |    0.00    4+    0.00 |   0.00
+  tight   showers, not peak        3+    21.88 |   23.00    4+    0.25 |   0.50
+  tight   peak nights GEM PER QUA  3+  1240.83 | 1221.75    4+  147.90 | 151.50
+  narrow  outside showers          3+     0.00 |    0.00    4+    0.00 |   0.00
+  narrow  showers, not peak        3+     0.31 |    0.00    4+    0.02 |   0.00
+  narrow  peak nights GEM PER QUA  3+    33.19 |   35.00    4+    0.54 |   0.50
+  window as wide as the printed table, no limit of distance: 4+ outside 0.2, showers 93, peak 3893
+  double entries 0.01 + cut meteors 0.01: 3+ outside showers 1507 without guard, 0.25 with guard
+  double entries 0.05 + cut meteors 0.05: 3+ outside showers 7909 without guard, 0.50 with guard
+  end to end, share found of 300 planted: 3+ 0.59, 4+ 0.29
+  chance pairs of one direction, 30-200 km, 10 s, per year: 5105
+share of printed-like groups found (3+, 4+): {'tight loss 0.0': [0.61, 0.3], 'tight loss 0.3': [0.44, 0.15], 'tight loss 0.6': [0.25, 0.06], 'narrow loss 0.0': [0.31, 0.09], 'narrow loss 0.3': [0.18, 0.04], 'narrow loss 0.6': [0.07, 0.01]}
+
+=== 1.9 million meteors
+outside showers, tight, 3+: printed 3 = 3.3 per million (0.7 to 9.6); chance+false 1.0; 'seen' from 5 groups
+   loss 0.0 (finds 0.61; limit if only chance: 3.2/M) | 3.3/M: seen 0.52, below printed 0.05, above 1/M 0.35 | 0.7/M: seen 0.03, below printed 0.47, above 1/M 0.01 | 1.0/M: seen 0.07, below printed 0.37, above 1/M 0.02 | 0.0/M: seen 0.00, below printed 0.74, above 1/M 0.00
+   loss 0.3 (finds 0.44; limit if only chance: 4.5/M) | 3.3/M: seen 0.32, below printed 0.02, above 1/M 0.32 | 0.7/M: seen 0.02, below printed 0.21, above 1/M 0.02 | 1.0/M: seen 0.04, below printed 0.16, above 1/M 0.04 | 0.0/M: seen 0.00, below printed 0.37, above 1/M 0.00
+   loss 0.6 (finds 0.25; limit if only chance: 7.8/M) | 3.3/M: seen 0.12, below printed 0.00, above 1/M 0.12 | 0.7/M: seen 0.01, below printed 0.00, above 1/M 0.01 | 1.0/M: seen 0.02, below printed 0.00, above 1/M 0.02 | 0.0/M: seen 0.00, below printed 0.00, above 1/M 0.00
+showers without peaks, narrow, 3+: printed 7 = 7.7 per million (3.1 to 15.8); chance+false 1.6; 'seen' from 6 groups
+   loss 0.0 (finds 0.31; limit if only chance: 8.0/M) | 7.7/M: seen 0.57, below printed 0.02, above 1/M 0.57 | 3.1/M: seen 0.13, below printed 0.14, above 1/M 0.13 | 1.0/M: seen 0.03, below printed 0.35, above 1/M 0.03 | 0.0/M: seen 0.01, below printed 0.52, above 1/M 0.01
+   loss 0.3 (finds 0.18; limit if only chance: 13.9/M) | 7.7/M: seen 0.25, below printed 0.02, above 1/M 0.41 | 3.1/M: seen 0.05, below printed 0.07, above 1/M 0.13 | 1.0/M: seen 0.02, below printed 0.14, above 1/M 0.05 | 0.0/M: seen 0.01, below printed 0.20, above 1/M 0.03
+   loss 0.6 (finds 0.07; limit if only chance: 36.7/M) | 7.7/M: seen 0.05, below printed 0.00, above 1/M 0.12 | 3.1/M: seen 0.02, below printed 0.00, above 1/M 0.05 | 1.0/M: seen 0.01, below printed 0.00, above 1/M 0.03 | 0.0/M: seen 0.01, below printed 0.00, above 1/M 0.03
+peak nights, narrow, 3+: printed 6 = 6.6 per million (2.4 to 14.3); chance+false 67.4; 'seen' from 88 groups
+   loss 0.0 (finds 0.31; limit if only chance: 25.2/M) | 6.6/M: seen 0.03, below printed 0.05, above 1/M 0.09 | 2.4/M: seen 0.01, below printed 0.08, above 1/M 0.05 | 1.0/M: seen 0.01, below printed 0.10, above 1/M 0.04 | 0.0/M: seen 0.01, below printed 0.11, above 1/M 0.04
+   loss 0.3 (finds 0.18; limit if only chance: 43.8/M) | 6.6/M: seen 0.02, below printed 0.04, above 1/M 0.06 | 2.4/M: seen 0.01, below printed 0.06, above 1/M 0.04 | 1.0/M: seen 0.01, below printed 0.07, above 1/M 0.04 | 0.0/M: seen 0.01, below printed 0.07, above 1/M 0.04
+   loss 0.6 (finds 0.07; limit if only chance: 115.7/M) | 6.6/M: seen 0.01, below printed 0.04, above 1/M 0.06 | 2.4/M: seen 0.01, below printed 0.05, above 1/M 0.05 | 1.0/M: seen 0.01, below printed 0.05, above 1/M 0.05 | 0.0/M: seen 0.01, below printed 0.05, above 1/M 0.05
+
+=== 3.8 million meteors
+outside showers, tight, 3+: printed 3 = 3.3 per million (0.7 to 9.6); chance+false 1.5; 'seen' from 6 groups
+   loss 0.0 (finds 0.61; limit if only chance: 2.1/M) | 3.3/M: seen 0.89, below printed 0.02, above 1/M 0.68 | 0.7/M: seen 0.09, below printed 0.63, above 1/M 0.01 | 1.0/M: seen 0.19, below printed 0.47, above 1/M 0.04 | 0.0/M: seen 0.00, below printed 0.93, above 1/M 0.00
+   loss 0.3 (finds 0.44; limit if only chance: 2.9/M) | 3.3/M: seen 0.70, below printed 0.03, above 1/M 0.55 | 0.7/M: seen 0.05, below printed 0.51, above 1/M 0.02 | 1.0/M: seen 0.10, below printed 0.38, above 1/M 0.04 | 0.0/M: seen 0.00, below printed 0.81, above 1/M 0.00
+   loss 0.6 (finds 0.25; limit if only chance: 5.0/M) | 3.3/M: seen 0.32, below printed 0.01, above 1/M 0.32 | 0.7/M: seen 0.02, below printed 0.12, above 1/M 0.02 | 1.0/M: seen 0.04, below printed 0.09, above 1/M 0.04 | 0.0/M: seen 0.00, below printed 0.22, above 1/M 0.00
+showers without peaks, narrow, 3+: printed 7 = 7.7 per million (3.1 to 15.8); chance+false 2.4; 'seen' from 8 groups
+   loss 0.0 (finds 0.31; limit if only chance: 3.3/M) | 7.7/M: seen 0.88, below printed 0.03, above 1/M 0.88 | 3.1/M: seen 0.26, below printed 0.44, above 1/M 0.26 | 1.0/M: seen 0.03, below printed 0.84, above 1/M 0.03 | 0.0/M: seen 0.00, below printed 0.96, above 1/M 0.00
+   loss 0.3 (finds 0.18; limit if only chance: 5.7/M) | 7.7/M: seen 0.49, below printed 0.02, above 1/M 0.63 | 3.1/M: seen 0.09, below printed 0.17, above 1/M 0.17 | 1.0/M: seen 0.01, below printed 0.40, above 1/M 0.04 | 0.0/M: seen 0.00, below printed 0.56, above 1/M 0.01
+   loss 0.6 (finds 0.07; limit if only chance: 15.2/M) | 7.7/M: seen 0.08, below printed 0.01, above 1/M 0.15 | 3.1/M: seen 0.02, below printed 0.04, above 1/M 0.05 | 1.0/M: seen 0.01, below printed 0.07, above 1/M 0.02 | 0.0/M: seen 0.00, below printed 0.09, above 1/M 0.01
+peak nights, narrow, 3+: printed 6 = 6.6 per million (2.4 to 14.3); chance+false 101.1; 'seen' from 126 groups
+   loss 0.0 (finds 0.31; limit if only chance: 15.5/M) | 6.6/M: seen 0.06, below printed 0.05, above 1/M 0.15 | 2.4/M: seen 0.02, below printed 0.11, above 1/M 0.07 | 1.0/M: seen 0.01, below printed 0.14, above 1/M 0.05 | 0.0/M: seen 0.01, below printed 0.17, above 1/M 0.04
+   loss 0.3 (finds 0.18; limit if only chance: 26.9/M) | 6.6/M: seen 0.03, below printed 0.05, above 1/M 0.09 | 2.4/M: seen 0.01, below printed 0.08, above 1/M 0.05 | 1.0/M: seen 0.01, below printed 0.09, above 1/M 0.04 | 0.0/M: seen 0.01, below printed 0.10, above 1/M 0.04
+   loss 0.6 (finds 0.07; limit if only chance: 71.1/M) | 6.6/M: seen 0.01, below printed 0.04, above 1/M 0.06 | 2.4/M: seen 0.01, below printed 0.05, above 1/M 0.05 | 1.0/M: seen 0.01, below printed 0.06, above 1/M 0.05 | 0.0/M: seen 0.01, below printed 0.06, above 1/M 0.04
+
+=== physics
+chips: look-back 0.32 days for 3+, 0.17 for 4+; age (10,50,90%) [2.63, 6.54, 13.04] days; parting [0.05, 0.18, 0.62] m/s; parent magnitude [-3.71, -1.04, 0.77]
+   groups per million: 14000 years -> 0.06, 21700 years -> 0.04; printed 3.3 per million needs a life of 264 years
+   none seen outside showers in 1.9 million (70% of them): life longer than 384 years (95%), with 30% loss about 279
+   none seen outside showers in 3.8 million (70% of them): life longer than 768 years (95%), with 30% loss about 558
+four equal: look-back 1.54 days for 3+, 0.40 for 4+; age (10,50,90%) [3.53, 10.88, 18.15] days; parting [0.06, 0.16, 0.52] m/s; parent magnitude [-0.97, 0.98, 2.17]
+   groups per million: 14000 years -> 0.30, 21700 years -> 0.19; printed 3.3 per million needs a life of 1289 years
+   none seen outside showers in 1.9 million (70% of them): life longer than 1875 years (95%), with 30% loss about 1363
+   none seen outside showers in 3.8 million (70% of them): life longer than 3749 years (95%), with 30% loss about 2726
