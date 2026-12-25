@@ -40,6 +40,12 @@ Each with where it came from. Nothing here is a claim.
 | Counted ice can judge the half-life of argon-39 (268 or 302 years) | closed at the gate in S-0029: past air is not known well enough; mostly "cannot tell". Reopen if that changes |
 | "268 ± 3" only averages old measurements again | seems right (digger, S-0028) |
 
+## From S-0033
+
+| Idea | State |
+| --- | --- |
+| For which single molecule are movement and fuel use printed at the same temperature, together with "no direction"? Then the count of S-0033 becomes a real test | none found in one search |
+
 ## Waits for the owner: another subject
 
 | Clue | Where |

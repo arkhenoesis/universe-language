@@ -1,0 +1,63 @@
+A. HIDING FORMULA, random balanced rings plus one driven way (gain b forward, g back)
+  largest error of -ln(1-J/F): one-way drive 9.0e-14, drive of 30 kT 1.4e-07
+  arrow allowed 0.9 kT -> share of the edge flow that can be fuelled 0.593
+  arrow allowed 2.7 kT -> share of the edge flow that can be fuelled 0.933
+  arrow allowed 2.8 kT -> share of the edge flow that can be fuelled 0.939
+
+B. THE LOCKED RULE, before any table (choice.md numbers)
+  activation energy implied by 0.2 at 25 C and 1.3 at 37 C: 120 kJ/mol
+  chance of: hides / burns unseen / cannot tell
+  no Aha1   Ea 50-150     heads unknown both sources [0.95 0.   0.05]
+  no Aha1   Ea 50-150     heads unknown 37 C only    [0.95 0.   0.05]
+  no Aha1   Ea 50-150     per dimer     both sources [1. 0. 0.]
+  no Aha1   Ea 50-150     per dimer     37 C only    [1. 0. 0.]
+  no Aha1   Ea 50-150     per head      both sources [0.95 0.   0.05]
+  no Aha1   Ea 50-150     per head      37 C only    [0.95 0.   0.05]
+  no Aha1   Ea 60-100     heads unknown both sources [0.99 0.   0.01]
+  no Aha1   Ea 60-100     heads unknown 37 C only    [0.99 0.   0.01]
+  no Aha1   Ea 60-100     per dimer     both sources [1. 0. 0.]
+  no Aha1   Ea 60-100     per dimer     37 C only    [1. 0. 0.]
+  no Aha1   Ea 60-100     per head      both sources [0.98 0.   0.02]
+  no Aha1   Ea 60-100     per head      37 C only    [0.99 0.   0.01]
+  no Aha1   Ea exactly 80 heads unknown both sources [1. 0. 0.]
+  no Aha1   Ea exactly 80 heads unknown 37 C only    [1. 0. 0.]
+  no Aha1   Ea exactly 80 per dimer     both sources [1. 0. 0.]
+  no Aha1   Ea exactly 80 per dimer     37 C only    [1. 0. 0.]
+  no Aha1   Ea exactly 80 per head      both sources [1. 0. 0.]
+  no Aha1   Ea exactly 80 per head      37 C only    [1. 0. 0.]
+  Aha1      Ea 50-150     heads unknown both sources [0. 0. 1.]
+  Aha1      Ea 50-150     heads unknown 37 C only    [0.   0.01 0.99]
+  Aha1      Ea 50-150     per dimer     both sources [0.01 0.   0.99]
+  Aha1      Ea 50-150     per dimer     37 C only    [0.01 0.01 0.98]
+  Aha1      Ea 50-150     per head      both sources [0.   0.09 0.91]
+  Aha1      Ea 50-150     per head      37 C only    [0.   0.12 0.88]
+  Aha1      Ea 60-100     heads unknown both sources [0.   0.09 0.91]
+  Aha1      Ea 60-100     heads unknown 37 C only    [0.   0.28 0.72]
+  Aha1      Ea 60-100     per dimer     both sources [0.02 0.09 0.9 ]
+  Aha1      Ea 60-100     per dimer     37 C only    [0.02 0.28 0.7 ]
+  Aha1      Ea 60-100     per head      both sources [0.   0.44 0.56]
+  Aha1      Ea 60-100     per head      37 C only    [0.   0.71 0.29]
+  Aha1      Ea exactly 80 heads unknown both sources [0.   0.16 0.84]
+  Aha1      Ea exactly 80 heads unknown 37 C only    [0.01 0.54 0.45]
+  Aha1      Ea exactly 80 per dimer     both sources [0.06 0.16 0.78]
+  Aha1      Ea exactly 80 per dimer     37 C only    [0.09 0.55 0.37]
+  Aha1      Ea exactly 80 per head      both sources [0.   0.56 0.44]
+  Aha1      Ea exactly 80 per head      37 C only    [0.01 0.89 0.1 ]
+  no Aha1, NO temperature step at all, 1.3 per head = 2.6 per dimer; 2C = 3.8
+
+C. COMPARISON OF RATES (ATP against ADP or none): fuelled share of edge 1-2 that stays unseen
+  intervals read from the figure     share 0.19 = 0.35 ATP per min
+  30 % scatter of subsets, printed   share 0.50 = 0.91 ATP per min
+  holds only if ATP leaves the passive rates as they are with ADP or none
+
+D. WHERE THE SPLITTING SITS (counting only, one ATP per visit)
+  shares of time [0.81  0.074 0.045 0.072]
+  splitting only in the long closed state 3: at most F23+F03 = 0.25 per min
+  0.2 per min, all in short closed state 2: 4.5 splittings per min spent there, 22 times the mean
+  0.4 per min, all in short closed state 2: 8.9 splittings per min spent there, 22 times the mean
+  1.0 per min, all in short closed state 2: 22.3 splittings per min spent there, 22 times the mean
+
+E. IS THE ARROW A PROPERTY OF THE RECORD? same open/closed record, other picture (o-c-o-c)
+  figure rates: ring o-o-c-c -0.89 kT, o-c-o-c -0.58 kT, all rates positive: True
+  balanced ring: 0.00 -> 0.00, positive True
+  20000 draws: valid o-c-o-c picture in 1.00; there ring arrow [-2.9  -0.9   1.09] other arrow [-2.01 -0.57  0.71]

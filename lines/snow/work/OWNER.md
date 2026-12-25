@@ -2,6 +2,18 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0033: tongs that burn fuel (closed with a note, 25 December 2026)
+
+**Question.** The protein Hsp90 opens and closes like tongs and burns fuel. A film of single molecules shows no direction. Its makers conclude: the fuel does not belong to the movement. Does this follow?
+
+**Answer.** Not from the missing direction alone. If the tongs can close by two ways, one with fuel and one without, fuel can burn and the film shows nothing. Whether the protein does this, nobody knows.
+
+**Why we stopped.** Our test could hardly lose. And movement and fuel were measured at different temperatures.
+
+**What the makers show well:** most movements need no fuel. That stands.
+
+[All of it](S-0033/record.md).
+
 ## S-0032: our own house (done, 25 December 2026)
 
 **Question.** We corrected many pages of others. Do our own eight results stand up to the same questions?

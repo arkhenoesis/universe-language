@@ -40,12 +40,13 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 | [S-0030](S-0030/record.md) | Does a correction for ageing supernovae look like a longer ruler? (clm-3sq9h8sr) | done; attacked by the critic; no table opened, no new test | the limit on lost light needs "if supernovae are equally bright at all times"; a published figure shows agreement inside one law, about two errors |
 | [S-0031](S-0031/record.md) | Does a list of questions help to find faults? | list written; experiment stopped by the critic before any reader began | too few planted faults can be known from a page alone; the list is used on our own findings instead |
 | [S-0032](S-0032/record.md) | The list of questions on our own eight findings | done; cases repeated by the lead; drafts corrected | four needed a word, the switch in its main sentence (each jump only one way); no proof fell; four held |
+| [S-0033](S-0033/record.md) | Hsp90 burns fuel and shows no direction: could the fuel hide in the visible jumps? | closed with a note, no table opened | the silent record alone does not limit fuel on a jump with two ways; whether Hsp90 does this is not known; the planned rule could hardly lose |
 
 ## Who does what now
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: S-0033:** the main worker chooses again. The view back over S-0026 to S-0030: [LOOKBACK-6.md](LOOKBACK-6.md); next one after S-0035.
+**Now: S-0034:** the main worker chooses again; beside it one free page of the dreamer. The view back over S-0026 to S-0030: [LOOKBACK-6.md](LOOKBACK-6.md); next one after S-0035.
 
 **Waits for the owner:** whether corrected pages get a line "Corrected by ..." from the tool (S-0027; a change in `main`); whether the public website says "a missing perfect copy makes it final" (`site/words.json`, now without "perfect"); whether the trade question (S-0022) may be followed; whether we write corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records become public; whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
 

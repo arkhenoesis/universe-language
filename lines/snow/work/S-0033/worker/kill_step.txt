@@ -1,0 +1,20 @@
+shares of time 0,1,2,3: [0.81  0.074 0.045 0.072]  arrow of the ring -0.89 kT (printed: 0.9 +- 0.9)
+flow per minute: {'01': np.float64(0.58), '10': np.float64(0.62), '12': np.float64(1.82), '21': np.float64(1.86), '23': np.float64(0.15), '32': np.float64(0.19), '30': np.float64(0.06), '03': np.float64(0.1)}
+net flow around the ring per minute: -0.041
+closings per minute (12 and 03): 1.91
+
+If one driven way beside a passive one carries J on one edge, ring arrow = -ln(1-J/F)
+ATP/min per dimer | arrow in kT if all goes over edge 12, 21, 23, 01, 30
+  0.1 ['  0.06', '  0.06', '  1.13', '  0.19', ' no room']
+  0.2 ['  0.12', '  0.11', ' no room', '  0.42', ' no room']
+  0.4 ['  0.25', '  0.24', ' no room', '  1.16', ' no room']
+  0.8 ['  0.58', '  0.56', ' no room', ' no room', ' no room']
+  1.6 ['  2.13', '  1.98', ' no room', ' no room', ' no room']
+  4.0 [' no room', ' no room', ' no room', ' no room', ' no room']
+  8.0 [' no room', ' no room', ' no room', ' no room', ' no room']
+
+Spread: rates drawn log-normal between the caps (taken as 95 percent)
+closings per min [1.113 1.928 3.179]  arrow [-2.902 -0.887  1.13 ]  |net ring flow| per min [0.002 0.042 0.174]
+ATP per min that edge 12 can hide below an arrow of 0.9 kT [0.609 1.078 1.821]
+
+control: passive ring -1.1384, with driven way -0.8894, shift 0.2489, formula 0.2489
