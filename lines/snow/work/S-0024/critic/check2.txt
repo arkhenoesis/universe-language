@@ -1,0 +1,18 @@
+clock 5, fit of the RATE with one offset a day (as Herrmann and others):
+   Earth   k =    +1.00 ; single days +1 to +1
+   Sun     k =    -0.62 ; single days -43 to +43
+   cosmic  k =  +393.84 ; single days +297 to +492
+
+shift |k-1|*beta against the satellite error 2.48e-5, with beta from other tests
+   Sun, fast ions 4.0e-8          1.2e-07 = 0.005 of the error
+   Sun, fibre 2.2e-8 * 340/30     7.8e-07 = 0.031 of the error
+   cosmic, fast ions 4.0e-8       1.3e-05 = 0.540 of the error
+   cosmic, fibre 2.2e-8           7.4e-06 = 0.297 of the error
+
+fixed by the four numbers of clm-6azpv78x (hydrogen, strontium, caesium)
+   mixed, as on the page                                aSr bSr
+   Earth                                                aH bH aSr aCs
+   Earth + strontium on the geoid (beta-alpha)          aH bH aSr bSr aCs
+   Sun                                                  aSr
+   Sun + second satellite template (beta of hydrogen)   aH bH aSr bSr
+   Sun + strontium fibre (beta)                         aH bH aSr bSr

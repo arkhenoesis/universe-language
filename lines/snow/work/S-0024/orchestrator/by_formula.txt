@@ -1,0 +1,8 @@
+speed of the orbit's swing e*sqrt(GM/p) = 0.620 km/s ; Earth round the Sun 29.78 km/s ; largest possible |k-1| = 48
+clock 1  Sun: mean k +1.92, days -34 to +37 ; cosmic background: mean k +304
+clock 3  Sun: mean k -14.55, days -32 to +17 ; cosmic background: mean k +275
+clock 5  Sun: mean k -0.68, days -41 to +42 ; cosmic background: mean k +394
+all days alike  Sun: -2.11 ; cosmic background: +336 ; Earth: +1 exactly
+Sun, beta 3e-7: satellites miss alpha+beta by 9.3e-07 (their error 2.5e-5)
+Sun, beta 9.4e-5 (the page's own error): satellites miss alpha+beta by 2.9e-04 (their error 2.5e-5)
+cosmic, beta 2.2e-8: 7.4e-06

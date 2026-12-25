@@ -1,0 +1,25 @@
+TESTS
+Earth frame: factor of alpha 1.000000, of beta 1.000000 (must be 1, 1)
+Sun frame, Earth's speed set to 0: 1.000000 1.000000 (must be 1, 1)
+circular orbit, Earth frame: rms of signal 7.9e-16 s (must be about 0)
+planted 3e-5, -7e-5; found [ 3.e-05 -7.e-05]
+size: potential template, half range 219 ns (record: about 190)
+
+SUN: 120 random directions of orbit and season, 1008 days (5 / 50 / 95 percent)
+ factor before alpha: 0.996 / 1 / 1
+ factor before beta : -2.14 / 0.491 / 3.82   size of it: 0.204 / 1.85 / 3.82
+ share with factor in 0.9..1.1: 0.000
+ size of the beta signal / alpha signal: 35.8 / 40.5 / 45.7
+ both fitted at once, error alpha: 2.47e-05 / 2.48e-05 / 2.49e-05   beta: 5.45e-07 / 6.14e-07 / 6.92e-07
+
+COSMIC BACKGROUND: 120 random directions of orbit and season, 1008 days (5 / 50 / 95 percent)
+ factor before alpha: 0.995 / 1 / 1
+ factor before beta : -548 / 33 / 515   size of it: 45.9 / 334 / 557
+ share with factor in 0.9..1.1: 0.000
+ size of the beta signal / alpha signal: 360 / 497 / 591
+ both fitted at once, error alpha: 2.49e-05 / 3.54e-05 / 0.000153   beta: 4.48e-08 / 8.08e-08 / 2.95e-07
+
+Sun frame, single stretches of 90 days, orbit as remembered (node 52.5, perigee 56.2):
++18 +32 +37 +33 +20 +2 -16 -30 -35 -31 -18 -0
+same orbit, 1008 days, by season of the start:
++3.6 +2.2 +0.5 -1.1 -2.1 -2.3 -1.6 -0.2 +1.5 +3.1 +4.1 +4.3

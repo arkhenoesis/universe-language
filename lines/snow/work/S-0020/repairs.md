@@ -22,6 +22,9 @@
 | clm-zy8s4uvu | the numbers with a disturbance hold for worlds of 3 to 6 sites. The record tested four sites only | "With a disturbance of 1e-5, 38 of 40 worlds with four sites are rebuilt, with 1e-3 one." | both readers, judge |
 | clm-a9n52t2h | **main sentence.** growth of space can never pause in ordinary gravity. False: it can, if the steps last about as long as the expansion time, or with far more energy | "In a universe with our mean energy density and no negative energy, space growing in steps much shorter than 1/H can only mean ..." | both readers, judge |
 | clm-p3j8eh5y | the neutron measurement rules out a hidden readiness to decay. It only cannot be explained by one | "... has the opposite sign for every size and memory, so such a readiness cannot be the reason for the gap; the gap alone does not show that there is none" | one reader, judge |
+| clm-6azpv78x | **derivation.** Adds a sum that holds only from the Earth to one that holds only from the Sun | see [the draft check](../../checks/clock-speed-against-what.md) | main worker, critic, lead (S-0024) |
+| clm-fn9ndfe6 | the two tests give both misfits whatever speed is counted against. True only from the Earth's centre; the limits stand | "If all clocks respond alike and speed is counted from the Earth's centre, ..." | main worker, critic, lead (S-0024) |
+| clm-3c2e7u4q | yearly tests bound the sum in every frame. True only with speed counted from the Sun | "With speed counted from the Sun, annual tests bound only ..." | main worker, critic (S-0024) |
 
 To look at together with clm-j74b35b3: clm-5mchabqp and clm-pcztkm8w, which also read Cassini as one distance ([S-0023](../S-0023/record.md); calculated by the main worker, not attacked).
 

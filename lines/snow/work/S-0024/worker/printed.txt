@@ -1,0 +1,34 @@
+angles between the printed epochs: node -4.29 (printed -4.47), perigee 3.59 (printed +3.79) degrees
+
+EARTH
+  clock 1, 0201  521 days: factor before beta    +1.00 ; single days from +1 to +1
+  clock 3, 0202  230 days: factor before beta    +1.00 ; single days from +1 to +1
+  clock 5, 0202  531 days: factor before beta    +1.00 ; single days from +1 to +1
+  the three clocks in one fit: +1.00
+
+SUN
+  clock 1, 0201  521 days: factor before beta    +1.86 ; single days from -34 to +37
+  clock 3, 0202  230 days: factor before beta   -14.58 ; single days from -32 to +17
+  clock 5, 0202  531 days: factor before beta    -0.60 ; single days from -41 to +43
+  the three clocks in one fit: -2.11
+
+COSMIC BACKGROUND
+  clock 1, 0201  521 days: factor before beta  +304.11 ; single days from +254 to +356
+  clock 3, 0202  230 days: factor before beta  +275.17 ; single days from +254 to +324
+  clock 5, 0202  531 days: factor before beta  +393.96 ; single days from +309 to +486
+  the three clocks in one fit: +336.14
+
+Sun frame, clock 5: swing of the printed daily number (gravity and speed scaled together), half range 21.0 times beta
+   beta = 9.4e-05 -> +-0.0020   (the axis of their figure 2 ends at 0.002; the points of clock 5 stay within about 0.0003, by eye)
+   beta = 2.4e-04 -> +-0.0050   (the axis of their figure 2 ends at 0.002; the points of clock 5 stay within about 0.0003, by eye)
+
+THE PAGE'S SUM (Earth frame)
+alpha 1.4 +- 9.1, beta -1.21 +- 9.43, correlation -0.965; 95% joint: 23.7 and 24.3 (all e-5)
+if beta is known to be about 0 from other tests: alpha = 0.19 +- 2.48, together with the tower 0.27 +- 2.39
+
+WHO REACHES beta OF STRONTIUM? unknowns aH bH aSr bSr aCs bCs; rows: satellites(H), tower(Sr), year Sr-Cs, year H-Cs
+  as the page adds them (two frames mixed)   fixed: aSr bSr
+  Earth frame everywhere                     fixed: aH bH aSr aCs
+  Sun frame everywhere, clock 5              fixed: aSr
+
+strontium clocks on the geoid, Paris (48.8) and Braunschweig (52.3): speed part differs by 7.2e-14

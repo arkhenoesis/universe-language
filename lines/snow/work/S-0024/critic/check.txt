@@ -1,0 +1,29 @@
+k = number before beta when the usual template (gravity part, geocentric) is fitted; offset and drift free
+clock 1 521 days
+   Earth                        k =    +1.00 (day),    +1.00 (3 days); size/template    1.0; free second template: error of beta 1.6e+02
+   Sun, satellite only          k =    +1.86 (day),    +1.99 (3 days); size/template   41.9; free second template: error of beta 5.9e-07
+   Sun, minus ground clock      k =    +1.86 (day),    +1.99 (3 days); size/template   42.4; free second template: error of beta 5.9e-07
+   cosmic, minus ground clock   k =  +304.10 (day),  +304.02 (3 days); size/template  347.4; free second template: error of beta 1.5e-07
+clock 3 230 days
+   Earth                        k =    +1.00 (day),    +1.00 (3 days); size/template    1.0; free second template: error of beta 1.6e+02
+   Sun, satellite only          k =   -14.59 (day),   -14.86 (3 days); size/template   42.3; free second template: error of beta 6.3e-07
+   Sun, minus ground clock      k =   -14.60 (day),   -14.86 (3 days); size/template   42.8; free second template: error of beta 6.2e-07
+   cosmic, minus ground clock   k =  +275.04 (day),  +274.68 (3 days); size/template  330.8; free second template: error of beta 1.3e-07
+clock 5 531 days
+   Earth                        k =    +1.00 (day),    +1.00 (3 days); size/template    1.0; free second template: error of beta 1.6e+02
+   Sun, satellite only          k =    -0.61 (day),    -0.61 (3 days); size/template   43.6; free second template: error of beta 5.7e-07
+   Sun, minus ground clock      k =    -0.61 (day),    -0.61 (3 days); size/template   44.1; free second template: error of beta 5.6e-07
+   cosmic, minus ground clock   k =  +393.79 (day),  +393.85 (3 days); size/template  418.1; free second template: error of beta 1.8e-07
+   phase of V.v against V.x/c^2: 0.242 of it is left over (term with Earth's acceleration); half range of V.x/c^2 1.06e-05 s
+three clocks in one fit: {'Earth': np.float64(1.0), 'Sun, satellite only': np.float64(-2.11), 'Sun, minus ground clock': np.float64(-2.11), 'cosmic, minus ground clock': np.float64(336.04)}
+
+IF ALL CLOCKS RESPOND ALIKE, how far is the satellite number from alpha+beta? (error of the number: 2.48e-5)
+   Sun, beta 5e-5 (one-way light with satellites 5e-9 / 1e-4)     |k-1|*beta = 1.6e-04
+   Sun, beta 6e-7 (worker's own two-template fit)                 |k-1|*beta = 1.9e-06
+   Sun, beta 3e-7 (fibre clocks, 2.2e-8 scaled by 370/30)         |k-1|*beta = 8.5e-07
+   cosmic, beta 2.2e-8 (fibre clocks)                             |k-1|*beta = 7.4e-06
+
+TOWER, 450 m, latitude 35.7: speed part / gravity part
+   Earth 0.0023; Sun up to 0.18; cosmic up to 2.42 (both swing once a day, mean 0 over whole days)
+YEAR: change of U_sun and of V^2/2 (half range) 1.65e-10 ; cross term with the Sun's motion against the cosmic background up to 1.2e-07
+GEOID: on the geoid U+K is the same everywhere, so y = -(beta-alpha)*dK; dK/c^2 = 7.19e-14; agreement 5e-17 gives beta-alpha of strontium to 7.0e-04 in the Earth frame

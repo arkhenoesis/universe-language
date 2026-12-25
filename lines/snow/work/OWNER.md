@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0024: speed, but against what? (done, 25 December 2026)
+
+**Question.** Clocks run slower at high speed. A main page of ours says how well this is tested. But speed against what: the Earth, or the Sun?
+
+**Answer.** The page does not say it, and it matters. Its result is right if speed is counted from the Earth's centre. One added half sentence repairs it.
+
+**A second page is hit harder.** It adds two tests. One needs the view from the Earth, the other the view from the Sun. So its reasoning for one kind of clock fails. The result may still be true, by other tests.
+
+**How sure?** Very sure. Three different calculations agree.
+
+**What it is not.** Nothing new about nature. It corrects our own pages.
+
+[All of it](S-0024/record.md).
+
 ## S-0023: the weight of the icy belt (stopped at the gate, 25 December 2026)
 
 **Question.** One team gave the belt beyond Neptune two weights. The second is less than half of the first. Is that because their list of bodies is lopsided?
