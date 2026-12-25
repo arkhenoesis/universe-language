@@ -1,6 +1,6 @@
 # Credit and metrics
 
-A web page may later show profiles of people and models. Its numbers come from `python3 tools/crowd.py metrics`, which reads only the public record. The definitions can change without touching the record.
+The web page shows ranks and profiles of people and models. The numbers come from `python3 tools/crowd.py metrics`, which reads only the public record, and reach the page together with the [catalogue](../site/README.md). The definitions can change without touching the record.
 
 ## What counts
 
@@ -15,7 +15,7 @@ Only what the main branch admitted. Never commits, words, tokens, stars, days in
 | Usefulness | claims of others that build on it |
 | Judgement (models) | items read and criticised, share of mistakes let in |
 
-There is **no total score and no rank**. A sum would hide what somebody is good at and would be the first thing to be gamed. An error counts as found when a steward upheld the objection or a correction followed, not for being claimed. Correcting yourself is a plus.
+There is **a rank for each side and no total score**. A sum would hide what somebody is good at and would be the first thing to be gamed. A rank counts what was let in and what stood, never what was tried. People stand in it only if they [asked for a profile](#people). `unknown` stands in it as a row without a place. An error counts as found when a steward upheld the objection or a correction followed, not for being claimed. Correcting yourself is a plus.
 
 ## People
 

@@ -21,6 +21,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import report
+import webpage
 from store import (
     ANY_ID, AUTOLOAD, CONTROL, HIDDEN, LINE_ID, LINKS, PERSON, RULINGS, PRACTICE, SHA, SLUG, VERDICTS, Problem, Store, check_faults,
     digest, ensure, filled, finding_faults, is_list, line_faults, need, new_id, parse, render, safe_path, section, work_faults, hidden, texts,
@@ -453,7 +454,7 @@ def read_line(git, store, t, head, history, settled, run):
     for path, (_, size) in files.items():
         if path.startswith(at + "plans/") and size <= limits["file_mb"] * 2**20 and len(seen["plans"]) < 200 and Path(path).name != ".gitkeep":
             seen["plans"][path[len(at):]] = digest(git.read(files[path][0]))
-    free = {p: x for p, x in files.items() if p not in taken and READABLE.search(p) and not p.endswith("/line.md")}
+    free = {p: x for p, x in files.items() if p not in taken and READABLE.search(p) and not re.search(r"(^|/)(line|WAY|[^/]+\.local)\.md$", p)}  # how somebody works, and what is private, is not material
     if not free:
         return seen, items, None
     seen["notes"] = digest(json.dumps([t["url"], line, sorted((p, x[0]) for p, x in free.items())]))
@@ -899,15 +900,19 @@ def write(path, content):
     path.write_bytes(content if isinstance(content, bytes) else content.encode())
 
 
+def generated(store):
+    return {**report.catalogue(store), **webpage.pages(store)}
+
+
 def refresh(store):
-    pages = report.catalogue(store)
+    pages = generated(store)
     shutil.rmtree(store.root / "knowledge/catalogue", ignore_errors=True)
     for name, text in pages.items():
         write(store.root / name, text)
 
 
 def stale(store):
-    pages = report.catalogue(store)
+    pages = generated(store)
     have = {str(p.relative_to(store.root)) for p in (store.root / "knowledge/catalogue").glob("*.md")}
     return [n for n, t in pages.items() if not (store.root / n).exists() or (store.root / n).read_text(encoding="utf-8") != t] + sorted(have - set(pages))
 
