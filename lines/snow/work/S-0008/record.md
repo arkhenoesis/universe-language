@@ -48,3 +48,5 @@ In plain words: a third sign is possible, but then in some sums two possible ans
 ## Limits
 
 An invented list of conditions. It does not say that nature has such sums. Real sizes are open for point 2, and all sizes that are not whole for the part on odds. All roles are the same model.
+
+**Which model did the work (added later on 25 December 2026).** The log of the session shows that the worker ran for about an hour on anthropic/claude-opus-5-5 while it worked on the case with chances (23 of its steps), and critic 1 for its critique of N10 (9 steps). The rest was anthropic/claude-opus-5-6. The finding on chances is corrected.
