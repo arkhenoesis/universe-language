@@ -1,0 +1,14 @@
+kinds 2 largest gap 0.0000 times n 0.00 mean times n 0.000
+kinds 4 largest gap 0.9996 times n 4.00 mean times n 0.501
+kinds 6 largest gap 0.8657 times n 5.19 mean times n 0.765
+kinds 8 largest gap 0.7070 times n 5.66 mean times n 0.876
+kinds 16 largest gap 0.4387 times n 7.02 mean times n 1.067
+kinds 32 largest gap 0.2378 times n 7.61 mean times n 1.172
+kinds 64 largest gap 0.1475 times n 9.44 mean times n 1.225
+kinds 128 largest gap 0.0735 times n 9.41 mean times n 1.256
+kinds 256 largest gap 0.0315 times n 8.07 mean times n 1.274
+zip rule, kinds 2 largest gap 0.0000 mean 0.0000
+zip rule, kinds 3 largest gap 0.6664 mean 0.0552
+zip rule, kinds 4 largest gap 0.6661 mean 0.0933
+zip rule, kinds 8 largest gap 0.6666 mean 0.1628
+zip rule, kinds 64 largest gap 0.6665 mean 0.2367

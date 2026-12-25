@@ -1,0 +1,2 @@
+webs 20000; with charge 12966 without 7034 disagreements 0
+odd rings of cancelling, random weights 1..9: with a charge 0 of 20000

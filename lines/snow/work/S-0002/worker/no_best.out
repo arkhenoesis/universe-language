@@ -1,0 +1,4 @@
+X spectrum [0.6667 0.1667 0.1667 0.     0.     0.    ] impurity 0.3333 entropy 1.2516 purity 0.5
+Y spectrum [0.5 0.5 0.  0.  0.  0. ] impurity 0.5 entropy 1.0 purity 0.5
+sums of the two largest: 0.8333 1.0 -> neither spectrum majorizes the other
+older entropy test gives 0.585 ; Q gives 0.1667 ; exact least impurity 1/3

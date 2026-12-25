@@ -1,0 +1,4 @@
+built wholes, edge lists and round lists with ties: 1515 largest deviation 4.4e-16 not built by my greedy way 0
+entropy test, lists with ties: speaks while Q silent 0 ; above h(Q) 0 ; its NUMBER above the number Q 34330
+larger parts, all fully mixed, sizes 2,2,5: Q 0.0 entropy test 0.3219 bits
+seconds 9.7

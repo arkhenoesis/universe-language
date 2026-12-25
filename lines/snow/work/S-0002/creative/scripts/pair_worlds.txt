@@ -1,0 +1,23 @@
+path3 max Q/size 7.6e-16 max camp difference/size 0.00
+path4 max Q/size 0.0e+00 max camp difference/size 0.00
+triangle max Q/size 1.1e-01 max camp difference/size 0.98
+triangle_with_tail max Q/size 4.8e-02 max camp difference/size 0.96
+ring5 max Q/size 0.0e+00 max camp difference/size 0.92
+path3 algebra dim 8 su(p,q): 8 sp(2n): 21
+path4 algebra dim 15 su(p,q): 15 sp(2n): 36
+ring4 algebra dim 15 su(p,q): 15 sp(2n): 36
+triangle algebra dim 21 su(p,q): 8 sp(2n): 21
+triangle_with_tail algebra dim 36 su(p,q): 15 sp(2n): 36
+ring5 algebra dim 55 su(p,q): 24 sp(2n): 55
+path4, target (1,0,0,1): miss 4.9225324045941105e-05
+plain numbers: triangle, target (1,1,1): miss 9.53129970888507e-06 (1,.2,.9): 8.275778994294173e-06 forbidden (1,.3,.3): 9.014616984506597e-06
+--- corrected: plain number n against heat h; self pairing |<aa>|
+path3 max Q(n) 6.0e-16 max Q(h) 6.5e-16 max self pairing 0.00
+path4 max Q(n) 0.0e+00 max Q(h) 0.0e+00 max self pairing 0.00
+triangle max Q(n) 2.3e-01 max Q(h) 0.0e+00 max self pairing 0.97
+triangle_with_tail max Q(n) 1.9e-02 max Q(h) 0.0e+00 max self pairing 0.95
+ring5 max Q(n) 0.0e+00 max Q(h) 0.0e+00 max self pairing 0.72
+two pumps on path 1-2-3, loss on one mode: |camp A - camp B| against true heat of lost part
+1 n [0.272 0.787 0.515] difference 0.0 lost quanta 0.0
+0.95 n [0.258 0.787 0.515] difference 0.0136 lost quanta 0.0136
+0.8 n [0.217 0.787 0.515] difference 0.0543 lost quanta 0.0543

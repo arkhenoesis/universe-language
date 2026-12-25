@@ -1,0 +1,4 @@
+three signs 1,w,w^2, three messages: largest leftover 4.4e-16
+two signs, messages 2 least leftover 1.0
+two signs, messages 3 least leftover 0.3333
+two signs, messages 4 least leftover 0.0

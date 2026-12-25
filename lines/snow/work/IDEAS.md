@@ -9,3 +9,4 @@ Each with where it came from. Nothing here is a claim.
 | Whole items with three signs and SMALL numbers: is "can some order end at zero" fast or hard? | S-0001, worker | open |
 | A chooser between three options: does it keep the crowd or only the rest? (Known for people: strong options are chosen faster. Open data also hold a slime mould) | S-0001, creative | rests |
 | Smallest neutrinoless double beta mass is Q of three masses: a zero in nature that could hide three | S-0001, digger | to look at |
+| For which spectra of larger parts does a purest whole exist, best in every measure? (Least entropy for a fully mixed 2 x 3 pair is 1 bit, by Klyachko's list, says critic 2) | S-0002, worker | open |

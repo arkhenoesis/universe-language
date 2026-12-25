@@ -1,0 +1,11 @@
+1 list: lines 41 smallest slack over 6000 random wholes -0.0
+  lines that matter for fully mixed parts 10
+  corner ['1/2', '1/2', '0', '0', '0', '0'] entropy 1.0
+  corner ['2/3', '1/6', '1/6', '0', '0', '0'] entropy 1.2516
+  corner ['7/12', '1/4', '1/12', '1/12', '0', '0'] entropy 1.5511
+  corner ['1/3', '1/3', '1/3', '0', '0', '0'] entropy 1.585
+  corners 13 least entropy over all wholes 1.0
+  largest first, first two, ...: [0.6667 1.     1.     1.     1.    ] one whole reaches all: False
+  random 2 x 3 spectra (flat draw): 500 no best whole in 17 smallest and largest violation there 0.00276 0.199
+3 (3,3) x (2,2,2) in S6 contains {(4, 1, 1): 1, (3, 3): 1, (2, 2, 1, 1): 1, (1, 1, 1, 1, 1, 1): 1}
+seconds 12.2

@@ -1,0 +1,5 @@
+T1: smallest impurity - Q over 6000 states: 5.63e-12 Q speaks in 3263
+T2: 1500 built wholes, largest deviation 4.7e-08 ; Q > 0 in 1002
+T3: older test speaks while Q silent: 0 ; older number larger: 0
+T4: smallest impurity - max v over 3000 separable states: -1.4e-15
+(c): 3448 wholes with Q > 0: part k and partner always fail the separability test; v_k - Q - impurity(k+partner) >= -3.3e-16

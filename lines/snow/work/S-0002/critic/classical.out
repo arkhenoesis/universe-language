@@ -1,0 +1,8 @@
+2 x 2 random lists 2000 without a best joint table 0 
+2 x 3 random lists 2000 without a best joint table 40 example [[0.636, 0.364], [0.398, 0.32, 0.282]]
+3 x 3 random lists 300 without a best joint table 38 example [[0.46, 0.392, 0.148], [0.537, 0.346, 0.118]]
+2 x 2 x 2 random lists 2000 without a best joint table 511 example [[0.667, 0.333], [0.716, 0.284], [0.884, 0.116]]
+fully mixed 2 x 3 has a best table: True
+seconds 4.0
+three two-state lists, v = [0.5 0.4 0.2] no best; greatest cell 0.5 greatest two 0.8
+   tables that reach one of them: [(np.float64(0.5), np.float64(0.3), np.float64(0.1), np.float64(0.1), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)), (np.float64(0.5), np.float64(0.2), np.float64(0.2), np.float64(0.1), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)), (np.float64(0.45), np.float64(0.35), np.float64(0.15), np.float64(0.05), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)), (np.float64(0.4), np.float64(0.4), np.float64(0.1), np.float64(0.1), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0))]

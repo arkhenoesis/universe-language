@@ -1,0 +1,5 @@
+last part is the unseen one (2, 2, 2) largest Q-g found 2.0e-15
+last part is the unseen one (3, 3, 2) largest Q-g found -1.3e-14
+last part is the unseen one (2, 3, 4, 3) largest Q-g found -1.3e-03
+last part is the unseen one (2, 2, 2, 2, 2) largest Q-g found -1.1e-05
+random qubit triples: Q sees a partner 0.5 entropy sees 0.198 entropy only 0

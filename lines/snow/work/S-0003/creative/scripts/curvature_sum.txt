@@ -1,0 +1,16 @@
+sizes 1, 0.6, 0.8 in three directions 120 degrees apart. zip: |a+b| = 0.4, turn 0
+t 0.0 |a+b| 0.87178 direction (deg) 36.59 grouping gap/total 1.659e-702 gap/(total t^2) 
+t 0.1 |a+b| 0.87075 direction (deg) 36.55 grouping gap/total 0.0008646 gap/(total t^2) 0.08646
+t 0.3 |a+b| 0.86264 direction (deg) 36.21 grouping gap/total 0.007679 gap/(total t^2) 0.08533
+t 1.0 |a+b| 0.78482 direction (deg) 32.76 grouping gap/total 0.07456 gap/(total t^2) 0.07456
+t 3.0 |a+b| 0.54894 direction (deg) 16.6 grouping gap/total 0.326 gap/(total t^2) 0.03623
+t 10.0 |a+b| 0.42969 direction (deg) 0.9171 grouping gap/total 0.4813 gap/(total t^2) 0.004813
+t 30.0 |a+b| 0.40959 direction (deg) 0.0003049 grouping gap/total 0.496 gap/(total t^2) 0.0005511
+t 100.0 |a+b| 0.40288 direction (deg) 2.108e-16 grouping gap/total 0.4988 gap/(total t^2) 4.988e-5
+t 300.0 |a+b| 0.40096 direction (deg) 3.805e-51 grouping gap/total 0.4996 gap/(total t^2) 5.551e-6
+zip value of the gap: (a+b)+c = 0.4 on ray c; a+(b+c) = 0.8 on ray a; distance 1.2, over total 2.4 = 0.5
+two equal masses, angle th: rapidity of the common rest frame against (r-s)/2 - ln sin(th/2)
+180.0 2.0 2.0
+120.0 2.14847 2.14384
+90.0 2.35577 2.34657
+proton-lead beams, half the rest of the rapidities: 0.5 ln(208/82) = 0.46541
