@@ -20,7 +20,7 @@ For each b: q(S11+S12) + p(S21-S22) = 2 sqrt2/4; q(S13+S14) = 2/4; p(S25+S26) = 
 U_chi = sqrt(r2) tr_1[(h x 1) X_chi] sqrt(r2), h = sqrt(r1) A sqrt(r1), with A = A1, A2, -A3.
 The best C gives **T = sum over the three pairs of pair(U,V)**, pair(U,V) = ||U+V|| + ||U-V|| (trace norms).
 
-**2. The X.** If psi+ and psi- have one label, all X_chi are diagonal, the ends are separable, T <= 6. Otherwise one character (call it 0) is equal on them and two (i, j) are opposite. Up to signs, X_i and X_j are SWAP or (Z x 1) SWAP (Z x 1), and X_0 is 1 or ZZ.
+**2. The X.** If psi+ and psi- have one label, all X_chi are diagonal, the ends are separable, T <= 6. Otherwise one character (call it 0) is equal on them and two (i, j) are opposite. Up to signs, X_i and X_j are SWAP or (Z x 1) SWAP (Z x 1), and X_0 is 1 or ZZ. The product of two characters is the third, so X_0 = ±1 exactly when X_i and X_j have the same form, and ±ZZ otherwise; signs go into A1, A2, A3.
 
 **3. Notation.** K = sqrt(r2) sqrt(r1). SWAP gives U = K A K†. The other form gives the same with a replaced by a' = (-a_x, -a_y, a_z). Let x² = a_x² + a_y², Fh = sqrt(1-b²) h_perp + h_par (parts relative to b). F is symmetric, |Fh|² = (1-b²)|h|² + (b.h)² <= |h|².
 KK† = (t + w.σ)/2, t = (1 + a.b)/2, w = (b + Fa)/2. **D = (1-a²)(1-b²)/4 = 4 det KK†**.
@@ -52,7 +52,7 @@ Let d = sqrt(det r1 det r2), so 16 d² = (1-a²)(1-b²).
 - **d <= 1/6:** S-0047 gives T <= 6 + 12(sqrt2-1)d <= 4 + 2 sqrt2.
 - **d > 1/6:** (equal labels of psi±: 6, as before.) X_i, X_j are ±(XX+YY)/2 plus ±(1+ZZ)/2 or ±(Z1+Z2)/2. In the basis 1, X, Y, Z (each over sqrt2) their table is a signed permutation. By Cauchy ||U_i|| <= sqrt(tr h² tr g²) <= sqrt((1+a²)(1+b²))/2, where g = sqrt(r2) C sqrt(r2). With (1-a²)(1-b²) >= 4/9 this is <= (2 - 2/3)/2 = 2/3. Also ||U_0|| <= 1. Two spins: pair <= 2 sqrt(||U||² + ||V||²). Otherwise pair <= 2, because each A x X lies between -1 and 1 and P + P⊥ = 1. So T <= 2 x 2 sqrt(13)/3 + 2 = 6.807. ∎
 
-**Loss.** A photon lost before the station leaves the ends separable: at most 6 times that chance. Filters only change r1, r2. Equal loss in all detectors counts as loss before. So 1 and 1b stay true. Unequal detectors: not covered.
+**Loss.** A photon lost before the station leaves the ends separable. Filters only change r1, r2. After a filter or loss, T is at most the bound times the chance that both photons arrive, plus 6 times the rest. Equal loss in all detectors counts as loss before. So 1 and 1b stay true. Unequal detectors (loss independent of the ends) only rename the ideal click patterns by chance; an event that is not counted adds 0, like a name drawn evenly from the four. |00> and |11> can then get different names, so 1b covers them, 1 does not. (Two sentences from the [referee](../critic/referee.md).)
 
 **Consequence.** Every true limit for real models on T is >= 6.828, and this station never passes it. This speaks of T alone.
 

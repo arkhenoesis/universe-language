@@ -8,7 +8,7 @@ The newest question stands on top, at most 150 words each. The work goes on with
 
 **Answer.** Yes. The simple light station never gets more than 6. A world with ordinary numbers can reach 6.83; we have an example that can be checked by hand. So with this score the station can never show that nature needs complex numbers.
 
-**Checked.** I did every line of the proof again by hand. No separate referee yet.
+**Checked.** I did every line of the main proof again by hand. A separate referee did the same for all of it: it stands.
 
 **Honest limit.** One score, one kind of station. Other scores can work.
 

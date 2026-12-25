@@ -1,0 +1,23 @@
+D real model: 6.828427124746 4+2sqrt2 = 6.828427124746 largest imaginary entry 0.0
+D |00>|00>: 6.0
+D characters against the statement, 300 random points, largest difference 1.6e-15
+D trace-norm form against full states, 300 random points, largest difference 1.8e-15
+A merged    start random    runs   1920: best 6.000000000  same point, score as in the statement 6.000000000
+A merged    start product   runs   1920: best 6.000000000  same point, score as in the statement 6.000000000
+A merged    start eps 1e-6  runs   1920: best 6.000000000  same point, score as in the statement 6.000000000
+A merged    start eps 1e-2  runs   1920: best 6.000000000  same point, score as in the statement 6.000000000
+A merged    start eps 0.3   runs   1920: best 6.000000000  same point, score as in the statement 6.000000000
+A merged    start maximal   runs   1920: best 6.000000000  same point, score as in the statement 6.000000000
+t 112
+A separate  start random    runs   3072: best 6.000000000  same point, score as in the statement 6.000000000
+A separate  start product   runs   3072: best 6.000000000  same point, score as in the statement 6.000000000
+A separate  start eps 1e-6  runs   3072: best 6.000000000  same point, score as in the statement 6.000000000
+A separate  start eps 1e-2  runs   3072: best 6.000000000  same point, score as in the statement 6.000000000
+A separate  start eps 0.3   runs   3072: best 6.000000000  same point, score as in the statement 6.000000000
+A separate  start maximal   runs   3072: best 6.000000000  same point, score as in the statement 6.000000000
+t 295
+E unequal detectors: 400 stations, 4000 runs, best 6.000000000
+C step 5: 642 climbs, largest excess over the bound: pair(0,i) -6.00e-14, pair(0,j) -3.35e-13, pair(i,j) -1.15e-13
+B merged: 540 edge climbs, best 6.000000000
+B separate: 376 edge climbs, best 6.000000000
+seconds 541

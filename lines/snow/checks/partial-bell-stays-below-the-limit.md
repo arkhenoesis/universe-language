@@ -4,7 +4,7 @@ kind: "proof"
 outcome: "holds"
 ready: false
 drops: []
-evidence: ["work/S-0047/proof.md", "work/S-0047/check.py", "work/S-0047/check.txt", "work/S-0047/critic/referee.md", "work/S-0047/critic/search.py", "work/S-0047/critic/search.txt", "work/S-0049/worker/proof.md", "work/S-0049/orchestrator/reading.md"]
+evidence: ["work/S-0047/proof.md", "work/S-0047/check.py", "work/S-0047/check.txt", "work/S-0047/critic/referee.md", "work/S-0047/critic/search.py", "work/S-0047/critic/search.txt", "work/S-0049/worker/proof.md", "work/S-0049/orchestrator/reading.md", "work/S-0049/critic/referee.md", "work/S-0049/critic/output.txt"]
 work: [{"part": "all", "model": "anthropic/claude-opus-5-6", "effort": "unknown", "tool": "Claude Code", "hours": "unknown", "cost": "unknown"}]
 ---
 

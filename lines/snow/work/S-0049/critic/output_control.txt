@@ -1,0 +1,7 @@
+A full Bell start random    runs    256: best 8.485281374  same point, score as in the statement 8.485281374
+A full Bell start product   runs    256: best 8.485281374  same point, score as in the statement 8.485281374
+A full Bell start eps 1e-6  runs    256: best 8.485281374  same point, score as in the statement 8.485281374
+A full Bell start eps 1e-2  runs    256: best 8.485281374  same point, score as in the statement 8.485281374
+A full Bell start eps 0.3   runs    256: best 8.485281374  same point, score as in the statement 8.485281374
+A full Bell start maximal   runs    256: best 8.485281374  same point, score as in the statement 8.485281374
+6 sqrt2 = 8.485281374238571  seconds 12
