@@ -18,7 +18,7 @@ How much a reader and a critic may decide alone follows from their record: [harv
 
 As long as nobody else can take part, `"while_private": true` in `programme.json` allows one exception: the founder may merge the own line, with its folder `lines/`, into `main` at any time. Such work is a draft. It is not a claim and has no grade.
 
-**The exception ends when the repository becomes public.** Before that, `lines/` moves out of `main` into its own branch, and `while_private` is taken out. From then on nobody works in `main` directly, the founder included. The check of the rules fails until this is done. What was merged before stays visible in the history of `main`, so do not merge what must never be public.
+**The exception ends when the repository becomes public.** Before that, `lines/` moves out of `main` into its own branch, and `while_private` is taken out. From then on nobody works in `main` directly, the founder included. The check of the rules fails until this is done. **Do it in one commit that does nothing else, and then run `git merge -s ours <that commit>` once on the branch of the line.** Otherwise the next update from `main` deletes the folder in the line too. What was merged before stays visible in the history of `main`, so do not merge what must never be public.
 
 ## Changing the rules
 

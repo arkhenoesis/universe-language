@@ -51,17 +51,25 @@ def save(path, meta, text):
 # ---------------------------------------------------------------- the way of working
 
 def settings(text):
-    """The rows of a table that begins with the column Setting: name -> the other cells."""
-    rows, inside = {}, False
-    for line in text.splitlines():
-        cells = [c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", line.strip())[1:]] if line.strip().startswith("|") else []
-        if line.strip().endswith("|"):
-            cells = cells[:-1]
-        if not cells or cells[0] == "Setting":
-            inside = bool(cells)
-        elif inside and cells[0].strip("-: "):
-            rows[cells[0]] = cells[1:]
-    return rows
+    """The rows of tables that begin with a column Setting: name -> {column: cell}, and the rows of other tables."""
+    rows, others, columns = {}, [], None
+    lines = [x.strip() for x in text.lstrip("\ufeff").splitlines() if x.strip()]
+    rule = lambda x: x.startswith("|") and "-" in x and not x.strip("|-: ")  # noqa: E731
+    for i, line in enumerate(lines):
+        if not line.startswith("|") or rule(line):
+            continue
+        cells = [c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", line)[1:]]
+        cells = cells[:-1] if line.endswith("|") and not line.endswith("\\|") else cells
+        head = [c.strip("*_` ").lower() for c in cells]
+        if head[0] == "setting" or (i + 1 < len(lines) and rule(lines[i + 1])):
+            columns = head if head[0] == "setting" else None
+        elif columns is None:
+            others.append(line)
+        elif head[0]:
+            n = len(columns)
+            cells = [*cells[: n - 1], " | ".join(x for x in cells[n - 1:] if x)] if len(cells) > n else cells + [""] * (n - len(cells))
+            rows[cells[0].strip("*_` ")] = dict(zip(columns, cells))
+    return rows, others
 
 
 def git(*args, at=ROOT):
@@ -69,6 +77,12 @@ def git(*args, at=ROOT):
         return subprocess.run(["git", "-C", str(at), *args], capture_output=True, text=True)
     except OSError:  # a copy without git
         return subprocess.CompletedProcess(args, 1, "", "")
+
+
+def begun():
+    """The lines that this copy knows: name -> how to get there."""
+    refs = git("for-each-ref", "--format=%(refname)", "refs/heads/line", "refs/remotes/origin/line").stdout.split()
+    return dict.fromkeys(sorted(r.split("/line/", 1)[1] for r in refs)) or dict.fromkeys(sorted(p.parent.name for p in (ROOT / "lines").glob("*/line.md")))
 
 
 def place():
@@ -80,22 +94,28 @@ def place():
     home = json.loads((ROOT / "programme.json").read_text(encoding="utf-8"))["repository"]
     if re.search(rf"(^|[/:]){re.escape(home)}$", origin, re.IGNORECASE):
         return "main", None
-    begun = sorted(p.parent.name for p in (ROOT / "lines").glob("*/line.md"))
-    return ("line", begun[0]) if len(begun) == 1 else ("copy", None)
+    folders = [] if branch else sorted(p.parent.name for p in (ROOT / "lines").glob("*/line.md"))  # without git, the folder is all we know
+    return ("line", folders[0]) if len(folders) == 1 else ("copy", None)
 
 
-def own_way(base):
-    """Write the file in which a person says what they want differently."""
+def left_out(path):
+    """Does git leave this file out? True if there is no git."""
+    return bool(git("rev-parse", at=path.parent).returncode) or not git("check-ignore", "-q", str(path), at=path.parent).returncode
+
+
+def shown_path(p):
+    return p.relative_to(ROOT) if p.is_relative_to(ROOT) else p
+
+
+def way_text(base):
     home = json.loads((ROOT / "programme.json").read_text(encoding="utf-8"))["repository"]
     page = "../../practice/way.md" if base.is_relative_to(ROOT) else f"https://github.com/{home}/blob/main/practice/way.md"
-    rows = "\n".join(f"| {k} | {v[0]} | |" for k, v in settings((ROOT / "practice/way.md").read_text(encoding="utf-8")).items())
-    path = base / "WAY.md"
-    need(not path.exists(), f"{path} exists already")
-    path.write_text(f"""# My way of working
+    rows = "\n".join(f"| {k} | {v['default']} | |" for k, v in settings((ROOT / "practice/way.md").read_text(encoding="utf-8"))[0].items())
+    return f"""# My way of working
 
 Your AI works in the [default way]({page}). **To change something, write it into the column "Mine", in your own words.** Empty means: the default holds. You may also just tell your AI, and it writes it here.
 
-This file is for your line only. Other lines and the main branch are not touched, whatever you write. Private things, such as the limits of your computer or your budget, belong in a file `WAY.local.md` beside this one, with the same table or in your own words. It stays on your computer.
+This file is for your line only. Other lines and the main branch are not touched, whatever you write. It becomes public when you push. Private things, such as the limits of your computer or your budget, belong in a file `WAY.local.md` beside this one, with the same table or in your own words. It stays on your computer.
 
 What is in force: `python3 tools/crowd.py way`
 
@@ -105,8 +125,20 @@ What is in force: `python3 tools/crowd.py way`
 
 ## In my own words
 
-""", encoding="utf-8")
-    print(path.relative_to(ROOT) if path.is_relative_to(ROOT) else path)
+"""
+
+
+def own_way(base):
+    """Write the file in which a person says what they want differently."""
+    path = base / "WAY.md"
+    need(not path.exists(), f"{path} exists already")
+    path.write_text(way_text(base), encoding="utf-8")
+    print(shown_path(path))
+    if not left_out(base / "WAY.local.md"):
+        ignore = base / ".gitignore"
+        old = ignore.read_text(encoding="utf-8") if ignore.exists() else ""
+        ignore.write_text(old + "\n" * bool(old and not old.endswith("\n")) + "*.local.md\n", encoding="utf-8")
+        print(f"{shown_path(ignore)}  (so that WAY.local.md stays on your computer)")
 
 
 def way(a):
@@ -118,54 +150,62 @@ def way(a):
               "To work in a line, change to its branch line/<name>.")
         return
     if where == "copy" or (not a.line and not (ROOT / "lines" / name / "line.md").exists()):
-        begun = sorted(p.parent.name for p in (ROOT / "lines").glob("*/line.md"))
-        print("You are in a copy of the programme" + (f", with the lines {', '.join(begun)}. Change to the branch line/<name> of one, or name it: python3 tools/crowd.py way {begun[0]}" if begun else ". No line has been started here yet: see CONTRIBUTING.md."))
-        print("Fixed rules: AGENTS.md. A line then works in the default way, practice/way.md, until its owner changes it.")
+        print("You are in a copy of the programme.")
+        known = [x for x in begun() if x != name]
+        if known:
+            print("Lines begun here:\n" + "\n".join(f"  {x}: git switch line/{x}" for x in known) + "\nAsk your person which one to go on with, change to its branch and run this again.")
+        if name:
+            print(f"The branch is line/{name}, but lines/{name}/line.md is missing. Begin with: python3 tools/crowd.py start {name}")
+        elif not known:
+            print("No line has been started here yet: see CONTRIBUTING.md.")
+        print("Fixed rules: AGENTS.md. A line works in the default way, practice/way.md, until its owner changes it.")
         return
     base = own_line(name)
     if a.own:
         own_way(base)
         return
-    show = lambda p: p.relative_to(ROOT) if p.is_relative_to(ROOT) else p  # noqa: E731
     text = (ROOT / "practice/way.md").read_text(encoding="utf-8")
-    default = {k: v[0] for k, v in settings(text).items()}
-    version = re.search(r"^Version (\S+)", text, re.MULTILINE)
-    names = {k.lower(): k for k in default}
-    mine, moved, words = {}, [], []
+    default = {k: v["default"] for k, v in settings(text)[0].items()}
+    version = re.search(r"^Version ([^\s,]+)", text, re.MULTILINE)
+    names, usual = {k.lower(): k for k in default}, set(way_text(base).splitlines())
+    mine, differs, notes = {}, [], []
     for file in ("WAY.md", "WAY.local.md"):  # what is private is nearer to the person, so it comes last and wins
         path = base / file
         if not path.is_file():
             continue
-        own = path.read_text(encoding="utf-8")
-        need(not hidden(own), f"{show(path)} contains signs that a reader cannot see")
-        for k, cells in settings(own).items():
+        try:
+            own = path.read_text(encoding="utf-8-sig")
+        except UnicodeError:
+            raise Problem(f"{shown_path(path)} cannot be read; save it as UTF-8") from None
+        need(not hidden(own), f"{shown_path(path)} contains signs that a reader cannot see")
+        rows, others = settings(own)
+        for k, row in rows.items():
             k = names.get(k.lower(), k)
-            if cells and cells[-1] and cells[-1] != default.get(k):
-                mine[k] = (cells[-1], file)
-            if len(cells) > 1 and k in default and cells[0] != default[k]:
-                moved.append(f"{k}: was \"{cells[0]}\"")
-        free = [x for x in own.partition("## In my own words")[2].splitlines() if x.strip()] if file == "WAY.md" else []
-        words += [f"{show(path)}: read it, it holds words beside the table"] if free or file == "WAY.local.md" else []
-    own = show(base / "WAY.md") if (base / "WAY.md").is_file() else f"no file yet; make it with: python3 tools/crowd.py way {a.line or name} --own"
+            value = row.get("mine", list(row.values())[-1] if len(row) == 2 and "default" not in row else "")
+            if value and value != default.get(k):
+                mine[k] = (value, file)
+            if row.get("default") and row["default"] != default.get(k):
+                differs.append(f'{k}: "{row["default"]}"')
+        if others or any(x.strip() and not x.lstrip().startswith("|") and x not in usual for x in own.splitlines()):
+            notes.append(f"{shown_path(path)} holds more than the table of settings. Read it; it counts too.")
     print(f"You are in the line {base.name}. Three layers hold here:\n"
           f"  1. Fixed rules: AGENTS.md. They always win.\n"
-          f"  2. The default way{', version ' + version[1].rstrip(',') if version else ''}: practice/way.md\n"
-          f"  3. The person's own way, which wins over the default: {own}\n")
+          f"  2. The default way{', version ' + version[1] if version else ''}: practice/way.md\n"
+          f"  3. The person's own way, which wins over the default: "
+          + (str(shown_path(base / "WAY.md")) if (base / "WAY.md").is_file() else f"no file yet; make it with: python3 tools/crowd.py way {name} --own") + "\n")
     for k in [*default, *(k for k in mine if k not in default)]:
-        print(f"{'*' if k in mine else ' '} {k}: {mine[k][0] if k in mine else default[k]}" + (f"   [{mine[k][1]}; default: {default.get(k, 'none')}]" if k in mine else ""))
-    print(f"\n{len(mine)} of these changed by the person (*)." if mine else "\nNothing changed: the default holds.")
-    for x in words:
-        print(x)
-    if moved:
-        print("The default has changed since WAY.md was written. Tell the person, then renew the column Default there:")
-        print("\n".join(f"  - {x}" for x in moved))
+        print(f"* {k}: {mine[k][0]}   [{mine[k][1]}; default: {default.get(k, 'none')}]" if k in mine else f"  {k}: {default[k]}")
+    print(f"\nChanged by the person: {len(mine)} (*)." if mine else "\nNo setting is changed." if notes or differs else "\nNothing changed: the default holds.")
+    print("\n".join(notes), end="\n" * bool(notes))
+    if differs:
+        print("The column Default in WAY.md differs from today's default. Either the default has changed, or the person wrote a wish there. Ask before you change it:\n" + "\n".join(f"  - {x}" for x in differs))
     private = base / "WAY.local.md"
-    if private.exists() and not git("rev-parse", at=base).returncode and git("check-ignore", "-q", str(private), at=base).returncode:
-        print(f"warning: git does not leave out {show(private)}. Put *.local.md into .gitignore, and take the file out of git if it is there already.")
+    if private.exists() and not left_out(private):
+        print(f"warning: git does not leave out {shown_path(private)}. Put *.local.md into .gitignore, and take the file out of git if it is there already.")
     state = base / "work/STATE.md"
-    print(f"Where the work stands: {show(state)}" if state.is_file() else "No work/STATE.md yet: write it when the first question begins.")
+    print(f"Where the work stands: {shown_path(state)}" if state.is_file() else "No work/STATE.md yet: write it when the first question begins.")
     if base.is_relative_to(ROOT) and git("branch", "--show-current").stdout.strip() != f"line/{base.name}":
-        print(f"note: the branch of this line is line/{base.name}, and you are on another one.")
+        print(f"note: the branch of this line is line/{base.name}, and you are on another one. Change to it before you write.")
 
 
 # ---------------------------------------------------------------- in a fork

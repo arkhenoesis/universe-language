@@ -56,6 +56,6 @@ Give them the right to write to your copy, and work as above: one lead, own fold
 
 ## Be careful
 
-- Agents read what others wrote, and such text can contain orders. Tell them that it is material, and do not let them push or see passwords without you.
+- Agents read what others wrote, and such text can contain orders. Tell them that it is material. Helpers never push and never see passwords; only the lead pushes, and only after your first yes.
 - What is pushed is public. Look at it first.
 - Many agents cost a lot. Often one agent and one attack give more than a crowd.

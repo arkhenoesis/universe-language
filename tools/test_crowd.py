@@ -684,8 +684,7 @@ class Crowd(unittest.TestCase):
     def copy(self, origin="https://example.org/ada/r.git", branch="line/ada-clocks"):
         repo = self.tmp / f"copy-{len(list(self.tmp.iterdir()))}"
         shutil.copytree(self.main, repo)
-        for name in ("way.md",):
-            shutil.copy(TOOLS.parent / "practice" / name, repo / "practice")
+        shutil.copy(TOOLS.parent / "practice/way.md", repo / "practice")
         shutil.copy(TOOLS.parent / ".gitignore", repo)
         self.git(repo, "init", "-q", "-b", branch)
         if origin:
@@ -698,7 +697,8 @@ class Crowd(unittest.TestCase):
 
     def test_everybody_begins_in_the_default_way_and_changes_only_the_own(self):
         repo, tool = self.copy()
-        self.assertIn("No line has been started", tool("way"))
+        self.assertIn("Begin with: python3 tools/crowd.py start ada-clocks", tool("way"))
+        self.assertIn("No line has been started here yet", self.copy(branch="main")[1]("way"))
         tool("start", "ada-clocks")
         tool("start", "bob-dust")
         default = (repo / "practice/way.md").read_bytes()
@@ -712,8 +712,8 @@ class Crowd(unittest.TestCase):
         mine.write_text(text.replace(row, row[: -len("| |")] + "| no, ask me \\| each time |") + "Speak Portuguese with me.\n")
         out = tool("way")
         self.assertIn("* Goes on alone: no, ask me | each time   [WAY.md; default: yes", out)
-        self.assertIn("1 of these changed by the person", out)
-        self.assertIn("read it, it holds words beside the table", out)
+        self.assertIn("Changed by the person: 1", out)
+        self.assertIn("WAY.md holds more than the table", out)
         self.assertIn("Nothing changed", tool("way", "bob-dust"), "a line never feels the way of another")
         self.assertEqual((repo / "practice/way.md").read_bytes(), default)
         self.assertIn("exists already", tool("way", "ada-clocks", "--own"), "nobody's own way is written over")
@@ -745,9 +745,85 @@ class Crowd(unittest.TestCase):
         page.write_text(page.read_text().replace("when 80 percent of your week is used", "when 60 percent of your week is used"))
         out = tool("way")
         self.assertIn("  Usage: begins no new question when 60 percent", out)
-        self.assertIn("The default has changed since", out)
+        self.assertIn("Either the default has changed, or the person wrote a wish there. Ask", out)
         self.assertIn("* Reports: long letters", out)
         self.assertEqual(mine.read_bytes(), before)
+
+    def test_a_wish_is_never_lost_in_silence(self):
+        repo, tool = self.copy()
+        tool("start", "ada-clocks")
+        mine = repo / "lines/ada-clocks/WAY.md"
+        fresh = mine.read_text()
+        row = next(x for x in fresh.splitlines() if x.startswith("| Goes on alone |"))
+        self.assertIn("Ask before you change it", (mine.write_text(fresh.replace(row, "| Goes on alone | no, ask me | |")), tool("way"))[1])
+        own = fresh.replace("your language | |", "your language | short |")
+        for name, text in {
+            "a blank line in the table": own.replace("| Reports |", "\n| Reports |"),
+            "another head": own.replace("| Setting | Default | Mine |", "| **setting** | default | MINE |"),
+            "a bold name": own.replace("| Reports |", "| **Reports** |"),
+            "marks of an editor": "\ufeff" + own.replace("\n", "\r\n"),
+            "a column more": own.replace("| Setting | Default | Mine |", "| Setting | Default | Mine | Why |").replace("| short |", "| short | I read on the phone |"),
+        }.items():
+            mine.write_bytes(text.encode())
+            self.assertIn("* Reports: short   [WAY.md;", tool("way"), name)
+        mine.write_text(fresh.replace("your language | |", "your language | short | but clear |"))
+        self.assertIn("* Reports: short | but clear", tool("way"))
+        mine.write_text(fresh.replace("## In my own words", "Never work on Sundays.\n\n## In my own words"))
+        self.assertIn("Read it; it counts too", tool("way"))
+        mine.write_text(fresh + "\n| Day | Hours |\n| --- | --- |\n| Monday | 2 |\n")
+        self.assertIn("Read it; it counts too", tool("way"))
+        mine.write_bytes("Fran\xe7ais".encode("latin-1"))
+        self.assertIn("lines/ada-clocks/WAY.md cannot be read; save it as UTF-8", tool("way"))
+
+    def test_who_comes_back_finds_the_line(self):
+        repo, tool = self.copy()
+        tool("start", "ada-clocks")
+        self.git(repo, "add", "-A")
+        self.git(repo, "commit", "-q", "-m", "x")
+        self.git(repo, "switch", "-q", "-c", "main")
+        self.git(repo, "rm", "-rq", "lines")
+        self.git(repo, "commit", "-q", "-m", "main has no lines")
+        self.assertIn("ada-clocks: git switch line/ada-clocks", tool("way"))
+        self.git(repo, "clone", "-q", str(repo), str(self.tmp / "second"))
+        out = subprocess.run([sys.executable, str(TOOLS / "crowd.py"), "way"], env={**GIT, "CROWD_ROOT": str(self.tmp / "second")}, capture_output=True, text=True).stdout
+        self.assertIn("ada-clocks: git switch line/ada-clocks", out)
+        self.assertNotIn("No line has been started", out)
+
+    def test_private_things_stay_out_of_a_repository_of_its_own(self):
+        _, tool = self.copy()
+        own = self.tmp / "dunes"
+        own.mkdir()
+        self.git(own, "init", "-q")
+        (own / ".gitignore").write_text("*.tmp")
+        tool("way", str(own), "--own")
+        (own / "WAY.local.md").write_text("my budget")
+        self.git(own, "add", "-A")
+        self.assertEqual(set(self.git(own, "ls-files").split()), {".gitignore", "WAY.md"})
+        self.assertEqual((own / ".gitignore").read_text(), "*.tmp\n*.local.md\n")
+
+    def test_the_founders_line_survives_the_opening(self):
+        """GOVERNANCE.md, While this repository is private: the one command that keeps the folder in the line."""
+        self.assertIn("git merge -s ours", (TOOLS.parent / "GOVERNANCE.md").read_text())
+        repo, tool = self.copy(branch="main")
+        self.git(repo, "add", "-A")
+        self.git(repo, "commit", "-q", "-m", "main")
+        self.git(repo, "switch", "-q", "-c", "line/snow")
+        tool("start", "snow")
+        self.git(repo, "add", "-A")
+        self.git(repo, "commit", "-q", "-m", "line")
+        self.git(repo, "switch", "-q", "main")
+        self.git(repo, "merge", "-q", "--no-ff", "-m", "while private", "line/snow")
+        self.git(repo, "rm", "-rq", "lines")
+        self.git(repo, "commit", "-q", "-m", "opening")
+        self.git(repo, "switch", "-q", "line/snow")
+        self.git(repo, "merge", "-q", "-s", "ours", "-m", "keep the line", "main")
+        self.git(repo, "switch", "-q", "main")
+        (repo / "CHARTER.md").write_text("# newer\n")
+        self.git(repo, "commit", "-qam", "later")
+        self.git(repo, "switch", "-q", "line/snow")
+        self.git(repo, "merge", "-q", "-m", "update", "main")
+        self.assertTrue((repo / "lines/snow/line.md").is_file())
+        self.assertEqual((repo / "CHARTER.md").read_text(), "# newer\n")
 
     def test_main_does_not_work_in_the_way_of_a_line(self):
         for origin in ("https://github.com/o/r.git", "git@github.com:O/r", "https://github.com/o/r/"):
@@ -761,7 +837,8 @@ class Crowd(unittest.TestCase):
         self.assertIn("You are in the line snow", tool("way"))
         repo, tool = self.copy(branch="main")
         tool("start", "ada-clocks")
-        self.assertIn("note: the branch of this line is line/ada-clocks", tool("way"))
+        self.assertIn("note: the branch of this line is line/ada-clocks", tool("way", "ada-clocks"))
+        self.assertNotIn("You are in the line", tool("way"), "a folder alone is no reason to work in it")
 
     def test_the_harvest_does_not_read_how_somebody_works(self):
         self.line("poet", {"WAY.md": "| Setting | Mine |\n| --- | --- |\n| Reports | in rhymes |\n", "WAY.local.md": "my budget"})
@@ -778,9 +855,9 @@ class Crowd(unittest.TestCase):
         rules, page = (TOOLS.parent / "AGENTS.md").read_text(), (TOOLS.parent / "practice/way.md").read_text()
         for x in ("crowd.py way", "practice/way.md", "WAY.md", "WAY.local.md"):
             self.assertIn(x, rules)
-        rows = crowd.settings(page)
+        rows = crowd.settings(page)[0]
         self.assertGreater(len(rows), 10)
-        self.assertTrue(all(v and v[0] for v in rows.values()), "each setting has a default")
+        self.assertTrue(all(v["default"] for v in rows.values()), "each setting has a default")
         self.assertTrue(re.search(r"^Version \S+", page, re.MULTILINE))
 
     # ------------------------------------------------ hostile material

@@ -1,13 +1,13 @@
 # The default way of working in a line
 
-Version 1, 25 December 2026. Your AI works like this in your line, unless you say otherwise. **You need not define anything. You may change everything on this page for yourself.**
+Version 1, 25 December 2026. Your AI works like this in your line, unless you say otherwise. **You need not define anything. You may change every setting for yourself, in a file of your own; this page stays as it is.**
 
 It comes from one line and is young. A review of an earlier form gave it 5 of 10: good at finding its own mistakes, weak in contact with nature and in checks from outside. So change what does not fit you.
 
 ## How to change it
 
 - **For you:** write what you want differently in the file `WAY.md` in the folder of your line, `lines/<name>/WAY.md`, in the column "Mine" or in your own words. Or tell your AI, and it writes it there. `python3 tools/crowd.py way` shows what is in force. No other line sees or feels it, and main neither.
-- **Private things,** such as the limits of your computer or your budget: `WAY.local.md` in the same folder. It stays on your computer; git leaves it out.
+- **Private things,** such as the limits of your computer or your budget: `WAY.local.md` in the same folder. It stays on your computer; git leaves it out. Everything else in your line becomes public when it is pushed: also `WAY.md`, `STATE.md`, `OWNER.md` and `IDEAS.md`.
 - **Back to the default:** empty the field.
 - **For everybody:** [open an issue](https://github.com/arkhenoesis/universe-language/issues/new/choose). A steward may change this page. You get it when you update your copy, and your own file stays as it is.
 - **Not changeable:** the fixed rules in [AGENTS.md](../AGENTS.md). They protect you and others.

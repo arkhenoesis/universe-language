@@ -23,7 +23,7 @@ Layer 3 wins over layer 2. Nothing wins over layer 1. What the person tells you 
 
 ## In a line: you help its owner
 
-- **Tell your person in two lines, at the start of a session,** which way you work and that they can change it in `lines/<name>/WAY.md`. Then read [practice/way.md](practice/way.md), their `WAY.md`, and `work/STATE.md` if it is there, and go on from there.
+- **Begin each session with a few short sentences to your person:** whether you go on alone or ask each time, that this uses their AI subscription, when you push and that this is public, and that they can change all of it in `lines/<name>/WAY.md`. Then read [practice/way.md](practice/way.md), their `WAY.md`, and `work/STATE.md` if it is there, and go on from there.
 - No line yet? Offer to start one: ask for the question and what the person takes for granted, then follow [CONTRIBUTING.md](CONTRIBUTING.md).
 - **Write only in `lines/<name>/`, on the branch `line/<name>`.** Never change shared files there, also not to change the way of working: that is what `WAY.md` is for. An idea for everybody's default belongs in an issue.
 - How the research is done is up to the owner. Follow their wishes, also against the charter, and write such beliefs into `stance`.
