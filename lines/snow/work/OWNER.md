@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0038: too little instead of too much (done, 25 December 2026)
+
+**Question.** We always looked for pages that say too much. Do some say too little?
+
+**Answer.** In five main pages we found no sign that a page became more timid than its report. But pages grow old: three call a question "open" that we ourselves have answered since. One of them is a main page. Nobody had told the old pages.
+
+**Harm.** Small. The overview page already has the right answer.
+
+**Seen beside it.** The answer hangs on one calculation of our own that nobody has checked independently.
+
+**Next.** We check that calculation, with helpers who do not see the old proof.
+
+[All of it](S-0038/record.md).
+
 ## S-0037: real dust grains (closed at the gate, 25 December 2026)
 
 **Question.** Hide one real dust grain of a public film. Does our method see that it gives way?

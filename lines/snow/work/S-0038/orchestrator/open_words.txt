@@ -1,0 +1,56 @@
+claims 879 | corrected 46 | questions {'open': 66, 'partial': 68, 'answered': 78, 'waiting': 10, 'closed': 9}
+clm-34se6y4a 12-20 | whether the window is closed by linear witnesses is open. // Whether linear witnesses can work below 0.9036 is open.
+clm-3c2e7u4q 12-19 | other species need their own static or kinetic test, and a strong-field clock is still the open frontier. // The open clock rivals are species-specific α–β splits in untested species, strong-field clocks ([C-0050]), and nonlinear responses.
+clm-4w6y54zq 12-22 | undecided by the plan.
+clm-5h7wfxnj 12-22 | undecided. // undecided.
+clm-6e3ndaj4 12-19 | Benchmark B2 leaves the herald explanation open for the Wu et al. // Benchmark B2 leaves the herald explanation open for the Wu et al.
+clm-6gpbwxz6 12-20 | SUSY+CPT continuum open below ~1e9 GeV, blocked on local lattices (R04); // LV confined to weak sector open with Lambda_HL &lt; // power-law open with gauge obstruction; // Euclidean time-space-symmetric weights open (dim-4 protected) but not a real-time stepping computation.
+clm-6wnp44u7 12-21 | Of eleven sharpened versions of A001 to A003 compared with measurements, none has a positive signal, six are disfavoured or excluded at least in part, four are limited and one is undecided.
+clm-6yeknruy 12-19 | The remaining directions stay open because existing data within one context sample too few configurations;
+clm-7g6ppuk3 12-24 | A second program, built by a fresh reader from the written method alone, gave no false alarm on three files with nobody struck, said missing for six of nine struck grains, open for one and no sign for two, and had the right place within 0.03 to 0.08 mm for eight of nine.
+clm-7kwje64g 12-23 | the continent and the Nordic grid share a weak swing at nearly the same moment in all five years 2015 to 2019, link or outside cause open;
+clm-7mbvuzmq 12-21 | exact recovery is not decided by the ratio (s-3n)/N.
+clm-96dspp9k 12-23 | With links of rank 2 or 3 a known place with exactly one unknown neighbour makes it known;
+clm-9aws5u66 12-22 | Planned test undecided:
+clm-9csz2hhy 12-19 | Binary Einstein delays fix directions below 45°, and double neutron stars cluster near 25°, so the orthogonal neutron-star direction is open. // Double neutron stars with q = 0.75-1.05 lie at 23-27 degrees, so the direction orthogonal to the double pulsar's is open for neutron-star clocks.
+clm-9hut25r4 12-21 | Its reality is not decided.
+clm-9q4efwhr 12-20 | The open systematic for matter networks:
+CORE clm-ahgnp3jg 12-19 | the bracket between is open.
+clm-c8kxpduy 12-23 | The guess that the wrong division hardest to notice is a shift of local time fails in small worlds (share 0 to 0.8 in 48 worlds) and is undecided for long lines, where the limited program missed its own quality test.
+clm-cfrqfpc5 12-22 | without 'both known leaves nothing open' quaternionic pairs exist with four open levels;
+clm-cj2snbay 12-22 | nearly even free chains fall 12 times, undecided.
+clm-deref9zv 12-21 | L's open items mapped onto techniques (synthesis). // Sixteen open items of Programme L, each with a verified quote, mapped to catalogue techniques with first steps:
+clm-deuhu4f4 12-24 | Under a common unknown U(1) phase averaged over target and reference, only. // Under a common unknown U(1) phase averaged over target and reference, only charge-difference Fourier modes are visible;
+clm-ecgzde58 12-22 | The upper number limits all hidden states together, known or unknown, that time reversal leaves alone.
+clm-evyqwa4w 12-18 | Unknown chords permit recovery with n−2 simultaneous loads and at most 2n−4 settings.
+clm-g895ay8g 12-21 | no observation suggests different laws elsewhere, the excess dipole is the one open anomaly, three quantities are fixed by symmetry-breaking references, root targets remain roots.
+clm-gyzcmshd 12-23 | the list is not proved complete.
+clm-h9tu9q6v 12-21 | The one open anomaly is the shared dipole leftover.
+clm-hef89fwz 12-21 | (2) a third instance of the real-versus-complex resource question (L's real and complex projective planes, contrast 4/9 against 1/3, counterfeit resistance open at ranks 5, 8, 14) alongside line A and [U-0092-R04], a common question across unrelated models rather than common evidence;
+clm-j6x2czkx 12-23 | If links join at most k places, any unitary on two unknown places gives a division whose links join at most k+1; // so the demand "at most three" never fixes the division of a world of pairs with two unknown places, however rich the links.
+clm-jgyxguc6 12-19 | The open window for the complete-Bell-measurement network narrows to [0.7071, 0.9036];
+clm-jh7f3r6j 12-19 | Two intervals of an open Ising chain are exactly as far from real separability as the endpoint spins, half the product of bond correlations.
+clm-jx8ujgzu 12-22 | The planned test is undecided. // The planned test for a tenth independent number in the three-path photon tables of arXiv:2108.05864 is undecided:
+clm-jybypyey 12-19 | The open clock rivals are species-dependent coefficients ([C-0060]), compact or strong-field clocks such as the triple pulsar ([C-0050], [C-0046]), and nonlinear responses.
+clm-khyamnwu 12-20 | where advanced search can move open questions (synthesis). // A catalogue of 31 discovery techniques (global search, formula and structure discovery, exact and certified methods, inference, physics numerics, algebraic and topological structure) mapped onto the open clues, with ranked pilots:
+clm-merkceba 12-22 | Facts in warm bodies are final after a few lost bits because their details were unknown from the start and light leaves; // a cold well-known closed body keeps a fact open until half has left.
+clm-ny64byq3 12-22 | What makes the rest of the assumed difference is open:
+clm-p7gmka59 12-21 | Mapping B's and D's open items onto the catalogue (synthesis). // Mapping of about 25 B and 20 D open items to techniques.
+clm-pfajq8zr 12-23 | for snow dunes load, height and changing form stay open.
+clm-quafer8t 12-24 | the other five were left open although the place was right.
+clm-rrnb2xzu 12-23 | not decided.
+clm-rwv6frxv 12-22 | whether an uncapped geometric family can follow a half circle at large n is open.
+clm-scsgughb 12-23 | An error that changes with the power of the heat pulses is open;
+clm-sege26ed 12-20 | GNP protection needs the full {Q,Qbar}=2 sigma.P algebra at the LV scale, which a local interacting lattice rule cannot carry exactly, so the SUSY rescue is not open to local lattice substrates as such.
+clm-su7weyhh 12-23 | Whether the pull of a big galaxy changes the law of gravity inside a small one is not decided by the star motions of 36 quiet small galaxies:
+clm-t5ck7ueb 12-21 | undecided; // Verdict undecided: // Adds a twelfth row to [U-0113-R02], undecided with a tentative unpublished signal;
+clm-tw5zhaub 12-20 | m_s,max = 1.2e7..2e9 GeV, open vs LHC 1.85/2.30 TeV.
+clm-v2yh2nfk 12-23 | A hidden length is possible, not shown. // A law with a fixed length, speed = A/(size + s0) with s0 of 4 to 19 m, describes the dunes, and a plain power of -0.2 does so equally well, so a hidden length is possible and not shown.
+CORE clm-vfgqq3y5 12-22 | In a completely stirred body of N two-level parts with S bits unknown from the start and k parts lost, a fact stays open or is final according to the spare room r = N - S - 2k:
+clm-w3sfjt2w 12-24 | The share of starlight in the published number is undecided. // The share of starlight in the change of the fine-structure constant that Jiang and others (2024) print for DESI oxygen lines below redshift 0.5 is undecided by a locked plan:
+clm-xu95c2x5 12-19 | Open light-propagation questions concern only screened, composition-dependent or independently photon-coupled rivals.
+clm-y6qjvqnw 12-23 | whether the influence of the upper on the lower grain is unequal is open by the locked plan (0.75 +- 0.22 per mm, one set of five above two errors).
+clm-zau9kc62 12-20 | partial-sky or inhomogeneous regions remain open.
+clm-zgeu9h74 12-21 | variation of alpha alone across the sky, as claimed, is not open on equal terms but disfavoured by at least 50 to 1 with calibrated data.
+clm-zmzgna67 12-23 | Whether errors that hang together explain the clash is undecided:
+pages with such a word: 54

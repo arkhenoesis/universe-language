@@ -40,6 +40,13 @@ Each with where it came from. Nothing here is a claim.
 | Counted ice can judge the half-life of argon-39 (268 or 302 years) | closed at the gate in S-0029: past air is not known well enough; mostly "cannot tell". Reopen if that changes |
 | "268 ± 3" only averages old measurements again | seems right (digger, S-0028) |
 
+## From S-0038
+
+| Idea | State |
+| --- | --- |
+| Catalogue shows "answered since by ..." beside pages whose question is settled, like "corrected by" | a change of the tool in main: for the owner |
+| Languages: did English and German lose the same strong verbs? Medicine: do leaflets lose side effects? Moons in step nearer to their planet? | dreamer's side clues; the first two are other subjects |
+
 ## From S-0036
 
 | Idea | State |

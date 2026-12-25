@@ -1,0 +1,8 @@
+middle of 2000 runs (nine tenths of the runs); true: 13 or more modest, not: 6 or fewer
+door sees one side, slips even        bold  13 (8-19)    modest  43 (36-49)   true 1.00 not 0.00 undecided 0.00
+door sees both sides, slips even      bold  13 (8-19)    modest  13 (8-19)    true 0.59 not 0.02 undecided 0.40
+one side, slips down 10 times rarer   bold  13 (8-19)    modest   6 (2-10)    true 0.01 not 0.61 undecided 0.39
+one side, slips down 30 times rarer   bold  13 (8-19)    modest   2 (0-5)     true 0.00 not 1.00 undecided 0.00
+no modest page, 1 in 5 imagined, judge bold  13 (8-19)    modest   2 (0-5)     true 0.00 not 0.98 undecided 0.02
+no modest page, 1 in 5 imagined, none  bold  13 (8-19)    modest  13 (8-18)    true 0.54 not 0.02 undecided 0.44
+rows in repairs.md: 28 | could say more: ['clm-2apu5a6m', 'clm-b3jx6ymj']

@@ -32,6 +32,8 @@
 | clm-3sq9h8sr | light lost on the way is at most 5 to 8 percent, whatever the supernovae do. Only if they are equally bright at all these times | "If supernovae are equally bright at all these times, a smooth loss of light is at most 5 to 8 percent. Fainter far ones make this limit tighter, brighter ones looser."; theme page cosmos too | main worker, critic, lead (S-0030) |
 | clm-93qktk6e | the factor of 7,700 does not follow from the two chi-squares on the page; they give about 2,800. A word is lost | add "counting in the uncertainty of the dipole's strength and direction" | critic, two readers, defender, lead (S-0035) |
 | clm-vbre6y72 (not core) | **number.** For general relativity the sum has the factor 4, not 2, in units of GM/(c²d) | "For one unit of gamma it is 2 Σ r^p sin pθ (GM/c²d), for GR twice that" | second reader, defender, lead (S-0035) |
+| clm-ahgnp3jg | **overtaken.** Title: "the bracket between is open". Closed since by another test | "...; another witness closes the bracket (clm-yw27zptm)" | main worker, checker, lead (S-0038) |
+| clm-34se6y4a, clm-jgyxguc6 (not core) | **overtaken.** Both call open what clm-yw27zptm has settled | "Answered: down to 0.7071, clm-yw27zptm" | checker, lead (S-0038) |
 
 To look at together with clm-j74b35b3: clm-5mchabqp and clm-pcztkm8w, which also read Cassini as one distance ([S-0023](../S-0023/record.md); calculated by the main worker, not attacked).
 
