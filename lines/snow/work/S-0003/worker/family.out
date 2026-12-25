@@ -1,0 +1,23 @@
+check, pleccative rule (a = 1, c = 1): 0.6667
+a 1.0 best c 0.8 worst defect 0.6666
+a 1.25 best c 0.7 worst defect 0.6154
+a 1.5 best c 0.5 worst defect 0.5714
+a 1.75 best c 0.5 worst defect 0.5333
+a 2.0 best c 0.5 worst defect 0.5
+a 2.25 best c 0.5 worst defect 0.5192
+a 2.5 best c 0.5 worst defect 0.5357
+a 2.75 best c 0.5 worst defect 0.55
+a 3.0 best c 0.5 worst defect 0.5625
+a 3.25 best c 0.5 worst defect 0.5735
+a 3.5 best c 0.5 worst defect 0.5833
+a 3.75 best c 0.5 worst defect 0.5921
+a 4.0 best c 0.5 worst defect 0.6
+a 4.25 best c 0.4 worst defect 0.6
+a 4.5 best c 0.4 worst defect 0.6
+a 4.75 best c 0.4 worst defect 0.6
+a 5.0 best c 0.4 worst defect 0.6
+best of the family: a 2.0 c 0.5 worst defect 0.5 at kinds [0 1 1] sizes [0.46  0.281 0.259]
+
+real	0m45.285s
+user	0m42.027s
+sys	0m3.235s

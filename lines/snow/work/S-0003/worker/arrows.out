@@ -1,0 +1,7 @@
+directions 8 defect * n >= 5.21  lower bound for every rule of section 5 with c = cos^2(pi/n): 5.226
+directions 16 defect * n >= 8.421  lower bound for every rule of section 5 with c = cos^2(pi/n): 6.005
+directions 32 defect * n >= 10.33  lower bound for every rule of section 5 with c = cos^2(pi/n): 6.213
+directions 64 defect * n >= 11.396  lower bound for every rule of section 5 with c = cos^2(pi/n): 6.266
+directions 128 defect * n >= 11.966  lower bound for every rule of section 5 with c = cos^2(pi/n): 6.279
+directions 256 defect * n >= 12.262  lower bound for every rule of section 5 with c = cos^2(pi/n): 6.282
+4 pi = 12.566

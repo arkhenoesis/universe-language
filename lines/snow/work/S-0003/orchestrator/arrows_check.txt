@@ -1,0 +1,4 @@
+n=   8: adding y moves x by at most 1.9326 |y|; worst failure found 0.7071 of the total (4 pi/n = 1.5708); point 3 with K=2 would demand 0.2
+n=  32: adding y moves x by at most 1.9957 |y|; worst failure found 0.2220 of the total (4 pi/n = 0.3927); point 3 with K=2 would demand 0.2
+n= 128: adding y moves x by at most 1.9978 |y|; worst failure found 0.0689 of the total (4 pi/n = 0.0982); point 3 with K=2 would demand 0.2
+n= 512: adding y moves x by at most 1.9996 |y|; worst failure found 0.0183 of the total (4 pi/n = 0.0245); point 3 with K=2 would demand 0.2

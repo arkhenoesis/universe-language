@@ -1,0 +1,10 @@
+pleccative rule (every other kind cancels):
+  L 1.000  bound 0.167  found defect 0.664
+kinds 0 and 1 both cancel against 2; 0 with 1 loses the share c:
+  c  0.00  L 1.000  bound 0.167  found defect 1.000
+  c  0.25  L 1.000  bound 0.167  found defect 0.750
+  c  0.50  L 1.000  bound 0.167  found defect 0.659
+  c  0.75  L 1.000  bound 0.167  found defect 0.653
+  c  1.00  L 1.000  bound 0.167  found defect 0.659
+  c -0.50  L 1.000  bound 0.167  found defect 1.500
+  c -1.00  L 1.000  bound 0.167  found defect 2.000

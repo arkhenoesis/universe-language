@@ -1,0 +1,32 @@
+opposites 0 start 1 order-free 0 corners 1 seed 1: worst defect 0.5685
+   a+b switch 0.636  keep first: 1.000 0.196  keep second: 1.000 0.172
+   a+c switch 1.047  keep first: 1.000 0.358  keep second: 1.000 0.497
+   b+a switch 1.600  keep first: 1.000 0.000  keep second: 1.000 0.416
+   b+c switch 1.420  keep first: 1.000 0.141  keep second: 1.000 0.161
+   c+a switch 1.437  keep first: 1.000 0.538  keep second: 1.000 0.461
+   c+b switch 0.718  keep first: 1.000 0.225  keep second: 1.000 0.310
+   hardest: c0.358 a0.250 b0.392
+opposites 0 start 1 order-free 0 corners 1 seed 2: worst defect 0.5985
+   a+b switch 0.774  keep first: 1.000 0.239  keep second: 1.000 0.240
+   a+c switch 1.234  keep first: 1.000 0.558  keep second: 1.000 0.437
+   b+a switch 1.716  keep first: 1.000 0.278  keep second: 1.000 0.382
+   b+c switch 1.396  keep first: 1.000 0.216  keep second: 1.000 0.312
+   c+a switch 1.236  keep first: 1.000 0.399  keep second: 1.000 0.477
+   c+b switch 0.572  keep first: 1.000 0.110  keep second: 1.000 0.294
+   hardest: a0.310 c0.251 b0.439
+opposites 0 start 1 order-free 0 corners 1 seed 3: worst defect 0.5957
+   a+b switch 1.371  keep first: 1.000 0.538  keep second: 1.000 0.468
+   a+c switch 0.529  keep first: 1.000 0.260  keep second: 1.000 0.344
+   b+a switch 1.024  keep first: 1.000 0.598  keep second: 1.000 0.383
+   b+c switch 0.671  keep first: 1.000 0.262  keep second: 1.000 0.232
+   c+a switch 1.065  keep first: 1.000 0.660  keep second: 1.000 0.334
+   c+b switch 0.803  keep first: 1.000 0.481  keep second: 1.000 0.279
+   hardest: b0.262 a0.256 c0.483
+opposites 0 start 1 order-free 0 corners 1 seed 4: worst defect 0.5759
+   a+b switch 0.964  keep first: 1.000 0.476  keep second: 1.000 0.468
+   a+c switch 0.846  keep first: 1.000 0.446  keep second: 1.000 0.383
+   b+a switch 1.130  keep first: 1.000 0.535  keep second: 1.000 0.417
+   b+c switch 1.078  keep first: 1.000 0.504  keep second: 1.000 0.361
+   c+a switch 1.053  keep first: 1.000 0.630  keep second: 1.000 0.340
+   c+b switch 1.072  keep first: 1.000 0.483  keep second: 1.000 0.258
+   hardest: c0.297 b0.277 a0.426

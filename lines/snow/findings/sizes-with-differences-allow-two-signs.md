@@ -7,7 +7,7 @@ assumes: []
 depends: []
 corrects: []
 answers: []
-evidence: ["work/S-0003/proof.md", "work/S-0003/orchestrator/three_sectors.py", "work/S-0003/orchestrator/three_sectors.txt", "work/S-0003/critic/worlds.py", "work/S-0003/critic/worlds.out"]
+evidence: ["work/S-0003/proof.md", "work/S-0003/orchestrator/three_sectors.py", "work/S-0003/orchestrator/three_sectors.txt", "work/S-0003/critic/worlds.py", "work/S-0003/critic/worlds.out", "work/S-0003/record.md", "work/S-0003/worker/stability.md", "work/S-0003/critic/critique_stability.md", "work/S-0003/critic/critique_conclusion.md"]
 plan: null
 work: [{"part": "idea", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "first proof, writing, own check", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "critic, shorter proof and the world with three kinds", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}]
 ---
@@ -18,7 +18,9 @@ Let every value be 0 or have one name (kind, size), and let any two values have 
 
 ## Scope
 
-Pure mathematics about a list of conditions. It does not say which charges in nature obey them. It does not cover sizes with a largest value; there more kinds are possible. With infinitely many kinds other worlds exist, such as arrows. The word "exactly" needs exact rules; what small failures of grouping allow is a separate question.
+Pure mathematics about a list of conditions. It does not say which charges in nature obey them. It does not cover sizes with a largest value; there more kinds are possible. With infinitely many kinds other worlds exist, such as arrows. The word "exactly" needs exact rules; small failures do not open a door for a third kind if different kinds are strangers (distance = sum of the sizes) and small things have small effects; if kinds can be neighbours, like directions, they do (work/S-0003/record.md, points 3 and 6).
+
+If a sum may have several answers, more is possible, but only in pairs: with whole or rational sizes, equal kinds adding to one value and exactly one opposite for each value, a finite number of kinds is even (work/S-0003/proof.md, "Sums with several answers"). Real sizes are open there.
 
 ## Why
 
@@ -31,7 +33,7 @@ Wrong if: a world with three kinds and whole or real sizes obeyed all the condit
 
 ## Known before
 
-B. H. Neumann (Publ. Math. Debrecen 3, 1954) carries the proof. For whole sizes the first part is a short exercise from his Theorem 6.3: a group is covered by finitely many cyclic groups exactly if it is finite or cyclic. Close to the second part: Kemperman, "Decomposing R^d into finitely many semigroups" (Indag. Math. 89, 1986), of which we could read only the abstract; and a web page on "polysign numbers" by T. Golden, which says without proof that n signs that cancel all together need n - 1 dimensions. In a few searches on 25 December 2026 (web, arXiv) we found nobody who puts the two halves together or speaks of kinds and sizes. The rule in which three kinds cancel in pairs, and which gives up free grouping, is known (Basrak 2010; "multisign algebra", arXiv:2512.05421).
+B. H. Neumann (Publ. Math. Debrecen 3, 1954) carries the proof. For whole sizes the first part is a short exercise from his Theorem 6.3: a group is covered by finitely many cyclic groups exactly if it is finite or cyclic. For sums that are sets: Bowler and Su, arXiv:2003.03751 (read in part), classify the case where only opposites give a set. Close to the second part: Kemperman, "Decomposing R^d into finitely many semigroups" (Indag. Math. 89, 1986), of which we could read only the abstract; and a web page on "polysign numbers" by T. Golden, which says without proof that n signs that cancel all together need n - 1 dimensions. In a few searches on 25 December 2026 (web, arXiv) we found nobody who puts the two halves together or speaks of kinds and sizes. A tree with a continuous group law is a line (arXiv:1910.04589, read in part), which is near to the first part for real sizes. The rule in which three kinds cancel in pairs, and which gives up free grouping, is known (Basrak 2010; "multisign algebra", arXiv:2512.05421).
 
 ## Against it
 

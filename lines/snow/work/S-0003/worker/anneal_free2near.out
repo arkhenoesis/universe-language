@@ -1,0 +1,20 @@
+opposites 0 start 1 order-free 1 corners 2 seed 1: worst defect 0.6161
+   a+b switch 0.177  keep first: 1.000 0.943 0.884  keep second: 1.000 0.390 0.415
+   a+c switch 0.147  keep first: 1.000 0.398 0.077  keep second: 1.000 0.024 0.230
+   b+c switch 0.326  keep first: 1.000 0.857 0.242  keep second: 1.000 0.245 0.000
+   hardest: c0.857 b0.122 a0.021
+opposites 0 start 1 order-free 1 corners 2 seed 2: worst defect 0.5428
+   a+b switch 0.755  keep first: 1.000 0.772 0.528  keep second: 1.000 0.664 0.446
+   a+c switch 0.446  keep first: 1.000 0.562 0.087  keep second: 1.000 0.368 0.139
+   b+c switch 0.494  keep first: 1.000 0.650 0.149  keep second: 1.000 0.331 0.039
+   hardest: c0.658 a0.147 b0.195
+opposites 0 start 1 order-free 1 corners 2 seed 3: worst defect 0.6821
+   a+b switch 0.169  keep first: 1.000 0.612 0.673  keep second: 1.000 0.521 0.443
+   a+c switch 0.078  keep first: 1.000 0.262 0.858  keep second: 1.000 0.301 0.364
+   b+c switch 0.426  keep first: 1.000 0.445 0.813  keep second: 1.000 0.171 0.138
+   hardest: b0.153 a0.026 c0.822
+opposites 0 start 1 order-free 1 corners 2 seed 4: worst defect 0.5130
+   a+b switch 1.619  keep first: 1.000 0.288 0.191  keep second: 1.000 0.362 0.000
+   a+c switch 2.219  keep first: 1.000 0.201 0.302  keep second: 1.000 0.578 0.225
+   b+c switch 1.438  keep first: 1.000 0.415 0.504  keep second: 1.000 0.675 0.478
+   hardest: c0.156 a0.346 b0.498

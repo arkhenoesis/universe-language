@@ -42,6 +42,18 @@ So under (1) to (5): **if the difference of two sizes is always a size, there ar
 | (4) | one kind alone; or a higher kind that swallows the lower |
 | (5) | arrows in a plane, kind = direction, size = length |
 
+## Sums with several answers
+
+Let x + y be a non-empty set of values. (x + y) + z means all values that lie in u + z for some u in x + y; x + (y + z) in the same way; free grouping means that the two sets are equal. x + 0 and 0 + x are the one value x. Equal kinds give the one value with the added size. Sizes are all positive whole or all positive rational numbers. Each x has exactly one y with 0 in x + y, and this is also the only one with 0 in y + x.
+
+**Then the kinds come in pairs, so a finite number of kinds is even.** (Digger; attacked by critics 1 and 2.)
+
+1. Let (l, t) be the opposite of (k, 1). Then (k, 2) + (l, 2t) = (k, 1) + [(k, 1) + (l, t)] + (l, t). This contains (k, 1) + 0 + (l, t), and so 0. Opposites are unique, so the opposite of (k, 2) is (l, 2t). The same for every whole size, and for rational sizes by common multiples. So l does not depend on the size. Call it k'.
+2. "Opposite" is meant on both sides, so k'' = k.
+3. k' is not k, because (k, r) + (k, s) is the one value (k, r + s), not 0. QED
+
+Every even number occurs: a stack of pairs, where the higher pair wins and opposites give 0 and everything below (Bowler and Su, Lemma 3.1). If a value may have several opposites, three kinds are possible: let different kinds give the set of all values. For real sizes the kind of the opposite might change with the size; no example, no proof. In the three sectors above it does change with the size, and there three kinds live.
+
 ## What it does not say
 
 - That a third kind cannot cancel *in pairs* under free grouping needs only one line and none of (0), (1), (2), (5): if a + b = 0 and a + c = 0 with b + a = 0, then b = b + (a + c) = (b + a) + c = c. The theorem says more: no third kind of any sort.

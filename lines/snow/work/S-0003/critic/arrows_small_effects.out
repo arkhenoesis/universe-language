@@ -1,0 +1,8 @@
+n=   8  K = 1.848 (proved: at most 2)  worst failure found 0.6649, proved at most 4pi/n = 1.5708;  point 3 with K=2 would need 0.200
+n=  16  K = 1.962 (proved: at most 2)  worst failure found 0.4776, proved at most 4pi/n = 0.7854;  point 3 with K=2 would need 0.200
+n=  32  K = 1.990 (proved: at most 2)  worst failure found 0.2867, proved at most 4pi/n = 0.3927;  point 3 with K=2 would need 0.200
+n=  64  K = 1.997 (proved: at most 2)  worst failure found 0.1549, proved at most 4pi/n = 0.1963;  point 3 with K=2 would need 0.200
+n= 128  K = 1.999 (proved: at most 2)  worst failure found 0.0852, proved at most 4pi/n = 0.0982;  point 3 with K=2 would need 0.200
+n= 256  K = 2.000 (proved: at most 2)  worst failure found 0.0398, proved at most 4pi/n = 0.0491;  point 3 with K=2 would need 0.200
+n= 512  K = 2.000 (proved: at most 2)  worst failure found 0.0159, proved at most 4pi/n = 0.0245;  point 3 with K=2 would need 0.200
+rule "equal kinds: the larger stays", different kinds pleccative: moves by more than the own size in 0 cases
