@@ -8,5 +8,8 @@ Each with where it came from. Nothing here is a claim.
 | Unknown controls as well as unknown state and sensor: this is gate set tomography; compare with our claims on what one known place fixes (clm-582v34db) | S-0001 | rests |
 | Whole items with three signs and SMALL numbers: is "can some order end at zero" fast or hard? | S-0001, worker | open |
 | A chooser between three options: does it keep the crowd or only the rest? (Known for people: strong options are chosen faster. Open data also hold a slime mould) | S-0001, creative | rests |
-| Smallest neutrinoless double beta mass is Q of three masses: a zero in nature that could hide three | S-0001, digger | to look at |
+| Smallest neutrinoless double beta mass is Q of three masses: a zero in nature that could hide three | S-0001, digger | settled in S-0002: worked out fully by others |
 | For which spectra of larger parts does a purest whole exist, best in every measure? (Least entropy for a fully mixed 2 x 3 pair is 1 bit, by Klyachko's list, says critic 2) | S-0002, worker | open |
+| Many removal experiments: who fills the gap, residents or newcomers? A small table on three public sites with the known split of plant mass | S-0010, creative | rests; a bet stands (residents less than half) |
+| Which one act of the watchers uncovers every balance of N hidden bodies? Near clm-k5hgsk43 and clm-5g8cq3ad | S-0010, digger | open |
+| Is there a symmetric arrangement of free bodies with no growing motion at all? | S-0010, worker | open, pure mathematics |

@@ -18,7 +18,7 @@ Of 39 results and ideas checked by the digger, 22 were known, 10 partly, 7 not f
 ## What it did not give
 
 - **No prediction about nature.** Two tests were stopped before the data were opened, since no outcome could decide (S-0002, S-0005).
-- **No use for the pleccative rule itself in nature.** Where a third sign does real work (genes read in threes; matter that may vanish only in threes), three *equal* ones make nothing. In the pleccative rule equal ones grow. These cases are clock arithmetic, and known.
+- **Almost no use for the pleccative rule itself in nature.** *Corrected the same day:* one real case exists. The smallest effective mass in a rare double decay without neutrinos follows the rule "largest minus the rest" for three neutrino masses, so a zero there can hide three masses. Others have worked it out fully ([S-0002, part D](S-0002/digger/prior_art2.md)). Where a third sign does real work (genes read in threes; matter that may vanish only in threes), three *equal* ones make nothing. In the pleccative rule equal ones grow. These cases are clock arithmetic, and known.
 - **No clue from special numbers** that stood a check.
 
 ## The two halves of the subject

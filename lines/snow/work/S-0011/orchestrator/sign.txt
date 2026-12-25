@@ -1,0 +1,2 @@
+20000 blind cases: ratio min 0.0026 max 1.45347014 ; above 1+1e-6: 3774 ; ratio>0.9999 with |J|>1e-3: 3434
+climb: largest ratio 1.93489488 (loop current there -1.04e-01); smallest ratio 0.00003 (loop current there 0.002)
