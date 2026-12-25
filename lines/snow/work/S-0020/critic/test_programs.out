@@ -1,0 +1,18 @@
+packets: items for each reader: [12, 12, 11, 12, 12, 12, 12, 12]  in all: 95
+SHA-256 of the key, for the locked plan: 833d7f16b18a9c9c2a80a7a7650cbe3d541cc604bae95c78f18b46f732646b00
+claim number or the words core, cut, repaired in a page: 0
+both forms of one claim at one reader: 0
+key readable two folders up from a reader's files: True
+items whose record turns up twice: 24  sorts: ['cut', 'repaired']  (a judge who sees all can sort controls by this)
+KIND line of the control 'as measured' whose claim is ['KIND: argument']
+same seed and controls give the same key: True
+good hits: 5  void: ['1-01/2', '1-01/3', '1-01/6', '1-01/9']  no answer: []
+   true quote                             passed: True  should pass: True  
+   invented record quote                  passed: False should pass: False 
+   invented page quote                    passed: False should pass: False 
+   condition cut off the end              passed: True  should pass: False <-- WRONG
+   negation cut off                       passed: True  should pass: False <-- WRONG
+   middle left out, no mark               passed: False should pass: False 
+   two words                              passed: True  should pass: False <-- WRONG
+   heading, not a sentence                passed: True  should pass: False <-- WRONG
+   plain ' and - for the typeset signs    passed: False should pass: True  <-- WRONG

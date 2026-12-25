@@ -1,0 +1,5 @@
+core, to be counted: words middle 74, range 27-131; record bytes middle 10314, over 20000: 3%; with an assumption line: 15%
+   kinds: {'argument': '51%', 'measurement': '34%', 'synthesis': '11%', 'simulation': '3%', 'conjecture': '2%'}
+bases, 200 seeds: words middle 66, range 10-156; record bytes middle 10464, over 20000: 0%; with an assumption line: 23%
+   kinds: {'argument': '50%', 'measurement': '24%', 'synthesis': '15%', 'simulation': '10%', 'conjecture': '1%'}
+core pages that share a record with another core page: 12 of 65
