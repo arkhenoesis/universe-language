@@ -1,0 +1,12 @@
+trials returned: 935; with a table about guesses or blinding: 73; of these with a placebo, sham or control group: 35; of these with two or more times (rows or tables): 5
+NCT04784663 355 times 2 frames 1
+     · Mean Change in Perceived Treatment Barriers · baseline through 2-month follow up · ['T1 (baseline)', 'T3 (2-month follow up)'] · ['']
+NCT02686034 285 times 2 frames 1
+     · Bang Blinding Index Scores · Study Period 2 (4 weeks) · ['First Treated Attack', 'End of Period 2'] · ['']
+NCT03569176 74 times 2 frames 1
+     · Change in Emotion Guessing Game (EGG) Scores From Baseline to Week 6 · Baseline (week 0), Week 6 · ['Baseline (week 0)', 'Post-Test 1 (week 6)'] · ['']
+NCT03732209 59 times 3 frames 1
+     · Perceived Treatment Effectiveness · 8 weeks, 16 weeks, and 24 weeks · ['Week 8', 'Week 16', 'Week 24'] · ['']
+NCT05172271 10 times 2 frames 1
+     · Percent Correct Guesses in Blinding Assessment · After treatments 3 and 6 and 48 hours after treatment 6 · ['Post treatment 3', 'Post treatment 6', '48 hours after treatment 6'] · ['']
+     · Mean Confidence Level for Blinding Assessment Guess · After treatments 3 and 6 and 48 hours after treatment 6 · ['Post treatment 3', 'Post treatment 6', '48 hours after treatment 6'] · ['']

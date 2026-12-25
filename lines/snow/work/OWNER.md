@@ -2,6 +2,18 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0017: a zero in drug trials (stopped at the gate, 25 December 2026)
+
+**Question.** Patients in a trial guess: drug or placebo? If the placebo group guesses half and half, doctors read: "they did not know". But some may have found out, while others like to believe in the drug. Both cancel to zero.
+
+**Answer.** By arithmetic, yes: up to 23 of 100 can have found out, if 65 of 100 unknowing patients say "drug".
+
+**Why we stopped.** To see it in real trials, patients must be asked twice. We found about 8 such trials and needed 15. No results were collected.
+
+**Next.** Another kind of work: we try to break one important claim of our own programme.
+
+[All of it](S-0017/record.md).
+
 ## S-0016: a check for evenness that cannot see unevenness (stopped at the gate, 25 December 2026)
 
 **Question.** Laboratories measure a thin film twice, with the contacts swapped. Some manuals say: if both agree, the film is even. Is that so?

@@ -24,12 +24,13 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 | [S-0014](S-0014/record.md) | Do aftershock sizes bend at the size of the quake that set them off? | closed at the gate, no data opened | both sides now share a law half as strong; for that one our lists are too small; lesson: read the newest paper of each side before the choice |
 | [S-0015](S-0015/record.md) | None of five quarrels was good enough; make the sheet finding ready for an outsider | done; proof attacked, no fault found | a two-page note with full proof, a program that tries to break it, three questions; waits for the owner's yes to a contact |
 | [S-0016](S-0016/record.md) | What can the evenness check of four-contact measurements not tell? | closed at the gate, no data opened | without a field the check is blind to unevenness (right, but small); with a field of one direction it sees some, in print since 2015 |
+| [S-0017](S-0017/record.md) | Can a blinding index of zero hide patients who found out? (one of ten ideas in a sieve) | closed at the gate, no results collected | yes by arithmetic, but only about 8 trials asked twice, and 15 were needed |
 
 ## Who does what now
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: the choice of S-0017,** as a sieve: many short clues of the kind "what can this measurement not tell?", each calculated and searched quickly, before one is chosen. The view back over S-0010 to S-0015: [LOOKBACK-3.md](LOOKBACK-3.md).
+**Now: S-0018, another kind of work:** attack one important claim of the programme itself (`knowledge/OPEN_CHECKS.md`) that lies near our subject. The programme needs such checks, and S-0011 showed that we can do it. The view back over S-0010 to S-0015: [LOOKBACK-3.md](LOOKBACK-3.md).
 
 **Waits for the owner:** whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
 

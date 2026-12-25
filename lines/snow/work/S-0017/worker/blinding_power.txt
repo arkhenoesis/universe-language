@@ -1,0 +1,26 @@
+0. Index placebo = 0 means (1-uB)*p = 1/2, so uB = 1 - 1/(2p):
+   p 0.50 -> found out 0%, p 0.55 -> found out 9%, p 0.60 -> found out 17%, p 0.65 -> found out 23%, p 0.75 -> found out 33%, p 1.00 -> found out 50%
+   printed means 0.26 / 0.01 (back pain): if uA = uB, found out 13.5%, leaning 57.2%
+
+1. Same discovery u in both arms: how often the trial gets the label 'drug unblinded, placebo random'
+    50 per arm, u=0.0 p=0.50: mean index drug +0.00, placebo +0.00, label 0.05
+    50 per arm, u=0.0 p=0.65: mean index drug +0.30, placebo -0.30, label 0.20
+    50 per arm, u=0.1 p=0.65: mean index drug +0.37, placebo -0.17, label 0.55
+    50 per arm, u=0.2 p=0.50: mean index drug +0.20, placebo +0.20, label 0.25
+    50 per arm, u=0.2 p=0.65: mean index drug +0.44, placebo -0.04, label 0.83
+    50 per arm, u=0.3 p=0.75: mean index drug +0.65, placebo -0.05, label 0.86
+   150 per arm, u=0.0 p=0.50: mean index drug +0.00, placebo -0.00, label 0.01
+   150 per arm, u=0.0 p=0.65: mean index drug +0.30, placebo -0.30, label 0.10
+   150 per arm, u=0.1 p=0.65: mean index drug +0.37, placebo -0.17, label 0.66
+   150 per arm, u=0.2 p=0.50: mean index drug +0.20, placebo +0.20, label 0.25
+   150 per arm, u=0.2 p=0.65: mean index drug +0.44, placebo -0.04, label 0.98
+   150 per arm, u=0.3 p=0.75: mean index drug +0.65, placebo -0.05, label 0.97
+
+2. Test that can fail: trials that asked twice (early, before any effect; and at the end).
+   Does the share saying 'drug' fall in the placebo arm? 60 per arm, one-sided t, 5 percent.
+   found out 0% to 0%, other drift sd 0.00: 8 trials 0.05, 15 trials 0.06, 30 trials 0.06
+   found out 0% to 0%, other drift sd 0.05: 8 trials 0.05, 15 trials 0.05, 30 trials 0.05
+   found out 5% to 15%, other drift sd 0.00: 8 trials 0.55, 15 trials 0.81, 30 trials 0.98
+   found out 5% to 15%, other drift sd 0.05: 8 trials 0.48, 15 trials 0.74, 30 trials 0.95
+   found out 10% to 40%, other drift sd 0.00: 8 trials 0.98, 15 trials 1.00, 30 trials 1.00
+   found out 10% to 40%, other drift sd 0.05: 8 trials 0.97, 15 trials 1.00, 30 trials 1.00

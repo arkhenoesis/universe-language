@@ -1,0 +1,33 @@
+== A. 200 m, wind straight across the home straight: the gauge says 0.0 ==
+check: 100 m, tail 2 m/s gains 0.090 s (print: about 0.10)
+cross 2 m/s: helping bend +0.066 s, other side -0.094 s, mean bend wind 1.3 m/s
+cross 3 m/s: helping bend +0.090 s, other side -0.150 s, mean bend wind 1.9 m/s
+cross 4 m/s: helping bend +0.108 s, other side -0.212 s, mean bend wind 2.5 m/s
+cross 5 m/s: helping bend +0.120 s, other side -0.282 s, mean bend wind 3.2 m/s
+for size: straight tail 2.0 (legal limit) in 200 m +0.064 s
+power, track feels 50% of station wind, n=300: 0.99
+power, track feels 50% of station wind, n=1000: 1.00
+power, track feels 50% of station wind, n=3000: 1.00
+power, track feels 30% of station wind, n=300: 0.74
+power, track feels 30% of station wind, n=1000: 1.00
+power, track feels 30% of station wind, n=3000: 1.00
+
+== B. Blinding index: zero in the placebo arm ==
+found out 0%, guessers say drug 50%: index drug +0.00, placebo +0.00, half the sum 0.00
+found out 20%, guessers say drug 50%: index drug +0.20, placebo +0.20, half the sum 0.20
+found out 20%, guessers say drug 62%: index drug +0.40, placebo +0.00, half the sum 0.20
+found out 40%, guessers say drug 83%: index drug +0.80, placebo +0.00, half the sum 0.40
+
+== C. Network meta-analysis: bias in every placebo trial, consistency test ==
+none                                     Q_inconsistency   6.31 (df 4), drugs vs placebo [0.33 0.31 0.39 0.24]
++0.3 in all placebo trials               Q_inconsistency   6.31 (df 4), drugs vs placebo [0.63 0.61 0.69 0.54]
+own bias for each drug                   Q_inconsistency   6.31 (df 4), drugs vs placebo [0.83 0.11 0.49 0.64]
++0.3 in placebo trials of drug 1 only    Q_inconsistency  36.48 (df 4), drugs vs placebo [0.47 0.37 0.43 0.3 ]
+
+== D. Sex ratio at birth, families that balance ==
+1% of third births chosen: overall share of boys unchanged (512 per 1000), gap between family types 10 per 1000, births needed per group 39200
+5% of third births chosen: overall share of boys unchanged (512 per 1000), gap between family types 50 per 1000, births needed per group 1567
+
+== E. Cricket toss: captains choose right half the time ==
+side of the better innings wins 58%, captains right 50%: toss winners win 0.500
+side of the better innings wins 58%, captains right 55%: toss winners win 0.508
