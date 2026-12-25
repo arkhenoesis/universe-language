@@ -5,7 +5,7 @@ import json
 import re
 
 import report
-from store import need, section
+from store import digest, need, section
 
 SIDES = {"people": ("discovery", "rigour", "criticism", "candour", "usefulness"), "models": ("discovery", "rigour", "criticism", "judgement")}
 LIVE = ("open", "partial", "waiting")
@@ -104,5 +104,7 @@ def pages(store):
         **{k: words[k] for k in ("links_out", "ways", "round", "example", "words", "support", "sides")},
     }
     need(page["trials"] and page["plain"], "site/words.json: no claim left to show; choose others")
+    # The page takes both files together. The key tells whether they belong to each other.
     compact = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":")) + "\n"
+    page["key"] = digest(compact(text))
     return {"site/page.json": compact(page), "site/claims.json": compact(text)}

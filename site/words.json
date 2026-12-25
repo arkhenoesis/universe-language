@@ -294,15 +294,35 @@
   "cases": [
    {
     "q": "Does an animal sort out three equal goals in pairs?",
-    "a": "Stopped before the work began. The digger found it in print."
+    "a": "Stopped before the work began. The digger found the answer in print.",
+    "way": [
+     3,
+     1,
+     2
+    ]
    },
    {
     "q": "Does a certain measuring rule still hold in a magnetic field?",
-    "a": "No. Written down as a “no”, because that helps the next one too."
+    "a": "No. Written down as a “no”, because that helps the next one too.",
+    "way": [
+     3,
+     1,
+     2,
+     4,
+     5,
+     1
+    ]
    },
    {
     "q": "Does the value measured on an uneven sheet lie between its worst and its best spot?",
-    "a": "Yes, under named conditions. The rebuilder tried to break it and could not."
+    "a": "Yes, under named conditions. The rebuilder started from the bare statement and found no exception.",
+    "way": [
+     3,
+     1,
+     5,
+     6,
+     1
+    ]
    }
   ],
   "learned": [
