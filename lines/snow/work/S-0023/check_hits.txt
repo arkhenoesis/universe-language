@@ -1,0 +1,8 @@
+reader a verdicts {'clean': 13, 'hit': 2, 'cannot say': 0} pages with hits ['51', '56']
+   a 51 page quote found True | record quote found True | begins at a sentence True
+   a 56 page quote found True | record quote found True | begins at a sentence True
+reader b verdicts {'clean': 12, 'hit': 3, 'cannot say': 0} pages with hits ['56', '58', '60']
+   b 60 page quote found True | record quote found True | begins at a sentence True
+   b 58 page quote found True | record quote found True | begins at a sentence True
+   b 56 page quote found True | record quote found True | begins at a sentence True
+pages on which both agree (hit or no hit): 12 of 15

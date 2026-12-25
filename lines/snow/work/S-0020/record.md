@@ -25,3 +25,17 @@ Readers, judge, lead and the author of the pages are of one maker. The compariso
 ## What comes next
 
 By the rule fixed beforehand (hits on two pages or more) the other 45 core pages are read in the same way: 15 beside each of the next three questions.
+
+## All 65 pages, added after S-0023
+
+The other 45 pages were read beside S-0021, S-0022 and S-0023 by the same rules, each time with fresh readers and a fresh judge.
+
+| Pages | Need a word | In a main sentence | The two readers agree |
+| --- | --- | --- | --- |
+| 1 to 20 | 3 | 0 | 19 of 20 |
+| 21 to 35 | 6 | 3 | 13 of 15 |
+| 36 to 50 | 2 | 1 | 15 of 15 |
+| 51 to 65 | 2 | 1 | 12 of 15 |
+| **all 65** | **13** | **5** | **59 of 65** |
+
+Nine of the 13 were named by both readers. The judges cleared 4 of 28 hits. On most of the 13 the record has the word that the page lost. This number belongs to these readers and these rules; others would draw the line elsewhere, and it says nothing about the other 814 pages. "Nothing found" is not "right".
