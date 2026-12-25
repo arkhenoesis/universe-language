@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0020: do the pages say more than the old reports? (done for 20 pages, 25 December 2026)
+
+**Question.** An AI made our short claim pages from long old reports. Did words get lost?
+
+**Answer.** We compared 20 of the 65 most important pages. Two helpers read apart from each other, a third tried to defend each page. 17 pages: nothing found. 3 pages: one side sentence needs a word. No main sentence is wrong.
+
+**Good news:** the core is in good order. On one of the three pages the lost condition is not even needed.
+
+**You decide:** shall we write corrected versions? There are seven pages now. [The list](S-0020/repairs.md).
+
+**Next.** We attack another core claim, and read 15 more pages beside it.
+
+[All of it](S-0020/record.md). [Look back over five questions](LOOKBACK-4.md).
+
 ## S-0019: one missing word (done, 25 December 2026)
 
 **Question.** The programme says: in a world with ordinary numbers, every change that no answer shows is gone after doing it twice. This is one reason why nature needs complex numbers. Is it right?

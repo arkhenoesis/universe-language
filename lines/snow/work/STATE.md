@@ -27,14 +27,15 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 | [S-0017](S-0017/record.md) | Can a blinding index of zero hide patients who found out? (one of ten ideas in a sieve) | closed at the gate, no results collected | yes by arithmetic, but only about 8 trials asked twice, and 15 were needed |
 | [S-0018](S-0018/record.md) | Attack on a core claim: can an influence that nobody sees always be imitated by dice? (clm-qd9bwk8k) | done; attacked by the critic; draft check `four-sectors-are-not-dice`, not ready | the main sentence held; the side sentence on superselection is false from four sectors on (known since 2005) |
 | [S-0019](S-0019/record.md) | Attack: does every step that no answer shows vanish in a real world when done twice? (clm-kmm94wtp) | done; attacked by the critic; three draft checks, not ready | true only for undoable steps; the word is lost on this page and on that of the core claim clm-s862emys; "twice" on the chips (clm-zheqcecr) is calculated, the conclusion stands |
+| [S-0020](S-0020/record.md) | Do the core pages say more than their founding records? | 20 of 65 compared by two readers and a judge; the other 45 follow | three pages need a word, no main sentence is touched; [list of repairs](S-0020/repairs.md) |
 
 ## Who does what now
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: S-0020:** how often did a claim page lose a condition that its founding record has? (S-0019 found two such pages by accident.) Then the look back over S-0016 to S-0020. The last one: [LOOKBACK-3.md](LOOKBACK-3.md).
+**Now: S-0021:** attack on the core claim clm-mkm5h8km (missing copies): does it silently need copies that are not linked among themselves? A clue of the main worker from S-0019. Beside it the next 15 core pages (numbers 21 to 35 of the draw with seed 20), and one free page of the dreamer. The view back over S-0016 to S-0020: [LOOKBACK-4.md](LOOKBACK-4.md).
 
-**Waits for the owner:** how the checks of S-0018 and S-0019 enter the record; whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
+**Waits for the owner:** whether we write corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records become public; whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
 
 **Closed until a lock:** the quake lists of New Zealand and Alaska, all years, and of California after March 2022.
 

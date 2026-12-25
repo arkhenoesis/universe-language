@@ -1,0 +1,2 @@
+classical, 1499 of 1500 random hiding tables without detailed balance: smallest I / (J^2/2) = 3.922; the split into two parts is exact to 1.8e-12
+quantum, 1000 invented two-time states: smallest I / (J^2/2) = 2.314; hidden start is free of the rest when read backwards, to 5.6e-17; split exact to 3.6e-15

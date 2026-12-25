@@ -1,0 +1,10 @@
+reader a verdicts {'clean': 17, 'hit': 3, 'cannot say': 0} pages with hits ['03', '12', '16']
+   a 03 page quote found True | record quote found True | begins at a sentence True
+   a 03 page quote found True | record quote found True | begins at a sentence True
+   a 12 page quote found True | record quote found True | begins at a sentence True
+   a 16 page quote found True | record quote found True | begins at a sentence False
+reader b verdicts {'clean': 18, 'hit': 2, 'cannot say': 0} pages with hits ['03', '12']
+   b 03 page quote found True | record quote found True | begins at a sentence True
+   b 03 page quote found True | record quote found True | begins at a sentence True
+   b 12 page quote found True | record quote found True | begins at a sentence True
+pages on which both agree (hit or no hit): 19 of 20
