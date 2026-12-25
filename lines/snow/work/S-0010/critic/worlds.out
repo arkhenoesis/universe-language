@@ -1,0 +1,22 @@
+H = no account in the world, A = an account. percent ACCOUNT / NO ACCOUNT / UNDECIDED by the rule of the plan, samples of 60 and 100 rings, mean lean >= 0.02, arms ln 0.2 to 0.8
+control: habit                                 n 253 S  0.00 E -0.02 middle  0.03 | 60:   0/100/  0 | 100:   0/100/  0
+control: account                               n 248 S -0.98 E -1.09 middle -0.99 | 60: 100/  0/  0 | 100: 100/  0/  0
+H inserts, small (median 6)                    n 210 S -1.03 E -0.98 middle -1.11 | 60: 100/  0/  0 | 100: 100/  0/  0
+H inserts, median 15                           n 215 S -0.80 E -0.84 middle -0.99 | 60:  63/  0/ 37 | 100: 100/  0/  0
+H inserts, median 60                           n 211 S -0.67 E -0.72 middle -1.10 | 60:  27/  0/ 73 | 100:  57/  0/ 43
+H inserts 15, half healed                      n 237 S -0.43 E -0.44 middle -0.39 | 60:   0/ 17/ 83 | 100:   0/ 27/ 73
+H inserts 15, half of the inequality           n 227 S -0.39 E -0.33 middle -0.42 | 60:   0/ 67/ 33 | 100:   0/ 83/ 17
+H inserts 15 half + falls from start .3 + end .3 n 177 S -0.71 E -0.74 middle -0.81 | 60:  13/  0/ 87 | 100:  47/  0/ 53
+H one large insert                             n 200 S -1.03 E -0.64 middle -1.50 | 60:  10/  0/ 90 | 100:  13/  0/ 87
+H large turned piece, long arm                 n 216 S  0.10 E  0.06 middle -1.13 | 60:   0/100/  0 | 100:   0/100/  0
+H large turned piece, short arm                n 211 S  0.04 E  0.01 middle  4.11 | 60:   0/100/  0 | 100:   0/100/  0
+H genes' lean differs, scatter .7, x3          n 250 S -0.12 E -0.13 middle -0.02 | 60:   0/ 93/  7 | 100:   0/100/  0
+H genes' lean ~ 1/length, x3                   n 243 S -0.09 E  0.04 middle  0.06 | 60:   0/100/  0 | 100:   0/100/  0
+H copying meets opposite start half the time   n 240 S  0.02 E -0.51 middle  0.02 | 60:   0/100/  0 | 100:   0/100/  0
+A short arm richer in genes, x4                n 214 S  0.54 E  0.53 middle -1.00 | 60:   0/100/  0 | 100:   0/100/  0
+A genes' lean differs, scatter .7, x3          n 243 S -1.28 E -1.23 middle -0.99 | 60: 100/  0/  0 | 100: 100/  0/  0
+A falls from start .8                          n 155 S -0.32 E -1.99 middle -0.96 | 60:   0/ 33/ 67 | 100:   0/ 60/ 40
+A falls from end .8                            n 149 S -1.80 E -0.31 middle -0.96 | 60:   0/ 70/ 30 | 100:   0/ 97/  3
+A inserts 60                                   n 207 S -0.72 E -0.60 middle -1.07 | 60:   7/  0/ 93 | 100:  27/  0/ 73
+A large turned piece, short arm                n 126 S -2.52 E -2.64 middle  0.50 | 60: 100/  0/  0 | 100: 100/  0/  0
+40 s, 260 rings each

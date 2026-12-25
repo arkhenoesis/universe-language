@@ -1,0 +1,33 @@
+control: habit                                       n 248 slope  1.14 | 60: NO ACCOUNT 100 % | 100: NO ACCOUNT 100 %
+control: account                                     n 240 slope  0.01 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+H inserts, small (median 6)                          n 228 slope -0.04 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+H inserts, median 15                                 n 232 slope -0.17 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+H inserts, median 60                                 n 233 slope -0.03 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+H inserts 15, half healed                            n 248 slope  0.44 | 60: NO ACCOUNT  20 % | 100: NO ACCOUNT  32 %
+H inserts 15, half of the inequality                 n 240 slope  0.64 | 60: NO ACCOUNT  65 % | 100: NO ACCOUNT  80 %
+H inserts 15 half + falls from start .3 + end .3     n 177 slope  0.05 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+H one large insert                                   n 219 slope -0.05 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+H large turned piece, long arm                       n 207 slope -0.31 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+H large turned piece, short arm                      n 210 slope  3.11 | 60: NO ACCOUNT 100 % | 100: NO ACCOUNT 100 %
+H genes' lean differs, scatter .7, x3                n 248 slope  1.10 | 60: NO ACCOUNT 100 % | 100: NO ACCOUNT 100 %
+H genes' lean ~ 1/length, x3                         n 252 slope  1.08 | 60: NO ACCOUNT 100 % | 100: NO ACCOUNT 100 %
+H copying meets opposite start half the time         n 247 slope  0.56 | 60: NO ACCOUNT  55 % | 100: NO ACCOUNT  82 %
+A short arm richer in genes, x4                      n 237 slope -0.01 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+A genes' lean differs, scatter .7, x3                n 246 slope  0.02 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+A falls from start .8                                n 171 slope  0.07 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+A falls from end .8                                  n 170 slope  0.07 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+A inserts 60                                         n 221 slope -0.00 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+A large turned piece, short arm                      n 162 slope  0.00 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+A middling noise                                     n 154 slope  0.01 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+H middling noise                                     n 172 slope  1.23 | 60: NO ACCOUNT  95 % | 100: NO ACCOUNT 100 %
+A noisy                                              n  78 slope  0.37 | 60: NO ACCOUNT   2 % | 100: NO ACCOUNT   0 %
+H noisy                                              n  70 slope  1.48 | 60: NO ACCOUNT 100 % | 100: NO ACCOUNT 100 %
+A (main worker) account                              n 243 slope -0.05 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+H (main worker) falls from start                     n 214 slope  0.77 | 60: NO ACCOUNT  98 % | 100: NO ACCOUNT 100 %
+H (main worker) falls from end                       n 212 slope  0.64 | 60: NO ACCOUNT  92 % | 100: NO ACCOUNT 100 %
+H (main worker) falls from both                      n 117 slope  0.14 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+H (main worker) moved inside                         n 245 slope  0.35 | 60: NO ACCOUNT   2 % | 100: NO ACCOUNT   0 %
+H (main worker) wrong marks                          n 234 slope  0.75 | 60: NO ACCOUNT  98 % | 100: NO ACCOUNT 100 %
+H (main worker) meet in long arm                     n 240 slope  0.06 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+H (main worker) genes                                n 247 slope -0.60 | 60: NO ACCOUNT   0 % | 100: NO ACCOUNT   0 %
+65 s; long arm 55 to 70 percent, shares as in gates.py

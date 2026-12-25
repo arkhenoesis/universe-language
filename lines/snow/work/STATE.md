@@ -15,7 +15,7 @@ Read this first, then [STRATEGY.md](STRATEGY.md), then the last record. The owne
 | [S-0007](S-0007/record.md) | Does the bound survive a magnetic field if the leads are swapped? | done | no, in neither direction; uneven Hall resistance can fool a measurement in a field, also after averaging the resistances; finding `uneven-hall-resistance-fools-the-averaged-value` |
 | [S-0008](S-0008/record.md) | What must a sum leave open so that three signs can live with free grouping? | done; findings `three-signs-need-sums-that-are-wide-open` and `with-odds-three-signs-cannot-all-cancel` | lists of answers: possible, but some sums must be wide open; with chances: exactly three kinds cannot all cancel if no answer is larger than the total; beside ordinary plus and minus a third sign swallows both and never cancels |
 | [S-0009](S-0009/record.md) | Is there one law for any number of contacts, with S-0006 as the case of four? | done; proof read by two critics; blind rebuild found no break | yes: conductance at least m gives a table exp(pi m d_ij) with exactly one positive eigenvalue, for contacts anywhere on a sheet without holes; finding `many-contacts-on-a-sheet-obey-one-law` |
-| S-0010 | (a) Is the near zero of G and C on one strand of bacterial DNA kept, or does it just happen? ([page](S-0010/creative/account_or_habit.md); **nobody opens data, plots of skew against arm length, or the two places marked in the search before the lock**). (b) Hiding time of an imperfect balance: [advised against](S-0010/worker/idea.md) by the main worker, dropped as an iteration | (a) not found in print in 25 queries on the subject and 9 by author ([search](S-0010/digger/prior_art_dna_zero.md)); [draft of the plan](S-0010/plan_draft.md), tried on invented rings only, is with the critic; the lock waits for the critic and for the owner's word on the direction | - |
+| S-0010 | (a) Is the near zero of G and C on one strand of bacterial DNA kept, or does it just happen? ([page](S-0010/creative/account_or_habit.md); **nobody opens data, plots of skew against arm length, or the two places marked in the search before a lock**). (b) Hiding time of an imperfect balance: [advised against](S-0010/worker/idea.md), dropped | (a) [draft plan rejected](S-0010/orchestrator/gate.md): a false "account" comes out without any guard. Left is a one-sided test, only if a "no" would refute a printed model (digger reads); else dropped | - |
 
 ## Who does what now
 
@@ -23,10 +23,10 @@ The new roles are in force ([STRATEGY.md](STRATEGY.md)). The evaluation of the s
 
 | Role | Task |
 | --- | --- |
-| Main worker | rests until the critic has read S-0010/plan_draft.md |
-| Creative researcher | rests until something pulls it; free choice, only very light scripts |
-| Digger | the lightest way to the places of dnaA and the ring lengths, tried on one genome |
-| Critic (one; the agent called critic2) | attacks S-0010/plan_draft.md: S-0010/critic/critique_plan.md |
+| Main worker | rests until the gate of S-0010 is decided |
+| Creative researcher | free; offered puzzle: a zero in nature where one part was disturbed and the untouched part can be watched |
+| Digger | S-0010/digger/who_predicts_zero.md: what do printed models predict for unequal arms? |
+| Critic (one; the agent called critic2) | rests; its critique decided the gate |
 
 ## For a new session
 

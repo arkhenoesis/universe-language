@@ -51,9 +51,22 @@ The two models are real rivals. The first is a habit. The second gives a zero wi
 **Lightest full set, about 1.7 MB a ring:**
 
 1. End: table S1 above, 0.25 MB. A copy lies in the open store of PubMed Central: `https://pmc-oa-opendata.s3.amazonaws.com/PMC3025954.1/1471-2164-12-19-S2.XLS`.
-2. Start: the gene dnaA from the NCBI gene list of each genome. For *E. coli* K-12 the packed list (gff) is 0.37 MB, by NCBI's own size note.
+2. Start: the gene dnaA from the NCBI gene list of each genome (lighter way below). For *E. coli* K-12 the packed list (gff) is 0.37 MB, by NCBI's own size note.
 3. Letters: the packed sequence, 1.32 MB for *E. coli* K-12.
 4. Take step 1 and 2 for all rings first and choose the unequal ones from the marks alone. Load letters only for those. The marks for 578 rings are about 0.2 GB. The letters of 60 rings are about 80 MB [own estimate from *E. coli*]. The gene lists also serve trap 6.
+
+**Only the place of dnaA and the length of the ring: about 1.1 MB for 578 rings.** Tried on one genome, *E. coli* K-12 (NC_000913.3); all three steps answered, no letters loaded.
+
+1. Length, present version, ring or line: E-utilities `esummary`, `db=nuccore`, by accession. 884 bytes a ring. Several accessions can go into one request (known from use, not tried here), so a few requests.
+2. From the sequence to its assembly: NCBI Datasets, `/datasets/v2/genome/sequence_accession/<accession with version>/sequence_assemblies`. 34 bytes. Without the version number the answer is empty; step 1 gives the version.
+3. Place of dnaA: Datasets, `/datasets/v2/genome/accession/<assembly>/annotation_report?search_text=dnaA`. 988 bytes. For *E. coli*: 3,882,326 to 3,883,729, minus strand; ring 4,641,652.
+4. The search also finds other genes that name DnaA (here diaA). Keep only the symbol dnaA or the exact name "chromosomal replication initiator protein DnaA". Fix before the lock what happens with none or with two.
+5. Not NCBI Gene: it gives the place too (971 bytes), but has only 2,568 live bacterial entries named dnaA, so gaps are likely.
+6. Time: about 1,160 requests. Datasets allows 5 a second without a key, E-utilities 3. At the limit about 4 minutes; one after the other, as tried, 10 to 20 minutes [own estimate].
+7. NCBI asks that series of more than 100 requests run at weekends or from 9 pm to 5 am US Eastern time (3 to 11 in the morning in Central Europe).
+8. No mail address was demanded, none was sent. NCBI's policy page asks for `email` and `tool` "for distributed software". The longer E-utilities manual sits behind a robot check; I did not go around it, so it is **not read**.
+9. Terms: NCBI itself puts no restrictions on use of the sequence data; single submitters may claim rights. It asks to be named as the source.
+10. Two cautions. The answers are for the **present** version: if the version number differs from the one in the dif table, drop the ring or find dif again. And dnaA is not the start itself: in *E. coli* it lies about 0.9 percent of the ring away from it.
 
 DoriC (starts) is small too: version 10 is 1.4 MB, 12.1 is 16.6 MB, 14.0 is 98 MB. But its starts come from the running lean (Z-curve) together with gene signs, so it is not independent. It is good only as a check afterwards.
 
