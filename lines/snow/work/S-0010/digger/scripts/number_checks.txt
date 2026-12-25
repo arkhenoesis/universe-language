@@ -1,0 +1,11 @@
+circles up to 16 with two different sets and equal triple counts: [12, 14, 16]
+directions 2 balance with [2, 4, 6, 8, 10, 12]
+directions 3 balance with [3, 6, 9, 12]
+directions 5 balance with [5, 10]
+directions 6 balance with [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+directions 7 balance with [7]
+directions 15 balance with [3, 5, 6, 8, 9, 'stopped after 9']
+every unit squares to 1: [1, 2, 3, 4, 6, 8, 12, 24]
+q^2+q+1: [(2, 7), (3, 13), (4, 21), (5, 31), (7, 57), (8, 73), (9, 91)]
+all ones (3 or more digits) in two bases, below 9 million: {31: [2, 5], 8191: [2, 90]}
+Koide tau mass 1776.969 MeV

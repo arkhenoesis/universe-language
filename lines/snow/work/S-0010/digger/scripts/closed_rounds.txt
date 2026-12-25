@@ -1,0 +1,19 @@
+links WITHOUT direction: classes for 2, 3, 4 places; and what trios of 4 places tell
+ kinds 2: 1 2 8 ; trios 8 trios tell all
+ kinds 3: 1 1 9 ; trios 1 trios do NOT tell all
+ kinds 4: 1 2 32 ; trios 8 trios do NOT tell all
+ kinds 5: 1 1 25 ; trios 1 trios do NOT tell all
+ kinds 6: 1 2 72 ; trios 8 trios do NOT tell all
+ kinds 7: 1 1 49 ; trios - (trios not computed)
+links WITH direction
+ kinds 2: 1 2 8 ; trios 8 trios tell all
+ kinds 3: 1 3 27 ; trios 27 trios tell all
+ kinds 4: 1 4 64 ; trios 64 trios tell all
+ kinds 5: 1 5 125 ; trios 125 trios tell all
+ kinds 6: 1 6 216 ; trios 216 trios tell all
+WITHOUT direction, each place also linked to itself: classes for 1,2,3 places
+ kinds 2: [2, 4, 16]
+ kinds 3: [1, 3, 27]
+ kinds 4: [2, 8, 128]
+ kinds 5: [1, 5, 125]
+ kinds 6: [2, 12, 432]

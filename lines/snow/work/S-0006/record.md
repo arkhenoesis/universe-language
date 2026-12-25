@@ -43,7 +43,7 @@ The rebuild also gives the first order by hand: for a nearly even sheet v is a m
 
 ## Limits
 
-Not covered: wide contacts, inner contacts, thick samples, magnetic fields. The proof for jumps uses known estimates (De Giorgi, Nash, Moser, Stampacchia) that we cite from memory; a textbook should be named before anybody outside reads this. Two papers of Koon and others (2013, 2014) and one of Tang (2026) were read only as abstracts (Tang treats constant conductance only); before the full texts are read nobody may call the result new. All roles are the same model, so their agreement is worth less than that of different people.
+Not covered: wide contacts, inner contacts, thick samples, magnetic fields. The proof for jumps uses known estimates (De Giorgi, Nash, Moser; in the form needed here Nittka 2011, read in part, see theorem.md). That the constant is the same for all approximations is read from the proof there, and rests on a theorem in a book we did not open. Two papers of Koon and others (2013, 2014) and one of Tang (2026) were read only as abstracts (Tang treats constant conductance only); before the full texts are read nobody may call the result new. All roles are the same model, so their agreement is worth less than that of different people.
 
 ## Next ideas
 

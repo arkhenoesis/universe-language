@@ -1,0 +1,15 @@
+1. worlds told apart: in all / by trios alone
+   all 4 places linked    k=2: 8/8  k=3: 9/1  k=4: 32/8
+   square, no diagonal    k=2: 2/1  k=3: 3/1  k=4: 4/1
+   square, one diagonal   k=2: 4/4  k=3: 3/1  k=4: 8/4
+   trio with a tail       k=2: 2/2  k=3: 1/1  k=4: 2/2
+   trio alone             k=2: 2/2  k=3: 1/1  k=4: 2/2
+   round of five          k=2: 2/1  k=3: 1/1  k=4: 2/1
+2. third roots in a quaternion world, trace of the averaged link (0 = record complete, 4 = untouched): {(0, 1): 0.0, (0, 2): 0.0, (1, 2): 2.0}
+3. share of runs in which the number of kinds is found; L = exp(-k^2 s^2/2) sqrt(n), prediction: works for L above about 1
+   k=2 n= 50  L=0.7: 0.00  L=1.0: 0.00  L=1.5: 0.00  L=2.5: 1.00
+   k=2 n=300  L=0.7: 0.00  L=1.0: 0.00  L=1.5: 1.00  L=2.5: 1.00
+   k=3 n= 50  L=0.7: 0.00  L=1.0: 0.00  L=1.5: 0.20  L=2.5: 1.00
+   k=3 n=300  L=0.7: 0.00  L=1.0: 0.00  L=1.5: 1.00  L=2.5: 1.00
+   k=5 n= 50  L=0.7: 0.00  L=1.0: 0.00  L=1.5: 0.10  L=2.5: 1.00
+   k=5 n=300  L=0.7: 0.00  L=1.0: 0.00  L=1.5: 1.00  L=2.5: 1.00

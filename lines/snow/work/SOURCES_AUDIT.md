@@ -1,6 +1,6 @@
 # Audit of the sources cited in our findings and records
 
-*Note of the orchestrator, 25 December 2026: the 14 corrections of section 1 are worked into the findings and records. Still open: titles of the two Mazziotti papers in S-0002, a textbook for the estimates in S-0006.*
+*Note of the orchestrator, 25 December 2026: the 14 corrections of section 1 are worked into the findings and records. The two gaps of section 5 are closed too, in S-0002 and S-0006. The short step there (energy and Poincaré give the L2 norm of Z) was repeated by the orchestrator: right.*
 
 25 December 2026, digger (anthropic/claude-opus-5-6). Covers the six files in `findings/` and the records S-0001 to S-0009, as they stood when I read them. The findings were not changed.
 
@@ -84,7 +84,7 @@ Small: in the finding uneven-hall, "that it should obey; Two works are near" nee
 | S-0001 | "annihilation of many species" | right, no source named | our note has Deloubrière, Hilhorst, Täuber, cond-mat/0209471 |
 | S-0002 | Klyachko 2004 | right | quant-ph/0409113, Theorem 6.3.1. Add the number |
 | S-0002 | Shi; Higuchi; Xin Li | right | |
-| S-0002 | two papers of the group of Mazziotti, "only abstracts" | not checkable | no title or number is given. Add them |
+| S-0002 | two papers of the group of Mazziotti, "only abstracts" | found | see section 5 |
 | S-0003 | Neumann 1954 | wrong detail | see 5 |
 | S-0003 | arXiv:1910.04589 | right | |
 | S-0003 | Bowler, Su, Lemma 3.1 | wrong detail | see 10 |
@@ -94,7 +94,7 @@ Small: in the finding uneven-hall, "that it should obey; Two works are near" nee
 | S-0005 | Sridhar and others, PNAS 2021 | right | 118 (50), e2102157118 |
 | S-0005 | Strickland, Bernoff, arXiv:2608.27670 | right | uses "all animal track data from Sridhar et al." |
 | S-0006 | one hole 2021; open points 2022 | right | |
-| S-0006 | De Giorgi, Nash, Moser, Stampacchia | not checkable | "from memory", and the text says so. Add one textbook before anybody outside reads it |
+| S-0006 | De Giorgi, Nash, Moser, Stampacchia | source found | see section 5 |
 | S-0006 | Koon 2013, 2014; Tang 2026 | wrong mark | see 8 |
 | S-0007 | Lake Shore; Hu and others | see 2 and 4 | |
 | S-0008 | Álvarez López, Candel, arXiv:1406.1746 | right | it needs finitely many kinds, whole sizes, free order and limited reach; name them, as the finding does in part |
@@ -107,3 +107,23 @@ Small: in the finding uneven-hall, "that it should obey; Two works are near" nee
 ## 4. Not opened by anybody here
 
 Neumann's London paper; Hopf 1943 and Freudenthal 1931; the full texts of Koon 2013 and 2014, Tang 2026, Sitton 1996, Kemperman 1986; Albert 1947; Urbanik and Wright 1960; van der Pauw 1958. No finding should lean on a detail of these beyond what is written above. A person can open most of them in a browser or a library.
+
+## 5. The two gaps, closed later on 25 December 2026
+
+**Mazziotti (S-0002/record.md, line 33).** Titles and numbers checked in the Crossref register. The abstract of the second was seen there; for the first the register has none. Exact words for the record:
+
+> Two close papers on open systems were read only as abstracts: R. Chakraborty and D. A. Mazziotti, "Sufficient condition for the openness of a many-electron quantum system from the violation of a generalized Pauli exclusion principle", Phys. Rev. A 91, 010101 (2015); and I. Avdic, L. M. Sager-Smith and D. A. Mazziotti, "Open quantum system violates generalized Pauli constraints on quantum device", Commun. Phys. 6, 180 (2023).
+
+The initials are from memory; the family names are from the register. `worker/proofs.md` line 53 already names both rightly; the volume and number 6, 180 can be added.
+
+**Estimates in S-0006/theorem.md, "Rough sigma".** One paper fits better than a textbook, because it treats the no-flux rim itself:
+
+- R. Nittka, J. Differential Equations 251, 860-880 (2011), arXiv:0906.5285 [part: introduction, section 3.1 with the proof; LaTeX of the arXiv version]. Proposition 3.6 (number counted from the LaTeX, not seen in the journal): bounded measurable coefficients, a rim that is Lipschitz, no-flux condition, any dimension N, p > N. Then a solution is Hölder continuous up to the rim, with a bound by its L2 norm plus the L^(p/2) norm of the source. The proof reflects at the rim and uses Theorem 8.24 of Gilbarg and Trudinger, *Elliptic Partial Differential Equations of Second Order* (Springer 2001), inside. That is the "reflection" of our text.
+- For us N = 2 and p = 4: the source g is then needed in L2, as in our text.
+- **One thing it does not say.** The proposition is written for one fixed operator. That the constant depends on m, M and the disc only, and so is the same for all n, is not in its wording. It follows if one goes through the proof: the reflection depends on the rim only, and the constant of Theorem 8.24 depends on the coefficients only through their bounds [memory; the book was not opened]. The L2 norm of Z is at most a constant of the disc times ||g||/m (Poincaré and energy) [own, two lines, to be attacked].
+
+Exact words for the theorem:
+
+> (Hölder bound up to a no-flux rim for bounded measurable coefficients: Nittka, J. Differential Equations 251, 860 (2011), Proposition 3.6 in arXiv:0906.5285, with N = 2 and p = 4. The proof reflects at the rim and uses Theorem 8.24 of Gilbarg and Trudinger, which goes back to De Giorgi, Nash and Moser. The constant depends on sigma only through m and M; this is read from the proof, not from the statement.)
+
+For the holes the text uses half discs around the contacts. The same proof works there, since it is local.

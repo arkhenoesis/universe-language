@@ -1,0 +1,16 @@
+any phases    mu 1e-02: tide at start 1.2e-15, a tenth after 0.19 rounds
+any phases    mu 1e-03: tide at start 1.2e-15, a tenth after 0.64 rounds
+any phases    mu 1e-04: tide at start 1.2e-15, a tenth after 1.63 rounds
+any phases    mu 1e-05: tide at start 1.2e-15, a tenth after 4.87 rounds
+other phases  mu 1e-02: tide at start 1.3e-15, a tenth after 0.18 rounds
+other phases  mu 1e-03: tide at start 1.3e-15, a tenth after 0.66 rounds
+other phases  mu 1e-04: tide at start 1.3e-15, a tenth after 1.63 rounds
+other phases  mu 1e-05: tide at start 1.3e-15, a tenth after 4.87 rounds
+even steps    mu 1e-02: tide at start 1.5e-15, a tenth after 0.16 rounds
+even steps    mu 1e-03: tide at start 1.5e-15, a tenth after 0.65 rounds
+even steps    mu 1e-04: tide at start 1.5e-15, a tenth after 1.66 rounds
+even steps    mu 1e-05: tide at start 1.5e-15, a tenth after 5.12 rounds
+even, reverse mu 1e-02: tide at start 1.2e-15, a tenth after 0.24 rounds
+even, reverse mu 1e-03: tide at start 1.2e-15, a tenth after 0.91 rounds
+even, reverse mu 1e-04: tide at start 1.2e-15, a tenth after 3.13 rounds
+even, reverse mu 1e-05: tide at start 1.2e-15, a tenth after 10.12 rounds

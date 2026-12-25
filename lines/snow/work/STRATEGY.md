@@ -8,6 +8,22 @@ Our version of the way of working that the founding line agreed on 23 and 24 Dec
 
 ## Roles
 
+**From the moment the open work (S-0008, S-0009 and the scouting for S-0010) is concluded**, by order of the owner, 25 December 2026:
+
+| Role | Does | Does not |
+| --- | --- | --- |
+| Orchestrator | as before: chooses questions, repeats decisive checks, writes findings and commits, reports | judge its own work alone |
+| Main worker (one) | works on the main direction; writes and runs the programs, also the heavy ones | commit; open data before the lock |
+| Creative researcher (one) | decides alone where to look, by its own intuition, also away from the main subject | run programs, except very short and light ones |
+| Digger (one at most) | was it done before? | hunt for new ideas |
+| Critic (one at most) | attacks the plan before the lock and the conclusion before the commit | repair what it attacks |
+
+There is no standing rebuilder any more. A decisive result is repeated by the orchestrator or the critic, in another way than the worker's.
+
+**The subject is to be weighed, not left.** When the open work is concluded, the orchestrator writes an honest evaluation: what can this subject still teach us, against the more important questions of the programme? Whether to change the subject is talked over with the owner after that.
+
+Until then the older table holds:
+
 | Role | Does | Does not |
 | --- | --- | --- |
 | Orchestrator | chooses questions, repeats decisive checks, is the only writer of findings, of this file and of commits, reports to the owner | judge its own heavy work alone |

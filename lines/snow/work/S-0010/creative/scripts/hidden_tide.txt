@@ -1,0 +1,7 @@
+bodies   one moment   for ever, one rate   for ever, best over all ways to share rates
+   1        2.4e+00          3.2e+00              3.2e+00
+   2        1.2e+00          1.2e+00              1.2e+00
+   3        2.2e-13          8.7e-01              8.7e-01
+   4        2.5e-10          4.2e-01              4.2e-01
+   5        2.9e-11          1.3e-01              1.3e-01
+   6        1.5e-10          1.2e-10              7.7e-14

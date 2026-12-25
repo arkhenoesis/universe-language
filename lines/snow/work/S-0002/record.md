@@ -30,7 +30,7 @@ The rival "classical noise in each part" wins as an explanation of any real read
 
 ## Limits
 
-For parts with more than two states the entropy test can speak where Q is silent (six equal levels and two mixed two-state parts: Q = 0, entropy at least 0.58 bit). Exact numbers from one state are assumed; parts must be independent things joined in the usual way. Two close papers on open systems (the group of Mazziotti) were read only as abstracts.
+For parts with more than two states the entropy test can speak where Q is silent (six equal levels and two mixed two-state parts: Q = 0, entropy at least 0.58 bit). Exact numbers from one state are assumed; parts must be independent things joined in the usual way. Two close papers on open systems were read only as abstracts: Chakraborty and Mazziotti, "Sufficient condition for the openness of a many-electron quantum system from the violation of a generalized Pauli exclusion principle", Phys. Rev. A 91, 010101 (2015); and Avdic, Sager-Smith and Mazziotti, "Open quantum system violates generalized Pauli constraints on quantum device", Commun. Phys. 6, 180 (2023).
 
 ## Next ideas
 
