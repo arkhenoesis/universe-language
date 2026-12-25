@@ -1,0 +1,16 @@
+R: plane 6 (want 6), lines min,max (3, 3) (want 3)
+C: plane 9 (want 9), lines min,max (4, 4) (want 4)
+H: plane 15 (want 15), lines min,max (6, 6) (want 6)
+O: plane 27 (want 27), lines min,max (10, 10) (want 10)
+C: classical 0.0e+00; classical in other coordinates 0.0e+00
+   random bend 0.01: smallest |det| 0.995, spread 0.0e+00
+   random bend 0.05: smallest |det| 0.945, spread 0.0e+00
+   random bend 0.1: smallest |det| 0.979, spread 0.0e+00
+H: classical 8.9e-16; classical in other coordinates 1.3e-15
+   random bend 0.01: smallest |det| 0.987, spread 1.4e-02
+   random bend 0.05: smallest |det| 0.836, spread 8.3e-02
+   random bend 0.1: smallest |det| 0.793, spread 1.1e-01
+O: classical 2.0e-15; classical in other coordinates 3.3e-15
+   random bend 0.01: smallest |det| 0.971, spread 2.0e-02
+   random bend 0.05: smallest |det| 0.897, spread 1.0e-01
+   random bend 0.1: smallest |det| 0.726, spread 2.4e-01

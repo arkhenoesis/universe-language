@@ -1,0 +1,9 @@
+A. x1+x2+e*t: top state, bottom state, and distance of the scaled answer X_p from x1+x2
+ e=    1: top x=[0.46498 0.46498 0.07005], bottom x=[0.03135 0.03135 0.93731], difference 0.3738
+ e=  0.3: top x=[0.49256 0.49256 0.01488], bottom x=[0.001   0.001   0.99801], difference 0.1177
+ e=  0.1: top x=[0.4985  0.4985  0.00301], bottom x=[4.0000e-05 4.0000e-05 9.9993e-01], difference 0.0373
+ e= 0.03: top x=[0.49975 0.49975 0.0005 ], bottom x=[0. 0. 1.], difference 0.0107
+ e= 0.01: top x=[4.9995e-01 4.9995e-01 1.0000e-04], bottom x=[0. 0. 1.], difference 0.0035
+   limit x1+x2 = 1-X_3 has value 1 on a whole edge: it is not an answer, so the set is not closed.
+B. random quantities with t: is the top inside (t not 0)? smallest product x1x2x3 at the top
+ smallest product over 200 trials: 3.397e-08 (>0: inside, one top state)

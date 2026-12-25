@@ -1,0 +1,7 @@
+eps=1: top value 1.207107 at x=0.853445 y=+0.0000 t=0.35366
+eps=0.3: top value 1.022015 at x=0.978914 y=+0.0000 t=0.14367
+eps=0.1: top value 1.002494 at x=0.997523 y=+0.0000 t=0.04971
+eps=0.03: top value 1.000225 at x=0.999775 y=+0.0000 t=0.01500
+eps=0.01: top value 1.000025 at x=0.999975 y=+0.0000 t=0.00500
+eps=0.003: top value 1.000002 at x=0.999998 y=+0.0000 t=0.00150
+limit (1,0,0) = half (1,1,0) + half (1,-1,0): not pure, so the answers are not closed

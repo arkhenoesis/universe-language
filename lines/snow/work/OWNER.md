@@ -2,6 +2,18 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0050: do two simple rules leave only a short list of worlds? (done, 25 December 2026)
+
+**Question.** One of our main pages says: if each answer can be made certain in exactly one way, and each quantity can be read with one question, then only quantum worlds with four kinds of numbers, simple two-answer things and classical choices remain. Is the ten-page proof right?
+
+**Answer.** Yes, as far as we can tell. Two readers went through every step and looked up nearly all quoted theorems. One demand was used but never said; it needs one more sentence.
+
+**Honest limit.** All readers are the same kind of AI as the writer. Whether somebody has published it before is not known.
+
+**Look back:** [S-0046 to S-0050](LOOKBACK-10.md). Main point: ten questions in a row were mathematics. The next one goes back to nature.
+
+[All of it](S-0050/record.md).
+
 ## S-0049: the light measurement, settled (done, 25 December 2026)
 
 **Question.** S-0047 compared with a published limit that may be too high. Can we do without it?

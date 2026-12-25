@@ -1,0 +1,15 @@
+1. r = power of 2, n=2..200000, d=1,2,4,8 : [(2, 1, 2), (3, 2, 8)]
+   smallest r for n>=4, d=1,2,4: 9
+2. Adem: r<600 where 'decomposable <=> no power of 2' fails: []
+3. span of rank-one tables d=1 n=3: 6 expected 6
+3. span of rank-one tables d=1 n=4: 10 expected 10
+3. span of rank-one tables d=1 n=5: 15 expected 15
+3. span of rank-one tables d=2 n=3: 9 expected 9
+3. span of rank-one tables d=2 n=4: 16 expected 16
+3. span of rank-one tables d=2 n=5: 25 expected 25
+3. span of rank-one tables d=4 n=3: 15 expected 15
+3. span of rank-one tables d=4 n=4: 28 expected 28
+3. span of rank-one tables d=4 n=5: 45 expected 45
+4. skew-Hermitian form over H at (1,j): 0.0
+5. frame functions of degree <=4 on R^3: dimension 6 (quadratic forms: 6)
+6. largest ||f-g||/sqrt t seen: 3.934 (allowed 4)

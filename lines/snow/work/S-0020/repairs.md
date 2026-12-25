@@ -41,6 +41,7 @@
 | clm-eymznxxk (not core) | nothing wrong; the bound now has a short proof and is reached; the threshold 0.9036 is overtaken by 0.7071 (clm-yw27zptm) | see [the check](../../checks/six-root-six-in-half-a-page.md) | main worker, referee, lead (S-0045) |
 | clm-y8kt55rj | no longer a conjecture against the published limit; the page should say that this limit is an upper one and that all runs count | see [the check](../../checks/partial-bell-stays-below-the-limit.md) | lead, referee (S-0047) |
 | clm-ue63838s (not core) | **overtaken** by clm-7s9sqd2y, which already says that the rule is no law for several parts; the old page does not point there | see [the check](../../checks/the-arrow-shows-heat-for-one-hidden-part.md) | main worker, lead (S-0048) |
+| clm-6v35xrfv (core) | holds; one demand is missing in words: "each answer stands in at least one complete question" | see [the check](../../checks/two-demands-give-the-list.md) | critic, main worker, lead (S-0050) |
 
 To look at together with clm-j74b35b3: clm-5mchabqp and clm-pcztkm8w, which also read Cassini as one distance ([S-0023](../S-0023/record.md); calculated by the main worker, not attacked).
 
