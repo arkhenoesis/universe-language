@@ -1,0 +1,63 @@
+number shown: k in 1/v = 1 + k t^2 (H needs k >= 0)
+n=16 R=0.25 signs +-+-: grid -0.030709 hand (small R) -0.026990 | +-+0: -0.012448 hand -0.010121 | +000: 0.002907 hand 0.003374
+n=16 R=0.35 signs +-+-: grid -0.087025 hand (small R) -0.103685 | +-+0: -0.033600 hand -0.038882 | +000: 0.009913 hand 0.012961
+n=16 R=0.50 signs +-+-: grid -0.187166 hand (small R) -0.431841 | +-+0: -0.045475 hand -0.161940 | +000: 0.048108 hand 0.053980
+  four quarters +-+-: k = -0.02492 ; gradient along x, diagonal: 0.16282 0.08141
+  lowest k found for |h|<=1: -0.1819 (share of +1: 0.49)
+  highest k found for |h|<=1: 0.7800 (share of +1: 0.67)
+  h zero closer than 0.25 from every contact: least eigenvalue -0.03185, largest 0.33157
+  h zero closer than 0.4 from every contact: least eigenvalue -0.00803, largest 0.32901
+  h zero closer than 0.1 from the rim: least eigenvalue -0.01016, largest 0.33164
+  h zero closer than 0.25 from the rim: least eigenvalue -0.00501, largest 0.32830
+n=32 R=0.25 signs +-+-: grid -0.029236 hand (small R) -0.026990 | +-+0: -0.011295 hand -0.010121 | +000: 0.003323 hand 0.003374
+n=32 R=0.35 signs +-+-: grid -0.091548 hand (small R) -0.103685 | +-+0: -0.034001 hand -0.038882 | +000: 0.011773 hand 0.012961
+n=32 R=0.50 signs +-+-: grid -0.181683 hand (small R) -0.431841 | +-+0: -0.043246 hand -0.161940 | +000: 0.047595 hand 0.053980
+  four quarters +-+-: k = -0.00739 ; gradient along x, diagonal: 0.16220 0.08110
+  lowest k found for |h|<=1: -0.1732 (share of +1: 0.50)
+   ----------------++++++++++++++++
+   +---------------+++++++++++++++-
+   +---------------+++++++++++++++-
+   ---------------+-+-+++++++++++++
+   -----------+---++--+++++++++++++
+   ----------+-++++-+-++++++++++++-
+   --------+-++-+++-++++---+++++++-
+   +------------++-++-++---+++++++-
+   ++---+++--++-++-++-++---++++-+--
+   ++++++-+-++++++-+-+++++-+-------
+   +++++++++--+--+-+-+-++----------
+   ++++++++++++++--++--------------
+   ++++++++++++++++-+-+------------
+   ++++++++++++++-+----------------
+   ++++++++++++++--++--------------
+   ++++++++++++++++----------------
+  highest k found for |h|<=1: 0.7791 (share of +1: 0.69)
+   ++++++++++++++++++++++++++++++++
+   -+++++++++++++++++++++++++++++++
+   -+++++++++++++++++++++++++++++++
+   +++++++++++++++++++++++++++++++-
+   +++++++++++++-----------+++++++-
+   -++++++-----------------+++++++-
+   +++++++------------------+++++++
+   -++++++------------------++++++-
+   +++++++-----------------++++++++
+   +++++++-----------------++++++++
+   ++++++++----------------++++++++
+   ++++++++--------------++++++++++
+   ++++++++++++--------++--++++++++
+   ++++++++++++++++++++++++++++++++
+   ++++++++++++++++++++++++++++++++
+   ++++++++++++++++++++++++++++++++
+  h zero closer than 0.25 from every contact: least eigenvalue -0.02548, largest 0.34171
+  h zero closer than 0.4 from every contact: least eigenvalue -0.00229, largest 0.33963
+  h zero closer than 0.1 from the rim: least eigenvalue -0.03696, largest 0.34259
+  h zero closer than 0.25 from the rim: least eigenvalue -0.00130, largest 0.33947
+n=40 R=0.25 signs +-+-: grid -0.027096 hand (small R) -0.026990 | +-+0: -0.010367 hand -0.010121 | +000: 0.003181 hand 0.003374
+n=40 R=0.35 signs +-+-: grid -0.090753 hand (small R) -0.103685 | +-+0: -0.033465 hand -0.038882 | +000: 0.011912 hand 0.012961
+n=40 R=0.50 signs +-+-: grid -0.179968 hand (small R) -0.431841 | +-+0: -0.042122 hand -0.161940 | +000: 0.047862 hand 0.053980
+  four quarters +-+-: k = -0.00499 ; gradient along x, diagonal: 0.16212 0.08106
+  lowest k found for |h|<=1: -0.1750 (share of +1: 0.51)
+  highest k found for |h|<=1: 0.7814 (share of +1: 0.70)
+  h zero closer than 0.25 from every contact: least eigenvalue -0.02658, largest 0.34351
+  h zero closer than 0.4 from every contact: least eigenvalue -0.00167, largest 0.34173
+  h zero closer than 0.1 from the rim: least eigenvalue -0.03000, largest 0.34409
+  h zero closer than 0.25 from the rim: least eigenvalue -0.00083, largest 0.34161

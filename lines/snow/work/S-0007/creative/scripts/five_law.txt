@@ -1,0 +1,3 @@
+same m for all five: largest relative spread 4.8e-09 ; triangle slack, least 1.3e-07 ; spot found again, worst error 1.0e-05
+six contacts: S=diag(1,3,1) is positive, but the test function (|z|^2-1)^2 (least value seen 5.2e-11) gives -4 < 0 : not a table of better spots
+15 pairings of six points, sign = parity of the crossings: sum -3.7e-16, sum without signs 12.670

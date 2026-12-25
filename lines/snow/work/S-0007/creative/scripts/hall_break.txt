@@ -1,0 +1,6 @@
+rho_xy in +-0.3, one field direction: v>1 in 51 of 150, largest 1.1307, on finer grids [1.1307, 1.1313, 1.1315], least v 0.8694 (guess allows down to 0.9174)
+rho_xy in +-0.3, field up and down averaged: v>1 in 0 of 150, largest 0.9972, on finer grids [0.9972, 0.9979, 0.9981], least v 0.9740 (guess allows down to 0.9174)
+rho_xy in +-1, one field direction: v>1 in 40 of 150, largest 1.4702, on finer grids [1.4702, 1.4687, 1.4684], least v 0.5776 (guess allows down to 0.5000)
+rho_xy in +-1, field up and down averaged: v>1 in 0 of 150, largest 0.9940, on finer grids [0.994, 0.9953, 0.9957], least v 0.7773 (guess allows down to 0.5000)
+rho_xy in +-5, one field direction: v>1 in 23 of 150, largest 2.6467, on finer grids [2.6467, 2.7172, 2.7108], least v 0.2089 (guess allows down to 0.0385)
+rho_xy in +-5, field up and down averaged: v>1 in 0 of 150, largest 0.8391, on finer grids [0.8391, 0.8598, 0.8574], least v 0.2775 (guess allows down to 0.0385)

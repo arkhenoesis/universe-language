@@ -1,0 +1,8 @@
+rho_xx =1, rho_xy +-0.3: no value in 0 of 150 (one field), 0 of 150 (averaged); least averaged resistance 0.0023
+rho_xx =1, rho_xy +-1: no value in 0 of 150 (one field), 0 of 150 (averaged); least averaged resistance 0.0014
+rho_xx =1, rho_xy +-5: no value in 0 of 150 (one field), 0 of 150 (averaged); least averaged resistance 0.0005
+rho_xx =1, rho_xy +-20: no value in 0 of 150 (one field), 0 of 150 (averaged); least averaged resistance 0.0150
+rho_xx free, rho_xy +-0.3: no value in 0 of 150 (one field), 0 of 150 (averaged); least averaged resistance 0.0004
+rho_xx free, rho_xy +-1: no value in 0 of 150 (one field), 0 of 150 (averaged); least averaged resistance 0.0021
+rho_xx free, rho_xy +-5: no value in 0 of 150 (one field), 0 of 150 (averaged); least averaged resistance 0.0027
+rho_xx free, rho_xy +-20: no value in 0 of 150 (one field), 0 of 150 (averaged); least averaged resistance 0.0002

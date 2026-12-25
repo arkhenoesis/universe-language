@@ -1,0 +1,9 @@
+quartets whose scaled matrix is not the sign matrix: 0 of 2000
+W*W = [[4, 0, 0, 0], [0, 4, 0, 0], [0, 0, 4, 0], [0, 0, 0, 4]] trace 4 -> eigenvalues 2,2,2,-2
+signs (1, -1, 1, -1) -> form -8
+signs (1, -1, 1, 0) -> form -3
+signs (1, 1, 0, 0) -> form 4
+signs (1, -1, 0, 0) -> form 0
+signs (1, 0, 1, 0) -> form 0
+signs (1, 0, 0, 0) -> form 1
+signs (1, 1, 1, 1) -> form 8

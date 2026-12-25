@@ -1,0 +1,23 @@
+ny=16 a=1.0: change of R_a -7.4e-02, k = 0.6855
+ny=16 a=1.5: change of R_a -1.7e-01, k = 1.0750  step per unit a 0.7790
+ny=16 a=2.0: change of R_a -2.3e-01, k = 1.4343  step per unit a 0.7185
+ny=16 a=3.0: change of R_a -2.6e-01, k = 2.1273  step per unit a 0.6931
+ny=16 a=4.0: change of R_a -2.6e-01, k = 2.8197  step per unit a 0.6923
+ny=16 a=5.0: change of R_a -2.6e-01, k = 3.5210  step per unit a 0.7013
+ny=16 a=6.0: change of R_a -2.6e-01, k = 4.2340  step per unit a 0.7130
+ny=32 a=1.0: change of R_a -7.8e-02, k = 0.6895
+ny=32 a=1.5: change of R_a -1.8e-01, k = 1.0721  step per unit a 0.7651
+ny=32 a=2.0: change of R_a -2.3e-01, k = 1.4223  step per unit a 0.7004
+ny=32 a=3.0: change of R_a -2.7e-01, k = 2.0907  step per unit a 0.6684
+ny=32 a=4.0: change of R_a -2.7e-01, k = 2.7485  step per unit a 0.6578
+ny=32 a=5.0: change of R_a -2.7e-01, k = 3.4051  step per unit a 0.6566
+ny=32 a=6.0: change of R_a -2.7e-01, k = 4.0630  step per unit a 0.6579
+2/pi = 0.6366
+limit of long strips, 1/v against the upper bound 1+t^2 of H:
+  t=0.05  1/v -> 1.0328   H allows 1.0025
+  t=0.10  1/v -> 1.0677   H allows 1.0100
+  t=0.20  1/v -> 1.1437   H allows 1.0400
+  t=0.50  1/v -> 1.4188   H allows 1.2500
+  t=0.80  1/v -> 1.7530   H allows 1.6400
+  t=1.00  1/v -> 2.0000   H allows 2.0000
+  t=2.00  1/v -> 3.3879   H allows 5.0000

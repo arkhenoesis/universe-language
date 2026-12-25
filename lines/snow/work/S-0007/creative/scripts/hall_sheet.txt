@@ -1,0 +1,4 @@
+even sheet, s=1, n=24: h=0, 1, 5: [1.00054, 2.00624, 26.12871] expect 1, 2, 26
+even sheet, s=1, n=48: h=0, 1, 5: [1.00013, 2.00155, 26.0355] expect 1, 2, 26
+even sheet, s=1, n=96: h=0, 1, 5: [1.00003, 2.00039, 26.00886] expect 1, 2, 26
+400 uneven sheets in a field: no value 0 ; v above the upper guess 44 (worst +0.818), below the lower guess 7 (worst +0.083)

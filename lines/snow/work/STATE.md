@@ -12,19 +12,19 @@ Read this first, then [STRATEGY.md](STRATEGY.md), then the last record. The owne
 | [S-0004](S-0004/record.md) | What does a product of signs add? | closed, known | a third sign that multiplies leads to the complex numbers; no finding |
 | [S-0005](S-0005/record.md) | Does an animal sort out three equal goals in pairs? | closed at the gate, data not opened | already in print, and no outcome could decide between the rules |
 | [S-0006](S-0006/record.md) | Does the van der Pauw value of an uneven sheet always lie between its worst and its best spot? (The border of balance of three pairings) | record written and repaired after critics 1 and 2; the blind rebuild still runs | yes, for sheets without holes and point contacts on the rim; finding `the-measured-value-lies-between-worst-and-best-spot` |
-| [S-0007](S-0007/record.md) | Does the bound survive a magnetic field if the leads are swapped? | record repaired after critic 1; critic 2 on the conclusion | no, in neither direction; uneven Hall resistance can fool a measurement in a field, also after averaging the resistances; finding `uneven-hall-resistance-fools-the-averaged-value` |
-| S-0008 | How much must a sum leave open so that three kinds can live with free grouping? | plan being written, not locked; search runs | - |
+| [S-0007](S-0007/record.md) | Does the bound survive a magnetic field if the leads are swapped? | done | no, in neither direction; uneven Hall resistance can fool a measurement in a field, also after averaging the resistances; finding `uneven-hall-resistance-fools-the-averaged-value` |
+| S-0008 | How much must a sum leave open so that three kinds can live with free grouping? | hand proofs written ([worker/hand_proofs.md](S-0008/worker/hand_proofs.md)), Theorem 1 followed by the orchestrator, attack to come; [plan](S-0008/plan.md) for sums with odds not locked | so far: with limited reach exactly two kinds; the least openness is 0 for two kinds and 1 for three |
 | S-0009 | Is there one law for any number of contacts, with S-0006 as the case of four? (Conjecture K: with conductance at least 1, the matrix exp(pi d) with zero diagonal has exactly one positive eigenvalue) | proof plan with one open step ([ideas8.md](S-0007/creative/ideas8.md)); own test on ring sheets holds ([rings.txt](S-0009/orchestrator/rings.txt)) | - |
 
 ## Who does what now
 
 | Role | Task |
 | --- | --- |
-| Main worker | S-0008/plan.md. No main run before the plan is attacked and locked |
+| Main worker | S-0008: best form of Theorem 1, four kinds, sums with odds; by hand until the plan is locked |
 | Creative researcher | S-0009/proof.md: full proof of Conjecture K, above all the step at small distances |
 | Digger | S-0008/digger: sums as sets with three signs |
-| Critic 1 | S-0009/critic: tries to break Conjecture K and its proof plan |
-| Critic 2 | S-0007/critic/critique_conclusion.md |
+| Critic 1 | S-0009/critic/attackK.md, then S-0008/critic/critique.md |
+| Critic 2 | rests until the next conclusion (S-0006 rebuild, S-0008 or S-0009) |
 | Rebuilder | S-0006/rebuilder: blind test of the S-0006 statement with an own solver |
 
 ## For a new session

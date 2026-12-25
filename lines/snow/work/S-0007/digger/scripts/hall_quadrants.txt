@@ -1,0 +1,15 @@
+corner squares 2/8  a 0.1   A, grids 32 64 128: 1.00047 1.00046 1.00045   B, grids 64 128: 1.00046 1.00045   R13 change +0.0111
+corner squares 2/8  a 0.5   A, grids 32 64 128: 1.01145 1.01111 1.01101   B, grids 64 128: 1.01121 1.01104   R13 change +0.2582
+corner squares 2/8  a 1.0   A, grids 32 64 128: 1.04174 1.04082 1.04057   B, grids 64 128: 1.04098 1.04062   R13 change +0.8825
+corner squares 2/8  a 2.0   A, grids 32 64 128: 1.12686 1.12595 1.12557   B, grids 64 128: 1.12559 1.12547   R13 change +2.5505
+corner squares 2/8  a 4.0   A, grids 32 64 128: 1.23616 1.27864 1.28010   B, grids 64 128: 1.27823 1.27948   R13 change +6.3263
+corner squares 3/8  a 0.1   A, grids 32 64 128: 1.00148 1.00145 1.00143   B, grids 64 128: 1.00145 1.00144   R13 change +0.0115
+corner squares 3/8  a 0.5   A, grids 32 64 128: 1.03604 1.03515 1.03491   B, grids 64 128: 1.03532 1.03497   R13 change +0.2674
+corner squares 3/8  a 1.0   A, grids 32 64 128: 1.13332 1.13051 1.12975   B, grids 64 128: 1.13069 1.12984   R13 change +0.9142
+corner squares 3/8  a 2.0   A, grids 32 64 128: 1.43087 1.42326 1.42122   B, grids 64 128: 1.42229 1.42105   R13 change +2.6336
+corner squares 3/8  a 4.0   A, grids 32 64 128: 2.04492 2.12922 2.12485   B, grids 64 128: 2.12484 2.12375   R13 change +6.4733
+corner squares 4/8  a 0.1   A, grids 32 64 128: 1.00005 1.00001 1.00000   B, grids 64 128: 1.00002 1.00000   R13 change +0.0139
+corner squares 4/8  a 0.5   A, grids 32 64 128: 1.00101 1.00027 1.00007   B, grids 64 128: 1.00030 1.00009   R13 change +0.3215
+corner squares 4/8  a 1.0   A, grids 32 64 128: 1.00249 1.00066 1.00018   B, grids 64 128: 1.00056 1.00017   R13 change +1.0786
+corner squares 4/8  a 2.0   A, grids 32 64 128: 1.00397 1.00104 1.00027   B, grids 64 128: 1.00036 1.00013   R13 change +2.9861
+corner squares 4/8  a 4.0   A, grids 32 64 128: 0.98691 1.00119 1.00031   B, grids 64 128: 0.99978 0.99998   R13 change +7.0068

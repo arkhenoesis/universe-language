@@ -1,0 +1,8 @@
+s=1     positive eigenvalues (how often)  n=4: {1: 40} n=5: {1: 40} n=6: {1: 40} n=9: {1: 40}
+s=1.05  positive eigenvalues (how often)  n=4: {1: 40} n=5: {1: 40} n=6: {1: 40} n=9: {1: 40}
+s=2     positive eigenvalues (how often)  n=4: {1: 40} n=5: {1: 40} n=6: {1: 40} n=9: {1: 40}
+s=10    positive eigenvalues (how often)  n=4: {1: 40} n=5: {1: 40} n=6: {1: 40} n=9: {1: 40}
+s=1000  positive eigenvalues (how often)  n=4: {1: 40} n=5: {1: 40} n=6: {1: 40} n=9: {1: 40}
+s=0.95  positive eigenvalues (how often)  n=4: {2: 40} n=5: {3: 40} n=6: {4: 40} n=9: {7: 40}
+s=0.6   positive eigenvalues (how often)  n=4: {2: 40} n=5: {3: 40} n=6: {4: 40} n=9: {7: 40}
+s=0.3   positive eigenvalues (how often)  n=4: {2: 40} n=5: {2: 2, 3: 38} n=6: {2: 1, 3: 38, 4: 1} n=9: {3: 6, 4: 29, 5: 5}

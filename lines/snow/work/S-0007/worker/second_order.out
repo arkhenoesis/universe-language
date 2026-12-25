@@ -1,0 +1,9 @@
+a=1 n=8: exp sum 0.98137 L=0.5000; |M.1| 6.5e-19; eigenvalues against weight: least -1.91855, next -0.51276, -0.50909; largest 1.93753
+a=1 n=16: exp sum 0.99516 L=0.5000; |M.1| 2.7e-19; eigenvalues against weight: least -2.67149, next -0.58611, -0.57675; largest 2.77065
+a=1 n=24: exp sum 0.99784 L=0.5000; |M.1| 1.9e-19; eigenvalues against weight: least -3.11434, next -0.64419, -0.63201; largest 3.26706
+a=2 n=8: exp sum 0.99764 L=0.0291; |M.1| 5.4e-20; weight has minus -3.87e-04; plain eigenvalues least -0.01014 largest 0.04119
+a=2 n=16: exp sum 0.99941 L=0.0294; |M.1| 2.0e-20; weight has minus -1.09e-04; plain eigenvalues least -0.00905 largest 0.03886
+a=2 n=24: exp sum 0.99974 L=0.0294; |M.1| 2.7e-20; weight has minus -4.92e-05; plain eigenvalues least -0.00875 largest 0.03840
+a=4 n=8: exp sum 0.99997 L=0.0001; |M.1| 8.5e-22; weight has minus -1.70e-05; plain eigenvalues least -0.00003 largest 0.00025
+a=4 n=16: exp sum 0.99999 L=0.0001; |M.1| 1.6e-22; weight has minus -4.05e-06; plain eigenvalues least -0.00002 largest 0.00018
+a=4 n=24: exp sum 1.00000 L=0.0001; |M.1| 1.1e-22; weight has minus -1.77e-06; plain eigenvalues least -0.00002 largest 0.00017

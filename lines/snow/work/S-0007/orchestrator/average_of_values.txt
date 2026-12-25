@@ -1,0 +1,7 @@
+columns: 1/v (a) | 1/v field up, field down | 1/v (b)
+square, a=1  must be >= 1:  0.8844 | 0.8844 0.8844 | 0.8844
+square, a=4  must be >= 1:  0.4706 | 0.4706 0.4706 | 0.4706
+strip t=0.5 length 1  H allows 1.25:   1.1537 | 0.6596 1.5374 | 1.0985
+strip t=0.5 length 2  H allows 1.25:   1.2672 | 0.6903 1.5296 | 1.1099
+strip t=0.5 length 4  H allows 1.25:   1.3456 | 0.7345 1.4702 | 1.1024
+strip t=0.5 length 6  H allows 1.25:   1.3713 | 0.7482 1.4512 | 1.0997

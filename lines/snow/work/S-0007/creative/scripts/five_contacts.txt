@@ -1,0 +1,12 @@
+regular contacts [-3.08 -0.73  0.    0.73  3.08] | singular values [1.      0.39683 0.37545 0.      0.     ] | least w 2.7e-09
+   corner of 'all v>=1': [0.    0.    0.465 0.753 0.465] distance from the real sheets 0.104
+   corner of 'all v>=1': [0.    0.465 0.753 0.465 0.   ] distance from the real sheets 0.103
+   corner of 'all v>=1': [0.465 0.    0.    0.465 0.753] distance from the real sheets 0.103
+   corner of 'all v>=1': [ 0.753  0.465 -0.     0.     0.465] distance from the real sheets 0.104
+   corner of 'all v>=1': [ 0.465  0.753  0.465 -0.    -0.   ] distance from the real sheets 0.103
+random contacts [-2.1   0.28  0.8   1.33  5.78] | singular values [1.      0.42713 0.29985 0.      0.     ] | least w 8.2e-10
+   corner of 'all v>=1': [0.    0.    0.494 0.787 0.369] distance from the real sheets 0.160
+   corner of 'all v>=1': [-0.     0.49   0.713  0.502 -0.   ] distance from the real sheets 0.049
+   corner of 'all v>=1': [0.552 0.    0.    0.387 0.739] distance from the real sheets 0.087
+   corner of 'all v>=1': [ 0.734  0.397 -0.    -0.     0.552] distance from the real sheets 0.079
+   corner of 'all v>=1': [0.376 0.793 0.479 0.    0.   ] distance from the real sheets 0.167

@@ -1,0 +1,26 @@
+eigenvector, 8 x 8 blocks
+[[-1.   -0.45 -0.33 -0.09  0.09  0.33  0.45  1.  ]
+ [-0.45 -0.84 -0.42 -0.16  0.16  0.42  0.84  0.45]
+ [-0.33 -0.42 -0.35 -0.09  0.09  0.35  0.42  0.33]
+ [-0.09 -0.16 -0.09 -0.06  0.06  0.09  0.16  0.09]
+ [ 0.09  0.16  0.09  0.06 -0.06 -0.09 -0.16 -0.09]
+ [ 0.33  0.42  0.35  0.09 -0.09 -0.35 -0.42 -0.33]
+ [ 0.45  0.84  0.42  0.16 -0.16 -0.42 -0.84 -0.45]
+ [ 1.    0.45  0.33  0.09 -0.09 -0.33 -0.45 -1.  ]]
+  largest |rho_xy| 0.1  v (field both ways) on grids 32, 64, 128: 1.000656 1.000635 1.000629   by swapping leads: 1.000629   one direction: 1.000629   (v-1)/t^2 = 0.06286
+  largest |rho_xy| 0.3  v (field both ways) on grids 32, 64, 128: 1.005893 1.005705 1.005653   by swapping leads: 1.005653   one direction: 1.005653   (v-1)/t^2 = 0.06281
+  largest |rho_xy| 1.0  v (field both ways) on grids 32, 64, 128: 1.064291 1.062770 1.062347   by swapping leads: 1.062347   one direction: 1.062347   (v-1)/t^2 = 0.06235
+  largest |rho_xy| 2.0  v (field both ways) on grids 32, 64, 128: 1.246220 1.244773 1.243691   by swapping leads: 1.243691   one direction: 1.243691   (v-1)/t^2 = 0.06092
+only its sign
+[[-1. -1. -1.  0.  0.  1.  1.  1.]
+ [-1. -1. -1. -1.  1.  1.  1.  1.]
+ [-1. -1. -1.  0.  0.  1.  1.  1.]
+ [ 0. -1.  0.  0.  0.  0.  1.  0.]
+ [ 0.  1.  0.  0.  0.  0. -1.  0.]
+ [ 1.  1.  1.  0.  0. -1. -1. -1.]
+ [ 1.  1.  1.  1. -1. -1. -1. -1.]
+ [ 1.  1.  1.  0.  0. -1. -1. -1.]]
+  largest |rho_xy| 0.1  v (field both ways) on grids 32, 64, 128: 1.001417 1.001386 1.001377   by swapping leads: 1.001377   one direction: 1.001377   (v-1)/t^2 = 0.13774
+  largest |rho_xy| 0.3  v (field both ways) on grids 32, 64, 128: 1.012536 1.012266 1.012197   by swapping leads: 1.012197   one direction: 1.012197   (v-1)/t^2 = 0.13552
+  largest |rho_xy| 1.0  v (field both ways) on grids 32, 64, 128: 1.118327 1.116207 1.115679   by swapping leads: 1.115679   one direction: 1.115679   (v-1)/t^2 = 0.11568
+  largest |rho_xy| 2.0  v (field both ways) on grids 32, 64, 128: 1.330848 1.324397 1.322910   by swapping leads: 1.322910   one direction: 1.322910   (v-1)/t^2 = 0.08073

@@ -1,0 +1,16 @@
+disc None layer z=0     v_min 1.006 v_max 1.174
+disc None layer z=0.01  v_min 1.006 v_max 1.160
+disc None layer z=0.1   v_min 1.003 v_max 1.115
+disc None layer z=1     v_min 1.000 v_max 1.021
+disc (0.2, 0.01) layer z=0     v_min 0.594 v_max 1.169
+disc (0.2, 0.01) layer z=0.01  v_min 0.592 v_max 1.156
+disc (0.2, 0.01) layer z=0.1   v_min 0.586 v_max 1.109
+disc (0.2, 0.01) layer z=1     v_min 0.580 v_max 1.014
+disc (0.1, 0.01) layer z=0     v_min 0.861 v_max 1.173
+disc (0.1, 0.01) layer z=0.01  v_min 0.859 v_max 1.160
+disc (0.1, 0.01) layer z=0.1   v_min 0.855 v_max 1.114
+disc (0.1, 0.01) layer z=1     v_min 0.850 v_max 1.020
+disc (0.2, 100) layer z=0     v_min 1.162 v_max 2.288
+disc (0.2, 100) layer z=0.01  v_min 1.156 v_max 2.296
+disc (0.2, 100) layer z=0.1   v_min 1.123 v_max 2.307
+disc (0.2, 100) layer z=1     v_min 1.030 v_max 2.275

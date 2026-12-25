@@ -1,0 +1,4 @@
+signed area 1.0867555439040273
+weaken arm 1, turn arm 2: light minus the two single pushes = 4.0000 x area x e t ; mirror triangle -4.0000 | single pushes equal for both mirrors: True
+weaken arm 2, turn arm 3: light minus the two single pushes = 4.0000 x area x e t ; mirror triangle -4.0000 | single pushes equal for both mirrors: True
+weaken arm 3, turn arm 1: light minus the two single pushes = 4.0000 x area x e t ; mirror triangle -4.0000 | single pushes equal for both mirrors: True
