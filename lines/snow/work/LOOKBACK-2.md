@@ -28,7 +28,7 @@ Of 39 results and ideas checked by the digger, 22 were known, 10 partly, 7 not f
 **"What can a zero hide?" is far from used up,** and it is the core of the programme. Three things from this line point there:
 - Chances are stricter than possibilities (S-0008). Somebody inside who knows how often something happens can exclude worlds that somebody who knows only what can happen cannot.
 - Many readings together know more than all small groups of them (S-0009). Four contacts can look good each time and the whole still betrays a fault.
-- Free bodies can hide their pull exactly, by symmetry; but in the runs a small push betrays heavier ones after a few rounds, and lighter ones much later or not in the time tried ([prior_art_candidates.md](S-0010/digger/prior_art_candidates.md); the symmetry was checked by hand, the runs were not repeated).
+- Free bodies can hide their tide exactly, by symmetry (checked by hand). *Corrected the same day:* this page first said that heavier bodies are betrayed sooner. In the main worker's light trials that came from one bad start. From a good start the bodies hold each other for a while, and heavier ones leak less at first; later the balance breaks, and sooner for heavier ones ([idea.md](S-0010/worker/idea.md), not attacked).
 
 ## Against the bigger questions of the programme
 
@@ -44,7 +44,9 @@ Of 39 results and ideas checked by the digger, 22 were known, 10 partly, 7 not f
 Worth doing, and mostly done. The first half can be closed with a good page for readers. The second half should stay, as the main direction, with one clear demand: **the next question must be able to lead to a measurement.**
 
 Proposed next question: **how long can an imperfect balance hide something from watchers inside, and what must they measure to uncover it?** It is mathematics first, cheap, and touches our claims on hidden pulls (clm-fe9tgy4f, clm-k5hgsk43, open question qst-sfhrknhm). *Against it:* nature will hardly build such balances, so it may stay a toy. If no step towards real data is seen after one iteration, stop.
-Second choice, with nature in it from the start: which quantities once measured as zero turned out not to be, and did a reason known beforehand help to tell? *Against it:* few cases, and everybody knows the ending.
+*Added the same day, after the reports:* the main worker looked at this question and advises against it. The simplest case answers most of it, and it sees no step to real data. The creative researcher then found a better one, with public data: **is the near zero of G and C on one strand of bacterial DNA kept, or does it just happen?** ([page](S-0010/creative/account_or_habit.md)). In about 7 queries the digger found nobody who made this test ([search](S-0010/digger/prior_art_dna_zero.md)). This is now my proposal. *Against it:* biologists would probably bet on "it just happens", and then we learn little.
+
+Other choice, with nature in it from the start: which quantities once measured as zero turned out not to be, and did a reason known beforehand help to tell? *Against it:* few cases, and everybody knows the ending.
 
 ## Which role helped
 

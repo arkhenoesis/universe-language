@@ -1,0 +1,24 @@
+12 bodies, tetrahedron : directions tried 1500 , least distance > 0.05 in 1206
+   largest |mean push along the circle|/scale 2.3e-07, asymmetry 4.7e-14 (checks, among those)
+   self-holding (no growing direction): 1195
+   widest apart 0.554: least and largest curvature -0.00 4.34, growth rate / (n sqrt(mu)) = 0.00, p = [ 0.561 -0.589 -0.582]
+   widest apart 0.549: least and largest curvature 0.00 4.35, growth rate / (n sqrt(mu)) = 0.00, p = [-0.588 -0.552 -0.591]
+   widest apart 0.538: least and largest curvature 0.00 4.35, growth rate / (n sqrt(mu)) = 0.00, p = [-0.597  0.575 -0.56 ]
+   widest apart 0.537: least and largest curvature 0.00 4.35, growth rate / (n sqrt(mu)) = 0.00, p = [ 0.597 -0.58   0.554]
+   HOLDS: apart 0.554 curvature -2.01e-16 4.34 p = [ 0.5611 -0.5888 -0.5818]
+   HOLDS: apart 0.549 curvature 8.88e-16 4.35 p = [-0.5877 -0.5523 -0.5912]
+   HOLDS: apart 0.538 curvature 4.44e-16 4.35 p = [-0.5966  0.5753 -0.5596]
+   HOLDS: apart 0.537 curvature 1.33e-15 4.35 p = [ 0.5973 -0.5796  0.5544]
+   growth rate / (n sqrt(mu)), middle half of cases: [0. 0. 0.]
+24 bodies, cube : directions tried 500 , least distance > 0.05 in 317
+   largest |mean push along the circle|/scale 2.6e-08, asymmetry 4.0e-14 (checks, among those)
+   self-holding (no growing direction): 317
+   widest apart 0.272: least and largest curvature -0.00 19.23, growth rate / (n sqrt(mu)) = 0.00, p = [-0.889  0.406  0.212]
+   widest apart 0.271: least and largest curvature -0.00 20.32, growth rate / (n sqrt(mu)) = 0.00, p = [ 0.903  0.383 -0.192]
+   widest apart 0.270: least and largest curvature 0.00 21.26, growth rate / (n sqrt(mu)) = 0.00, p = [-0.416 -0.191  0.889]
+   widest apart 0.269: least and largest curvature 0.00 19.44, growth rate / (n sqrt(mu)) = 0.00, p = [ 0.203 -0.393  0.897]
+   HOLDS: apart 0.272 curvature -3.59e-15 19.23 p = [-0.8892  0.4057  0.2117]
+   HOLDS: apart 0.271 curvature -9.33e-15 20.32 p = [ 0.9034  0.3835 -0.1918]
+   HOLDS: apart 0.270 curvature 7.11e-15 21.26 p = [-0.4162 -0.1906  0.8891]
+   HOLDS: apart 0.269 curvature 1.32e-14 19.44 p = [ 0.2029 -0.3927  0.897 ]
+   growth rate / (n sqrt(mu)), middle half of cases: [0. 0. 0.]

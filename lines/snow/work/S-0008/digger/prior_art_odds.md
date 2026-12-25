@@ -46,7 +46,7 @@ The present sentence "so our case lies outside" is right, but too weak: the sing
 
 ## 5. Limits
 
-- 24 queries: 10 on arXiv, 14 on the web. **Four of the arXiv queries got no answer** (table algebras, structure constants, signed hypergroups, discrete hypergroups with involution). The web searches covered these words only in part.
+- 24 queries: 10 on arXiv, 14 on the web. Four of the arXiv queries got no answer at first (table algebras, structure constants, signed hypergroups, discrete hypergroups with involution). **Asked again the same day: all four were answered, with 0 hits each.** A control with "table algebras" alone gave 20 hits, so the server did work; the seven newest titles are about finite ones or schemes and none is near. arXiv abstracts hold little of this older subject, so this adds only a little weight.
 - Not opened: Ross, "Signed hypergroups, a survey"; the book of Bloom and Heyer; Arad and Blau on table algebras; Schwartz 1988; Zeuner; the theses on semihypergroups. MathSciNet and zbMATH were not searched.
 - The best people to ask work on commutative hypergroups or on fusion rings. An expert may know the statement as an exercise on ordered algebras.
 - I did not check the proof itself.

@@ -83,3 +83,14 @@ crowd.py search for DNA, genome, bacteria, strand, "conserved total", "global co
 ## First step, one hour
 
 The digger asks whether somebody has set the leans of the two arms against their lengths. If yes, we read the answer. If no, the main worker builds the invented rings.
+
+## The same question elsewhere: already asked for sunlight
+
+I looked for a second zero with unequal halves, and found a famous one. The northern and southern half of the Earth reflect almost the same sunlight, although the north has more bright land and dust. Southern clouds make up for it. Account or habit?
+
+Specialists already test it our way: change one half and see whether the other follows.
+- 2021: the equality is unlikely to be chance, but no mechanism was found (Datseris and Stevens, AGU Advances [search]). Only 3 percent of random pairs of halves are as equal (quoted in the paper of 2025 [search]).
+- 2024: natural experiments speak against low clouds outside the tropics as the guard, within years to decades; some evidence for high tropical clouds (Geophysical Research Letters [search]).
+- 2025: over 24 years the north darkens faster, and the clouds do not fully make up for it (Loeb and others, PNAS, doi 10.1073/pnas.2511595122 [search]).
+
+So there is nothing for us to do there. But two lessons for this page. (1) The method is sound; others use it on a real zero. (2) A guard may be slow. "No account" holds only for the time watched. For the DNA this means: slope 0 excludes an account that works faster than the arms change their lengths, not a slower one.
