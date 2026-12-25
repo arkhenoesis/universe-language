@@ -1,0 +1,6 @@
+up 150 strips  worst: identity 1.3e-11  D moves 1.1e-11  (u2-u4)-(Ra-Rb) 2.7e-15  (with the opposite sign: 5.2e+00)  most negative p_w,q_w (relative) 6.3e-13
+   even strip v on these grids 0.9904 to 1.0036; v/v_even below min or above max: 0  nan: 0  order wrong: 0
+down 150 strips  worst: identity 2.7e-12  D moves 2.1e-12  (u2-u4)-(Ra-Rb) 4.4e-15  (with the opposite sign: 4.6e+00)  most negative p_w,q_w (relative) 4.4e-08
+   even strip v on these grids 0.9904 to 1.0047; v/v_even below min or above max: 0  nan: 0  order wrong: 0
+mixed 150 strips  worst: identity 1.7e-11  D moves 9.2e-12  (u2-u4)-(Ra-Rb) 3.1e-15  (with the opposite sign: 4.4e+00)  most negative p_w,q_w (relative) 5.3e-14
+   even strip v on these grids 0.9912 to 1.0044; v/v_even below min or above max: 0  nan: 0  order wrong: -

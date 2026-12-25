@@ -1,0 +1,3 @@
+slab a = 9: program 0.032411 by hand 0.032411
+a >= 1 smallest 0.0013 largest 0.9948
+a <= 1 smallest 1.0007 largest 6.7847

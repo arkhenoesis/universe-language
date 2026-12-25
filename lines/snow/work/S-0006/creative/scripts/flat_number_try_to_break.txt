@@ -1,0 +1,4 @@
+inclusions with conductance 1e-06: L from 0.347 to 0.999 ; sheets with a quartet on the wrong side: 0 of 40, worst by 0.000
+inclusions with conductance 0.2: L from 0.485 to 1.001 ; sheets with a quartet on the wrong side: 0 of 40, worst by 0.001
+inclusions with conductance 5: L from 1.002 to 2.880 ; sheets with a quartet on the wrong side: 0 of 40, worst by 0.000
+inclusions with conductance 1e+06: L from 1.003 to 15.743 ; sheets with a quartet on the wrong side: 0 of 40, worst by 0.000

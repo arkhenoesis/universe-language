@@ -1,0 +1,2 @@
+holes 1: 400 random cases; no x with both >= : 0 (least best -0.0001) ; some x with both < : 0 (-0.0000)
+holes 2: 400 random cases; no x with both >= : 20 (least best -0.0071) ; some x with both < : 250 (-10.4425)

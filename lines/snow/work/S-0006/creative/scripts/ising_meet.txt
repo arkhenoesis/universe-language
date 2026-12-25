@@ -1,0 +1,7 @@
+random magnets 400, outside 0<=h<=min P: 0   h/min P from 0.7226 to 1.0000
+tree 01|23                         P = [0.05032, 0.02074, 0.02074] four together 0.05032 h/minP 1.0000
+flat, on the rim                   P = [0.91438, 0.89113, 0.8932] four together 0.91645 h/minP 1.0000
+all with all, J=0.5/n, n=6         P = [0.01402, 0.01402, 0.01402] four together 0.03201 h/minP 0.3580
+all with all, J=0.5/n, n=10        P = [0.00631, 0.00631, 0.00631] four together 0.01548 h/minP 0.2722
+all with all, J=0.5/n, n=14        P = [0.0036, 0.0036, 0.0036] four together 0.00920 h/minP 0.2210
+all with all, J=0.5/n, n=17        P = [0.00257, 0.00257, 0.00257] four together 0.00672 h/minP 0.1941

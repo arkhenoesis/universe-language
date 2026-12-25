@@ -1,0 +1,5 @@
+s=1.01     2 million quartets: value<1 in 0, value>s in 0 ; smallest margins -9.1e-15 -1.0e-14
+s=2        2 million quartets: value<1 in 0, value>s in 0 ; smallest margins -7.5e-15 -1.0e-14
+s=10       2 million quartets: value<1 in 0, value>s in 0 ; smallest margins -6.2e-15 -1.2e-14
+s=1000     2 million quartets: value<1 in 0, value>s in 0 ; smallest margins -6.4e-15 -1.5e-14
+s=1e+06    2 million quartets: value<1 in 0, value>s in 0 ; smallest margins -5.4e-15 -1.5e-14

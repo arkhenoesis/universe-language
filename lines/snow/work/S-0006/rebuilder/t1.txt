@@ -1,0 +1,16 @@
+even sheets, v must be 1: v-1 on levels 0,1,2
+disc wide     -3.4e-07  -2.0e-08  -1.2e-09 unknowns 132721 3.6s
+disc close     2.0e-05   1.3e-06   8.0e-08 unknowns 127517 2.9s
+triangle       2.1e-06   1.3e-07   8.3e-09 unknowns 48265 1.0s
+L              3.1e-06   1.9e-07   1.2e-08 unknowns 66273 1.6s
+strip far     -4.8e-08  -3.2e-09  -2.1e-10 unknowns 93185 1.7s
+strip mixed   -2.6e-08  -1.8e-09  -1.3e-10 unknowns 119809 2.6s
+square cut in the middle, exact by image charges: relative error of v on levels 0,1,2
+1 1.01 exact v 1.0049875621  -2.9e-07  -2.2e-08  -1.5e-09
+1 2 exact v 1.4134613180  -2.9e-07  -2.2e-08  -1.5e-09
+1 10 exact v 3.0184063538  -2.9e-07  -2.2e-08  -1.5e-09
+1 10000.0 exact v 17.3939560078  -2.9e-07  -2.2e-08  -1.5e-09
+disc with round core rho=0.6, polygons 6*nr sides: relative error of v (polygon + solver)
+2 1 exact v 1.58713099  -4.6e-03  -1.2e-03  -2.9e-04  -7.3e-05
+1 100 exact v 32.97603490   1.2e-02   3.0e-03   7.6e-04   1.9e-04
+100 1 exact v 7.86596129  -3.3e-02  -8.8e-03  -2.2e-03  -5.7e-04

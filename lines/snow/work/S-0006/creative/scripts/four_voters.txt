@@ -1,0 +1,6 @@
+equations 7, unknowns 8, rank 7  open direction: {'0000': 1, '0001': -1, '0010': -1, '0011': 1, '0100': -1, '0101': 1, '0110': 1, '0111': -1}
+2-2 splits of 200000 votes, then with 900 votes: chance that |n2-n3| > 2*sqrt(n2+n3), sign +/-
+  two camps + lone changes of mind   [68249  4545  4490]   +0.02 -0.03 mean n2,n3 at 900: 20.1 20.3
+  one line, noise near the cut       [70978  4503  1743]   +0.66 -0.00 mean n2,n3 at 900: 20.2 7.7
+  line, 10% ends against middle      [64382  4288 14833]   +0.00 -1.00 mean n2,n3 at 900: 19.8 65.9
+  second issue 13|24                 [89048 15998  1983]   +1.00 -0.00 mean n2,n3 at 900: 72.5 9.0

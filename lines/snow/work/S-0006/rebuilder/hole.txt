@@ -1,0 +1,4 @@
+square hole of side 0.1: v = 0.9353657 0.9353636 (two mesh levels)
+square hole of side 0.3: v = 0.6136543 0.6136513 (two mesh levels)
+square hole of side 0.5: v = 0.3448341 0.3448322 (two mesh levels)
+square hole of side 0.9: v = 0.0475544 0.0475542 (two mesh levels)

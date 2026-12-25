@@ -1,0 +1,16 @@
+rim touching             K=3        24 sheets: smallest value-1 = +9.9e-09 , smallest 1-value/K = +1.5e-09
+rim touching             K=1000     24 sheets: smallest value-1 = +3.5e-06 , smallest 1-value/K = -1.1e-07
+rim touching             K=1e+06    24 sheets: smallest value-1 = +4.6e-10 , smallest 1-value/K = -3.8e-07
+on a contact             K=3        24 sheets: smallest value-1 = +1.1e-02 , smallest 1-value/K = +5.4e-03
+on a contact             K=1000     24 sheets: smallest value-1 = +1.4e-01 , smallest 1-value/K = +3.4e-03
+on a contact             K=1e+06    24 sheets: smallest value-1 = +4.4e-05 , smallest 1-value/K = +5.0e-05
+thin near two contacts   K=3        24 sheets: smallest value-1 = +4.3e-03 , smallest 1-value/K = +4.0e-03
+thin near two contacts   K=1000     24 sheets: smallest value-1 = +9.6e-02 , smallest 1-value/K = +2.7e-02
+thin near two contacts   K=1e+06    24 sheets: smallest value-1 = +2.1e-02 , smallest 1-value/K = +1.2e-04
+many                     K=3        24 sheets: smallest value-1 = +1.3e-03 , smallest 1-value/K = +9.8e-04
+many                     K=1000     24 sheets: smallest value-1 = +4.0e-02 , smallest 1-value/K = +2.9e-03
+many                     K=1e+06    24 sheets: smallest value-1 = +1.2e-02 , smallest 1-value/K = +8.0e-06
+free                     K=3        24 sheets: smallest value-1 = +2.2e-04 , smallest 1-value/K = +1.3e-04
+free                     K=1000     24 sheets: smallest value-1 = +1.9e-09 , smallest 1-value/K = -1.4e-07
+free                     K=1e+06    24 sheets: smallest value-1 = +3.9e-05 , smallest 1-value/K = +3.5e-07
+seconds 58

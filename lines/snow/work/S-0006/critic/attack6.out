@@ -1,0 +1,5 @@
+1. F = 2<p,q> + d13/2 and D = R_a - R_b = u2 - u4 (u = minus potential): largest error 8e-15
+2. 300 rough strips: change of D 7e-07; exact one-step identity F(T)-F(1) = -2 sum (T-1) p^T_w q^1_w: error 7e-07; wrong sign of a field at most 4e-08; wrong order of F: 0
+3. 120 square sheets, sigma jumps AT every contact, contrast up to 1e4: outside the bounds 0; least v/min 1.255, least max/v 1.003
+4. scalar sheet with a block whose improvement lowers v: d ln v / d ln sigma = ['-0.3905', '-0.3865', '-0.3805', '-0.3754', '-0.3715'] (grids 16 to 256); sum over blocks 1.0000
+   sheet [[10, 1, 10, 1], [100, 10, 1, 1], [1000, 100, 100, 10], [1000, 1000, 1000, 1]] contacts at rim places [1, 5, 11, 12] of 16, block [0, 1]

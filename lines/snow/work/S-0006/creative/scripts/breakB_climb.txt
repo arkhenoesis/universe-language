@@ -1,0 +1,13 @@
+gradient check 1.449110e-02 1.449110e-02
+K=3 [0.5, 1.5, 2.5, 3.5] | down start 1.71 end/bound-1 = +1.2e-06, blocks at the bound 97% | up   start 1.67 end/bound-1 = -2.8e-04, blocks at the bound 87%
+K=3 [0.21, 0.46, 0.71, 0.96] | down start 1.81 end/bound-1 = +7.5e-06, blocks at the bound 92% | up   start 1.63 end/bound-1 = -7.8e-05, blocks at the bound 65%
+K=3 [0.1, 0.29, 1.6, 3.21] | down start 1.7 end/bound-1 = +4.1e-10, blocks at the bound 99% | up   start 1.52 end/bound-1 = -2.9e-04, blocks at the bound 84%
+K=3 [0.46, 0.54, 2.46, 2.54] | down start 1.86 end/bound-1 = +5.9e-07, blocks at the bound 97% | up   start 1.68 end/bound-1 = -1.1e-04, blocks at the bound 93%
+K=3 [0.04, 1.4, 1.54, 1.71] | down start 1.56 end/bound-1 = +4.2e-07, blocks at the bound 99% | up   start 1.69 end/bound-1 = -2.4e-04, blocks at the bound 71%
+  seconds 38
+K=1000 [0.5, 1.5, 2.5, 3.5] | down start 38 end/bound-1 = +6.0e-04, blocks at the bound 97% | up   start 31.9 end/bound-1 = -1.5e-02, blocks at the bound 54%
+K=1000 [0.21, 0.46, 0.71, 0.96] | down start 60.8 end/bound-1 = +3.5e-04, blocks at the bound 95% | up   start 44.4 end/bound-1 = -4.2e-04, blocks at the bound 29%
+K=1000 [0.1, 0.29, 1.6, 3.21] | down start 51.5 end/bound-1 = +1.4e-04, blocks at the bound 98% | up   start 28.4 end/bound-1 = -2.3e-03, blocks at the bound 37%
+K=1000 [0.46, 0.54, 2.46, 2.54] | down start 32 end/bound-1 = +7.3e-04, blocks at the bound 96% | up   start 26.6 end/bound-1 = -2.9e-03, blocks at the bound 50%
+K=1000 [0.04, 1.4, 1.54, 1.71] | down start 20.6 end/bound-1 = +6.1e-04, blocks at the bound 95% | up   start 41.1 end/bound-1 = -5.2e-04, blocks at the bound 31%
+  seconds 103

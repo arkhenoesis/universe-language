@@ -1,0 +1,17 @@
+strips with one odd cell, contrast 100: [78, 158, 238]
+sheet 78 contacts [[2.3333333333333335, 1.0], [2.1666666666666665, 1.0], [2.0, 1.0], [1.8333333333333333, 1.0]] odd cell centre [[0.944, 0.778]] value [100.] rest [1.]
+  level 0: dRa 8.139e-06 dRb -2.674e-05  (v - rest)/range by integral +4.7652e-10   by dividing two solved v +4.9219e-10
+  level 1: dRa 7.522e-06 dRb -2.471e-05  (v - rest)/range by integral +4.2994e-10   by dividing two solved v +4.4672e-10
+  level 2: dRa 7.283e-06 dRb -2.392e-05  (v - rest)/range by integral +4.1373e-10   by dividing two solved v +4.2969e-10
+sheet 158 contacts [[0.0, 0.0], [4.0, 0.5], [4.0, 0.6666666666666666], [2.0, 1.0]] odd cell centre [[3.889, 0.389]] value [100.] rest [1.]
+  level 0: dRa -3.698e-02 dRb -1.753e-05  (v - rest)/range by integral +2.0194e-04   by dividing two solved v +2.0613e-04
+  level 1: dRa -3.686e-02 dRb -1.678e-05  (v - rest)/range by integral +1.9966e-04   by dividing two solved v +2.0374e-04
+  level 2: dRa -3.682e-02 dRb -1.644e-05  (v - rest)/range by integral +1.9867e-04   by dividing two solved v +2.0271e-04
+sheet 238 contacts [[4.0, 0.0], [4.0, 0.16666666666666666], [2.0, 1.0], [1.1666666666666667, 1.0]] odd cell centre [[0.222, 0.056]] value [1.] rest [100.]
+  level 0: dRa -1.831e-11 dRb 3.960e-08  (v - rest)/range by integral +6.1503e-11   by dividing two solved v +1.3334e-10
+  level 1: dRa -1.906e-11 dRb 4.124e-08  (v - rest)/range by integral -6.9720e-12   by dividing two solved v +6.4311e-12
+  level 2: dRa -1.934e-11 dRb 4.184e-08  (v - rest)/range by integral -1.0291e-11   by dividing two solved v -2.4052e-12
+exact even strip: a+b-1 = 0.0   a = 0.9995379815  b = 0.000462018537
+  level 0: two parts -1.8299e-11 and 1.8298e-11   (M - v)/range = -1.0929e-10  solver error in Ra, Rb: -3.3e-11 -8.5e-08
+  level 1: two parts -1.9055e-11 and 1.9056e-11   (M - v)/range = -5.4093e-12  solver error in Ra, Rb: -1.9e-12 -5.5e-09
+  level 2: two parts -1.9330e-11 and 1.9330e-11   (M - v)/range = 6.5018e-14  solver error in Ra, Rb: -1.1e-13 -3.5e-10

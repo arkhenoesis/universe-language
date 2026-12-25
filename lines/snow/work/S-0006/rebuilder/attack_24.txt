@@ -1,0 +1,29 @@
+unresolved L rim blob 100 lo 5.01e-11 hi 1.00e+00 err 1.0e-11
+unresolved strip one cell 100 lo 1.17e-16 hi 1.00e+00 err 1.0e-11
+unresolved L one cell 10000.0 lo 1.00e+00 hi 1.60e-14 err 1.0e-11
+seed 24 sheets 70 violations 0 unresolved 3 needed the finest mesh 4 | single-R detector fires 19 | 278s
+contrast 1.01              n  12  min lo 2.07e-04  min hi 1.65e-02  median err 5.3e-08  max err 9.5e-07
+contrast 1.1               n  12  min lo 2.18e-03  min hi 4.32e-03  median err 2.5e-07  max err 1.1e-05
+contrast 10                n  12  min lo 5.19e-08  min hi 4.42e-02  median err 4.2e-06  max err 8.8e-05
+contrast 100               n  12  min lo 1.17e-16  min hi 2.43e-09  median err 1.2e-06  max err 2.9e-04
+contrast 10000.0           n  10  min lo 5.03e-10  min hi 1.60e-14  median err 2.0e-07  max err 1.7e-05
+contrast 2                 n  12  min lo 1.66e-05  min hi 1.30e-03  median err 5.9e-07  max err 1.6e-05
+pattern bands              n   8  min lo 1.59e-03  min hi 2.69e-01  median err 4.2e-06  max err 9.8e-05
+pattern contact blob       n   9  min lo 1.66e-05  min hi 1.30e-03  median err 8.0e-08  max err 6.7e-06
+pattern lognormal          n   9  min lo 1.08e-02  min hi 4.42e-01  median err 4.6e-06  max err 2.9e-05
+pattern one cell           n   8  min lo 1.17e-16  min hi 1.60e-14  median err 9.4e-08  max err 9.5e-07
+pattern rim blob           n   9  min lo 5.01e-11  min hi 2.43e-09  median err 6.0e-09  max err 2.0e-06
+pattern rim layer          n   9  min lo 5.03e-10  min hi 1.08e-03  median err 1.4e-06  max err 6.7e-06
+pattern smooth             n   9  min lo 7.46e-03  min hi 3.95e-01  median err 3.7e-08  max err 3.3e-07
+pattern two-phase          n   9  min lo 8.60e-05  min hi 4.42e-02  median err 6.4e-06  max err 2.9e-04
+shape L                    n  14  min lo 5.01e-11  min hi 1.60e-14  median err 1.6e-07  max err 7.7e-06
+shape disc                 n  14  min lo 1.29e-04  min hi 1.08e-03  median err 6.8e-07  max err 9.8e-05
+shape square               n  14  min lo 5.03e-10  min hi 1.30e-03  median err 3.0e-07  max err 2.9e-04
+shape strip                n  14  min lo 1.17e-16  min hi 2.43e-09  median err 5.6e-08  max err 2.9e-05
+shape triangle             n  14  min lo 1.41e-04  min hi 1.65e-02  median err 7.5e-07  max err 7.9e-05
+smallest margins:
+  margin 1.17e-16 err 1.0e-11 margin/err 0 strip one cell 100 low side
+  margin 1.60e-14 err 1.0e-11 margin/err 0 L one cell 10000.0 high side
+  margin 5.01e-11 err 1.0e-11 margin/err 5 L rim blob 100 low side
+  margin 5.03e-10 err 1.1e-11 margin/err 48 square rim layer 10000.0 low side
+  margin 2.43e-09 err 5.5e-11 margin/err 44 strip rim blob 100 high side

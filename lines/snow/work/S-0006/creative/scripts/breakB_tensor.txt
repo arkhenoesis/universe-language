@@ -1,0 +1,2 @@
+sqrt(ax ay)=1, ax/ay random up to 100 | grids 48,96,192: least [0.9953 1.0006 1.0007] most [1.1254 1.0495 1.0214]
+sqrt(ax ay) in [1,5], ax/ay up to 100 | grids 48,96,192: least [2.0781 2.0154 1.9872] most [3.2315 3.2254 3.2195]

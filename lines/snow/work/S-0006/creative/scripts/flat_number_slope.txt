@@ -1,0 +1,4 @@
+identity: largest error 4.2e-14, least value 4.8e-12 (200000 random quartets)
+flat networks, ln g uniform +-0.3: single conductance +5% lowers L in 985 of 7472 cases, worst 0.0032
+flat networks, ln g uniform +-1: single conductance +5% lowers L in 1316 of 7400 cases, worst 0.0064
+flat networks, ln g uniform +-3: single conductance +5% lowers L in 1732 of 7364 cases, worst 0.0171

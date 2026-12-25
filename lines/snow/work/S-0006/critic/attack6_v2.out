@@ -1,0 +1,8 @@
+1. grid  16: least T*p_w within 1.5 of contact 4, 12 waves: 2.30e-06
+1. grid  32: least T*p_w within 1.5 of contact 4, 12 waves: 1.26e-06
+1. grid  64: least T*p_w within 1.5 of contact 4, 12 waves: 6.69e-07
+2. sheets (of 150) with a saddle inside: {'three contacts': 0, 'four, in and out not in turn': 0, 'four, in and out in turn': 150}
+3. bar 1e+00: R_a = 1.10e-01  R_b = 0.391  v = 1.00
+3. bar 1e+02: R_a = 5.69e-03  R_b = 0.260  v = 3.45
+3. bar 1e+04: R_a = 5.90e-05  R_b = 0.258  v = 8.02
+3. bar 1e+06: R_a = 5.90e-07  R_b = 0.258  v = 13.09

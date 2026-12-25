@@ -1,0 +1,8 @@
+1 single value / least spot, smallest 0.866 ; single value / best spot, largest 2.364 ; v outside 0 of 120
+2 uneven sheets: with holes v above M: 0 (largest v/M 0.734); with islands v below m: 0 (smallest v/m 1.132)
+3 even sheet with holes, every spot of material = 1: smallest v 0.319
+5 wrong order: a negative resistance in 240 of 240
+4 even half plane, contacts set back by up to 0.006 (gaps .3 to 1.5): v from 1.0000 to 1.0003, no value in 0 of 20000
+4 even half plane, contacts set back by up to 0.060 (gaps .3 to 1.5): v from 1.0000 to 1.0355, no value in 0 of 20000
+4 even half plane, contacts set back by up to 0.180 (gaps .3 to 1.5): v from 1.0001 to 1.2411, no value in 0 of 20000
+seconds 38.1

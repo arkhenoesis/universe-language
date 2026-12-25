@@ -1,0 +1,6 @@
+random networks 300 failures of 'same h, 0<=h<=min q': 0   h/min q from 0.0 to 1.0
+tree 01|23, two inner points           q = [0.1289, 0.0607, 0.0607] p = [0.0682, 0.0, 0.0] h = 0.0607
+ring 0-1-2-3 with a hub (flat)         q = [2.7238, 0.6133, 6.7281] p = [2.1105, 0.0, 6.1148] h = 0.6133
+four contacts joined directly (K4)     q = [2.0, 0.3333, 3.1111] p = [2.0, 0.3333, 3.1111] h = 0.0000
+tree signal 0.0 hidden equal weights p [0.0, 0.0]  after +10% in each single part: [0.0, 0.0, 0.0, 0.0, 0.0]
+balanced bridge signal 0.0 hidden equal weights p [1.0, 1.0]  after +10% in each single part: [0.1, -0.1, -0.1, 0.1]

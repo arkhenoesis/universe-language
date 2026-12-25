@@ -1,0 +1,28 @@
+unresolved disc one cell 1.01 lo 3.39e-10 hi 1.00e+00 err 1.0e-09
+unresolved strip one cell 1.1 lo 9.22e-12 hi 1.00e+00 err 1.1e-10
+seed 22 sheets 70 violations 0 unresolved 2 needed the finest mesh 2 | single-R detector fires 14 | 360s
+contrast 1.01              n  12  min lo 3.39e-10  min hi 1.84e-01  median err 6.1e-08  max err 6.6e-07
+contrast 1.1               n  14  min lo 9.22e-12  min hi 2.88e-05  median err 1.9e-07  max err 2.0e-06
+contrast 10                n  12  min lo 1.28e-05  min hi 4.90e-04  median err 4.0e-06  max err 7.0e-04
+contrast 100               n  12  min lo 1.17e-10  min hi 1.46e-05  median err 4.6e-07  max err 7.9e-05
+contrast 10000.0           n  10  min lo 2.59e-05  min hi 1.59e-07  median err 1.4e-07  max err 3.8e-05
+contrast 2                 n  10  min lo 5.97e-06  min hi 4.66e-04  median err 1.9e-06  max err 3.8e-05
+pattern bands              n   9  min lo 1.45e-03  min hi 2.57e-01  median err 1.9e-06  max err 9.2e-05
+pattern contact blob       n   9  min lo 4.07e-05  min hi 1.42e-02  median err 9.8e-07  max err 3.8e-05
+pattern lognormal          n   8  min lo 8.04e-03  min hi 4.26e-01  median err 1.3e-05  max err 7.9e-05
+pattern one cell           n   9  min lo 9.22e-12  min hi 1.10e-05  median err 2.6e-08  max err 1.8e-06
+pattern rim blob           n   8  min lo 2.59e-05  min hi 1.59e-07  median err 6.8e-07  max err 2.4e-05
+pattern rim layer          n   9  min lo 3.28e-02  min hi 2.67e-03  median err 2.9e-07  max err 9.0e-06
+pattern smooth             n   9  min lo 7.25e-02  min hi 2.45e-01  median err 3.8e-08  max err 1.8e-07
+pattern two-phase          n   9  min lo 5.97e-06  min hi 1.46e-05  median err 2.8e-07  max err 7.0e-04
+shape L                    n  14  min lo 5.97e-06  min hi 1.10e-05  median err 1.7e-07  max err 9.2e-05
+shape disc                 n  14  min lo 3.39e-10  min hi 1.59e-07  median err 4.6e-07  max err 7.0e-04
+shape square               n  14  min lo 1.22e-05  min hi 2.88e-05  median err 1.0e-06  max err 2.1e-05
+shape strip                n  14  min lo 9.22e-12  min hi 1.46e-05  median err 2.1e-07  max err 3.8e-05
+shape triangle             n  14  min lo 2.59e-05  min hi 4.90e-04  median err 3.6e-07  max err 1.4e-04
+smallest margins:
+  margin 9.22e-12 err 1.1e-10 margin/err 0 strip one cell 1.1 low side
+  margin 1.17e-10 err 1.1e-11 margin/err 11 strip one cell 100 low side
+  margin 3.39e-10 err 1.0e-09 margin/err 0 disc one cell 1.01 low side
+  margin 1.59e-07 err 2.4e-08 margin/err 7 disc rim blob 10000.0 high side
+  margin 5.97e-06 err 3.0e-09 margin/err 2014 L two-phase 2 low side

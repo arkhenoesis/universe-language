@@ -1,0 +1,6 @@
+K=1.5 two materials: 400 random, negative slope 0, least 0.0097 ; after flipping 0.0091, finer grids 0.0084 0.0082, value there 1.0024 contacts [0.96 1.21 1.29 1.67]
+K=5 two materials: 400 random, negative slope 0, least 0.0001 ; after flipping -0.0001, finer grids 0.0000 0.0001, value there 0.9980 contacts [0.88 0.96 1.08 3.58]
+K=100 two materials: 400 random, negative slope 0, least 0.0003 ; after flipping -0.0000, finer grids -0.0000 0.0000, value there 0.9931 contacts [0.83 3.71 3.75 3.79]
+many values up to 5: path sigma^t negative in 0 of 400 (least 0.0004) ; level path negative in 0 (least -0.0001)
+many values up to 1000: path sigma^t negative in 0 of 400 (least 0.0522) ; level path negative in 0 (least -0.0006)
+seconds 57

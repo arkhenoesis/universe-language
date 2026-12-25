@@ -1,0 +1,3 @@
+two formulas for one core agree: [5.55111512e-17 1.11022302e-16]
+diameter: 19999 sheets, violations beyond 5 err: 0, smallest margin 1.83e-13 (round-off there 5e-14, contrast 6211, high side), single-R detector fires 9816
+layers: 6000 sheets, violations beyond 5 err: 0, smallest margin 1.06e-09 (round-off there 3e-13, contrast 1.162, low side), single-R detector fires 660
