@@ -1,0 +1,6 @@
+no_region n 12 drop -10.1 air -0.0 | ratio sun only 1.16 +- 0.15 | sun+sky 1.01 +- 0.12
+region n 12 drop -10.4 air -2.3 | ratio sun only 1.20 +- 0.14 | sun+sky 1.05 +- 0.11
+region_thin n 12 drop -10.9 air -4.4 | ratio sun only 1.26 +- 0.13 | sun+sky 1.09 +- 0.10
+region_300_calm n 12 drop -10.7 air -3.9 | ratio sun only 1.23 +- 0.02 | sun+sky 1.07 +- 0.01
+none_calm n 12 drop -10.1 air -0.0 | ratio sun only 1.14 +- 0.02 | sun+sky 1.01 +- 0.01
+cold_clouds n 12 drop -10.1 air -0.0 | ratio sun only 0.92 +- 0.12 | sun+sky 0.81 +- 0.09

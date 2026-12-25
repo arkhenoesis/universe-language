@@ -1,0 +1,9 @@
+Bondville IL                       2017-08-21 cover  91% sun height 61 at 18.4 UT | 2023-10-14 cover  47% sun height 41 at 17.0 UT | 2024-04-08 cover 100% sun height 54 at 19.1 UT
+Table Mountain CO                  2017-08-21 cover  96% sun height 57 at 17.8 UT | 2023-10-14 cover  78% sun height 33 at 16.6 UT | 2024-04-08 cover  68% sun height 57 at 18.6 UT
+Desert Rock NV                     2017-08-21 cover  76% sun height 50 at 17.4 UT | 2023-10-14 cover  83% sun height 28 at 16.4 UT | 2024-04-08 cover  52% sun height 55 at 18.3 UT
+Fort Peck MT                       2017-08-21 cover  79% sun height 50 at 17.8 UT | 2023-10-14 cover  56% sun height 26 at 16.6 UT | 2024-04-08 cover  48% sun height 49 at 18.8 UT
+Goodwin Creek MS                   2017-08-21 cover  93% sun height 67 at 18.4 UT | 2023-10-14 cover  62% sun height 46 at 17.1 UT | 2024-04-08 cover  91% sun height 61 at 18.9 UT
+Penn State PA                      2017-08-21 cover  74% sun height 56 at 18.6 UT | 2023-10-14 cover  28% sun height 41 at 17.3 UT | 2024-04-08 cover  91% sun height 47 at 19.3 UT
+Sioux Falls SD                     2017-08-21 cover  88% sun height 58 at 18.0 UT | 2023-10-14 cover  54% sun height 34 at 16.8 UT | 2024-04-08 cover  75% sun height 53 at 18.9 UT
+check Dallas TX (total 2024)       2017-08-21 cover  78% sun height 69 at 18.2 UT | 2023-10-14 cover  80% sun height 45 at 16.9 UT | 2024-04-08 cover 100% sun height 65 at 18.7 UT
+check Albuquerque NM (ring 2023)   2017-08-21 cover  76% sun height 60 at 17.8 UT | 2023-10-14 cover  90% sun height 37 at 16.7 UT | 2024-04-08 cover  77% sun height 61 at 18.5 UT
