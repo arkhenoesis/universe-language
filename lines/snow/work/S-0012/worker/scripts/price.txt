@@ -1,0 +1,43 @@
+1. one hidden bit, products of the rates fixed, drive per loop fixed: no price
+   hidden flips x   0.01: drive 3.18 kT per loop, loops per jump 0.0066, heat per jump 0.0211, product difference 1.20, jumps needed 1.6e+05
+   hidden flips x    0.1: drive 3.18 kT per loop, loops per jump 0.0558, heat per jump 0.1774, product difference 1.20, jumps needed 5.3e+03
+   hidden flips x      1: drive 3.18 kT per loop, loops per jump 0.2170, heat per jump 0.6896, product difference 1.20, jumps needed 8.8e+03
+   hidden flips x     10: drive 3.18 kT per loop, loops per jump 0.3050, heat per jump 0.9694, product difference 1.20, jumps needed 3.7e+05
+   hidden flips x    100: drive 3.18 kT per loop, loops per jump 0.3179, heat per jump 1.0104, product difference 1.20, jumps needed 3.4e+07
+   hidden flips x   1000: drive 3.18 kT per loop, loops per jump 0.3193, heat per jump 1.0147, product difference 1.20, jumps needed 3.3e+09
+   the same with the heat per jump held and a stronger drive (loop slower): k = s [[1,K],[K,1]], s chosen so that heat per jump = 0.2
+   K 5e+00: drive 3.2 kT, loops per jump 0.0621, heat 0.200, jumps needed 4.7e+03
+   K 1e+02: drive 9.2 kT, loops per jump 0.0217, heat 0.200, jumps needed 1.5e+04
+   K 1e+04: drive 18.4 kT, loops per jump 0.0109, heat 0.200, jumps needed 5.2e+04
+   K 1e+06: drive 27.6 kT, loops per jump 0.0072, heat 0.200, jumps needed 1.1e+05
+   K 1e+08: drive 36.8 kT, loops per jump 0.0054, heat 0.200, jumps needed 2.0e+05
+2. one hidden bit, largest / smallest of all 8 rates at most R, products differ by a share of at least q of their mean, drive at least A kT per loop.
+   worst case and middle (random rates in the box) of the jumps needed
+   R    10 q 0.2 A    1: worst found 2e+07 (A 1.0 q 0.21 loops per jump 6.8e-02) | middle 3e+04 (1331 machines) 8s
+   R    10 q 0.2 A    5: worst found 4e+05 (A 5.1 q 0.21 loops per jump 3.2e-01) | middle - (18 machines) 9s
+   R    10 q 0.2 A   20: such a drive does not fit into the box
+   R    10 q 1.0 A    1: worst found 3e+06 (A 1.1 q 1.07 loops per jump 2.3e-02) | middle 1e+04 (628 machines) 13s
+   R    10 q 1.0 A    5: worst found 2e+04 (A 5.1 q 1.05 loops per jump 2.9e-01) | middle - (7 machines) 15s
+   R    10 q 1.0 A   20: such a drive does not fit into the box
+   R   100 q 0.2 A    1: worst found 3e+10 (A 0.9 q 0.29 loops per jump 5.4e-03) | middle 2e+04 (1889 machines) 25s
+   R   100 q 0.2 A    5: worst found 1e+08 (A 5.0 q 0.21 loops per jump 2.7e-01) | middle 7e+03 (432 machines) 28s
+   R   100 q 0.2 A   20: such a drive does not fit into the box
+   R   100 q 1.0 A    1: worst found 7e+09 (A 1.0 q 1.37 loops per jump 3.0e-03) | middle 1e+04 (1384 machines) 35s
+   R   100 q 1.0 A    5: worst found 9e+06 (A 5.0 q 1.02 loops per jump 1.3e-02) | middle 3e+03 (304 machines) 37s
+   R   100 q 1.0 A   20: such a drive does not fit into the box
+   R  1000 q 0.2 A    1: worst found 3e+14 (A 1.0 q 0.22 loops per jump 7.3e-04) | middle 4e+04 (2090 machines) 47s
+   R  1000 q 0.2 A    5: worst found 3e+10 (A 5.3 q 2.00 loops per jump 3.2e-04) | middle 1e+04 (902 machines) 52s
+   R  1000 q 0.2 A   20: worst found 2e+08 (A 20.8 q 0.19 loops per jump 5.0e-01) | middle - (0 machines) 53s
+   R  1000 q 1.0 A    1: worst found 6e+13 (A 1.0 q 1.85 loops per jump 1.4e-04) | middle 2e+04 (1701 machines) 61s
+   R  1000 q 1.0 A    5: worst found 8e+10 (A 5.1 q 1.99 loops per jump 6.0e-04) | middle 6e+03 (734 machines) 65s
+   R  1000 q 1.0 A   20: worst found 4e+06 (A 21.3 q 1.08 loops per jump 5.0e-01) | middle - (0 machines) 66s
+3. visible loop, every loop pays the full drive (ratio e^A): loops needed, exact binomial
+   A =  0.25 kT: arrow seen (even chance / 9 in 10): 588 / 1191 loops; an even split shuts out this drive from 598 loops on
+   A =  0.50 kT: arrow seen (even chance / 9 in 10): 152 / 306 loops; an even split shuts out this drive from 156 loops on
+   A =  1.00 kT: arrow seen (even chance / 9 in 10): 43 / 85 loops; an even split shuts out this drive from 42 loops on
+   A =  1.88 kT: arrow seen (even chance / 9 in 10): 17 / 29 loops; an even split shuts out this drive from 14 loops on
+   A =  2.73 kT: arrow seen (even chance / 9 in 10): 10 / 17 loops; an even split shuts out this drive from 8 loops on
+   A =  5.00 kT: arrow seen (even chance / 9 in 10): 10 / 10 loops; an even split shuts out this drive from 4 loops on
+   A = 20.00 kT: arrow seen (even chance / 9 in 10): 10 / 10 loops; an even split shuts out this drive from 2 loops on
+   ClC-0, drive 6.7 kJ/mol = 2.73 kT, 113 loops, 106 in the driven direction: chance of so few with full pay 5.4e-01; share that fits best 0.94; arrow seen beforehand with chance 1.00
+   ClC-0, drive 4.6 kJ/mol = 1.88 kT, 17 loops, 8 in the driven direction: chance of so few with full pay 1.1e-04; share that fits best 0.47; arrow seen beforehand with chance 0.60

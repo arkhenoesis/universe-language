@@ -1,0 +1,25 @@
+pair law by hand: f(0 then 1) - f(1 then 0) = -(J/F)(u0d0-u1d1) phi1(s) phi0(t): 300 machines, largest error / largest density 5.0e-15
+balanced machines: largest arrow of a pair 4.4e-29
+3000 random machines (10 25 50 75 90 percent): heat per jump 0.00426 0.0283 0.133 0.457 0.999 | jumps needed, n = 18/arrow: 3.47e+03 1.19e+04 6.52e+04 6.05e+05 7.68e+06
+  n x heat x (relative difference of products)^2: 1.91e+03 3.32e+03 6.21e+03 1.32e+04 2.79e+04 | arrow / heat: 9.05e-05 0.000539 0.00261 0.0096 0.0254
+  heat 0.003 to 0.01, product difference 0.1 to 0.3:   18 machines, jumps needed 1.01e+07 2e+07 3.38e+07 7.57e+07 2.08e+08
+  heat 0.003 to 0.01, product difference 0.7 to 1.5:   68 machines, jumps needed 2.97e+05 4.43e+05 9.48e+05 2.93e+06 6.52e+06
+  heat 0.030 to 0.10, product difference 0.1 to 0.3:   49 machines, jumps needed 7.46e+05 1.41e+06 2.63e+06 4.98e+06 1.36e+07
+  heat 0.030 to 0.10, product difference 0.7 to 1.5:  202 machines, jumps needed 2.43e+04 4.27e+04 9.78e+04 2.08e+05 4.27e+05
+  heat 0.300 to 1.00, product difference 0.1 to 0.3:   56 machines, jumps needed 1.55e+05 2.41e+05 5.19e+05 9.1e+05 1.52e+06
+  heat 0.300 to 1.00, product difference 0.7 to 1.5:  273 machines, jumps needed 4.26e+03 6.24e+03 1.4e+04 2.66e+04 5.43e+04
+  heat 1.000 to 3.00, product difference 0.1 to 0.3:   27 machines, jumps needed 1.19e+05 2.18e+05 3.62e+05 6.62e+05 1.16e+06
+  heat 1.000 to 3.00, product difference 0.7 to 1.5:  110 machines, jumps needed 2.05e+03 4.7e+03 9.63e+03 1.87e+04 3.77e+04
+whole record against pairs, and is n = 18/arrow right? 12 machines, 300 records of 1500 jumps each
+  heat 0.758 arrow of pairs 0.0031, whole record 0.0031 | errors at 1500 jumps: by formula sqrt(n arrow/2) 1.53, pairs measured 1.52, whole record 1.52
+  heat 0.112 arrow of pairs 0.0033, whole record 0.0056 | errors at 1500 jumps: by formula sqrt(n arrow/2) 1.58, pairs measured 1.87, whole record 2.04
+  heat 0.107 arrow of pairs 0.0022, whole record 0.0021 | errors at 1500 jumps: by formula sqrt(n arrow/2) 1.28, pairs measured 1.23, whole record 1.23
+  heat 0.193 arrow of pairs 0.0020, whole record 0.0023 | errors at 1500 jumps: by formula sqrt(n arrow/2) 1.23, pairs measured 1.33, whole record 1.35
+  heat 2.560 arrow of pairs 0.0172, whole record 0.0170 | errors at 1500 jumps: by formula sqrt(n arrow/2) 3.59, pairs measured 3.48, whole record 3.47
+  heat 0.205 arrow of pairs 0.0196, whole record 0.0202 | errors at 1500 jumps: by formula sqrt(n arrow/2) 3.84, pairs measured 4.07, whole record 4.08
+  heat 0.474 arrow of pairs 0.0236, whole record 0.0252 | errors at 1500 jumps: by formula sqrt(n arrow/2) 4.21, pairs measured 3.97, whole record 4.02
+  heat 1.115 arrow of pairs 0.0700, whole record 0.0804 | errors at 1500 jumps: by formula sqrt(n arrow/2) 7.25, pairs measured 7.29, whole record 7.64
+  heat 1.085 arrow of pairs 0.0087, whole record 0.0093 | errors at 1500 jumps: by formula sqrt(n arrow/2) 2.56, pairs measured 2.49, whole record 2.49
+  heat 0.198 arrow of pairs 0.0040, whole record 0.0040 | errors at 1500 jumps: by formula sqrt(n arrow/2) 1.73, pairs measured 1.55, whole record 1.57
+  heat 0.434 arrow of pairs 0.0063, whole record 0.0067 | errors at 1500 jumps: by formula sqrt(n arrow/2) 2.17, pairs measured 2.11, whole record 2.13
+  heat 1.224 arrow of pairs 0.0090, whole record 0.0091 | errors at 1500 jumps: by formula sqrt(n arrow/2) 2.60, pairs measured 2.51, whole record 2.51

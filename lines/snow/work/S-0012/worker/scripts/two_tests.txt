@@ -1,0 +1,15 @@
+balanced machines: most negative weight 1.4e-08
+
+ANY RATES: 1500 machines; weight below 0 somewhere: 47 percent
+  heat per jump 0.00-0.01 ( 222):  n=1000: arrow   0, stays   0, stays only   0, any   0 %;  n=10000: arrow   0, stays   0, stays only   0, any   0 %;  n=100000: arrow   6, stays   0, stays only   0, any   6 %;
+  heat per jump 0.01-0.10 ( 444):  n=1000: arrow   0, stays   0, stays only   0, any   0 %;  n=10000: arrow  10, stays   0, stays only   0, any  10 %;  n=100000: arrow  48, stays   0, stays only   0, any  48 %;
+  heat per jump 0.10-0.50 ( 512):  n=1000: arrow   3, stays   0, stays only   0, any   3 %;  n=10000: arrow  31, stays   4, stays only   4, any  35 %;  n=100000: arrow  71, stays  37, stays only  11, any  82 %;
+  heat per jump 0.50-1.50 ( 254):  n=1000: arrow   5, stays   9, stays only   9, any  14 %;  n=10000: arrow  48, stays  61, stays only  34, any  82 %;  n=100000: arrow  82, stays  77, stays only  12, any  94 %;
+  heat per jump 1.50-99.00 (  68):  n=1000: arrow  10, stays  74, stays only  72, any  82 %;  n=10000: arrow  49, stays  91, stays only  49, any  97 %;  n=100000: arrow  84, stays  94, stays only  15, any  99 %;
+
+EQUAL PRODUCTS: 679 machines; weight below 0 somewhere: 50 percent
+  heat per jump 0.00-0.01 (  69):  n=1000: arrow   0, stays   0, stays only   0, any   0 %;  n=10000: arrow   0, stays   0, stays only   0, any   0 %;  n=100000: arrow   0, stays   0, stays only   0, any   0 %;
+  heat per jump 0.01-0.10 ( 166):  n=1000: arrow   0, stays   0, stays only   0, any   0 %;  n=10000: arrow   0, stays   0, stays only   0, any   0 %;  n=100000: arrow   0, stays   0, stays only   0, any   0 %;
+  heat per jump 0.10-0.50 ( 196):  n=1000: arrow   0, stays   0, stays only   0, any   0 %;  n=10000: arrow   0, stays   9, stays only   9, any   9 %;  n=100000: arrow   0, stays  33, stays only  33, any  33 %;
+  heat per jump 0.50-1.50 ( 173):  n=1000: arrow   0, stays  13, stays only  13, any  13 %;  n=10000: arrow   0, stays  70, stays only  70, any  70 %;  n=100000: arrow   0, stays  79, stays only  79, any  79 %;
+  heat per jump 1.50-99.00 (  75):  n=1000: arrow   0, stays  76, stays only  76, any  76 %;  n=10000: arrow   0, stays  89, stays only  89, any  89 %;  n=100000: arrow   0, stays  92, stays only  92, any  92 %;

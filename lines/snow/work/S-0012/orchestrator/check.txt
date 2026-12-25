@@ -1,0 +1,5 @@
+ClC-0, second row: chance of 9 or more of 17 loops against the drive, if every loop paid in full: 1 in 10169
+flips x1     heat per jump 0.338  arrow per pair 1.07e-03  pairs for 3 errors (18/arrow) 1.7e+04  (sum of law 1.0017)
+flips x10    heat per jump 0.479  arrow per pair 2.47e-05  pairs for 3 errors (18/arrow) 7.3e+05  (sum of law 1.0009)  arrow fell by 43
+flips x100   heat per jump 0.500  arrow per pair 2.72e-07  pairs for 3 errors (18/arrow) 6.6e+07  (sum of law 1.0011)  arrow fell by 91
+flips x1000  heat per jump 0.502  arrow per pair 2.75e-09  pairs for 3 errors (18/arrow) 6.5e+09  (sum of law 1.0014)  arrow fell by 99

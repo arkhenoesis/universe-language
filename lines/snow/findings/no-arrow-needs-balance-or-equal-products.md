@@ -7,7 +7,7 @@ assumes: []
 depends: []
 corrects: ["clm-bgghce3k"]
 answers: ["qst-tzx85afv"]
-evidence: ["work/S-0011/orchestrator/converse.md", "work/S-0011/orchestrator/proof.md", "work/S-0011/worker/push.md", "work/S-0011/record.md", "work/S-0011/critic/critique_proof.md", "work/S-0011/critic/check_zero.py", "work/S-0011/critic/check_zero.out", "work/S-0011/critic/check_push.py", "work/S-0011/critic/check_push.out", "work/S-0011/digger/scripts/arrow_products.py", "work/S-0011/digger/scripts/arrow_products.txt", "work/S-0011/orchestrator/converse.py", "work/S-0011/orchestrator/converse.txt", "work/S-0011/orchestrator/check_worker.py", "work/S-0011/orchestrator/check_worker.txt", "work/S-0011/digger/prior_art_push.md"]
+evidence: ["work/S-0011/orchestrator/converse.md", "work/S-0011/orchestrator/proof.md", "work/S-0011/worker/push.md", "work/S-0011/record.md", "work/S-0011/critic/critique_proof.md", "work/S-0011/critic/check_zero.py", "work/S-0011/critic/check_zero.out", "work/S-0011/critic/check_push.py", "work/S-0011/critic/check_push.out", "work/S-0011/digger/scripts/arrow_products.py", "work/S-0011/digger/scripts/arrow_products.txt", "work/S-0011/orchestrator/converse.py", "work/S-0011/orchestrator/converse.txt", "work/S-0011/orchestrator/check_worker.py", "work/S-0011/orchestrator/check_worker.txt", "work/S-0011/digger/prior_art_push.md", "work/S-0012/worker/idea.md", "work/S-0012/orchestrator/check.py", "work/S-0012/orchestrator/check.txt"]
 plan: null
 work: [{"part": "idea of the main statement, search of the literature", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "case of one hidden bit, size of the sign, side effects of a push", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "question, proof, own check, writing", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "critic, conditions, counterexample, correction of the older claim", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}]
 ---
@@ -24,7 +24,7 @@ A push that acts on the switch alone narrows the hiding place further: an engine
 
 ## Scope
 
-A proof about model machines with constant rates and endless records without missed jumps. **The arrow can be as small as one likes at a fixed heat, and a record without an arrow never proves balance,** since the watcher cannot see whether the products differ. Equal products are needed for a blind record, but with three or more hidden states they are not enough.
+A proof about model machines with constant rates and endless records without missed jumps. **The arrow can be as small as one likes at a fixed heat, and a record without an arrow never proves balance,** since the watcher cannot see whether the products differ. Even if they differ clearly, the arrow fades when the hidden flips are fast: with one hidden bit and hidden flips s times faster it falls like 1/s^2, while the heat stays. So no number of jumps excludes an engine unless the speed of the hidden flips is known to be bounded. Equal products are needed for a blind record, but with three or more hidden states they are not enough.
 
 The sentence on pushes holds if the push leaves the hidden flips alone, in all machines that are compared. If it may also change them it is false: then a machine in balance can give the same answers as a driven one. The switch alone cannot confirm a clean push.
 

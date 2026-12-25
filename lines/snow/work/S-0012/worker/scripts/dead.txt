@@ -1,0 +1,28 @@
+dead time in mean stays : arrow (nats per jump) with rule EVEN, with READING ORDER
+memoryless                         heat 0.000 | 0.00: -4.7e-06 -4.7e-06 | 0.05: -7.5e-06 -7.7e-06 | 0.20: -1.9e-06 +1.1e-07 | 0.50: -1.4e-05 -1.7e-05 | 1.00: -3.9e-06 +8.6e-06 | kept 0.23, error 3e-05
+blind, u 2,1 d 1,2                 heat 0.814 | 0.00: +5.5e-06 +5.5e-06 | 0.05: -1.9e-06 -1.6e-06 | 0.20: -5.6e-07 -6.9e-06 | 0.50: -1.7e-05 +3.9e-06 | 1.00: -3.7e-06 -4.5e-05 | kept 0.23, error 3e-05
+bursts in balance                  heat 0.000 | 0.00: -7.8e-06 -7.8e-06 | 0.05: +2.7e-07 +6.4e-07 | 0.20: +2.3e-06 +8.9e-06 | 0.50: -9.9e-06 -4.3e-06 | 1.00: +7.7e-06 +6.8e-05 | kept 0.13, error 6e-05
+balance, random 0                  heat -0.000 | 0.00: -2.0e-06 -2.0e-06 | 0.05: +1.5e-06 +1.2e-06 | 0.20: -8.6e-06 -1.2e-05 | 0.50: +1.8e-05 +1.6e-05 | 1.00: -2.4e-05 -1.2e-05 | kept 0.22, error 3e-05
+balance, random 1                  heat 0.000 | 0.00: -2.4e-06 -2.4e-06 | 0.05: -1.9e-06 -1.0e-06 | 0.20: +2.1e-07 +6.0e-06 | 0.50: +2.3e-05 +9.3e-06 | 1.00: -8.7e-06 -6.1e-06 | kept 0.21, error 3e-05
+balance, random 2                  heat -0.000 | 0.00: -6.7e-06 -6.7e-06 | 0.05: +3.8e-07 +2.5e-06 | 0.20: +2.4e-05 +2.4e-05 | 0.50: +2.3e-05 +4.7e-05 | 1.00: -1.9e-04 -2.8e-04 | kept 0.02, error 4e-04
+balance, random 3                  heat 0.000 | 0.00: -8.4e-07 -8.4e-07 | 0.05: -1.0e-05 -1.0e-05 | 0.20: -1.8e-05 -1.8e-05 | 0.50: -3.2e-05 -8.4e-06 | 1.00: -2.4e-05 -4.7e-05 | kept 0.20, error 4e-05
+balance, random 4                  heat 0.000 | 0.00: +1.0e-05 +1.0e-05 | 0.05: -3.4e-06 -1.6e-06 | 0.20: +2.8e-05 +2.3e-05 | 0.50: -3.0e-05 +7.9e-06 | 1.00: +8.4e-05 +1.1e-04 | kept 0.04, error 2e-04
+balance, random 5                  heat 0.000 | 0.00: -7.5e-06 -7.5e-06 | 0.05: +1.1e-05 +1.1e-05 | 0.20: -3.7e-06 -6.0e-06 | 0.50: -3.5e-05 -2.0e-05 | 1.00: -8.0e-06 +1.1e-04 | kept 0.16, error 5e-05
+balance, random 6                  heat -0.000 | 0.00: -3.5e-06 -3.5e-06 | 0.05: -9.7e-06 -9.9e-06 | 0.20: +1.3e-05 +2.0e-05 | 0.50: +3.8e-06 +3.5e-05 | 1.00: +7.0e-07 -1.3e-05 | kept 0.18, error 4e-05
+balance, random 7                  heat 0.000 | 0.00: -7.5e-06 -7.5e-06 | 0.05: -5.6e-06 -5.3e-06 | 0.20: -1.6e-05 -1.3e-05 | 0.50: +1.3e-05 +1.8e-05 | 1.00: +1.1e-06 +7.1e-05 | kept 0.12, error 6e-05
+balance, random 8                  heat 0.000 | 0.00: -3.0e-06 -3.0e-06 | 0.05: +7.4e-06 +7.4e-06 | 0.20: +4.9e-06 +1.7e-05 | 0.50: +4.3e-06 +8.1e-07 | 1.00: +1.3e-04 +5.9e-04 | kept 0.02, error 3e-04
+driven, random 0                   heat 0.278 | 0.00: -2.0e-06 -2.0e-06 | 0.05: +1.1e-05 +1.0e-05 | 0.20: -9.7e-06 -8.2e-06 | 0.50: -3.2e-05 -6.4e-05 | 1.00: -6.9e-05 -5.2e-04 | kept 0.02, error 3e-04
+driven, random 1                   heat 0.832 | 0.00: +2.0e-04 +2.0e-04 | 0.05: +5.5e-05 +5.4e-05 | 0.20: +1.0e-05 +9.2e-06 | 0.50: -2.1e-05 -1.8e-05 | 1.00: +7.2e-05 +5.0e-05 | kept 0.15, error 5e-05
+driven, random 2                   heat 1.555 | 0.00: -7.7e-06 -7.7e-06 | 0.05: -2.2e-06 -2.3e-06 | 0.20: +1.2e-06 +3.1e-06 | 0.50: -2.6e-05 -2.8e-05 | 1.00: -1.8e-05 +1.2e-04 | kept 0.16, error 5e-05
+driven, random 3                   heat 0.155 | 0.00: +1.6e-02 +1.6e-02 | 0.05: +1.0e-02 +1.0e-02 | 0.20: +1.3e-03 +1.0e-03 | 0.50: +2.3e-05 +1.3e-05 | 1.00: -9.7e-07 -3.3e-05 | kept 0.13, error 6e-05
+driven, random 4                   heat 0.485 | 0.00: +8.0e-04 +8.0e-04 | 0.05: +5.0e-04 +5.0e-04 | 0.20: +9.7e-05 +1.0e-04 | 0.50: -1.5e-05 +1.1e-05 | 1.00: -3.3e-05 -2.8e-05 | kept 0.19, error 4e-05
+driven, random 5                   heat 0.560 | 0.00: +6.0e-04 +6.0e-04 | 0.05: +2.8e-04 +2.8e-04 | 0.20: +2.6e-05 +2.8e-05 | 0.50: -2.4e-05 -2.1e-05 | 1.00: -2.3e-05 -4.9e-05 | kept 0.09, error 8e-05
+driven, random 6                   heat 0.641 | 0.00: +7.1e-03 +7.1e-03 | 0.05: +2.3e-03 +2.3e-03 | 0.20: +3.4e-05 +3.4e-05 | 0.50: -1.9e-06 +2.1e-06 | 1.00: -8.0e-06 +3.4e-05 | kept 0.21, error 3e-05
+driven, random 7                   heat 2.062 | 0.00: +1.6e-03 +1.6e-03 | 0.05: +3.9e-04 +3.9e-04 | 0.20: +1.9e-05 +6.2e-06 | 0.50: +2.3e-05 +3.6e-05 | 1.00: -9.5e-06 +1.9e-06 | kept 0.18, error 4e-05
+driven, random 8                   heat 0.193 | 0.00: +2.8e-04 +2.8e-04 | 0.05: +1.4e-04 +1.4e-04 | 0.20: -2.3e-06 -3.2e-06 | 0.50: -1.4e-05 -8.9e-06 | 1.00: -2.7e-06 +1.4e-05 | kept 0.22, error 3e-05
+
+memoryless switch a = b = 1, stays that remain: distance of their law from every mixture of falling exponentials with weights >= 0
+  dead time 0.05: at least 0.0e+00 nats per stay, stays needed for 3 errors 4e+12
+  dead time 0.20: at least 0.0e+00 nats per stay, stays needed for 3 errors 4e+12
+  dead time 0.50: at least 0.0e+00 nats per stay, stays needed for 3 errors 4e+12
+  dead time 1.00: at least 0.0e+00 nats per stay, stays needed for 3 errors 4e+12
