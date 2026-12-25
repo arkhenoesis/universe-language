@@ -43,14 +43,15 @@ Let each answer have a chance. Take exactly three signs and whole sizes. Zero ch
 
 ## Plus, minus and one more
 
-Keep plus and minus as they are. Add one sign C, with whole sizes. Zero changes nothing, equal signs add, order and grouping are free, and each sum has finitely many answers.
+Keep plus and minus as they are. Add one sign C. Sizes are again all whole numbers, all fractions or all real numbers. Zero changes nothing, equal signs add, order and grouping are free. A sum may have several answers, even endlessly many.
 
 1. +1 and -1 give 0. So +1 added to (-1 + C1) gives only C1.
-2. Adding +1 to zero, a plus or a minus never gives a C. So every answer of -1 + C1 has sign C. Likewise +1 + C1.
-3. Could -1 + C1 give C3? By step 1, +1 + C3 would then be C1. But C3 = C1 + C2, so it is also (+1 + C1) + C2: a C larger than C2. The same for any size above 1, and for +1 + C1. So both give C1, and larger C, sums of C1, stay too.
-4. Suppose some C + y could be 0. Adding +1 changes nothing there. So +1, +2, +3, ... would be answers too, without end. We excluded that.
+2. Adding +1 to zero, a plus or a minus never gives a C. So every answer of -1 + C1 is a C. The same holds for every other plus, minus and C.
+3. Two C make a larger C. So no sum with a C in it can give 0: C never cancels.
+4. Could -1 make C3 out of C5? C5 is C2 + C3. -1 and C2 give some C. With C3 it is larger than C3. So no plus or minus makes a C smaller.
+5. Could one make a C larger? Then its opposite would make that C smaller again. So every C stays as it is.
 
-So C swallows both and never cancels.
+So C swallows both. The same holds for any finite number of new signs, if each sum has only finitely many answers ([proof](S-0012/orchestrator/swallow.md)).
 
 ## And nature?
 
