@@ -59,6 +59,7 @@ The lead gives each helper a brief of at most one page, and each helper an own f
 4. **Plan,** for real data: try it on invented data, let it be attacked, lock it in `plans/`, then open the data once.
 5. **Work,** one attack, one repair.
 6. **Record:** result, limits, what failed, what it cost. A [finding](../CONTRIBUTING.md) only if it is strong.
+7. **A paper?** If it could interest people outside, say so in the record in one line. Main keeps [the list of papers](../papers/README.md); the writing is done in your line, and nothing goes out without your yes.
 
 One question at a time. Every five questions: one page that looks back. [Habits](habits.md) lists the mistakes that were already made.
 

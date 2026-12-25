@@ -143,6 +143,7 @@ Your own lines cannot confirm each other, and only a few items per person are re
 | --- | --- |
 | `knowledge/` | what we think: claims, questions, overviews |
 | `record/` | why we think it: findings, checks, decisions |
+| `papers/` | what could become a scientific paper, and [how far it is](papers/CATALOGUE.md) |
 | `docs/` | the rules in detail: [lines](docs/lines.md), [evidence](docs/evidence.md), [harvest](docs/harvest.md), [credit](docs/credit.md) |
 | `practice/` | how we do it at the moment |
 | `tools/` | one program in plain Python, nothing to install |
