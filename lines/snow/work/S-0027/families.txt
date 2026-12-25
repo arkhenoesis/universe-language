@@ -1,0 +1,72 @@
+clm-26vw976x 5 clm-3ukb5c4r clm-8c9gdyh6 clm-h9tu9q6v clm-mspv64hk clm-ya2enm2v
+clm-3sq9h8sr 0
+clm-7r3kva29 0
+clm-tyk37up9 1 clm-t5ck7ueb
+clm-v5u7qxug 2 clm-7r3kva29 clm-nqrff3xj
+clm-a9n52t2h 1 clm-65gsgrzg
+clm-bw79ry4v 6 clm-2c5kr6uw clm-3ru33gg9 clm-6yeknruy clm-9csz2hhy clm-uhtrvyvf clm-v7grhjc7
+clm-c3zuj24g 0
+clm-fn9ndfe6 8 clm-3ru33gg9 clm-6azpv78x clm-6yeknruy clm-bw79ry4v clm-gyhdjjjr clm-jybypyey clm-mxwuj9w2 clm-v7grhjc7
+clm-j74b35b3 2 clm-da46chmv clm-pcztkm8w
+clm-mzqtmmd9 4 clm-65gsgrzg clm-a9n52t2h clm-mvpenera clm-qzvyb4cv
+clm-pec7rxmq 1 clm-5a5c2ne5
+clm-rfkkpv4c 0
+clm-zatqhs3w 2 clm-5mchabqp clm-xu95c2x5
+clm-zg5bkxxs 4 clm-awpyzfc9 clm-j9hfj6gk clm-su7weyhh clm-zdd8axth
+clm-c5s97wvy 0
+clm-93qktk6e 5 clm-3a4w2afr clm-6wnp44u7 clm-n4x85pyx clm-w3sfjt2w clm-zgeu9h74
+clm-983pdy2n 0
+clm-j9hfj6gk 1 clm-d9r43n37
+clm-kaa9hh5y 6 clm-47wk68j7 clm-6wnp44u7 clm-b756n2yz clm-hswp2vqz clm-rzcz32sa clm-zgeu9h74
+clm-p3j8eh5y 0
+clm-vgs3nshd 4 clm-42t6n6ra clm-hzbbpen7 clm-tj26ncwb clm-twyc887h
+clm-dxap27tk 1 clm-qwxgtmfq
+clm-gy5p6cy5 8 clm-4psf3hn7 clm-5a5c2ne5 clm-c8jbnqsq clm-fgapbphr clm-mxwuj9w2 clm-qd9bwk8k clm-qpd8krxr clm-xubm3mrk
+clm-mxwuj9w2 10 clm-3c2e7u4q clm-5mchabqp clm-6yeknruy clm-7h28gfsd clm-bw79ry4v clm-c9vt87b8 clm-gyhdjjjr clm-jh4k7pwg clm-rfkkpv4c clm-wuvnbstb
+clm-3et57x44 1 clm-wvszrchw
+clm-4zc8zrh9 2 clm-ce6wzwez clm-m3gdwj56
+clm-6wu3euzz 0
+clm-afz3uuvd 4 clm-6e3ndaj4 clm-ahgnp3jg clm-xubm3mrk clm-y8kt55rj
+clm-b3jx6ymj 7 clm-2bkwaa8n clm-db5bjcn5 clm-fax993s8 clm-gd7ebjvw clm-m3gdwj56 clm-qz8yp9az clm-v7nzd2fq
+clm-bfsd2cvf 1 clm-merkceba
+clm-bz62s7n6 4 clm-2n3ay7yf clm-2pbsuev5 clm-5jakydgh clm-dtuvkevr
+clm-mkm5h8km 5 clm-a9fyfrg9 clm-bfsd2cvf clm-hf789bd9 clm-td5uzca5 clm-vfgqq3y5
+clm-td5uzca5 2 clm-bfsd2cvf clm-r2thzhvt
+clm-uhpjbew9 4 clm-6f8rmqpu clm-9q4efwhr clm-ernj8d68 clm-kkm6mzs7
+clm-zmdvhb8k 1 clm-qd9bwk8k
+clm-2apu5a6m 4 clm-pfvcqbwy clm-tth92bww clm-upcacjnf clm-wtw62skg
+clm-3k6ja6uc 3 clm-g5qf5d7v clm-szxuu2eq clm-w2aa8zw8
+clm-bgghce3k 0
+clm-n6v9c3se 2 clm-2apu5a6m clm-4psf3hn7
+clm-pt7vmg5d 1 clm-9d4jgck3
+clm-vfgqq3y5 1 clm-merkceba
+clm-wtztfznu 2 clm-bvt5h8bc clm-gyzcmshd
+clm-bebpyxbs 0
+clm-bphjj664 5 clm-52cefsnq clm-d89cwuct clm-qczk28zj clm-shp925dj clm-weqyq426
+clm-evwnyd9t 3 clm-7kwje64g clm-b4xxwnud clm-z4ymhgf5
+clm-s5ce7tdu 2 clm-2pbsuev5 clm-jxqwzgv3
+clm-5etcvs9c 4 clm-7g6ppuk3 clm-bta6wm9k clm-quafer8t clm-tcuafn4f
+clm-6ycceke9 4 clm-5fcksg89 clm-69mprc3h clm-mvkrxega clm-pm9358dx
+clm-85az8sar 2 clm-bzy2r73d clm-hqn7mkuy
+clm-a93ck8bq 10 clm-548ugfgj clm-8n689hc3 clm-a7d58w3a clm-b2yhy5r9 clm-b6na67jf clm-bgghce3k clm-ntxus7rv clm-weqyq426 clm-ymvqdxzj clm-za8wfhar
+clm-bq4nq8ex 3 clm-78e4x5p2 clm-waz6qpp2 clm-whr84rzd
+clm-en9h4st2 5 clm-37vfpgpa clm-hmmwgm7j clm-hqn7mkuy clm-rqmn7pcj clm-shp925dj
+clm-ps3gfrj3 5 clm-5etcvs9c clm-5g8cq3ad clm-cy2c27x4 clm-hds66b9j clm-ncauv4up
+clm-qd9bwk8k 1 clm-4psf3hn7
+clm-zvdqc5vq 1 clm-548ugfgj
+clm-zy8s4uvu 7 clm-37vfpgpa clm-582v34db clm-6ycceke9 clm-axnuecvm clm-ewgq8wbx clm-sfcebw9r clm-vue72d89
+clm-24ewwq7j 2 clm-kbnqrq8x clm-s862emys
+clm-6v35xrfv 13 clm-2az3h9ey clm-37wkxwug clm-9u6spukj clm-bx828p57 clm-dj6ktwey clm-dxcwmzty clm-hkyz68vy clm-pcq6jumr clm-s862emys clm-wvd525af clm-xvyfy43n clm-y2rt84xs clm-yzntwwju
+clm-72hrdc45 12 clm-3q8z8usq clm-8cwjt8we clm-98p8ccgy clm-bpbmnw5k clm-buweduzf clm-c35zxcy2 clm-grtsfeu7 clm-jx7gb7zv clm-ka5vegav clm-kyufky3j clm-qrdzhz8m clm-yz4q22ph
+clm-ahgnp3jg 3 clm-eymznxxk clm-uhtrvyvf clm-y8kt55rj
+clm-exavkdwc 0
+clm-gjb77af6 6 clm-c6e978yk clm-ffwwtkmb clm-guxjh8wd clm-sqe2h8dg clm-vg5amuka clm-vjprmwny
+clm-gm7mcakq 3 clm-4np4v7yf clm-hasjk98x clm-shg9we23
+clm-grtsfeu7 7 clm-3q8z8usq clm-9u6spukj clm-buweduzf clm-bx828p57 clm-khsdz49k clm-mp94n7ag clm-xvyfy43n
+clm-qrdzhz8m 4 clm-7gz9qqd5 clm-8cwjt8we clm-grtsfeu7 clm-p7n4wr73
+clm-qwkqagac 2 clm-24ewwq7j clm-kmm94wtp
+clm-rg3ge7rj 5 clm-6v35xrfv clm-jqmqm5uz clm-pc9thp59 clm-s862emys clm-zheqcecr
+clm-s862emys 8 clm-a2xn9nzt clm-c335gkag clm-eguencdm clm-fawtckws clm-mp94n7ag clm-re69bhbw clm-zheqcecr clm-zt5f6tqk
+clm-y8kt55rj 3 clm-e38eahx4 clm-eymznxxk clm-quvmfnwu
+clm-yw27zptm 10 clm-2bb69sah clm-2f8fjad8 clm-37sqsqyw clm-7ef6zgtd clm-fwctautq clm-guxjh8wd clm-kkm6mzs7 clm-r5ajyghc clm-tr4jzs84 clm-uhpjbew9
+core 71 pairs 245 bytes [66828, 59887, 60524]
