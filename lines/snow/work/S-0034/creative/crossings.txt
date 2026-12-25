@@ -1,0 +1,7 @@
+true  misread  per daughter  half the sum  share of places with a mirror
+20.5        0          10.3          20.5        1.00
+38.5        0          19.3          38.6        1.00
+20.5       18          19.2          38.5        0.36
+map length if a daughter shows 19.3 crossings: 1930.0 cM
+map length if a mother cell shows 20.5 crossings: 1025.0 cM
+19.3 x 50 = 965.0   12.4 x 50 = 620.0 (printed: 962.5 and 614.8)

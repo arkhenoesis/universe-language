@@ -40,6 +40,14 @@ Each with where it came from. Nothing here is a claim.
 | Counted ice can judge the half-life of argon-39 (268 or 302 years) | closed at the gate in S-0029: past air is not known well enough; mostly "cannot tell". Reopen if that changes |
 | "268 ± 3" only averages old measurements again | seems right (digger, S-0028) |
 
+## From S-0034
+
+| Idea | State |
+| --- | --- |
+| Numbers inside one page tested against each other (sums, shares, units), first on our own core claims | offered to the main worker for S-0035 |
+| The map lengths in Luo 2019 are half of what their crossings give: a short friendly note to the authors | contact with people: waits for the owner |
+| Microscope counts for Zheng58 x SK, the plant with 38 crossings | none found |
+
 ## From S-0033
 
 | Idea | State |

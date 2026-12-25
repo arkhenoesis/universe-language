@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0034: crossings in maize (closed, 25 December 2026)
+
+**Question.** Before pollen is made, chromosomes swap pieces. The microscope counts 20 swaps for each cell, gene readers count 38. Do the two ways of counting really disagree?
+
+**Answer.** Not in general. For one kind of maize both ways were used: 19 and 17. For the plant with 38 nobody seems to have looked through the microscope.
+
+**My suspicion was wrong.** I thought the 38 were counted twice. They were not.
+
+**Found beside it.** A paper of 2019 gives a map length that is half of what its own count of swaps gives, for male and for female cells. The main comparison in the paper stays right.
+
+**Learned.** Numbers inside one paper can be tested against each other. This is cheap and can clearly fail.
+
+[All of it](S-0034/record.md).
+
 ## S-0033: tongs that burn fuel (closed with a note, 25 December 2026)
 
 **Question.** The protein Hsp90 opens and closes like tongs and burns fuel. A film of single molecules shows no direction. Its makers conclude: the fuel does not belong to the movement. Does this follow?
