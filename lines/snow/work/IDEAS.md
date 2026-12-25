@@ -68,6 +68,13 @@ Each with where it came from. Nothing here is a claim.
 | --- | --- |
 | For which single molecule are movement and fuel use printed at the same temperature, together with "no direction"? Then the count of S-0033 becomes a real test | none found in one search |
 
+## From S-0052 (the dreamer's [page](S-0052/dreamer/page.md))
+
+| Idea | State |
+| --- | --- |
+| What breaks keeps its ceiling (long wait after a big event), what burns keeps its floor (long wait before it). Does this hold across geysers, stars, fires, flares? | candidate for S-0053; nothing on it in our own claims; first ask the main worker what the likeliest answer would teach, and whether burning is not true by book-keeping alone |
+| Does the bare list of stays between flips of the Earth's magnet have an arrow? | about 180 stays; silence would teach little (S-0012) |
+
 ## Waits for the owner: another subject
 
 | Clue | Where |
@@ -75,6 +82,7 @@ Each with where it came from. Nothing here is a claim.
 | Trade counted twice: since January 2026 Finland uses the sellers' numbers. Then a small gap between both counts proves nothing, since one is a copy of the other | main worker's [choice](S-0022/worker/choice.md) in S-0022; weak point: that a copy agrees is no surprise |
 | Cassini's public radio data, fitted again by distance from the Sun | S-0022; heavy, work for specialists; first ask whether somebody has done it |
 | Why do the masses of the belt beyond Neptune differ by a factor of two to three between planet tables? The shape of the orbits alone does not seem to explain it | S-0023; needs the ranges and the full fit; for specialists |
+| Does a table of kinship between animals or trees on flat land obey our law for contacts on a sheet (S-0009, clm-evwnyd9t)? A break of the law would point to a hole or a bridge | dreamer, S-0052; weak point: kinship is only roughly a resistance |
 
 ## For everybody's tools: a steward decides
 

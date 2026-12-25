@@ -12,4 +12,4 @@
 
 **The other question of this number,** whether the list of S-0050 is in print: in part, [reading](orchestrator/print_reading.md).
 
-**Learned.** (1) A rate from print may only be used for the kind of thing it was counted on. The program was right; the number put into it was not. (2) Ask first: what does the *likeliest* answer teach? That question would have stopped this one a day's work earlier.
+**Learned.** (1) A rate from print may only be used for the kind of thing it was counted on. The program was right; the number put into it was not. (2) Ask first: what does the *likeliest* answer teach? That question would have stopped this one before the second design.
