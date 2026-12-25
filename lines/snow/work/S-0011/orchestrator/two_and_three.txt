@@ -1,0 +1,7 @@
+two hidden states, 20000 cases: formula against numbers, largest relative gap 4.8e-09 ; no exception: True ; |slope/J| over the sum of the two parts, least: 1.000000 (1 = both parts always have one sign)
+ring: heat 3.073 ; twin: heat 7.8e-17
+300 records of 12 stays with a new strong push in every stay: largest difference in ln(chance) between ring and twin 1.4e-12
+drive x1: heat 3.07 ; same twin, difference 1.8e-14
+drive x10: heat 4.03 ; same twin, difference 3.6e-14
+drive x100: heat 4.92 ; same twin, difference 4.6e-13
+drive x1000: heat 5.80 ; same twin, difference 1.8e-12

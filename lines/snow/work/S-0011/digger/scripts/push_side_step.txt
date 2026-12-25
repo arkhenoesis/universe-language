@@ -1,0 +1,10 @@
+A. formula against direct numbers, 2 hidden states, any case; slope of M at zero = -J [a(u0-u1) - (1-a)(d0-d1)]
+   largest difference 1.5e-07 ; blind family: |slope|/|J| divided by a|u0-u1|+(1-a)|d0-d1|, smallest 0.999992 (1 = never cancels)
+B. three hidden states in a driven ring; up rates A*s_h, down rates B*s_h; the push may be felt differently in each hidden state
+   two speeds    heat 2.619  largest |J_h| 1e-16  largest misfit 8e-10  arrow in record 1.6e-15
+   three speeds  heat 2.619  largest |J_h| 1e-16  largest misfit 9e-10  arrow in record 9.7e-02
+C. smallest weight in the law of the stays (below 0 = no balanced machine can make this record)
+   blind family, 2 hidden states: below zero in 8965 of 20000; smallest -40.3112
+   ring with two speeds, back rate 0.2, heat 2.619: rates and weights, stay at 0: [-1.1607+0.j     -4.0696+0.6712j -4.0696-0.6712j] [0.9241-0.j     0.588 +0.9809j 0.588 -0.9809j]
+   ring with two speeds, back rate 1.5, heat 0.000: rates and weights, stay at 0: [-1.2179 -5.2    -6.7821] [ 1.0248 -0.      1.0752]
+   control, 5000 balanced machines: smallest weight 4.4e-08, last heat -5.2e-17

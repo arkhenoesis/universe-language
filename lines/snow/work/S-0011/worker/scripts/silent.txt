@@ -1,0 +1,37 @@
+A: engines found: True
+
+ENGINE A (three contacts), H = [[338/75, -19/25, 19/75], [-19/25, 107/50, -19/50], [19/75, -19/50, 113/300]], least eigenvalue of H 0.296 
+u = [1/2, 1, 2] d = [2, 1, 1/2] 
+A0 = [[-30661/3750, 162279/5000, 3739/3750], [4484/625, -404087/10000, 117111/2500], [3757/3750, 79529/10000, -358811/7500]] 
+A1 = [[-1447/75, 35/2, 269/150], [447/25, -89/2, 1331/50], [106/75, 27, -2131/75]] 
+p = [16/33, 4/33, 1/33, 4/33, 4/33, 4/33]
+exact: rest state True | columns True | J = [0, 0, 0] | least hidden rate 3739/3750
+exact: loop currents 1->2 in x=0, x=1: -18791/41250 38/825
+heat 1.5102, arrow in the record 2.2e-16
+  share 0 largest misfit 2.7e-10;  share 0.5 largest misfit 2.2e-10;  share 1 largest misfit 2.6e-10;  share [0.3 0.3 0.8] largest misfit 2.2e-10;  share [0.1 0.6 0.9] largest misfit 2.4e-10;
+  arrow in the record while a steady push 0.1 lasts: share 1/2 3.1e-06, 1 7.5e-07, 0 8.5e-06
+  arrow in the record while a steady push 0.5 lasts: share 1/2 1.6e-05, 1 4.2e-06, 0 2.1e-05
+  arrow in the record while a steady push 1.0 lasts: share 1/2 2.6e-05, 1 1.2e-05, 0 2.7e-05
+  arrow in the record while a steady push 2.0 lasts: share 1/2 5.7e-05, 1 5.0e-05, 0 5.5e-05
+  eigenvalues of W [-69.4479+0.j -66.0623+0.j -32.9978+0.j -25.3296+0.j  -1.7955+0.j
+  -0.    +0.j]
+  stay lengths at x=0 : exponents [ -0.663 -32.901 -66.363] signs as in a balanced system up to 6th derivative: True
+  stay lengths at x=1 : exponents [-69.144 -25.412  -1.151] signs as in a balanced system up to 6th derivative: True
+
+ENGINE B (mirror, drive only at x=0) 
+u = [2, 2, 1/2] d = [1/2, 1/2, 2] 
+A0 = [[-21/10, 1/10, 2], [2, -21/10, 1/10], [1/10, 2, -21/10]] 
+A1 = [[-1/2, 1/4, 4], [1/4, -1/2, 4], [1/4, 1/4, -8]] 
+p = [4/45, 4/45, 4/45, 16/45, 16/45, 1/45]
+exact: rest state True | columns True | J = [0, 0, 0] | least hidden rate 1/10
+exact: loop currents 1->2 in x=0, x=1: 38/225 0
+heat 1.5178, arrow in the record 6.7e-16
+  share 0 largest misfit 7.4e-11;  share 0.5 largest misfit 9.0e-11;  share 1 largest misfit 2.1e-10;  share [0.3 0.3 0.8] largest misfit 6.6e-11;  share [0.1 0.6 0.9] largest misfit 7.4e-11;
+  arrow in the record while a steady push 0.1 lasts: share 1/2 6.7e-16, 1 8.9e-16, 0 8.9e-16
+  arrow in the record while a steady push 0.5 lasts: share 1/2 6.7e-16, 1 1.6e-15, 0 6.7e-16
+  arrow in the record while a steady push 1.0 lasts: share 1/2 8.9e-16, 1 2.1e-15, 0 1.6e-15
+  arrow in the record while a steady push 2.0 lasts: share 1/2 1.2e-15, 1 2.0e-15, 0 3.2e-15
+  eigenvalues of W [-10.3444+0.j      -4.8262-1.4223j  -4.8262+1.4223j  -1.7412+0.j
+  -1.062 +0.j      -0.    +0.j    ]
+  stay lengths at x=0 : exponents [-4.721+1.556j -4.721-1.556j -1.357+0.j   ] signs as in a balanced system up to 6th derivative: False
+  stay lengths at x=1 : exponents [-10.211  -1.25   -0.539] signs as in a balanced system up to 6th derivative: True

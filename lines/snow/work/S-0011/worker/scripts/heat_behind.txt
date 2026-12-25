@@ -1,0 +1,17 @@
+c 1.000 drive     20 speed     1 | J -0.2254 heat per switch jump 1.3257 | largest misfit / variance 3.41e-02 | start: misfit/t^2 = 0.11653, by hand -J sinh(c/2) = 0.11744
+c 0.300 drive     20 speed     1 | J -0.3486 heat per switch jump 2.1237 | largest misfit / variance 1.14e-02 | start: misfit/t^2 = 0.05209, by hand -J sinh(c/2) = 0.05249
+c 0.100 drive     20 speed     1 | J -0.3907 heat per switch jump 2.3576 | largest misfit / variance 3.89e-03 | start: misfit/t^2 = 0.01939, by hand -J sinh(c/2) = 0.01954
+c 0.010 drive     20 speed     1 | J -0.4108 heat per switch jump 2.4630 | largest misfit / variance 3.93e-04 | start: misfit/t^2 = 0.00204, by hand -J sinh(c/2) = 0.00205
+c 0.001 drive     20 speed     1 | J -0.4128 heat per switch jump 2.4736 | largest misfit / variance 3.93e-05 | start: misfit/t^2 = 0.00020, by hand -J sinh(c/2) = 0.00021
+stronger drive
+c 0.100 drive    1.5 speed     1 | J -0.0417 heat per switch jump 0.0256 | largest misfit / variance 3.37e-03 | start: misfit/t^2 = 0.00208, by hand -J sinh(c/2) = 0.00209
+c 0.100 drive      5 speed     1 | J -0.2315 heat per switch jump 0.7163 | largest misfit / variance 7.98e-03 | start: misfit/t^2 = 0.01155, by hand -J sinh(c/2) = 0.01158
+c 0.100 drive    100 speed     1 | J -0.4566 heat per switch jump 4.3169 | largest misfit / variance 9.50e-04 | start: misfit/t^2 = 0.02208, by hand -J sinh(c/2) = 0.02284
+c 0.100 drive  10000 speed     1 | J -0.4754 heat per switch jump 9.1064 | largest misfit / variance 1.00e-05 | start: misfit/t^2 = 0.00428, by hand -J sinh(c/2) = 0.02378
+c 0.100 drive  1e+06 speed     1 | J -0.4756 heat per switch jump 13.7155 | largest misfit / variance 1.01e-07 | start: misfit/t^2 = 0.00005, by hand -J sinh(c/2) = 0.02379
+faster hidden part
+c 1.000 drive     20 speed   0.1 | J -0.1203 heat per switch jump 0.6193 | largest misfit / variance 1.82e-01 | start: misfit/t^2 = 0.06262, by hand -J sinh(c/2) = 0.06271
+c 1.000 drive     20 speed     1 | J -0.2254 heat per switch jump 1.3257 | largest misfit / variance 3.41e-02 | start: misfit/t^2 = 0.11653, by hand -J sinh(c/2) = 0.11744
+c 1.000 drive     20 speed    10 | J -0.2469 heat per switch jump 1.4964 | largest misfit / variance 3.74e-03 | start: misfit/t^2 = 0.12002, by hand -J sinh(c/2) = 0.12867
+c 1.000 drive     20 speed   100 | J -0.2493 heat per switch jump 1.5159 | largest misfit / variance 3.77e-04 | start: misfit/t^2 = 0.07197, by hand -J sinh(c/2) = 0.12991
+c 1.000 drive     20 speed  1000 | J -0.2495 heat per switch jump 1.5179 | largest misfit / variance 3.77e-05 | start: misfit/t^2 = 0.01179, by hand -J sinh(c/2) = 0.13004

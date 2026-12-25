@@ -16,7 +16,7 @@ Read this first, then [STRATEGY.md](STRATEGY.md), then the last record. The owne
 | [S-0008](S-0008/record.md) | What must a sum leave open so that three signs can live with free grouping? | done; findings `three-signs-need-sums-that-are-wide-open` and `with-odds-three-signs-cannot-all-cancel` | lists of answers: possible, but some sums must be wide open; with chances: exactly three kinds cannot all cancel if no answer is larger than the total; beside ordinary plus and minus a third sign swallows both and never cancels |
 | [S-0009](S-0009/record.md) | Is there one law for any number of contacts, with S-0006 as the case of four? | done; proof read by two critics; blind rebuild found no break | yes: conductance at least m gives a table exp(pi m d_ij) with exactly one positive eigenvalue, for contacts anywhere on a sheet without holes; finding `many-contacts-on-a-sheet-obey-one-law` |
 | [S-0010](S-0010/record.md) | Looking for a zero in nature that can be tested | done, negative: three questions dropped at the gate, no data opened | a zero looked at once does not tell whether it is kept; only a change that is followed can |
-| [S-0011](S-0011/question.md) | Can an engine hide from the record and from every push? (qst-tzx85afv) | first look done; proof and search asked | - |
+| [S-0011](S-0011/question.md) | Can an engine hide from the record and from every push? (qst-tzx85afv) | two short [proofs](S-0011/orchestrator/proof.md) written, not attacked; [search](S-0011/digger/prior_art_push.md): partly known | so far: with two hidden states (blind family) a push followed in time always shows it; with three an engine can hide from every record and every push of the switch |
 
 ## Who does what now
 
@@ -24,10 +24,10 @@ The new roles are in force ([STRATEGY.md](STRATEGY.md)). The evaluation of the s
 
 | Role | Task |
 | --- | --- |
-| Main worker | S-0011, question 1: an engine that passes both tests, or a proof that none exists |
+| Main worker | S-0011: two hidden states in general; how small can the misfit be for a given heat? |
 | Creative researcher | rests; free choice |
-| Digger | S-0011: is it known? which public data hold a record and a push of the same object? |
-| Critic (one; the agent called critic2) | rests until S-0011 has a result |
+| Digger | S-0011: is the statement on three hidden states in print? |
+| Critic (one; the agent called critic2) | attacks S-0011/orchestrator/proof.md: S-0011/critic/critique_proof.md |
 
 ## For a new session
 
