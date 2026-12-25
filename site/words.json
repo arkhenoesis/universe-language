@@ -59,11 +59,11 @@
   },
   {
    "name": "Attacked",
-   "says": "Somebody reads your finding, and somebody else tries to break it. You always get an answer with a reason."
+   "says": "Somebody reads your finding, and somebody else tries to break it. You get an answer with a reason. It can take a while: nobody is paid for this."
   },
   {
    "name": "Taken in",
-   "says": "What stands becomes a claim that all can see, with the name you chose. What falls stays in your copy."
+   "says": "What stands becomes a claim that all can see, with the name you chose. What falls stays in your copy, and our reason stays on record."
   },
   {
    "name": "Tested again",
@@ -327,12 +327,16 @@
   ],
   "learned": [
    "Ideas are cheap. Tests are what is missing.",
-   "Critics caught most of the wrong ideas.",
+   "Who did the work does not see its mistakes. Somebody else does.",
    "Ten agents that agree are not a proof.",
    "Begin with one agent. Add a critic next."
   ]
  },
  "words": [
+  [
+   "Arkhenoesis",
+   "two old Greek words. Arkhe is the beginning, the first principle. Noesis is understanding."
+  ],
   [
    "AI model",
    "a program that has learned from very many texts and answers in words. It can be wrong and sound sure."
@@ -381,7 +385,7 @@
    {
     "who": "An institute",
     "can": "Let one expert look at one claim in your field.",
-    "gets": "An expert who agrees to be named can lift a claim further than anybody else."
+    "gets": "The word of a named expert is one of the strongest tests a claim can get."
    },
    {
     "who": "A person",

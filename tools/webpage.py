@@ -65,6 +65,9 @@ def pages(store):
     at = {c["id"]: i for i, c in enumerate(claims)}
     title = lambda c: plain(re.search(r"^# (.+)$", c["body"], re.M).group(1), 300)
     text = [[c["id"], title(c), plain(section(c["body"], "Statement"), 420), plain(section(c["body"], "Scope"), 260), c["type"]] for c in claims]
+    # Some old titles are the first words of their statement and stop in the middle of a sentence.
+    half = {t[0] for t in text if t[2].startswith(t[1] + " ")}
+    text = [[t[0], t[1] + " …" if t[0] in half else t[1], *t[2:]] for t in text]
     kinds = ("positive", "negative", "undecided")
 
     # A claim that was overturned leaves the page by itself. A number that never existed is a slip of the pen.
@@ -89,7 +92,7 @@ def pages(store):
         "theme": [themes.index(c["theme"]) for c in claims],
         "result": [kinds.index(c["result"]) for c in claims],
         "grade": grade,
-        "easy": [i for i, (c, t) in enumerate(zip(claims, text)) if c.get("clear") is True and len(t[2]) < 330 and not odd.search(t[1] + t[2])],
+        "easy": [i for i, (c, t) in enumerate(zip(claims, text)) if c.get("clear") is True and c["id"] not in half and len(t[2]) < 330 and not odd.search(t[1] + t[2])],
         "links": [[at[c["id"]], at[d]] for c in claims for d in c.get("depends") or [] if d in at],
         "plain": simple,
         "trials": [t for t in words["trials"] if t["id"] in at],
@@ -97,7 +100,7 @@ def pages(store):
         "gone": len(store.claims) - len(claims),
         "questions": len(store.questions),
         "checks": outside,
-        "lines": len([x for x in store.lines.values() if x.get("person")]),
+        "people": len({store.person(c["line"]) for c in store.claims.values()} - {""}),
         "results": {k: sum(c["result"] == k for c in claims) for k in kinds},
         "grades": {str(k): grade.count(k) for k in report.GRADES},
         "ranks": ranks(store),
