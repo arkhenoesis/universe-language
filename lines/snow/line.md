@@ -7,7 +7,7 @@ stance: {"assumes": [], "scope": "Starts from an exploration of 'pleccative' (mu
 
 # About this line
 
-The line works in numbered iterations, `work/S-0001/`, `work/S-0002/` and so on. Each has a `record.md` with the result, its limits and what failed. How we work stands in [work/STRATEGY.md](work/STRATEGY.md), where we are in [work/STATE.md](work/STATE.md), and good ideas outside the subject in [work/IDEAS.md](work/IDEAS.md).
+The line works in numbered iterations, `work/S-0001/`, `work/S-0002/` and so on. Each has a `record.md` with the result, its limits and what failed. How we work stands in [practice/way.md](../../practice/way.md), and what is different here in [WAY.md](WAY.md), where we are in [work/STATE.md](work/STATE.md), and good ideas outside the subject in [work/IDEAS.md](work/IDEAS.md).
 
 **The two rules at the centre.** Let there be n kinds with amounts v_1 to v_n and total S.
 

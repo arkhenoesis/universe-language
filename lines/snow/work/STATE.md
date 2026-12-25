@@ -1,6 +1,8 @@
 # Where we are
 
-Read this first, then [STRATEGY.md](STRATEGY.md), then the last record. The owner's order of 25 December 2026: go on by yourself, iteration by iteration, until the owner writes "pause all". Stay on the subject (pleccative and multisign mathematics) until another direction is named. Commit and push `line/snow` after each iteration. Merge into `main` only when asked. `ready` stays `false` until the owner says so.
+Read this first, then the last record. How we work: [practice/way.md](../../../practice/way.md) and, stronger, [WAY.md](../WAY.md); `python3 tools/crowd.py way` shows both together.
+
+**Subject, until the owner names another:** the "pleccative" idea and multisign mathematics; now its second half, *what can a zero hide?* The owner's order of 25 December 2026: go on alone until the owner writes "pause all". `ready` stays `false` until the owner says so.
 
 ## Iterations
 
@@ -22,9 +24,9 @@ Read this first, then [STRATEGY.md](STRATEGY.md), then the last record. The owne
 
 ## Who does what now
 
-**New way of working since S-0012** ([STRATEGY.md](STRATEGY.md)): the main worker holds the main line; fresh agents for each question; the work does not wait for the owner between questions.
+**New way of working since S-0012;** since 25 December 2026 it is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md).
 
-**Paused by the owner on 25 December 2026:** first the way of working is settled for all lines (default in main, own changes in each line). Critic and digger of S-0014 have finished; nothing new is started.
+**Paused by the owner on 25 December 2026.** The way of working is settled now. Next, by the wish of the owner: the website is brought into line with it. The research goes on when the owner says so; critic and digger of S-0014 have finished, nothing new is started.
 
 **Waiting at the gate: S-0014, do aftershock sizes bend at the size of the quake that set them off?** [Choice](S-0014/worker/choice.md), [critique](S-0014/critic/critique_choice.md): go with five conditions, [search](S-0014/digger/prior_art.md): partly done. Not decided yet. Before the gate, the main worker answers:
 - *How is the mother chosen?* In the critic's invented lists a rule that looks into the future makes a strong false signal (T 16.7) out of nothing; one that uses only the past does not (0.3).
