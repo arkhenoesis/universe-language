@@ -1,0 +1,6 @@
+share 0.3            F 0.67 true list, no index control: inside +0.160 outside +0.037 ratio +0.23 | with index control ratio +0.25 | found A ratio -0.16 without index control -0.10
+share 0.5            F 0.79 true list, no index control: inside +0.221 outside +0.022 ratio +0.10 | with index control ratio +0.11 | found A ratio -0.38 without index control -0.21
+share 0.7            F 0.91 true list, no index control: inside +0.261 outside +0.008 ratio +0.03 | with index control ratio +0.05 | found A ratio -0.17 without index control -0.18
+both ends loose      F 0.62 true list, no index control: inside +0.177 outside +0.029 ratio +0.17 | with index control ratio +0.22 | found A ratio +0.00 without index control -0.05
+floor, luck          F 1.00 true list, no index control: inside +0.255 outside +0.006 ratio +0.02 | with index control ratio +0.03 | found A ratio -0.22 without index control -0.26
+memory 4 h, luck     F nan true list, no index control: inside +0.093 outside +0.088 ratio +0.95 | with index control ratio +0.92 | found A ratio +0.80 without index control +0.85

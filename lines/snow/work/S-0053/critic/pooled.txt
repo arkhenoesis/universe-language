@@ -1,0 +1,15 @@
+events a year found, middle: A 2990 B 1693
+N cases 84 floor by both finders 0 BACK passed 0 both 0 | ceiling by both finders 1 AHEAD passed 1 both 0 | floor by A or B alone 0 | direct memory sign: ratio over .5 in both and diff/err<4: 0
+M cases 336 floor by both finders 23 BACK passed 5 both 0 | ceiling by both finders 0 AHEAD passed 2 both 0 | floor by A or B alone 106 | direct memory sign: ratio over .5 in both and diff/err<4: 132
+S cases 84 floor by both finders 35 BACK passed 59 both 32 | ceiling by both finders 0 AHEAD passed 0 both 0 | floor by A or B alone 61 | direct memory sign: ratio over .5 in both and diff/err<4: 0
+L cases 28 floor by both finders 4 BACK passed 23 both 3 | ceiling by both finders 0 AHEAD passed 0 both 0 | floor by A or B alone 11 | direct memory sign: ratio over .5 in both and diff/err<4: 0
+K cases 28 floor by both finders 0 BACK passed 0 both 0 | ceiling by both finders 18 AHEAD passed 3 both 2 | floor by A or B alone 0 | direct memory sign: ratio over .5 in both and diff/err<4: 0
+C cases 112 floor by both finders 0 BACK passed 0 both 0 | ceiling by both finders 89 AHEAD passed 87 both 72 | floor by A or B alone 0 | direct memory sign: ratio over .5 in both and diff/err<4: 19
+F cases 112 floor by both finders 101 BACK passed 109 both 99 | ceiling by both finders 0 AHEAD passed 0 both 0 | floor by A or B alone 111 | direct memory sign: ratio over .5 in both and diff/err<4: 0
+events a year found, middle: A 1933 B 1781
+M cases 48 floor by both finders 14 BACK passed 10 both 3 | ceiling by both finders 0 AHEAD passed 0 both 0 | floor by A or B alone 38 | direct memory sign: ratio over .5 in both and diff/err<4: 16
+S cases 12 floor by both finders 2 BACK passed 11 both 2 | ceiling by both finders 0 AHEAD passed 0 both 0 | floor by A or B alone 11 | direct memory sign: ratio over .5 in both and diff/err<4: 0
+L cases 12 floor by both finders 0 BACK passed 11 both 0 | ceiling by both finders 0 AHEAD passed 0 both 0 | floor by A or B alone 5 | direct memory sign: ratio over .5 in both and diff/err<4: 0
+K cases 12 floor by both finders 0 BACK passed 0 both 0 | ceiling by both finders 10 AHEAD passed 2 both 1 | floor by A or B alone 0 | direct memory sign: ratio over .5 in both and diff/err<4: 0
+C cases 12 floor by both finders 0 BACK passed 0 both 0 | ceiling by both finders 12 AHEAD passed 10 both 10 | floor by A or B alone 0 | direct memory sign: ratio over .5 in both and diff/err<4: 0
+F cases 24 floor by both finders 20 BACK passed 24 both 20 | ceiling by both finders 0 AHEAD passed 0 both 0 | floor by A or B alone 24 | direct memory sign: ratio over .5 in both and diff/err<4: 0

@@ -1,0 +1,27 @@
+power 3 h spread/mean 1.62 percentiles 5,50,95,99.9 [ 0.    0.39  3.78 20.4 ] link at 1,3,12 h [np.float64(0.35), np.float64(0.24), np.float64(0.11)]
+other formula 3 h spread/mean 0.67 percentiles 5,50,95,99.9 [0.   0.79 2.76 5.89] link at 1,3,12 h [np.float64(0.29), np.float64(0.18), np.float64(0.07)]
+worker power 3 h spread/mean 1.52 percentiles 5,50,95,99.9 [ 0.    0.35  4.11 17.82] link at 1,3,12 h [np.float64(0.56), np.float64(0.38), np.float64(0.14)]
+southward field, link at 0.5,1,3,12 h [np.float64(0.5), np.float64(0.36), np.float64(0.22), np.float64(0.06)]
+no memory, luck                               true/yr   1926 A   3402 B   1878 mean index   347 size A   196 B   238
+no memory, wind jumps                         true/yr   2558 A   3216 B   1769 mean index   296 size A   221 B   287
+no memory, wind jumps, big dips last longer   true/yr   2515 A   3213 B   1575 mean index   728 size A   243 B   266
+memory 2 h, luck                              true/yr   1836 A   3471 B   1567 mean index   364 size A   176 B   203
+memory 4 h, luck                              true/yr   1998 A   1914 B   1153 mean index   220 size A   174 B   236
+memory 6 h, luck                              true/yr   2087 A   2227 B   1358 mean index   176 size A   189 B   241
+memory 4 h, saturating, luck                  true/yr   2100 A   2681 B   1582 mean index   332 size A   204 B   263
+memory 4 h, wind jumps                        true/yr   2493 A   2429 B   1508 mean index   289 size A   225 B   278
+memory 4 h, index starts it                   true/yr   1927 A   1839 B   1136 mean index   257 size A   250 B   313
+memory 4 h, index only, no events             true/yr      0 A   3720 B   1633 mean index   426 size A   161 B   168
+memory 4 h, chains in storms                  true/yr   1053 A   2362 B   1084 mean index   328 size A   147 B   196
+share 0.3                                     true/yr   4175 A   3691 B   2008 mean index   250 size A   192 B   218
+share 0.5                                     true/yr   4592 A   3779 B   2273 mean index   328 size A   211 B   247
+share 0.7                                     true/yr   4036 A   4402 B   2380 mean index   417 size A   234 B   268
+both ends loose                               true/yr   5136 A   3738 B   2011 mean index   262 size A   195 B   224
+clock: big event, long rest                   true/yr   1492 A   2838 B   1636 mean index   280 size A   187 B   234
+ceiling, printed model                        true/yr   1390 A   2190 B   1297 mean index   249 size A   231 B   460
+ceiling, size by luck                         true/yr   3378 A   2570 B   1698 mean index   252 size A   288 B   347
+ceiling, size by 3 h of power                 true/yr   2731 A   2783 B   1788 mean index   294 size A   270 B   343
+ceiling, weak measure                         true/yr   1856 A   2954 B   1822 mean index   257 size A   290 B   434
+floor, luck                                   true/yr   4325 A   3825 B   2333 mean index   354 size A   218 B   261
+floor, northward turn                         true/yr   2873 A   3633 B   1975 mean index   388 size A   217 B   279
+floor, weak measure                           true/yr   4308 A   3530 B   2444 mean index   230 size A   209 B   234

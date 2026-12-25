@@ -1,0 +1,15 @@
+10 years, finder A 60 nT
+N cases 84 first forecast floor 0 second passed 0 both 0 []
+M cases 336 first forecast floor 23 second passed 1 both 0 []
+S cases 84 first forecast floor 35 second passed 54 both 28 [('share 0.5', 9), ('share 0.7', 19)]
+L cases 28 first forecast floor 4 second passed 23 both 3 [('both ends loose', 3)]
+K cases 28 first forecast floor 0 second passed 0 both 0 []
+C cases 112 first forecast floor 0 second passed 0 both 0 []
+F cases 112 first forecast floor 101 second passed 106 both 97 [('floor, luck', 24), ('floor, northward turn', 22), ('floor, weak measure', 23), ('floor, luck, index remembers 4 h', 28)]
+23 years, finder A 100 nT
+M cases 48 first forecast floor 14 second passed 9 both 3 [('memory 2 h, luck', 1), ('memory 4 h, tired after an event', 2)]
+S cases 12 first forecast floor 2 second passed 11 both 2 [('share 0.5', 2)]
+L cases 12 first forecast floor 0 second passed 10 both 0 []
+K cases 12 first forecast floor 0 second passed 0 both 0 []
+C cases 12 first forecast floor 0 second passed 0 both 0 []
+F cases 24 first forecast floor 20 second passed 24 both 20 [('floor, luck', 10), ('floor, weak measure', 10)]

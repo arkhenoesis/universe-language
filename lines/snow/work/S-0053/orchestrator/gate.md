@@ -18,3 +18,23 @@
 6. **Print:** has it been done? Four papers were not read in full.
 
 **The bet of the lead, before all that:** no fixed end seen 50 percent, floor 40, ceiling 10. That the floor can be told from memory: 35 percent.
+
+## Added after the search in print, before the lock
+
+[Digger's page](../digger/print.md). Not found: a comparison of the size of each substorm with the supply since the last one and until the next one. "Not found" is not "never done".
+
+**Not read, and close to our question:** doi 10.1186/s40623-018-0922-5 (size of isolated substorms and the solar wind). The journal's server answered with an error, to the digger and to one later reader who tried twice. To be tried again before we call anything new.
+
+**Hints at the answer that we have now seen** (so we are no longer blind; the plan must say so):
+
+| Hint | Points to |
+| --- | --- |
+| Clausen 2013: all classes near 0.55 GWb two hours after the start | floor, or an effect of sorting |
+| Freeman and Farrugia 1999 (abstract): supply between two starts goes with the power at the earlier start | ceiling |
+| Newell and Gjerloev 2011 (summary only): the time since the last one hardly changes the size | against a floor |
+| Boakes 2009, Milan 2009: starts at very different levels | against one sharp ceiling |
+| Li 2013: size goes with the mean field before the start (0.64), not with its sum (0.04) | against a store filled by the sum |
+
+The lead's bet stays as it was written.
+
+**Terms:** the index AL (Kyoto) may be used for science, but its files are not to be passed on. Only programs and derived numbers go into this repository.
