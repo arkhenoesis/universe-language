@@ -1,0 +1,4 @@
+2 parts, common hotter bath (minus expected): (1, 0.00017926637)
+2 parts, both baths colder, different (plus expected): (-1, -0.0056364842)
+1 part, colder (plus expected): (1, 0.044258201)
+1 part, hotter (minus expected): (-1, -0.022726564)

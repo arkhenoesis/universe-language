@@ -1,0 +1,7 @@
+pi(q f = 00,01,10,11):
+   (G**2*R*p*r - G**2*R*p - G**2*R*r + G**2*R + G**2*g*p**2 - 2*G**2*g*p + G**2*g + G*R**2*p*r - G*R**2*p - G*R**2*r + G*R**2 + 2*G*R*g*p*r - 2*G*R*g*p - 2*G*R*g*r + 2*G*R*g + R**2*g*r**2 - 2*R**2*g*r + R**2*g)/((G + R)*(G*R + G*g + R*g))
+   -(G**2*R*p*r - G**2*R*r + G**2*g*p**2 - G**2*g*p + G*R**2*p*r - G*R**2*r + 2*G*R*g*p*r - G*R*g*p - G*R*g*r + R**2*g*r**2 - R**2*g*r)/((G + R)*(G*R + G*g + R*g))
+   -(G**2*R*p*r - G**2*R*p + G**2*g*p**2 - G**2*g*p + G*R**2*p*r - G*R**2*p + 2*G*R*g*p*r - G*R*g*p - G*R*g*r + R**2*g*r**2 - R**2*g*r)/((G + R)*(G*R + G*g + R*g))
+   (G**2*R*p*r + G**2*g*p**2 + G*R**2*p*r + 2*G*R*g*p*r + R**2*g*r**2)/((G + R)*(G*R + G*g + R*g))
+S = -G**2*R*g**2*(p - r)*(2*G*p**2 - 2*G*p + 2*R*p*r - R*p - R*r)/((G + R)*(G*R + G*g + R*g))
+S/(p-r) at r=p: -2*G**2*R*g**2*p*(p - 1)/(G*R + G*g + R*g)

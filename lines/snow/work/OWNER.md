@@ -2,6 +2,18 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0048: does time's arrow show hidden heat? (done, 25 December 2026)
+
+**Question.** Something visible jumps back and forth and swaps energy with hidden parts. One of our conjectures says: read the record backwards, and the difference shows whether the hidden parts are hotter or colder. True?
+
+**Answer.** For one hidden part: yes, with a proof. For several: no. We have exact counterexamples.
+
+**A warning.** I had calculated about 90,000 random cases without one miss, and it looked true. The counterexample sits in a corner that chance does not find. A helper found it.
+
+**Harm.** The page called itself a conjecture. It goes on the list of corrections.
+
+[All of it](S-0048/record.md).
+
 ## S-0047: can the usual light measurement decide the test? (done, 25 December 2026)
 
 **Question.** A main page says that a common, simple measurement with light "appears" unable to show that nature needs complex numbers. Is that so?
