@@ -11,3 +11,4 @@ The page fetches the two generated files from the main branch by itself. So it n
 - `links_out.contact` (a mail address or a link) and `links_out.give` (a link) are empty at the moment. The page shows them as soon as they are filled in.
 - Links may use `{repo}` for the address of this repository.
 - Promise nothing here that the programme cannot keep today.
+- `example.parts` are the roles of the [default way of working](../practice/way.md). The second one stands in the middle of the drawing. A test fails when the two do not name the same roles.
