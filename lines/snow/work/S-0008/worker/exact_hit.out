@@ -1,0 +1,24 @@
+Exact check on exact points
+PASS swallowing table, one cancelling pair asked: must pass
+      -> True: weights, cancelling, difference and grouping hold; 270 triples up to total size 5
+PASS the same, two cancelling pairs asked: must fail
+      -> False: weight of 0 positive in 1 pairs, needed 2
+PASS swallowing table with one weight -1e-12: must fail
+      -> False: 1 weights too small, the least by 1.000e-12
+PASS two equal kinds: must fail
+      -> False: equal kinds: ['A=B']
+PASS near-hit of critic 1 with d = 1/1000: must fail
+      -> False: 1 weights too small, the least by 5.005e-04
+Whole way from floats
+PASS swallowing table, numbers disturbed by 1e-10: must become a hit
+      -> HIT: denominators up to 3, x = ['0', '1/3', '2/3', '2/3', '1/3', '0', '0', '0', '0']; weights, cancelling, difference and grouping hold; 270 triples up to total size 5
+PASS swallowing table with p = 1/sqrt(7), zeros kept: must become a hit
+      -> HIT: denominators up to 60, x = ['0', '3/10', '7/10', '28/45', '17/45', '0', '0', '0', '0']; weights, cancelling, difference and grouping hold; 270 triples up to total size 5
+PASS near-hit: must not become a hit
+      -> OPEN, weak: first rounding within 1e-3 (denominators up to 2) fails: 2 weights too small, the least by 1.502e-03; no exact point found nearby: least weight -0.0005005 after moving by 1.18e-14
+PASS two equal kinds, disturbed by 1e-10: must not become a hit
+      -> OPEN, weak: first rounding within 1e-3 (denominators up to 3) fails: equal kinds: ['A=B']; no exact point found nearby: least weight -1.6142 after moving by 1.36e-10
+PASS +9/+8 table forced exactly (its poles are not fractions): must stay open
+      -> OPEN, strong: 7 weights are 0 to 50 digits (rank 4 of 8 free numbers), all others above; no fractions found. Missing: a proof that this point exists. x = ['3.0', '-0.0030581326631905509807056493728256236739687794093143', '0.99694186733680944901929435062717437632603122059069', '0.0', '-0.058273895700613823093960577220289443265750026141613', '0.94172610429938617690603942277971055673424997385839', '0.0', '1.0', '-1.0', '1.0']
+PASS  F1 complex exact and floating weights differ by at most 2e-15 (relative, 20 tables)
+PASS  F2 hyperbola exact and floating weights differ by at most 6e-14 (relative, 20 tables)

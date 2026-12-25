@@ -1,0 +1,18 @@
+  AB weights (1, A, A^2, B, B^2): [0.33333333 0.33333333 0.         0.33333333 0.        ]
+T1a  AB = (1+A+B)/3 comes back                                                 PASS
+  AB weights: [ 0.05 -0.    0.9   0.    0.05]
+T1b  AB = (9/10)A^2 + (1/20)B^2 + 1/20 comes back                              PASS
+T1c  two-kind search (20 starts, seed 86) finds tables with chances: 2 of 20   PASS
+  AB [0.33333333 0.33333333 0.         0.33333333 0.         0.
+ 0.        ] 
+  AC [0. 0. 0. 0. 0. 1. 0.] 
+  BC [0. 0. 0. 0. 0. 1. 0.]
+T2a  swallowing table comes back (AB=(1+A+B)/3, AC=C, BC=C)                    PASS
+T2b  ... is a candidate when one cancelling pair is asked, not when two are    PASS
+T2c  F2 search with ONE cancelling pair asked (20 starts, seed 87) finds tables: 0 of 20 FAIL
+  best with the outer weight of 0 free: others >= -1.16e-03, outer weight of 0 = -0.0012, middle ones -0.0011 -0.0012
+T3a  own poles, outer weight of 0 may be negative: a table with all other weights >= 0 and 0 in two pairs FAIL
+T3b  own poles, all weights >= 0 and 0 in all three asked: nothing (best -1.16e-03) PASS
+  least weight -5.001e-05 (expected about -d/2 = -5.0e-05), weights of 0: [0.5 0.  0. ]
+T4   near-hit: least weight near -d/2, and not a candidate                     PASS
+A PLANTED TEST FAILED: the search is not used

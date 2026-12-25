@@ -1,0 +1,11 @@
+T1a (1+A+B)/3 comes back                                                                     PASS
+T1b the +9/+8 table comes back                                                               PASS
+T2a the swallowing table comes back                                                          PASS
+T2b it passes with one cancelling pair asked, not with two                                   PASS
+T1c two-kind search: 11 of 20 starts                                                         PASS
+T2c F2 line, one cancelling pair: free 2 of 50, face 8 of 50 starts                          PASS
+T3a corrected: own poles, one weight free: 6 of 63 starts                                    PASS
+    e.g. weight no. 3 = -4.000, all others >= 0.0e+00, weights of 0 [0.001  0.0117 0.013 ]
+T3b own poles, all weights >= 0: nothing in 20 starts (best -5.0e-04)                        PASS
+T4 near-hit: least weight -5.00e-05, not a candidate                                         PASS
+ALL PASS

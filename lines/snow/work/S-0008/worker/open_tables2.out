@@ -1,0 +1,36 @@
+opposites A-B, A-C, table to 6, openness at most 1: possible (1 s)
+opposites A-B, A-C, table to 6, openness at most 6/5: possible (0 s)
+opposites A-B, A-C, table to 6, openness at most 4/3: possible (0 s)
+opposites A-B, A-C, table to 6, openness at most 3/2: possible (0 s)
+opposites A-B, A-C, table to 7, openness at most 1: possible (1 s)
+opposites A-B, A-C, table to 7, openness at most 6/5: possible (2 s)
+opposites A-B, A-C, table to 7, openness at most 4/3: possible (1 s)
+opposites A-B, A-C, table to 7, openness at most 3/2: possible (1 s)
+opposites A-B, A-C, table to 8, openness at most 1: possible (2 s)
+opposites A-B, A-C, table to 8, openness at most 6/5: possible (2 s)
+opposites A-B, A-C, table to 8, openness at most 4/3: possible (2 s)
+opposites A-B, A-C, table to 8, openness at most 3/2: possible (2 s)
+opposites in all pairs, table to 6, openness at most 1: possible (0 s)
+opposites in all pairs, table to 6, openness at most 6/5: possible (1 s)
+opposites in all pairs, table to 6, openness at most 4/3: possible (1 s)
+opposites in all pairs, table to 6, openness at most 3/2: possible (1 s)
+opposites in all pairs, table to 7, openness at most 1: possible (1 s)
+opposites in all pairs, table to 7, openness at most 6/5: possible (1 s)
+opposites in all pairs, table to 7, openness at most 4/3: possible (1 s)
+opposites in all pairs, table to 7, openness at most 3/2: possible (1 s)
+opposites in all pairs, table to 8, openness at most 1: possible (3 s)
+opposites in all pairs, table to 8, openness at most 6/5: possible (2 s)
+opposites in all pairs, table to 8, openness at most 4/3: possible (2 s)
+opposites in all pairs, table to 8, openness at most 3/2: possible (2 s)
+
+openness at most 1, fewest members, opposites A-B, A-C, table to 4:
+A1+B1={0 A1 B1}; A1+B2={0 A1 B1 B2}; A1+B3={0 A1 B1 B2 B3}; A2+B1={0 A1 A2 B1}; A2+B2={0 A1 A2 B1 B2}; A3+B1={0 A1 A2 A3 B1}; A1+C1={0 A1 C1}; A1+C2={0 A1 C1 C2}; A1+C3={0 A1 C1 C2 C3}; A2+C1={0 A1 A2 C1}; A2+C2={0 A1 A2 C1 C2}; A3+C1={0 A1 A2 A3 C1}; B1+C1={B1 C1}; B1+C2={B1 C1 C2}; B1+C3={B1 C1 C2 C3}; B2+C1={B1 B2 C1}; B2+C2={B1 B2 C1 C2}; B3+C1={B1 B2 B3 C1}
+
+openness at most 1, fewest members, opposites A-B, A-C, table to 5:
+A1+B1={0 A1 B1}; A1+B2={0 A1 B1 B2}; A1+B3={0 A1 B1 B2 B3}; A1+B4={0 A1 B1 B2 B3 B4}; A2+B1={0 A1 A2 B1}; A2+B2={0 A1 A2 B1 B2}; A2+B3={0 A1 A2 B1 B2 B3}; A3+B1={0 A1 A2 A3 B1}; A3+B2={0 A1 A2 A3 B1 B2}; A4+B1={0 A1 A2 A3 A4 B1}; A1+C1={0 A1 C1}; A1+C2={0 A1 C1 C2}; A1+C3={0 A1 C1 C2 C3}; A1+C4={0 A1 C1 C2 C3 C4}; A2+C1={0 A1 A2 C1}; A2+C2={0 A1 A2 C1 C2}; A2+C3={0 A1 A2 C1 C2 C3}; A3+C1={0 A1 A2 A3 C1}; A3+C2={0 A1 A2 A3 C1 C2}; A4+C1={0 A1 A2 A3 A4 C1}; B1+C1={B1 C1}; B1+C2={B1 C1 C2}; B1+C3={B1 C1 C2 C3}; B1+C4={B1 C1 C2 C3 C4}; B2+C1={B1 B2 C1}; B2+C2={B1 B2 C1 C2}; B2+C3={B1 B2 C1 C2 C3}; B3+C1={B1 B2 B3 C1}; B3+C2={B1 B2 B3 C1 C2}; B4+C1={B1 B2 B3 B4 C1}
+
+openness at most 1, fewest members, opposites in all pairs, table to 4:
+A1+B1={0 A1 B1}; A1+B2={0 A1 B1 B2}; A1+B3={0 A1 B1 B2 B3}; A2+B1={0 A1 A2 B1}; A2+B2={0 A1 A2 B1 B2}; A3+B1={0 A1 A2 A3 B1}; A1+C1={0 A1 C1}; A1+C2={0 A1 C1 C2}; A1+C3={0 A1 C1 C2 C3}; A2+C1={0 A1 A2 C1}; A2+C2={0 A1 A2 C1 C2}; A3+C1={0 A1 A2 A3 C1}; B1+C1={0 B1 C1}; B1+C2={0 B1 C1 C2}; B1+C3={0 B1 C1 C2 C3}; B2+C1={0 B1 B2 C1}; B2+C2={0 B1 B2 C1 C2}; B3+C1={0 B1 B2 B3 C1}
+
+openness at most 1, fewest members, opposites in all pairs, table to 5:
+A1+B1={0 A1 B1}; A1+B2={0 A1 B1 B2}; A1+B3={0 A1 B1 B2 B3}; A1+B4={0 A1 B1 B2 B3 B4}; A2+B1={0 A1 A2 B1}; A2+B2={0 A1 A2 B1 B2}; A2+B3={0 A1 A2 B1 B2 B3}; A3+B1={0 A1 A2 A3 B1}; A3+B2={0 A1 A2 A3 B1 B2}; A4+B1={0 A1 A2 A3 A4 B1}; A1+C1={0 A1 C1}; A1+C2={0 A1 C1 C2}; A1+C3={0 A1 C1 C2 C3}; A1+C4={0 A1 C1 C2 C3 C4}; A2+C1={0 A1 A2 C1}; A2+C2={0 A1 A2 C1 C2}; A2+C3={0 A1 A2 C1 C2 C3}; A3+C1={0 A1 A2 A3 C1}; A3+C2={0 A1 A2 A3 C1 C2}; A4+C1={0 A1 A2 A3 A4 C1}; B1+C1={0 B1 C1}; B1+C2={0 B1 C1 C2}; B1+C3={0 B1 C1 C2 C3}; B1+C4={0 B1 C1 C2 C3 C4}; B2+C1={0 B1 B2 C1}; B2+C2={0 B1 B2 C1 C2}; B2+C3={0 B1 B2 C1 C2 C3}; B3+C1={0 B1 B2 B3 C1}; B3+C2={0 B1 B2 B3 C1 C2}; B4+C1={0 B1 B2 B3 B4 C1}

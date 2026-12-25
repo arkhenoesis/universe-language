@@ -230,3 +230,62 @@ Setting of N7. phi_K = log K / D(K) on the points.
 4. **Larger products** are settled by the lemma of critic 1 (critique_plan3.md), which the orchestrator checked; nothing to add.
 
 So N9 does **not** decide F1.
+
+---
+
+# Fifth round, by hand, **not attacked**
+
+## N9, continued: what I tried on the kept numbers, and where it stopped
+
+1. **D(C) = 0.** Step 1 of N7 for heaps of A and C gives a typical kind Z that is A or B. If it is A, then C >= 1 at every point, with C = 1 at t0. In F1 this says Σ r_C,i p_i >= 0. I found no contradiction. If Z = B, the inequality mixes all three kinds, and I could not use it. **This step failed.**
+2. **All of one sign.** The order phi_A <= phi_B <= phi_C (N9.1) holds, but I found no second inequality that goes against it. **This step failed too.**
+3. So I left the kept numbers and looked at the signs of the *residues*. That works, see N10. N10 does not use D at all. It covers both open cases of N9 together, inside F1 and F2.
+
+## N10 (new). If every kind cancels, every kind is positive at every point
+
+**Lemma S.** Let every kind cancel with some value. Then at every point all kinds are > 0.
+
+*Proof.* A point is a real place t of the curve, not a pole, where A, B, C >= 0. It gives numbers >= 0 to all values, and they multiply. Let 0 lie in A + y with chance g > 0. Then A(t) y(t) = g + (numbers >= 0) >= g, so A(t) > 0. The same holds for B and C. QED
+
+**Consequence (two ways only).** Take a piece of the real curve between two poles. On it, "all kinds >= 0" and "all kinds > 0" are the same set, and it is both closed and open. So **either the whole piece is points, with all kinds > 0, or no place on it is a point:** at every place there some kind is < 0. The piece that holds t0 is all points.
+
+**Lemma C (directions of poles).** Let r be the vector of residues (r_A, r_B, r_C) at a real simple pole. The double pole of KL gives r_K r_L = Σ_M w_M r_M^2 >= 0, where w_M is the weight of M^2 in KL. So all nonzero entries of r have one sign.
+
+**Lemma L (a line piece).** Let the curve have a line as a piece, with one place at its end and the kinds linear on it: K = K(X) + l_K s. If every kind cancels, **then every kind is constant on the line.**
+
+*Proof.*
+1. The s^2 part of KL gives l_K l_L = Σ w_M l_M^2 >= 0. So all nonzero l_K have one sign. Go along the line in the direction where they grow.
+2. Let K have l_K = 0, and let L have l_L ≠ 0. The s^2 part gives w_M = 0 wherever l_M ≠ 0. The s part gives K(X) l_L = Σ_M λ_M l_M, where λ_M is the weight of M in KL. So K(X) >= 0.
+3. So far out in that direction all kinds are >= 0. That is a point. So the whole piece is points. But a kind with l_K ≠ 0 is negative far out in the other direction. So all l_K = 0. QED
+
+**Theorem N10.** Assume weights >= 0, 1 and all powers a basis, and every kind cancels.
+- **(a) F2: no world,** wherever t0 lies. By Lemma L all kinds are constant on the line. A combination that is 0 on the hyperbola is then 0 at the crossing, so 0 everywhere. On the hyperbola, 1, A, B, C lie in the span of 1/t, 1, t, which has only three dimensions. So they are dependent.
+- **(b) F1 with one real place and a complex pair: no world.** The real line without the place 0 is one piece through t0 = infinity. So all of it is points. Near 0 a kind with residue r ≠ 0 behaves like r/t, so it is negative on one side. So all real residues are 0. Then 1, A, B, C lie in the three-dimensional space of functions with poles only at m ± i: dependent.
+- **(c) F1 with three real places p1 < p2 < p3: no world with two cancelling pairs among AB, AC, BC.**
+  1. The piece (p3, infinity, p1) holds t0, so it is all points. Near p3 from the right, a kind with r ≠ 0 has the sign of r. So r at p3 is >= 0 in each entry. In the same way, r at p1 is <= 0.
+  2. Each place carries some pole: else 1, A, B, C lie in a three-dimensional space. So the pieces (p1, p2) and (p2, p3) have no points. Near p3 from the left, near p1 from the right, some kind goes to minus infinity.
+  3. By Lemma C, r at p2 has one sign. If all three entries are ≠ 0, then on one side of p2 all three kinds go to plus infinity. That is a point inside a piece without points. So at least one entry is 0.
+  4. *Two entries ≠ 0, say r_C = 0 at p2.* The double poles at p2 in AC and BC remove A^2 and B^2 there. Then the double poles of AC at p1 and p3 read r_C (r_A - γ r_C) = 0, where γ is the weight of C^2 in AC.
+     - If C has poles at p1 and at p3, then r_A = γ r_C at both places. So A - γC has a pole at p2 only. In the same way B - γ'C has a pole at p2 only, with γ' from BC. Two such functions and 1 are dependent.
+     - If C has a pole at only one place, N8 applies.
+  5. *One entry ≠ 0, say only A has a pole at p2* (residue a).
+     - The double pole of each product at p2 removes A^2 from all products. BC has no pole at p2, so A is not in BC.
+     - The pole of AB at p2 gives B(p2) = weight of A in AB, which is >= 0. In the same way C(p2) = weight of A in AC, which is >= 0.
+     - On the side of p2 where A goes to plus infinity, some kind must be < 0, by step 2. If B(p2) > 0, B is positive there.
+     - If B has a simple zero at p2, then AB(p2) = a B'(p2). The right side of AB at p2 is g_AB + λ_C C(p2) + γ C(p2)^2 >= 0. So a B'(p2) > 0, and B is positive on that side too.
+     - The same holds for C. So one of them, say B, has a *double* zero at p2. Then B = (t - p2)^2 / ((t - p1)(t - p3)). At p2, AB = 0 and BC = 0, while their right sides are at least g_AB and g_BC. So **neither AB nor BC cancels:** only AC is left. QED
+- **Gap in (c) for the statement O, which allows cancelling at any size:** B = (t - p2)^2/((t - p1)(t - p3)) cannot cancel with any C^q: B^p C^q contains no A, and it is 0 at p2. But it might cancel with A^q for q >= 2p, since B^p A^q stays finite or blows up at p2. Not decided.
+
+**What N10 means for the search of plan_v4.** If N10 holds, no start in F1 or F2 can end in a hit: no hit exists there. A candidate there would refute N10, or be a mistake of rounding. So the search can only test N10.
+
+**Checks with tables we know.**
+- The swallowing table (F2) has only one cancelling pair: C = s on the line is not constant. That fits Lemma L.
+- The planted two-kind tables in F2 keep A and B constant on the line, and C cancels with nobody. That fits.
+- T1a has residues -2/3 at 0 and +2/3 at 1. T1b in [tune.py](tune.py) has (-0.003, -0.058) at 0 and (0.997, 0.942) at 1. Both fit step c1: <= 0 at the smaller place, >= 0 at the larger one.
+- Critic 1's near-hit has only one cancelling pair.
+
+**Wider frame (observation, not checked against literature).**
+- 1, A, B, C span all functions of size <= 1. So (A, B, C) puts the curve into space as a curve of degree 3, the twisted cubic or one of its degenerate forms. The three products are its three quadrics.
+- F1 is the smooth cubic. F2 is a conic plus a line.
+- *Not searched:* a chain of three lines, three lines through one point, cubics with a pole of higher order, and doubled lines.
+- The two kinds of line curves fall to Lemma L: all their pieces are lines, so every kind is constant, so the kinds are dependent.

@@ -27,3 +27,18 @@ N7: steps 1 to 3 followed by me, step 4 by critic 1 only. N8: critic 1 only.
 # Own check of the two worlds without "equal kinds add" (critic 1, critique_two_ends.md)
 
 Levels of values, each level with 0 a finite commutative group. The higher level wins. In one level the group decides; if it gives 0, the answer is 0 and everything in lower levels, L. **Grouping by hand, right:** only the values x, y, ... of the highest level matter. If their group sum is not 0, both ways give it (L + z = z for z in the highest level). If it is 0, both ways give L; a lower z changes nothing, since L + z = L (each w in L is in w' + z with w' from L). **Openness:** only a cancelling pair has several answers, and they lie in lower levels. Levels 1, q, q^2 ...: at most 2(r/q)/(2r) = 1/q. Blocks a to Na-1 with opposite sizes adding up to a+Na-1: at most 2(a-1)/(a+Na-1), below 2/(N+1). So without "equal kinds add" there is no least openness.
+
+# Own check of N10 (worker, fifth round), by hand
+
+**Lemma S, C, L and N10 (a), (b), (c): each step repeated, right.**
+
+**The gap in (c) closes.** Left was: B = (t - p2)^2 / ((t - p1)(t - p3)) and only A has a pole at p2 (residue a); B might cancel with a power of A. Put s = t - p2, B = b s^2 + ..., b = 1/((p2-p1)(p2-p3)) < 0.
+1. From N10 step 5: in AB the weights of A and A^2 are 0 (weight of A = B(p2) = 0), and the weight of 0 is 0.
+2. AB at p2 is 0, so (weight of C) C(p2) + (weight of C^2) C(p2)^2 = 0. If C(p2) > 0, both weights are 0. Then AB = u B + v B^2, so A = u + v B has no pole at p2. No. So C(p2) = 0.
+3. Then the weight of A in AC is C(p2) = 0, and AC at p2 gives a C'(p2) = weight of 0 in AC >= 0.
+4. First order of AB at p2: a b = (weight of C in AB) C'(p2). If C'(p2) = 0, then a b = 0. No. If not, C'(p2) has the sign of a, so the right side has the sign of a or is 0, and the left side has the opposite sign. No.
+So this case does not exist at all. The same with B and C exchanged. **So in F1 with three real places no kind of cancelling, at any size, gives a world in which every kind cancels.**
+
+**Poles of order three at one place** (functions a + bt + ct^2 + dt^3): the whole line is one piece and holds t0, so all of it is points. So no kind has odd degree. Then all kinds have degree 2 at most, and 1, A, B, C are dependent. No world.
+
+**Which curves are there at all?** Up to size n there are 3n+1 basis elements, for every n. So the curve has degree 3 and arithmetic genus 0 and spans space: a twisted cubic or a degenerate form of it. So higher genus does not occur (N5.1 with "answers not larger than the total"). Left: a double and a simple pole on a line, and curves with doubled pieces. To be attacked.

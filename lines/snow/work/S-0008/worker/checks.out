@@ -1,0 +1,11 @@
+rest of one partner, 3 kinds, sizes to 5: 4096 triples, grouping fails in 0
+rest of one partner, 5 kinds, sizes to 3: 4096 triples, grouping fails in 0
+three kinds again with the general program: ['NO', 'yes'] (expect NO, yes)
+two kinds, openness 0: yes (expect yes: the signs)
+four kinds, opposites A-B, C-D, table to 3: openness 1/2:NO 99/100:NO 1:yes
+four kinds, opposites A-B, C-D, table to 4: openness 1/2:NO 99/100:NO 1:yes
+four kinds, opposites A-B, C-D, table to 5: openness 1/2:NO 99/100:NO 1:yes
+four kinds, opposites A-B, A-C, A-D, table to 3: openness 1/2:NO 99/100:NO 1:yes
+four kinds, opposites A-B, A-C, A-D, table to 4: openness 1/2:NO 99/100:NO 1:yes
+four kinds, opposites A-B, A-C, A-D, table to 5: openness 1/2:NO 99/100:NO 1:yes
+odds, partial fractions: 20000 cases with all weights of kinds >= 0; weight of 0 for the two outer poles positive in 0; product rule wrong in 0 of 50

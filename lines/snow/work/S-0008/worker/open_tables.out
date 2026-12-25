@@ -1,0 +1,19 @@
+rule 'every value up to the total', 3 kinds, total <= 6: 1000 triples, grouping fails in 0
+opposites A-B, A-C, table to 3, openness at most w possible? 1/2:NO 99/100:NO 1:yes 5/4:yes 4/3:yes 3/2:yes 8/5:yes 5/3:yes 199/100:yes 2:yes
+opposites A-B, A-C, table to 4, openness at most w possible? 1/2:NO 99/100:NO 1:yes 5/4:yes 4/3:yes 3/2:yes 8/5:yes 5/3:yes 199/100:yes 2:yes
+opposites A-B, A-C, table to 5, openness at most w possible? 1/2:NO 99/100:NO 1:yes 5/4:yes 4/3:yes 3/2:yes 8/5:yes 5/3:yes 199/100:yes 2:yes
+opposites in all pairs, table to 3, openness at most w possible? 1/2:NO 99/100:NO 1:yes 5/4:yes 4/3:yes 3/2:yes 8/5:yes 5/3:yes 199/100:yes 2:yes
+opposites in all pairs, table to 4, openness at most w possible? 1/2:NO 99/100:NO 1:yes 5/4:yes 4/3:yes 3/2:yes 8/5:yes 5/3:yes 199/100:yes 2:yes
+opposites in all pairs, table to 5, openness at most w possible? 1/2:NO 99/100:NO 1:yes 5/4:yes 4/3:yes 3/2:yes 8/5:yes 5/3:yes 199/100:yes 2:yes
+
+fewest members in all sums, opposites A-B, A-C, table to 3:
+A1+B1={0 B2}; A1+B2={B1 B3}; A2+B1={A1 B1 B3}; A1+C1={0 C2}; A1+C2={C1 C3}; A2+C1={A1 C1 C3}; B1+C1={B2 C2}; B1+C2={B1 B3 C1 C3}; B2+C1={B1 B3 C1 C3}
+
+fewest members in all sums, opposites A-B, A-C, table to 4:
+A1+B1={0 B2}; A1+B2={B1 B3}; A1+B3={B2 B4}; A2+B1={A1 B1 B3}; A2+B2={0 B2 B4}; A3+B1={0 A2 B2 B4}; A1+C1={0 C2}; A1+C2={C1 C3}; A1+C3={C2 C4}; A2+C1={A1 C1 C3}; A2+C2={0 C2 C4}; A3+C1={0 A2 C2 C4}; B1+C1={B2 C2}; B1+C2={B1 B3 C1 C3}; B1+C3={0 B2 B4 C2 C4}; B2+C1={B1 B3 C1 C3}; B2+C2={0 B2 B4 C2 C4}; B3+C1={0 B2 B4 C2 C4}
+
+fewest members in all sums, opposites in all pairs, table to 3:
+A1+B1={0 B2}; A1+B2={B1 B3}; A2+B1={A1 B1 B3}; A1+C1={0 C2}; A1+C2={C1 C3}; A2+C1={A1 C1 C3}; B1+C1={0 B2 C2}; B1+C2={A1 B1 B3 C1 C3}; B2+C1={A1 B1 B3 C1 C3}
+
+fewest members in all sums, opposites in all pairs, table to 4:
+A1+B1={0 B2}; A1+B2={B1 B3}; A1+B3={B2 B4}; A2+B1={A1 B1 B3}; A2+B2={0 B2 B4}; A3+B1={0 A2 B2 B4}; A1+C1={0 C2}; A1+C2={C1 C3}; A1+C3={C2 C4}; A2+C1={A1 C1 C3}; A2+C2={0 C2 C4}; A3+C1={0 A2 C2 C4}; B1+C1={0 B2 C2}; B1+C2={A1 B1 B3 C1 C3}; B1+C3={0 A2 B2 B4 C2 C4}; B2+C1={A1 B1 B3 C1 C3}; B2+C2={0 A2 B2 B4 C2 C4}; B3+C1={0 A2 B2 B4 C2 C4}
