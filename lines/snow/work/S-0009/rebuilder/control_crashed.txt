@@ -1,0 +1,18 @@
+PYTHON-LIBRARY/python3.10/site-packages/numpy/_core/numeric.py:961: RuntimeWarning: overflow encountered in multiply
+  return multiply(a.ravel()[:, newaxis], b.ravel()[newaxis, :], out)
+lines/snow/work/S-0009/rebuilder/many.py:10: RuntimeWarning: invalid value encountered in multiply
+  d=np.exp(u); Q=P*np.outer(d,d); r=Q.sum(1)
+Traceback (most recent call last):
+  File "lines/snow/work/S-0009/rebuilder/attack.py", line 55, in <module>
+    s,sg,lab,a=case(rng,q,ctl); r=test(s,sg)
+  File "lines/snow/work/S-0009/rebuilder/many.py", line 69, in test
+    r=s.lam(sig,l); v=np.sign(r['lam'])*(abs(r['lam'])>5*r['err'])
+  File "lines/snow/work/S-0009/rebuilder/many.py", line 57, in lam
+    e,y,Q=s.eig(x,b+(b-a)/15); e1,_,_=s.eig(x,b); e0,_,_=s.eig(x,a)
+  File "lines/snow/work/S-0009/rebuilder/many.py", line 52, in eig
+    e,V=mp.eigsy(P); k=sorted(range(n),key=lambda i:-e[i])[1]
+  File "PYTHON-LIBRARY/python3.10/site-packages/mpmath/matrices/eigen_symmetric.py", line 573, in eigsy
+    tridiag_eigen(ctx, d, e, A)
+  File "PYTHON-LIBRARY/python3.10/site-packages/mpmath/matrices/eigen_symmetric.py", line 430, in tridiag_eigen
+    raise RuntimeError("tridiag_eigen: no convergence to an eigenvalue after %d iterations" % iterlim)
+RuntimeError: tridiag_eigen: no convergence to an eigenvalue after 100 iterations

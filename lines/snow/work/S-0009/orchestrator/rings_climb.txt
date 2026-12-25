@@ -1,0 +1,11 @@
+24 climbs, smallest ratio reached (<= 0 would break K):
+  ratio 9.216e-06 at n=2  from 0.004  radii [0.0, 0.0003]  conductances [1.0, 1.0, 162755.7914]
+  ratio 9.216e-06 at n=2  from 0.012  radii [0.0, 0.0002, 0.0003, 0.0003]  conductances [1.0, 1.0001, 1.0, 162755.7914, 162755.7914]
+  ratio 9.216e-06 at n=2  from 0.013  radii [0.0, 0.0, 0.0, 0.0001]  conductances [162755.7914, 162755.7914, 1.0, 1.0, 162755.7914]
+  ratio 9.216e-06 at n=2  from 0.055  radii [0.0005, 0.1435]  conductances [1.0, 162755.7914, 162755.7914]
+  ratio 9.216e-06 at n=2  from 0.001  radii [0.0003, 0.0003, 0.94]  conductances [1.1208, 3.5919, 162755.7914, 162755.7914]
+  ratio 9.216e-06 at n=2  from 0.159  radii [0.0, 0.0003]  conductances [1.0, 2917.1038, 162755.7914]
+
+Note (orchestrator): all climbs run to the corner "nearly infinite conductance" (the largest value allowed was 162756). There the ratio
+goes to 0 like 1/conductance from the good side, because the whole table shrinks. So the climb found no road to a violation, but it also
+spent its force on a trivial corner. No ratio was ever <= 0.

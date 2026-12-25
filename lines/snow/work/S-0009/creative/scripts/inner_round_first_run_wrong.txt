@@ -1,0 +1,9 @@
+even sheet against closed form: 5.6e-17 ; reciprocity/continuity at the core border: 4.8e-10
+good core, ring 1  4 contacts, 2 on the rim:  398 random, lowest q* 1.01476; after climbs 0.998983 (core radius 0.17, core/ring [990.9   1. ], contact radii [1.    1.    0.956 0.411])
+good core, ring 1  4 contacts, 1 on the rim:  573 random, lowest q* 1.01775; after climbs 1.000238 (core radius 0.23, core/ring [1. 1.], contact radii [1.    0.983 0.99  0.945])
+good core, ring 1  4 contacts, 0 on the rim:  710 random, lowest q* 1.05106; after climbs 1.001024 (core radius 0.03, core/ring [3.3971e+03 1.0000e+00], contact radii [0.99  0.974 0.99  0.99 ])
+good core, ring 1  6 contacts, 2 on the rim:  407 random, lowest q* 1.00205; after climbs 0.996176 (core radius 0.07, core/ring [1.3 1. ], contact radii [1.    1.    0.965 0.976 0.769 0.299])
+core 1, good ring  4 contacts, 2 on the rim:  567 random, lowest q* 1.04950; after climbs 1.000347 (core radius 0.82, core/ring [1. 1.], contact radii [1.    1.    0.973 0.945])
+core 1, good ring  4 contacts, 1 on the rim:  741 random, lowest q* 1.05953; after climbs 1.000096 (core radius 0.55, core/ring [1. 1.], contact radii [1.    0.99  0.977 0.989])
+core 1, good ring  4 contacts, 0 on the rim:  690 random, lowest q* 1.03928; after climbs 1.000470 (core radius 0.95, core/ring [1. 1.], contact radii [0.97  0.986 0.985 0.974])
+core 1, good ring  6 contacts, 2 on the rim:  394 random, lowest q* 1.01544; after climbs 0.999933 (core radius 0.45, core/ring [1. 1.], contact radii [1.    1.    0.981 0.797 0.609 0.964])

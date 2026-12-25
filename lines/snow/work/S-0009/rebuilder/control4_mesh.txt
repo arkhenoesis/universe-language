@@ -1,0 +1,36 @@
+disc      spots at contacts C 100     n 10 share of area below 1: 0.20 lam2 7.98e-03 err 1e-07 best four 6.17e-01 err 3e-05  broken, seen by some four
+triangle  sectors           C 10000   n  5 share of area below 1: 0.06 lam2 -3.17e-04 err 7e-08 best four -1.32e-03 err 3e-07  holds
+L         needles           C 1e+06   n  7 share of area below 1: 0.29 lam2 5.57e-02 err 1e-06 best four 6.79e-01 err 5e-06  broken, seen by some four
+strip     rim layer         C 1.01    n  6 share of area below 1: 0.07 lam2 -2.09e-09 err 1e-12 best four -4.05e-07 err 4e-12  holds
+square    two values        C 1.1     n 11 share of area below 1: 0.26 lam2 1.02e-03 err 3e-09 best four 3.88e-02 err 3e-08  broken, seen by some four
+disc      walls             C 2       n  8 share of area below 1: 0.11 lam2 3.32e-03 err 3e-07 best four 2.77e-01 err 3e-08  broken, seen by some four
+triangle  one cell          C 10      n  6 share of area below 1: 0.35 lam2 1.01e-02 err 5e-08 best four 6.21e-01 err 6e-07  broken, seen by some four
+L         many values       C 100     n 11 share of area below 1: 0.29 lam2 2.79e-02 err 2e-05 best four 8.37e-01 err 1e-05  broken, seen by some four
+strip     spots at contacts C 10000   n 12 share of area below 1: 0.07 lam2 -2.16e-05 err 8e-09 best four -9.70e-03 err 2e-06  holds
+square    sectors           C 1e+06   n  6 share of area below 1: 0.08 lam2 -7.30e-02 err 4e-07 best four -4.00e-01 err 5e-06  holds
+disc      needles           C 1.01    n  7 share of area below 1: 0.21 lam2 1.01e-05 err 2e-10 best four -4.71e-05 err 1e-09  broken, NOT seen by any four
+triangle  rim layer         C 1.1     n  9 share of area below 1: 0.08 lam2 7.64e-04 err 8e-10 best four 5.31e-03 err 5e-10  broken, seen by some four
+L         two values        C 2       n  9 share of area below 1: 0.29 lam2 -3.05e-06 err 4e-08 best four -1.52e-03 err 5e-07  holds
+strip     walls             C 10      n  5 share of area below 1: 0.14 lam2 -1.24e-01 err 2e-07 best four -4.92e-01 err 3e-06  holds
+square    one cell          C 100     n  5 share of area below 1: 0.07 lam2 7.38e-04 err 2e-07 best four 2.06e-03 err 4e-07  broken, seen by some four
+disc      many values       C 10000   n 11 share of area below 1: 0.15 lam2 -9.36e-02 err 2e-05 best four -9.39e-01 err 2e-04  holds
+triangle  spots at contacts C 1e+06   n  8 share of area below 1: 0.15 lam2 -1.76e-03 err 2e-06 best four -3.68e-02 err 3e-05  holds
+L         sectors           C 1.01    n  6 share of area below 1: 0.21 lam2 4.00e-04 err 3e-11 best four 1.81e-03 err 1e-09  broken, seen by some four
+strip     needles           C 1.1     n  8 share of area below 1: 0.31 lam2 -2.21e-08 err 1e-12 best four -1.62e-05 err 6e-11  holds
+square    rim layer         C 2       n  9 share of area below 1: 0.17 lam2 1.30e-02 err 2e-09 best four 2.69e-01 err 6e-08  broken, seen by some four
+disc      two values        C 10      n  9 share of area below 1: 0.19 lam2 -1.77e-03 err 3e-06 best four -1.29e-02 err 1e-05  holds
+triangle  walls             C 100     n  8 share of area below 1: 0.27 lam2 -3.38e-02 err 6e-06 best four -2.07e-01 err 3e-05  holds
+L         one cell          C 10000   n 10 share of area below 1: 0.31 lam2 2.22e-02 err 4e-06 best four 5.09e-01 err 3e-05  broken, seen by some four
+strip     many values       C 1e+06   n 12 share of area below 1: 0.28 lam2 3.24e-04 err 4e-07 best four 8.27e-01 err 2e-05  broken, seen by some four
+square    spots at contacts C 1.01    n  7 share of area below 1: 0.05 lam2 -1.57e-05 err 5e-11 best four -2.94e-04 err 2e-10  holds
+disc      sectors           C 1.1     n  9 share of area below 1: 0.19 lam2 3.94e-03 err 4e-09 best four 4.28e-02 err 4e-08  broken, seen by some four
+triangle  needles           C 2       n  5 share of area below 1: 0.05 lam2 3.63e-02 err 3e-08 best four 1.59e-01 err 1e-06  broken, seen by some four
+L         rim layer         C 10      n 10 share of area below 1: 0.16 lam2 -7.10e-02 err 2e-07 best four -5.77e-01 err 3e-06  holds
+strip     two values        C 100     n  6 share of area below 1: 0.33 lam2 1.65e-01 err 3e-06 best four 5.94e-01 err 5e-06  broken, seen by some four
+square    walls             C 10000   n  5 share of area below 1: 0.14 lam2 2.00e-01 err 3e-06 best four 5.31e-01 err 2e-05  broken, seen by some four
+disc      one cell          C 1e+06   n  6 share of area below 1: 0.11 lam2 2.89e-08 err 2e-11 best four 9.28e-08 err 6e-11  broken, seen by some four
+triangle  many values       C 1.01    n  5 share of area below 1: 0.29 lam2 -5.31e-04 err 4e-10 best four -1.49e-03 err 1e-09  holds
+L         spots at contacts C 1.1     n  7 share of area below 1: 0.14 lam2 6.54e-03 err 3e-09 best four 4.44e-02 err 5e-08  broken, seen by some four
+strip     sectors           C 2       n 11 share of area below 1: 0.33 lam2 8.33e-03 err 1e-08 best four 3.38e-01 err 4e-07  broken, seen by some four
+square    needles           C 10      n  7 share of area below 1: 0.09 lam2 2.12e-04 err 1e-07 best four 3.48e-03 err 4e-07  broken, seen by some four
+mesh {'broken, seen by some four': 20, 'holds': 14, 'broken, NOT seen by any four': 1} 293s

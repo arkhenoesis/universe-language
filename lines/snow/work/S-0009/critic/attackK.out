@@ -1,0 +1,16 @@
+1. spot in the middle, r = 0.03, P_3/r^4 against -(m+2m^2):
+   m= 0.10   -0.11984   -0.12000
+   m= 0.50   -0.99775   -1.00000
+   m= 1.00   -2.98922   -3.00000
+   m=-0.20    0.11986    0.12000
+   m=-0.50   -0.00045   -0.00000
+   m=-0.80   -0.48173   -0.48000
+2. two inner spots z1, z2, 8 contacts, p(z1) = p(z2) = 0: a.P.a / beta^2 against -sum Im(z)^2 |sum a/(x-z)^2|^2 w_j^2
+    ['-0.002780631815', '-0.002780630815'] -0.002780630814
+    ['-0.00106528332', '-0.001065282629'] -0.001065282629
+    ['-0.004492166693', '-0.004492163128'] -0.004492163124
+    ['-0.0006505799608', '-0.0006505786158'] -0.0006505786145
+3. rim spots of 1 to 4 half rings, 400 random cases and 500 steps of a climb: broken 0 | least margin 0.5172, after the climb 0.5172
+   full contrast 0.5172 (hand: (n+1)/(2n) at step n) | poorer half disc 0.8: -1.14
+4. border at the rim, contacts next to the jump: 1500 cases, wrong sign of the determinant: 0
+5. sum a a P q q = -2 |sum a q r|^2 at null weights, largest relative error 1e-05

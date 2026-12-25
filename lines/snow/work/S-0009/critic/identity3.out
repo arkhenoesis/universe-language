@@ -1,0 +1,68 @@
+CASE mild: rim conductance 1.083..1.517, core 1.20, ring thickness U=0.40; zero eigenvalue 2.9e-11
+  weight 1 N= 100  left +1.02071919  right +1.02903452 = -13.91283 -22.14965 +37.09151   gap/size -2.24e-04  asym 2e-17  11s
+  weight 1 N= 200  left +1.02076846  right +1.02543951 = -13.91260 -22.14909 +37.08713   gap/size -1.26e-04  asym 2e-17  13s
+  weight 1 N= 400  left +1.02077782  right +1.02320801 = -13.91255 -22.14900 +37.08476   gap/size -6.55e-05  asym 2e-17  16s
+  weight 1 N= 800  left +1.02077961  right +1.02201233 = -13.91255 -22.14898 +37.08353   gap/size -3.32e-05  asym 2e-17  23s
+  weight 1 N=1600  left +1.02077996  right +1.02139958 = -13.91254 -22.14897 +37.08292   gap/size -1.67e-05  asym 2e-17  39s
+     order of the gap 0.97; extrapolated gap/size +6.4e-07 (one level earlier +3.8e-06)
+  weight 2 N= 100  left +4.77745513  right +4.76013592 = -46.91140 -75.06745 +126.73899   gap/size +1.37e-04  asym 2e-17  40s
+  weight 2 N= 200  left +4.77761418  right +4.77096489 = -46.91065 -75.06492 +126.74653   gap/size +5.25e-05  asym 2e-17  42s
+  weight 2 N= 400  left +4.77764443  right +4.77470665 = -46.91050 -75.06443 +126.74964   gap/size +2.32e-05  asym 2e-17  45s
+  weight 2 N= 800  left +4.77765021  right +4.77625618 = -46.91048 -75.06433 +126.75106   gap/size +1.10e-05  asym 2e-17  53s
+     order of the gap 1.27; extrapolated gap/size +2.3e-06 (one level earlier +7.6e-06)
+  weight 3 N= 100  left +3.21311402  right +3.23087777 = -66.85674 -108.65670 +178.74432   gap/size -9.94e-05  asym 2e-17  54s
+  weight 3 N= 200  left +3.21319410  right +3.22306007 = -66.85631 -108.65549 +178.73486   gap/size -5.52e-05  asym 2e-17  56s
+  weight 3 N= 400  left +3.21320847  right +3.21830986 = -66.85624 -108.65528 +178.72982   gap/size -2.85e-05  asym 2e-17  60s
+  weight 3 N= 800  left +3.21321106  right +3.21579069 = -66.85622 -108.65524 +178.72726   gap/size -1.44e-05  asym 2e-17  69s
+     order of the gap 0.92; extrapolated gap/size +1.4e-06 (one level earlier +1.2e-05)
+CASE strong: rim conductance 1.064..2.670, core 1.10, ring thickness U=0.30; zero eigenvalue -5.6e-11
+  weight 1 N= 100  left +5.62618488  right +5.64528083 = -13.26039 -25.97668 +44.88235   gap/size -4.25e-04  asym 2e-17  81s
+  weight 1 N= 200  left +5.62821058  right +5.64110623 = -13.25785 -25.97317 +44.87212   gap/size -2.87e-04  asym 2e-17  83s
+  weight 1 N= 400  left +5.62878810  right +5.63614956 = -13.25713 -25.97228 +44.86556   gap/size -1.64e-04  asym 2e-17  87s
+  weight 1 N= 800  left +5.62895416  right +5.63288992 = -13.25692 -25.97206 +44.86186   gap/size -8.77e-05  asym 2e-17  95s
+  weight 1 N=1600  left +5.62900216  right +5.63104233 = -13.25686 -25.97200 +44.85990   gap/size -4.55e-05  asym 2e-17  117s
+     order of the gap 0.85; extrapolated gap/size +6.9e-06 (one level earlier +3.6e-05)
+  weight 2 N= 100  left +22.22104965  right +22.02042922 = -40.51943 -86.32414 +148.86400   gap/size +1.35e-03  asym 2e-17  118s
+  weight 2 N= 200  left +22.22884991  right +22.14805066 = -40.50973 -86.29539 +148.95317   gap/size +5.42e-04  asym 2e-17  120s
+  weight 2 N= 400  left +22.23104732  right +22.19616213 = -40.50698 -86.28722 +148.99036   gap/size +2.34e-04  asym 2e-17  124s
+  weight 2 N= 800  left +22.23167179  right +22.21580524 = -40.50620 -86.28488 +149.00689   gap/size +1.06e-04  asym 2e-17  137s
+     order of the gap 1.27; extrapolated gap/size +1.6e-05 (one level earlier +4.3e-05)
+  weight 3 N= 100  left +24.47261030  right +24.57339166 = -66.42577 -133.39829 +224.39745   gap/size -4.49e-04  asym 2e-17  139s
+  weight 3 N= 200  left +24.47472659  right +24.52896691 = -66.42338 -133.39307 +224.34542   gap/size -2.42e-04  asym 2e-17  142s
+  weight 3 N= 400  left +24.47525004  right +24.50324873 = -66.42279 -133.39191 +224.31794   gap/size -1.25e-04  asym 2e-17  151s
+  weight 3 N= 800  left +24.47538224  right +24.48958547 = -66.42263 -133.39165 +224.30387   gap/size -6.33e-05  asym 2e-17  175s
+     order of the gap 0.93; extrapolated gap/size +4.8e-06 (one level earlier +2.6e-05)
+CASE below1: rim conductance 0.728..1.677, core 1.50, ring thickness U=0.30; zero eigenvalue 3.2e-11
+  weight 1 N= 100  left -3.14627237  right -3.14978902 = -12.31044 -17.55506 +26.71571   gap/size +1.32e-04  asym 3e-17  201s
+  weight 1 N= 200  left -3.14650540  right -3.14750270 = -12.31003 -17.55469 +26.71722   gap/size +3.73e-05  asym 3e-17  204s
+  weight 1 N= 400  left -3.14655078  right -3.14690128 = -12.30995 -17.55463 +26.71767   gap/size +1.31e-05  asym 3e-17  209s
+  weight 1 N= 800  left -3.14655973  right -3.14670536 = -12.30993 -17.55462 +26.71784   gap/size +5.45e-06  asym 3e-17  218s
+  weight 1 N=1600  left -3.14656152  right -3.14662837 = -12.30993 -17.55462 +26.71791   gap/size +2.50e-06  asym 3e-17  241s
+     order of the gap 1.38; extrapolated gap/size +6.6e-07 (one level earlier +1.9e-06)
+  weight 2 N= 100  left -9.14769439  right -9.30938598 = -40.72524 -59.50930 +90.92515   gap/size +1.78e-03  asym 3e-17  243s
+  weight 2 N= 200  left -9.14823769  right -9.22553808 = -40.72426 -59.50457 +91.00329   gap/size +8.49e-04  asym 3e-17  245s
+  weight 2 N= 400  left -9.14834219  right -9.18626159 = -40.72407 -59.50354 +91.04135   gap/size +4.17e-04  asym 3e-17  250s
+  weight 2 N= 800  left -9.14836253  right -9.16717088 = -40.72403 -59.50332 +91.06018   gap/size +2.07e-04  asym 3e-17  267s
+     order of the gap 1.04; extrapolated gap/size +8.7e-06 (one level earlier +3.8e-05)
+  weight 3 N= 100  left -40.21553346  right -40.13389695 = -65.16603 -85.33014 +110.36227   gap/size -7.40e-04  asym 3e-17  270s
+  weight 3 N= 200  left -40.21567666  right -40.17431867 = -65.16571 -85.32960 +110.32099   gap/size -3.75e-04  asym 3e-17  277s
+  weight 3 N= 400  left -40.21570418  right -40.19492795 = -65.16565 -85.32949 +110.30021   gap/size -1.88e-04  asym 3e-17  288s
+  weight 3 N= 800  left -40.21570922  right -40.20530349 = -65.16564 -85.32947 +110.28981   gap/size -9.43e-05  asym 3e-17  300s
+     order of the gap 0.99; extrapolated gap/size +1.1e-06 (one level earlier +6.6e-06)
+CASE even: rim conductance 1.400..1.400, core 1.10, ring thickness U=0.40; zero eigenvalue 0.0e+00
+  weight 1 N= 100  left +3.91423052  right +3.91237286 = -13.48238 -24.14391 +41.53865   gap/size +4.47e-05  asym 6e-33  308s
+  weight 1 N= 200  left +3.91434082  right +3.91399614 = -13.48215 -24.14313 +41.53928   gap/size +8.30e-06  asym 6e-33  310s
+  weight 1 N= 400  left +3.91436127  right +3.91429726 = -13.48211 -24.14298 +41.53939   gap/size +1.54e-06  asym 6e-33  313s
+  weight 1 N= 800  left +3.91436507  right +3.91435317 = -13.48210 -24.14296 +41.53941   gap/size +2.86e-07  asym 6e-33  319s
+  weight 1 N=1600  left +3.91436577  right +3.91436356 = -13.48210 -24.14295 +41.53942   gap/size +5.34e-08  asym 6e-33  329s
+     order of the gap 2.43; extrapolated gap/size +2.6e-10 (one level earlier +3.5e-10)
+  weight 2 N= 100  left +14.09566896  right +14.09030214 = -46.68437 -82.04455 +142.81923   gap/size +3.76e-05  asym 6e-33  330s
+  weight 2 N= 200  left +14.09601007  right +14.09501419 = -46.68368 -82.04233 +142.82103   gap/size +6.97e-06  asym 6e-33  331s
+  weight 2 N= 400  left +14.09607333  right +14.09588831 = -46.68355 -82.04192 +142.82136   gap/size +1.30e-06  asym 6e-33  333s
+  weight 2 N= 800  left +14.09608508  right +14.09605062 = -46.68353 -82.04185 +142.82142   gap/size +2.41e-07  asym 6e-33  337s
+     order of the gap 2.43; extrapolated gap/size +8.6e-10 (one level earlier +2.4e-09)
+  weight 3 N= 100  left +17.55536709  right +17.54689120 = -63.21813 -114.97769 +195.74271   gap/size +4.33e-05  asym 6e-33  338s
+  weight 3 N= 200  left +17.55590726  right +17.55433388 = -63.21704 -114.97418 +195.74556   gap/size +8.04e-06  asym 6e-33  339s
+  weight 3 N= 400  left +17.55600745  right +17.55571526 = -63.21684 -114.97353 +195.74608   gap/size +1.49e-06  asym 6e-33  341s
+  weight 3 N= 800  left +17.55602605  right +17.55597180 = -63.21680 -114.97341 +195.74618   gap/size +2.77e-07  asym 6e-33  346s
+     order of the gap 2.43; extrapolated gap/size -6.9e-11 (one level earlier +9.5e-10)

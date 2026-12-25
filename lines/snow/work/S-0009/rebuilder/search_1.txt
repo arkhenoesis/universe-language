@@ -1,0 +1,67 @@
+disc     n 5 C 2     many values       R start 1.113 end 0.9872 rechecked 0.9872 lam2 -3.07e-02 err 2e-07 | held cells 197: lam2 -8.90e-02 err 1e-05 16s
+L        n 4 C 1.05  spots at contacts R start 1.025 end 0.9812 rechecked 0.9811 lam2 -9.22e-05 err 6e-10 | held cells  23: lam2 -1.85e-04 err 4e-10 24s
+strip    n 6 C 10    sectors           R start 44.441 end 0.2363 rechecked 0.2362 lam2 -1.49e-04 err 5e-09 | held cells   7: lam2 -2.08e-02 err 4e-05 36s
+triangle n 7 C 1000  needles           R start 50.235 end 1.5980 rechecked 1.5935 lam2 -6.91e-03 err 1e-06 | held cells  58: lam2 -7.10e-02 err 1e-05 52s
+disc     n 5 C 1.05  rim layer         R start 1.005 end 1.0029 rechecked 1.0029 lam2 -7.28e-04 err 1e-09 | held cells 344: lam2 -9.99e-03 err 2e-10 61s
+L        n 4 C 10    two values        R start 2.349 end 0.5160 rechecked 0.5155 lam2 -1.69e-02 err 9e-07 | held cells 209: lam2 -2.72e-01 err 9e-06 66s
+strip    n 6 C 1000  walls             R start 22.467 end 1.1587 rechecked 1.1514 lam2 -4.54e-03 err 2e-06 | held cells 263: lam2 -1.79e-01 err 6e-05 74s
+triangle n 7 C 2     one cell          R start 1.117 end 0.6833 rechecked 0.6833 lam2 -1.62e-04 err 6e-10 | held cells   2: lam2 -6.67e-04 err 6e-08 86s
+disc     n 4 C 10    many values       R start 1.082 end 0.8090 rechecked 0.8084 lam2 -1.37e-01 err 6e-06 | held cells  28: lam2 -2.45e-01 err 9e-05 91s
+L        n 6 C 1000  many values       R start 17.941 end 1.1017 rechecked 1.1012 lam2 -5.30e-03 err 1e-07 | held cells  19: lam2 -1.05e-01 err 1e-04 103s
+strip    n 7 C 2     spots at contacts R start 2.496 end 0.6977 rechecked 0.6976 lam2 -4.22e-05 err 2e-10 | held cells  89: lam2 -1.16e-03 err 4e-07 113s
+triangle n 5 C 1.05  sectors           R start 1.056 end 0.9769 rechecked 0.9769 lam2 -1.56e-03 err 7e-10 | held cells 111: lam2 -1.04e-03 err 2e-09 120s
+disc     n 4 C 1000  needles           R start 2.136 end 0.7122 rechecked 0.7112 lam2 -1.54e-01 err 1e-05 | held cells  81: lam2 -3.10e-01 err 2e-05 135s
+L        n 6 C 2     rim layer         R start 3.362 end 0.6960 rechecked 0.6958 lam2 -8.50e-04 err 1e-08 | held cells  53: lam2 -7.29e-03 err 1e-06 163s
+strip    n 7 C 1.05  two values        R start 1.114 end 0.9662 rechecked 0.9662 lam2 -2.23e-05 err 2e-11 | held cells  73: lam2 -5.77e-05 err 1e-09 183s
+triangle n 5 C 10    walls             R start 2.496 end 0.2572 rechecked 0.2571 lam2 -5.98e-03 err 2e-07 | held cells 152: lam2 -9.16e-02 err 1e-04 253s
+disc     n 6 C 2     one cell          R start 1.040 end 0.9802 rechecked 0.9801 lam2 -1.04e-03 err 5e-09 | held cells   2: lam2 -3.42e-02 err 6e-06 278s
+L        n 7 C 1.05  many values       R start 1.133 end 0.9772 rechecked 0.9771 lam2 -3.69e-05 err 1e-10 | held cells  17: lam2 -4.02e-05 err 1e-10 298s
+strip    n 5 C 10    many values       R start 4.536 end 0.1557 rechecked 0.1557 lam2 -2.30e-05 err 3e-10 | held cells  25: lam2 -3.16e-02 err 8e-05 313s
+triangle n 4 C 1000  spots at contacts R start 1.142 end 0.7767 rechecked 0.7759 lam2 -1.99e-01 err 1e-05 | held cells   4: lam2 -2.89e-01 err 1e-04 333s
+disc     n 6 C 1.05  sectors           R start 1.022 end 0.9997 rechecked 0.9996 lam2 -7.40e-05 err 2e-10 | held cells 273: lam2 -3.30e-03 err 1e-08 355s
+L        n 7 C 10    needles           R start 2.282 end 0.2151 rechecked 0.2154 lam2 -1.84e-05 err 2e-09 | held cells  15: lam2 -1.11e-02 err 1e-05 387s
+strip    n 5 C 1000  rim layer         R start 56.968 end 0.4976 rechecked 0.4940 lam2 -4.76e-04 err 2e-07 | held cells 266: lam2 -2.49e-01 err 2e-08 397s
+triangle n 4 C 2     two values        R start 1.168 end 0.8902 rechecked 0.8901 lam2 -4.61e-02 err 9e-08 | held cells  42: lam2 -6.23e-02 err 8e-06 416s
+disc     n 7 C 10    walls             R start 2.676 end 0.7034 rechecked 0.7024 lam2 -1.15e-02 err 1e-06 | held cells 359: lam2 -1.32e-01 err 8e-06 453s
+L        n 5 C 1000  one cell          R start 1.681 end 0.0646 rechecked 0.0646 lam2 -4.58e-04 err 3e-08 | held cells   2: lam2 -1.55e-01 err 8e-05 469s
+strip    n 4 C 2     many values       R start 1.040 end 0.9884 rechecked 0.9884 lam2 -1.44e-01 err 1e-07 | held cells  82: lam2 -9.30e-02 err 1e-05 478s
+triangle n 6 C 1.05  many values       R start 1.063 end 0.9878 rechecked 0.9878 lam2 -4.09e-04 err 5e-10 | held cells  32: lam2 -8.03e-04 err 6e-09 494s
+disc     n 7 C 1000  spots at contacts R start 1.750 end 0.4988 rechecked 0.4968 lam2 -9.85e-03 err 3e-06 | held cells  17: lam2 -1.44e-01 err 7e-05 510s
+L        n 5 C 2     sectors           R start 1.132 end 0.7164 rechecked 0.7164 lam2 -1.09e-02 err 7e-08 | held cells  86: lam2 -4.09e-02 err 2e-06 518s
+strip    n 4 C 1.05  needles           R start 1.066 end 0.9819 rechecked 0.9819 lam2 -3.03e-04 err 4e-10 | held cells  57: lam2 -6.55e-04 err 8e-09 522s
+triangle n 6 C 10    rim layer         R start 69.623 end 0.2784 rechecked 0.2776 lam2 -2.12e-05 err 3e-09 | held cells  36: lam2 -1.69e-02 err 2e-05 531s
+disc     n 5 C 2     two values        R start 1.236 end 1.0087 rechecked 1.0086 lam2 -4.39e-02 err 3e-07 | held cells 190: lam2 -9.07e-02 err 1e-05 539s
+L        n 4 C 1.05  walls             R start 1.048 end 0.9849 rechecked 0.9849 lam2 -1.26e-03 err 9e-10 | held cells 198: lam2 -3.86e-03 err 6e-10 543s
+strip    n 6 C 10    one cell          R start 1.363 end 0.2178 rechecked 0.2178 lam2 -2.28e-04 err 1e-09 | held cells   2: lam2 -3.84e-02 err 5e-05 551s
+triangle n 7 C 1000  many values       R start 172.194 end 0.3045 rechecked 0.3004 lam2 -1.57e-05 err 1e-08 | held cells  89: lam2 -1.47e-01 err 1e-04 562s
+disc     n 5 C 1.05  many values       R start 1.010 end 1.0008 rechecked 1.0008 lam2 -1.28e-03 err 1e-09 | held cells  38: lam2 -5.01e-03 err 9e-08 570s
+L        n 4 C 10    spots at contacts R start 1.040 end 0.6078 rechecked 0.6076 lam2 -5.09e-02 err 1e-06 | held cells   9: lam2 -1.88e-01 err 4e-05 575s
+strip    n 6 C 1000  sectors           R start 2.256 end 0.1235 rechecked 0.1230 lam2 -1.72e-04 err 5e-08 | held cells 103: lam2 -1.58e-01 err 1e-04 582s
+triangle n 7 C 2     needles           R start 2.475 end 0.6705 rechecked 0.6704 lam2 -3.05e-05 err 4e-10 | held cells  17: lam2 -2.48e-04 err 4e-08 594s
+disc     n 4 C 10    rim layer         R start 0.988 end 0.8334 rechecked 0.8330 lam2 -1.44e-01 err 5e-06 | held cells  37: lam2 -2.23e-01 err 8e-05 600s
+L        n 6 C 1000  two values        R start 178.720 end 3.0540 rechecked 2.9949 lam2 -3.97e-03 err 5e-06 | held cells 170: lam2 -1.98e-01 err 8e-06 608s
+strip    n 7 C 2     walls             R start 7.013 end 0.6427 rechecked 0.6426 lam2 -1.30e-04 err 2e-09 | held cells 345: lam2 -7.05e-03 err 2e-07 618s
+triangle n 5 C 1.05  one cell          R start 1.004 end 0.9572 rechecked 0.9571 lam2 -1.61e-04 err 3e-10 | held cells   2: lam2 -2.05e-04 err 1e-09 625s
+disc     n 4 C 1000  many values       R start 1.076 end 0.7561 rechecked 0.7544 lam2 -1.51e-01 err 2e-05 | held cells  91: lam2 -3.26e-01 err 5e-05 631s
+L        n 6 C 2     many values       R start 1.436 end 0.8054 rechecked 0.8053 lam2 -6.95e-03 err 8e-08 | held cells  14: lam2 -2.31e-02 err 2e-06 641s
+strip    n 7 C 1.05  spots at contacts R start 1.063 end 0.9781 rechecked 0.9781 lam2 -5.37e-06 err 4e-13 | held cells 104: lam2 -2.79e-05 err 2e-10 653s
+triangle n 5 C 10    sectors           R start 1.557 end 0.5028 rechecked 0.5026 lam2 -3.43e-02 err 1e-06 | held cells  63: lam2 -1.98e-01 err 6e-06 674s
+disc     n 6 C 2     needles           R start 1.306 end 0.9850 rechecked 0.9850 lam2 -9.31e-04 err 4e-09 | held cells  29: lam2 -3.58e-02 err 5e-06 698s
+L        n 7 C 1.05  rim layer         R start 1.091 end 0.9855 rechecked 0.9854 lam2 -2.34e-04 err 9e-10 | held cells  11: lam2 -1.45e-04 err 1e-09 723s
+strip    n 5 C 10    two values        R start 30.110 end 0.1819 rechecked 0.1817 lam2 -1.41e-04 err 1e-08 | held cells   9: lam2 -4.20e-02 err 8e-05 736s
+triangle n 4 C 1000  walls             R start 1.056 end 0.8958 rechecked 0.8946 lam2 -2.42e-01 err 2e-05 | held cells 194: lam2 -3.33e-01 err 1e-08 748s
+disc     n 6 C 1.05  one cell          R start 1.004 end 0.9998 rechecked 0.9998 lam2 -2.34e-05 err 5e-11 | held cells   2: lam2 -2.07e-03 err 2e-08 770s
+L        n 7 C 10    many values       R start 11.020 end 0.3356 rechecked 0.3351 lam2 -3.68e-04 err 3e-08 | held cells 110: lam2 -6.71e-02 err 4e-05 817s
+strip    n 5 C 1000  many values       R start 33.120 end 0.1623 rechecked 0.1609 lam2 -1.37e-04 err 8e-08 | held cells 201: lam2 -2.40e-01 err 1e-04 836s
+triangle n 4 C 2     spots at contacts R start 1.244 end 0.8730 rechecked 0.8729 lam2 -2.83e-02 err 2e-07 | held cells  31: lam2 -8.94e-02 err 5e-06 852s
+disc     n 7 C 10    sectors           R start 1.686 end 0.6546 rechecked 0.6540 lam2 -1.01e-02 err 6e-07 | held cells  87: lam2 -9.42e-02 err 4e-05 912s
+L        n 5 C 1000  needles           R start 22.978 end 0.4989 rechecked 0.4836 lam2 -3.84e-03 err 7e-06 | held cells   3: lam2 -1.79e-01 err 2e-04 943s
+strip    n 4 C 2     rim layer         R start 1.608 end 0.8164 rechecked 0.8164 lam2 -1.04e-02 err 4e-08 | held cells  44: lam2 -4.13e-02 err 6e-06 950s
+triangle n 6 C 1.05  two values        R start 1.017 end 0.9853 rechecked 0.9853 lam2 -6.34e-04 err 4e-10 | held cells   5: lam2 -8.80e-04 err 8e-09 976s
+disc     n 7 C 1000  walls             R start 3.062 end 0.9326 rechecked 0.9288 lam2 -2.61e-02 err 7e-06 | held cells 332: lam2 -1.66e-01 err 1e-06 997s
+L        n 5 C 2     one cell          R start 1.080 end 0.6018 rechecked 0.6016 lam2 -5.00e-04 err 1e-08 | held cells   2: lam2 -2.04e-03 err 2e-07 1022s
+strip    n 4 C 1.05  many values       R start 1.022 end 0.9819 rechecked 0.9819 lam2 -3.01e-04 err 4e-10 | held cells 215: lam2 -9.12e-04 err 1e-08 1045s
+triangle n 6 C 10    many values       R start 5.618 end 0.2569 rechecked 0.2564 lam2 -1.07e-03 err 1e-07 | held cells 112: lam2 -8.57e-02 err 1e-04 1094s
+disc     n 5 C 2     spots at contacts R start 1.121 end 1.0094 rechecked 1.0093 lam2 -1.43e-02 err 5e-08 | held cells  20: lam2 -6.04e-02 err 1e-05 1135s
+L        n 4 C 1.05  sectors           R start 1.115 end 0.9814 rechecked 0.9813 lam2 -9.91e-05 err 5e-10 | held cells  86: lam2 -3.61e-04 err 1e-09 1158s
+(stopped by hand)

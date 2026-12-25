@@ -1,0 +1,11 @@
+r = {(1, 2): 0.5755, (1, 3): 1.0568, (1, 4): 1.0979, (1, 5): 0.6378, (2, 3): 0.6388, (2, 4): 1.0999, (2, 5): 1.0578, (3, 4): 1.2747, (3, 5): 1.9415, (4, 5): 1.2747}
+quartet [1, 2, 3, 4] R_a 0.1465 R_b 0.1608 v = 1.43688
+quartet [1, 2, 3, 5] R_a 0.0002 R_b 0.3213 v = 5.70992
+quartet [1, 2, 4, 5] R_a 0.1463 R_b 0.1605 v = 1.43976
+quartet [1, 3, 4, 5] R_a 0.1461 R_b 0.3068 v = 1.02047
+quartet [2, 3, 4, 5] R_a 0.3069 R_b 0.1464 v = 1.01949
+eigenvalues of exp(pi d), gauge-scaled: [-0.59377 -0.36476 -0.05906  0.0176   1.     ]
+contact resistance 1: smallest m_ij 0.0002, smallest 2x2 minor -0.0212 -> no
+contact resistance 100: smallest m_ij 0.0002, smallest 2x2 minor -0.0038 -> no
+contact resistance 1000: smallest m_ij 0.0002, smallest 2x2 minor 0.1541 -> planar network exists
+response matrix of the network itself: smallest conductance 1.999e-04, smallest 2x2 circular minor 3.08e-14

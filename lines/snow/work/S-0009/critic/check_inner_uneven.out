@@ -1,0 +1,6 @@
+even sheet 1.3 against closed formula: 1.2e-10
+growth formula, uneven sheet, waves 32 | four inner: difference quotient 0.0090482, formula 0.0090464 | three inner, one rim: 0.1881707 formula 0.1881722 (4 s)
+growth formula, uneven sheet, waves 48 | four inner: difference quotient 0.0090481, formula 0.0090464 | three inner, one rim: 0.1881782 formula 0.1881751 (12 s)
+good 1.00-1.15, core 1.00 | tables 736 broken 0 (with at most 3 rim contacts: 0 ) unresolved 4 again with 40, 56 waves: ['-1.4e-03 -1.3e-03', '-1.2e-03 -1.4e-03', '-7.4e-04 -7.6e-04', '-1.3e-03 -1.2e-03'] largest second/first eigenvalue -1.14e-04 (23 s)
+good 1.0-3.0, core 1.05 | tables 732 broken 0 (with at most 3 rim contacts: 0 ) unresolved 0 again with 40, 56 waves: [] largest second/first eigenvalue -4.93e-03 (30 s)
+control 0.80-1.05, core 1.00 | tables 718 broken 113 (with at most 3 rim contacts: 17 ) unresolved 62 again with 40, 56 waves: [] largest second/first eigenvalue +5.70e-03 (36 s)

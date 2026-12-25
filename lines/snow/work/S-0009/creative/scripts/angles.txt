@@ -1,0 +1,22 @@
+the digger's table: slack of the angle law for each (contact at infinity, corner), degrees
+  inf 1 corner 2: slack -5.66, angles {(3, 4): 36.84, (3, 5): 79.42, (4, 5): 36.92}
+  inf 1 corner 3: slack -16.58, angles {(2, 4): 108.18, (2, 5): 79.57, (4, 5): 12.03}
+  inf 1 corner 4: slack -17.75, angles {(2, 3): 34.98, (2, 5): 108.02, (3, 5): 160.75}
+  inf 1 corner 5: slack -6.83, angles {(2, 3): 21.0, (2, 4): 35.06, (3, 4): 7.22}
+  inf 2 corner 3: slack -6.92, angles {(1, 4): 34.98, (1, 5): 21.0, (4, 5): 7.05}
+  inf 2 corner 4: slack -17.98, angles {(1, 3): 108.18, (1, 5): 35.06, (3, 5): 161.22}
+  inf 2 corner 5: slack -16.72, angles {(1, 3): 79.57, (1, 4): 108.02, (3, 4): 11.73}
+  inf 3 corner 4: slack -17.89, angles {(1, 2): 36.84, (1, 5): 7.22, (2, 5): 11.73}
+  inf 3 corner 5: slack -41.39, angles {(1, 2): 79.42, (1, 4): 160.75, (2, 4): 161.22}
+  inf 4 corner 5: slack -17.84, angles {(1, 2): 36.92, (1, 3): 12.03, (2, 3): 7.05}
+  move d_12 alone: nearest repair -0.1850 (allowed window -0.2882 to -0.1850)
+  move d_13 alone: nearest repair +0.0611 (allowed window 0.0611 to 0.1276)
+  move d_14 alone: nearest repair -0.0786 (allowed window -0.2362 to -0.0786)
+  move d_15 alone: nearest repair +0.1786 (allowed window 0.1786 to 0.3000)
+  move d_23 alone: nearest repair +0.1765 (allowed window 0.1765 to 0.3000)
+  move d_24 alone: nearest repair -0.0776 (allowed window -0.2393 to -0.0776)
+  move d_25 alone: nearest repair +0.0607 (allowed window 0.0607 to 0.1287)
+  move d_34 alone: nearest repair +0.0557 (allowed window 0.0557 to 0.3000)
+  move d_35 alone: nearest repair -0.0232 (allowed window -0.2883 to -0.0232)
+  move d_45 alone: nearest repair +0.0557 (allowed window 0.0557 to 0.3000)
+random tables: 20000, with K 14014, angle law and K disagree: 0

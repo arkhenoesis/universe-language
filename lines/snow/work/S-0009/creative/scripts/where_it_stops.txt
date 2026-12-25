@@ -1,0 +1,8 @@
+sigma 5.00: symbol factor +1.0430, positive eigenvalues 1 (second largest -8.54e-01)
+sigma 2.00: symbol factor +2.0000, positive eigenvalues 1 (second largest -5.86e-01)
+sigma 1.20: symbol factor +1.5046, positive eigenvalues 1 (second largest -2.15e-01)
+sigma 1.05: symbol factor +0.5470, positive eigenvalues 1 (second largest -6.35e-02)
+sigma 1.00: symbol factor +0.0000, positive eigenvalues 1 (second largest +6.06e-16)
+sigma 0.95: symbol factor -0.7271, positive eigenvalues 2 (second largest +7.20e-02)
+sigma 0.80: symbol factor -4.6999, positive eigenvalues 2 (second largest +3.60e-01)
+sigma 0.60: symbol factor -16.0397, positive eigenvalues 2 (second largest +1.06e+00)

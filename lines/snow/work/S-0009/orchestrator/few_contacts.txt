@@ -1,0 +1,2 @@
+good      up to 2: 3200 sets on 8 sheets: violations 0, obey 3200, unresolved 0; largest violation -; largest err 1.2e-03
+good      up to 5: 3200 sets on 8 sheets: violations 0, obey 3194, unresolved 6; largest violation -; largest err 6.0e-03

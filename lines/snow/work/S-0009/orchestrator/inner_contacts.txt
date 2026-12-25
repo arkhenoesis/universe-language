@@ -1,0 +1,1 @@
+300 tables, 4 to 10 contacts: P against sinh(distance)/2, largest relative gap 4.18e-39; largest second/first eigenvalue -1.53e-12

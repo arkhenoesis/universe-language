@@ -1,0 +1,5 @@
+s=1/k, k=0.2: true rate 27.104174, formula 33.022773 ; largest p_n, n>=1: -5.99e-08 (<=0 needed)
+s=1/k, k=0.5: true rate 21.680797, formula 21.700189 ; largest p_n, n>=1: -1.99e-10 (<=0 needed)
+s=1/k, k=0.9: true rate 34.962908, formula 34.962910 ; largest p_n, n>=1: -2.15e-14 (<=0 needed)
+s=1/k, k=1.0: true rate 233.718579, formula 233.718579 ; largest p_n, n>=1: -0.00e+00 (<=0 needed)
+s=1/k, k=1.4: true rate 249.541743, formula 249.541743 ; largest p_n, n>=1: 2.09e-01 (<=0 needed)

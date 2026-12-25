@@ -1,0 +1,6 @@
+even s=1.02, waves 24 second/first eigenvalue -1.18e-07
+even s=1.02, waves 36 second/first eigenvalue -1.18e-07
+good         contrast 2    second/first eigenvalue, 24 contacts, waves 24 -> 36: 1.8e-03->1.2e-03 6.9e-04->2.2e-04 2.3e-03->1.4e-03 2.4e-04->9.3e-05 -2.9e-05->-2.8e-05 -2.4e-05->-5.1e-06
+good         contrast 6    second/first eigenvalue, 24 contacts, waves 24 -> 36: 8.9e-05->-3.7e-05 -1.4e-04->-1.2e-04 -8.8e-03->-8.7e-03 -1.6e-03->-1.6e-03 2.8e-02->1.1e-02 1.4e-03->1.8e-03
+poor inside  contrast 2    second/first eigenvalue, 24 contacts, waves 24 -> 36: 3.1e-02->3.1e-02 2.0e-02->1.9e-02 5.4e-02->5.3e-02 1.8e-02->1.8e-02 2.5e-02->2.5e-02 1.6e-02->1.6e-02
+poor inside  contrast 1.2  second/first eigenvalue, 24 contacts, waves 24 -> 36: 6.1e-03->6.1e-03 3.9e-03->3.9e-03 4.4e-03->4.4e-03 3.5e-03->3.5e-03 6.7e-03->6.6e-03 3.4e-03->3.4e-03

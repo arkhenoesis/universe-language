@@ -1,0 +1,10 @@
+round sheets, exact series
+  good core, ring 1: 1616 random, lowest v 1.00397, below 1: 0; five climbs, lowest 1.0000012 (core radius 0.139, core/ring [1. 1.], |z| [1.    1.    0.998 0.994])
+  core 1, good ring: 3733 random, lowest v 1.05301, below 1: 0; five climbs, lowest 1.0000014 (core radius 0.980, core/ring [1. 1.], |z| [1.    1.    0.998 0.999])
+square, descents over 8 x 8 blocks, ln sigma in [0,6], contacts move too
+  37 descents, below 1: 0; lowest five (start -> end | meshes 64, 128)
+       3.452 -> 1.01531 | 1.01759 1.01813  mean ln sigma 0.8 [(16, 16), (16, 13), (15, 10), (10, 15)]
+       5.240 -> 1.02496 | 1.02570 1.02580  mean ln sigma 1.1 [(5, 0), (8, 0), (1, 7), (1, 2)]
+       6.939 -> 1.02710 | 1.02954 1.02985  mean ln sigma 0.9 [(16, 9), (16, 7), (12, 14), (15, 2)]
+       5.672 -> 1.03003 | 1.03030 1.03038  mean ln sigma 1.2 [(0, 2), (1, 0), (10, 12), (5, 1)]
+      93.077 -> 1.03809 | 1.03872 1.03878  mean ln sigma 1.1 [(10, 0), (13, 0), (15, 3), (15, 11)]

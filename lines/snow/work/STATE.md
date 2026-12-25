@@ -14,21 +14,21 @@ Read this first, then [STRATEGY.md](STRATEGY.md), then the last record. The owne
 | [S-0006](S-0006/record.md) | Does the van der Pauw value of an uneven sheet always lie between its worst and its best spot? (The border of balance of three pairings) | done; blind rebuild found no violation | yes, for sheets without holes and point contacts on the rim; finding `the-measured-value-lies-between-worst-and-best-spot` |
 | [S-0007](S-0007/record.md) | Does the bound survive a magnetic field if the leads are swapped? | done | no, in neither direction; uneven Hall resistance can fool a measurement in a field, also after averaging the resistances; finding `uneven-hall-resistance-fools-the-averaged-value` |
 | [S-0008](S-0008/record.md) | How much must a sum leave open so that three kinds can live with free grouping? | sets: done, attacked, finding `three-signs-need-sums-that-are-wide-open`; odds: a hand proof (N10) that no such world exists for three kinds on the main curves; critic 1 attacks it, the search now only tests it ([plan](S-0008/plan_test_of_N10.md)) | openness 0 for two kinds, exactly 1 for every finite number from three on (whole and rational sizes); needs "equal kinds add"; partly an old theorem (ends of groups) |
-| [S-0009](S-0009/record.md) | Is there one law for any number of contacts, with S-0006 as the case of four? | proof read by two critics; waits only for the blind test, then commit | yes: conductance at least m gives a table exp(pi m d_ij) with exactly one positive eigenvalue, for contacts anywhere on a sheet without holes; finding `many-contacts-on-a-sheet-obey-one-law` |
+| [S-0009](S-0009/record.md) | Is there one law for any number of contacts, with S-0006 as the case of four? | done; proof read by two critics; blind rebuild found no break | yes: conductance at least m gives a table exp(pi m d_ij) with exactly one positive eigenvalue, for contacts anywhere on a sheet without holes; finding `many-contacts-on-a-sheet-obey-one-law` |
 | S-0010 | Not chosen yet. The first candidate ("closed rounds": what is known if every place adds a private unknown) is in print since 2009 and dropped ([prior_art_rounds.md](S-0010/digger/prior_art_rounds.md)) | waits for the evaluation; candidates from the creative researcher and the digger go into it | - |
 
 ## Who does what now
 
-The owner asked on 25 December 2026 to conclude the open work first. Then: new roles ([STRATEGY.md](STRATEGY.md)) and an honest evaluation of the subject, in LOOKBACK-2.md. **Open no new question on this subject before that.** Steps left: S-0009 blind test, commit; S-0008 critic 1, lock, search, critic 2, commit; the lists of the creative researcher and the digger; LOOKBACK-2.md.
+The owner asked on 25 December 2026 to conclude the open work first. Then: new roles ([STRATEGY.md](STRATEGY.md)) and an honest evaluation of the subject, in LOOKBACK-2.md. **Open no new question on this subject before that.** Steps left: S-0008 (critic 1 on the hand proof, the test run, commit); LOOKBACK-2.md.
 
 | Role | Task |
 | --- | --- |
 | Main worker | S-0008: the test run of N10, and by hand the last curves (a double pole, doubled lines) |
 | Creative researcher | rests until the open work is closed, then chooses freely. Done for the evaluation: [three questions, a judgement, and the third sign outside physics](S-0010/creative/candidates.md) (genes are read in threes: a clear case, but of clock arithmetic, not of the pleccative rule) |
-| Digger | a short search for the evaluation: are the three questions of the creative researcher and the gene count already answered? (S-0010/digger/prior_art_candidates.md). Done: [audit of sources](SOURCES_AUDIT.md), [data where a balance is seen from inside, and a count of what was known](S-0010/digger/data_candidates.md): of 39 items 22 known, 10 partly, 7 not found |
+| Digger | rests until the open work is closed. Done for the evaluation: [what was known](S-0010/digger/data_candidates.md), [are the next questions already answered?](S-0010/digger/prior_art_candidates.md) (none fully; free bodies can hide their tide exactly, checked by the orchestrator) |
 | Critic 1 | S-0008/critic/critique_N10.md: the hand proof N10 and the closed gap |
 | Critic 2 | rests; proof for contacts anywhere read, repairs worked in |
-| Rebuilder | S-0009/rebuilder: blind test of K |
+| Rebuilder | finished; the role ends here |
 
 ## For a new session
 

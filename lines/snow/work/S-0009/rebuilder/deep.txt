@@ -1,0 +1,31 @@
+strip    n 5 C 10   many values       R start 13.364 end 0.1568 after 103 steps, rechecked 0.1568 lam2 -2.33e-05 err 2e-10 raw 4e-09 | cells at 1, at C, between: 172 130 82 19s
+triangle n 6 C 3    spots at contacts R start 2.812 end 0.4964 after 88 steps, rechecked 0.4963 lam2 -3.75e-04 err 4e-09 raw 6e-08 | cells at 1, at C, between: 113 60 23 53s
+strip    n 7 C 100  sectors           R start 5.484 end 0.0944 after 103 steps, rechecked 0.0942 lam2 -3.18e-05 err 3e-09 raw 5e-08 | cells at 1, at C, between: 246 56 82 95s
+triangle n 5 C 10   needles           R start 1.194 end 0.2585 after 221 steps, rechecked 0.2580 lam2 -2.33e-03 err 3e-07 raw 4e-06 | cells at 1, at C, between: 79 95 22 130s
+strip    n 5 C 3    rim layer         R start 5.048 end 0.4213 after 73 steps, rechecked 0.4211 lam2 -2.28e-04 err 8e-09 raw 1e-07 | cells at 1, at C, between: 148 152 84 137s
+triangle n 6 C 100  two values        R start 880.602 end 0.3382 after 335 steps, rechecked 0.3363 lam2 -5.15e-05 err 2e-08 raw 3e-07 | cells at 1, at C, between: 155 15 26 178s
+strip    n 7 C 10   walls             R start 137.975 end 0.3089 after 92 steps, rechecked 0.3085 lam2 -6.44e-05 err 6e-09 raw 9e-08 | cells at 1, at C, between: 247 91 46 189s
+triangle n 5 C 3    one cell          R start 1.205 end 0.4667 after 54 steps, rechecked 0.4664 lam2 -3.00e-03 err 1e-07 raw 2e-06 | cells at 1, at C, between: 116 45 35 195s
+strip    n 5 C 100  many values       R start 6.542 end 0.0514 after 136 steps, rechecked 0.0513 lam2 -9.40e-05 err 2e-08 raw 2e-07 | cells at 1, at C, between: 236 84 64 204s
+triangle n 6 C 10   many values       R start 7.044 end 0.2924 after 79 steps, rechecked 0.2918 lam2 -6.79e-04 err 9e-08 raw 1e-06 | cells at 1, at C, between: 131 37 28 215s
+strip    n 7 C 3    spots at contacts R start 1.777 end 0.5848 after 136 steps, rechecked 0.5846 lam2 -6.39e-05 err 9e-10 raw 1e-08 | cells at 1, at C, between: 234 100 50 229s
+triangle n 5 C 100  sectors           R start 1.890 end 0.0946 after 93 steps, rechecked 0.0946 lam2 -3.67e-05 err 1e-09 raw 2e-08 | cells at 1, at C, between: 114 46 36 235s
+strip    n 5 C 10   needles           R start 5.642 end 0.1503 after 145 steps, rechecked 0.1502 lam2 -7.04e-04 err 2e-08 raw 2e-07 | cells at 1, at C, between: 189 123 72 243s
+triangle n 6 C 3    rim layer         R start 1.096 end 0.8279 after 105 steps, rechecked 0.8277 lam2 -2.62e-03 err 4e-08 raw 6e-07 | cells at 1, at C, between: 128 12 56 255s
+strip    n 7 C 100  two values        R start 105.287 end 0.1172 after 167 steps, rechecked 0.1171 lam2 -3.96e-05 err 3e-09 raw 5e-08 | cells at 1, at C, between: 246 88 50 275s
+triangle n 5 C 10   walls             R start 1.703 end 0.2835 after 63 steps, rechecked 0.2832 lam2 -9.72e-03 err 8e-07 raw 1e-05 | cells at 1, at C, between: 109 43 44 283s
+strip    n 5 C 3    one cell          R start 1.106 end 0.4161 after 95 steps, rechecked 0.4160 lam2 -1.58e-03 err 2e-08 raw 3e-07 | cells at 1, at C, between: 143 158 83 290s
+triangle n 6 C 100  many values       R start 15.738 end 0.1138 after 126 steps, rechecked 0.1136 lam2 -1.18e-05 err 8e-10 raw 1e-08 | cells at 1, at C, between: 118 42 36 322s
+strip    n 7 C 10   many values       R start 25.698 end 0.2342 after 84 steps, rechecked 0.2340 lam2 -8.50e-05 err 5e-09 raw 8e-08 | cells at 1, at C, between: 244 91 49 352s
+triangle n 5 C 3    spots at contacts R start 1.110 end 0.7407 after 57 steps, rechecked 0.7405 lam2 -3.66e-02 err 8e-07 raw 1e-05 | cells at 1, at C, between: 71 50 75 373s
+strip    n 5 C 100  sectors           R start 58.294 end 0.0951 after 102 steps, rechecked 0.0947 lam2 -6.24e-05 err 2e-08 raw 3e-07 | cells at 1, at C, between: 187 98 99 393s
+triangle n 6 C 10   needles           R start 4.246 end 0.5756 after 114 steps, rechecked 0.5750 lam2 -8.80e-03 err 6e-07 raw 1e-05 | cells at 1, at C, between: 124 23 49 439s
+strip    n 7 C 3    rim layer         R start 9.311 end 0.5490 after 106 steps, rechecked 0.5487 lam2 -2.65e-04 err 7e-09 raw 1e-07 | cells at 1, at C, between: 214 117 53 483s
+triangle n 5 C 100  two values        R start 1.706 end 0.1406 after 73 steps, rechecked 0.1399 lam2 -1.57e-03 err 5e-07 raw 7e-06 | cells at 1, at C, between: 133 22 41 521s
+strip    n 5 C 10   walls             R start 12.146 end 0.1475 after 120 steps, rechecked 0.1473 lam2 -2.60e-04 err 2e-08 raw 3e-07 | cells at 1, at C, between: 195 116 73 555s
+triangle n 6 C 3    one cell          R start 1.073 end 0.4942 after 29 steps, rechecked 0.4939 lam2 -4.98e-04 err 2e-08 raw 3e-07 | cells at 1, at C, between: 127 29 40 573s
+strip    n 7 C 100  many values       R start 81.905 end 0.0920 after 163 steps, rechecked 0.0918 lam2 -3.08e-05 err 5e-09 raw 7e-08 | cells at 1, at C, between: 262 69 53 624s
+triangle n 5 C 10   many values       R start 2.116 end 0.2040 after 67 steps, rechecked 0.2035 lam2 -6.83e-04 err 1e-07 raw 1e-06 | cells at 1, at C, between: 130 29 37 639s
+strip    n 5 C 3    spots at contacts R start 1.549 end 0.3844 after 126 steps, rechecked 0.3841 lam2 -6.11e-04 err 2e-08 raw 3e-07 | cells at 1, at C, between: 154 155 75 666s
+triangle n 6 C 100  sectors           R start 149.693 end 0.1310 after 220 steps, rechecked 0.1305 lam2 -6.66e-06 err 2e-09 raw 3e-08 | cells at 1, at C, between: 138 29 29 785s
+(stopped by hand)

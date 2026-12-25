@@ -1,0 +1,1 @@
+waves 1200 against 6000, largest change of G: 3.5e-17

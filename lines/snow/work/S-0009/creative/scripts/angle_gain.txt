@@ -1,0 +1,5 @@
+cosine table against eigenvalues: 3077 sheets, disagree 0
+5 contacts, 1466 random sheets: q*/least v: median 0.9976, best 1% 0.9581, best 0.9352
+   climb: ratio 0.9135, core radius 0.817, conductance 0.0014, contacts at (degrees) [  0.    6.3  29.7  33.3 233.5] least v 0.4113, q* 0.3757 smallest/largest reading 4.5e-03
+8 contacts, 643 random sheets: q*/least v: median 0.9863, best 1% 0.9386, best 0.9265
+   climb: ratio 0.8662, core radius 0.621, conductance 8.0504, contacts at (degrees) [  0.   44.7  87.3 108.4 172.  259.1 275.7 340.1] least v 1.7795, q* 1.5413 smallest/largest reading 4.6e-03

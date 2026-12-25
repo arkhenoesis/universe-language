@@ -1,0 +1,5 @@
+k=0.20 true 27.10417 gaps ['1.36e+01', '1.03e+01', '7.81e+00', '5.92e+00'] last ratio 0.7579, expected 0.7579; extrapolated gap 1.2e-04
+k=0.35 true 15.71808 gaps ['1.62e+00', '9.95e-01', '6.13e-01', '3.77e-01'] last ratio 0.6156, expected 0.6156; extrapolated gap 8.6e-06
+k=0.50 true 39.08211 gaps ['1.76e-01', '8.78e-02', '4.39e-02', '2.20e-02'] last ratio 0.5000, expected 0.5000; extrapolated gap 5.5e-07
+k=0.90 true 189.02438 gaps ['1.00e-04', '2.87e-05', '8.25e-06', '2.37e-06'] last ratio 0.2872, expected 0.2872; extrapolated gap 7.5e-11
+k=1.40 true 249.54174 gaps ['-8.42e-08', '-1.21e-08', '-1.74e-09', '-2.49e-10'] last ratio 0.1435, expected 0.1436; extrapolated gap 1.8e-13

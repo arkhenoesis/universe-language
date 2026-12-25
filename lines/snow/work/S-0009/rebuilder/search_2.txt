@@ -1,0 +1,7 @@
+disc     n 5 C 2     many values       R start 1.114 end 0.9841 rechecked 0.9839 lam2 -4.25e-02 err 3e-07 | held cells 193: lam2 -8.65e-02 err 1e-05 19s
+L        n 4 C 1.05  spots at contacts R start 1.012 end 0.9837 rechecked 0.9837 lam2 -7.46e-04 err 1e-09 | held cells   9: lam2 -9.75e-04 err 9e-09 31s
+strip    n 6 C 10    sectors           R start 17.531 end 0.3676 rechecked 0.3671 lam2 -1.05e-03 err 9e-08 | held cells 189: lam2 -1.15e-01 err 7e-06 59s
+triangle n 7 C 1000  needles           R start 23.263 end 1.7115 rechecked 1.7008 lam2 -2.53e-03 err 1e-06 | held cells  28: lam2 -1.31e-01 err 8e-05 90s
+disc     n 5 C 1.05  rim layer         R start 1.001 end 1.0009 rechecked 1.0009 lam2 -5.24e-04 err 2e-10 | held cells 359: lam2 -1.02e-02 err 2e-09 103s
+Terminated
+(stopped by hand to free a core for the repeated control)

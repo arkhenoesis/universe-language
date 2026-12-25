@@ -1,0 +1,10 @@
+(first run was wrong: slow series for rim pairs, see inner_round_first_run_wrong.txt)
+even sheet against closed form, three contacts on the rim: 5.6e-17 ; reciprocity/continuity at the core border: 4.8e-10
+good core, ring 1  4 contacts, 2 on the rim:  448 random, lowest q* 1.01515; after climbs 1.000175 (core radius 0.03, core/ring [1. 1.], contact radii [1.    1.    0.988 0.986])
+good core, ring 1  4 contacts, 1 on the rim:  509 random, lowest q* 1.01775; after climbs 1.000238 (core radius 0.23, core/ring [1. 1.], contact radii [1.    0.983 0.99  0.945])
+good core, ring 1  4 contacts, 0 on the rim:  485 random, lowest q* 1.06542; after climbs 1.001024 (core radius 0.03, core/ring [3.3971e+03 1.0000e+00], contact radii [0.99  0.974 0.99  0.99 ])
+good core, ring 1  6 contacts, 2 on the rim:  276 random, lowest q* 1.01292; after climbs 1.000081 (core radius 0.29, core/ring [1. 1.], contact radii [1.    1.    0.989 0.622 0.884 0.985])
+core 1, good ring  4 contacts, 2 on the rim:  412 random, lowest q* 1.08796; after climbs 1.000259 (core radius 0.97, core/ring [1. 1.], contact radii [1.    1.    0.988 0.964])
+core 1, good ring  4 contacts, 1 on the rim:  716 random, lowest q* 1.06847; after climbs 1.000096 (core radius 0.55, core/ring [1. 1.], contact radii [1.    0.99  0.977 0.989])
+core 1, good ring  4 contacts, 0 on the rim:  818 random, lowest q* 1.08676; after climbs 1.003626 (core radius 0.95, core/ring [1. 1.], contact radii [0.99  0.986 0.958 0.724])
+core 1, good ring  6 contacts, 2 on the rim:  550 random, lowest q* 1.04175; after climbs 1.000219 (core radius 0.96, core/ring [1. 1.], contact radii [1.    1.    0.779 0.434 0.978 0.964])

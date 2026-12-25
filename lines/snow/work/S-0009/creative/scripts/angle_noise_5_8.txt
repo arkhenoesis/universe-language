@@ -1,0 +1,20 @@
+n=5 contacts, 5 readings, 5 quartets, 1 fives; draws 300
+  even sheet                           exact: quartets 1.000 fives 1.000 all 1.000 | 0.1%, 1%, 3%:   -- / --  false 0/0 ;  -- / --  false 0/0 ;  -- / --  false 0/0
+  poor disc r=.2 middle, 0.5           exact: quartets 0.814 fives 0.814 all 0.814 | 0.1%, 1%, 3%:  0.817/0.817 ; 0.833/0.833 ; 0.869/0.868
+  poor disc r=.2 middle, 0.01          exact: quartets 0.571 fives 0.571 all 0.571 | 0.1%, 1%, 3%:  0.573/0.573 ; 0.585/0.585 ; 0.612/0.611
+  poor disc r=.35 middle, 0.01         exact: quartets 0.256 fives 0.256 all 0.256 | 0.1%, 1%, 3%:  0.257/0.257 ; 0.262/0.262 ; 0.274/0.274
+  poor disc r=.1 near rim, 0.01        exact: quartets 0.933 fives 0.933 all 0.933 | 0.1%, 1%, 3%:  0.936/0.936 ; 0.955/0.955 ; 0.999/0.997
+  poor strip .1 across, 0.3            exact: quartets 0.759 fives 0.758 all 0.758 | 0.1%, 1%, 3%:  0.762/0.760 ; 0.778/0.776 ; 0.815/0.813
+  thin poor strip .0125 across, 0.03   exact: quartets 0.713 fives 0.712 all 0.712 | 0.1%, 1%, 3%:  0.715/0.714 ; 0.731/0.730 ; 0.767/0.766
+  crack inside, length .4              exact: quartets 0.815 fives 0.815 all 0.815 | 0.1%, 1%, 3%:  0.818/0.818 ; 0.835/0.834 ; 0.871/0.870
+  crack inside, length .8              exact: quartets 0.499 fives 0.499 all 0.499 | 0.1%, 1%, 3%:  0.500/0.500 ; 0.511/0.511 ; 0.537/0.537
+n=8 contacts, 20 readings, 70 quartets, 56 fives; draws 100
+  even sheet                           exact: quartets 1.000 fives 1.000 all 1.000 | 0.1%, 1%, 3%:   -- / --  false 0/0 ;  -- / --  false 0/0 ;  -- / --  false 0/3
+  poor disc r=.2 middle, 0.5           exact: quartets 0.805 fives 0.805 all 0.799 | 0.1%, 1%, 3%:  0.808/0.803 ; 0.817/0.813 ; 0.837/0.834
+  poor disc r=.2 middle, 0.01          exact: quartets 0.557 fives 0.556 all 0.544 | 0.1%, 1%, 3%:  0.559/0.546 ; 0.565/0.553 ; 0.580/0.570
+  poor disc r=.35 middle, 0.01         exact: quartets 0.249 fives 0.248 all 0.238 | 0.1%, 1%, 3%:  0.249/0.239 ; 0.252/0.243 ; 0.259/0.250
+  poor disc r=.1 near rim, 0.01        exact: quartets 0.735 fives 0.722 all 0.721 | 0.1%, 1%, 3%:  0.738/0.724 ; 0.749/0.735 ; 0.774/0.761
+  poor strip .1 across, 0.3            exact: quartets 0.701 fives 0.701 all 0.701 | 0.1%, 1%, 3%:  0.704/0.703 ; 0.715/0.715 ; 0.741/0.739
+  thin poor strip .0125 across, 0.03   exact: quartets 0.653 fives 0.651 all 0.651 | 0.1%, 1%, 3%:  0.656/0.653 ; 0.667/0.663 ; 0.689/0.684
+  crack inside, length .4              exact: quartets 0.815 fives 0.813 all 0.812 | 0.1%, 1%, 3%:  0.819/0.815 ; 0.828/0.825 ; 0.853/0.847
+  crack inside, length .8              exact: quartets 0.501 fives 0.498 all 0.496 | 0.1%, 1%, 3%:  0.502/0.497 ; 0.510/0.505 ; 0.527/0.522

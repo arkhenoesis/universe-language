@@ -1,0 +1,11 @@
+even s=1: P1, largest of P2..P200: -1.0 1.5088410547017017e-16
+even s=2: largest P_n (must be < 0): -7.960289526774151e-06
+150 sheets of rings, conductance >= 1, contrast up to 1e4: with a positive coefficient beyond the cut-off: 0
+nearest to breaking (largest P_n/|P_1|, P_n, n, cut-off, radii, conductances): (np.float64(2.1576802439948448e-16), np.float64(5.549760201201661e-17), 135, np.float64(5.975897868831982e-37), [0.2449, 0.2502, 0.4644, 0.5453, 0.6025, 0.6472], [1.0, 1.0, 104.482, 247.711, 1.0, 607.218, 1.0])
+60 sheets with conductance <= 1 (0.4 to 1): positive coefficient in 60
+even sheet with one poor ring (0.9, radius .6 to .7): largest P_n 4.67e-03 at n=2
+even sheet with one poor ring (0.7, radius .6 to .7): largest P_n 1.71e-02 at n=2
+even sheet with one poor ring (0.5, radius .6 to .7): largest P_n 3.87e-02 at n=2
+even sheet with one better ring (1.1): largest P_n 1.25e-16 at n=68
+even sheet with one better ring (2.0): largest P_n 1.28e-16 at n=68
+even sheet with one better ring (100.0): largest P_n 3.43e-17 at n=66

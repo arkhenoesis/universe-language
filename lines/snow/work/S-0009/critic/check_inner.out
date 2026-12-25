@@ -1,0 +1,6 @@
+conductance 1     largest second/first eigenvalue   6.38e-42   tables with two positive ones: 0 of 60
+conductance 1.3   largest second/first eigenvalue  -0.000119   tables with two positive ones: 0 of 60
+conductance 3     largest second/first eigenvalue    -0.0105   tables with two positive ones: 0 of 60
+conductance 20    largest second/first eigenvalue     -0.063   tables with two positive ones: 0 of 60
+conductance 0.95  largest second/first eigenvalue     0.0127   tables with two positive ones: 46 of 60
+conductance 0.6   largest second/first eigenvalue      0.201   tables with two positive ones: 59 of 60

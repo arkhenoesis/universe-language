@@ -1,0 +1,5 @@
+strength b=0.00: largest (second eigenvalue)/(first) 2.69e-15 at (contacts, step) (6, 0.05)
+strength b=0.01: largest (second eigenvalue)/(first) 1.85e-02 at (contacts, step) (12, 3)
+strength b=0.05: largest (second eigenvalue)/(first) 3.13e-01 at (contacts, step) (12, 3)
+strength b=0.20: largest (second eigenvalue)/(first) 8.92e-01 at (contacts, step) (12, 3)
+strength b=1.00: largest (second eigenvalue)/(first) 9.12e-01 at (contacts, step) (12, 3)

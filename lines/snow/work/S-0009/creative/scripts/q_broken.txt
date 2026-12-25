@@ -1,0 +1,50 @@
+1. second order, patterns on b x b blocks, finer mesh n below: smallest H/Var (Q: >= -0.5)
+  corners    b= 4  n=8: -0.2665  n=16: -0.2857  n=32: -0.2921
+  corners    b= 8  n=8: -0.5795  n=16: -0.6286  n=32: -0.6427
+  corners    b=16  n=16: -1.0585  n=32: -1.1284
+  middles    b= 4  n=8: -0.2963  n=16: -0.3639  n=32: -0.3854
+  middles    b= 8  n=8: -0.4340  n=16: -0.6230  n=32: -0.6957
+  middles    b=16  n=16: -0.8801  n=32: -1.2085
+  two close  b= 4  n=8: -0.3925  n=16: -0.4049  n=32: -0.4096
+  two close  b= 8  n=8: -0.6023  n=16: -0.6617  n=32: -0.6864
+  two close  b=16  n=16: -1.0597  n=32: -1.2507
+2. full value on finer meshes: ln[ v * mean(1/sigma) ], negative = Q broken. Weights from the even sheet on the same mesh.
+  corners    b=4 ln sigma up to 0.1: +6.742e-04 +6.671e-04 +6.650e-04
+  corners    b=4 ln sigma up to 0.3: +6.112e-03 +6.049e-03 +6.031e-03
+  corners    b=4 ln sigma up to 1.0: +7.222e-02 +7.167e-02 +7.151e-02
+  corners    b=4 ln sigma up to 2.0: +3.143e-01 +3.130e-01 +3.127e-01
+  corners    b=4 ln sigma up to 3.0: +7.230e-01 +7.211e-01 +7.207e-01
+  corners    b=8 ln sigma up to 0.1: -9.559e-05 -9.774e-05 -9.830e-05
+  corners    b=8 ln sigma up to 0.3: -8.405e-04 -8.598e-04 -8.648e-04
+  corners    b=8 ln sigma up to 1.0: -6.975e-03 -7.182e-03 -7.235e-03
+  corners    b=8 ln sigma up to 2.0: -2.217e-03 -2.979e-03 -3.177e-03
+  corners    b=8 ln sigma up to 3.0: +6.572e-02 +6.412e-02 +6.371e-02
+  middles    b=4 ln sigma up to 0.1: +6.433e-05 +6.070e-05 +5.961e-05
+  middles    b=4 ln sigma up to 0.3: +5.888e-04 +5.561e-04 +5.463e-04
+  middles    b=4 ln sigma up to 1.0: +7.723e-03 +7.360e-03 +7.246e-03
+  middles    b=4 ln sigma up to 2.0: +4.380e-02 +4.242e-02 +4.196e-02
+  middles    b=4 ln sigma up to 3.0: +1.341e-01 +1.313e-01 +1.303e-01
+  middles    b=8 ln sigma up to 0.1: -5.322e-07 -4.918e-07 -4.837e-07
+  middles    b=8 ln sigma up to 0.3: -4.780e-06 -4.409e-06 -4.334e-06
+  middles    b=8 ln sigma up to 1.0: -5.180e-05 -4.686e-05 -4.582e-05
+  middles    b=8 ln sigma up to 2.0: -1.899e-04 -1.590e-04 -1.520e-04
+  middles    b=8 ln sigma up to 3.0: -3.616e-04 -2.440e-04 -2.160e-04
+  two close  b=4 ln sigma up to 0.1: +1.109e-04 +1.088e-04 +1.082e-04
+  two close  b=4 ln sigma up to 0.3: +1.033e-03 +1.013e-03 +1.007e-03
+  two close  b=4 ln sigma up to 1.0: +1.450e-02 +1.428e-02 +1.421e-02
+  two close  b=4 ln sigma up to 2.0: +8.464e-02 +8.378e-02 +8.353e-02
+  two close  b=4 ln sigma up to 3.0: +2.486e-01 +2.469e-01 +2.464e-01
+  two close  b=8 ln sigma up to 0.1: -5.347e-06 -5.518e-06 -5.564e-06
+  two close  b=8 ln sigma up to 0.3: -4.838e-05 -4.991e-05 -5.032e-05
+  two close  b=8 ln sigma up to 1.0: -5.403e-04 -5.567e-04 -5.611e-04
+  two close  b=8 ln sigma up to 2.0: -2.098e-03 -2.160e-03 -2.177e-03
+  two close  b=8 ln sigma up to 3.0: -4.373e-03 -4.504e-03 -4.539e-03
+pattern 'middles', b=8 (rows = y):
+[[ 1.    0.11  0.03 -0.   -0.04 -0.04 -0.05 -0.21]
+ [ 0.09 -0.   -0.01 -0.02 -0.01 -0.01  0.    0.01]
+ [ 0.01 -0.02 -0.01 -0.01 -0.    0.    0.01  0.04]
+ [-0.02 -0.02 -0.01 -0.01  0.    0.01  0.02  0.05]
+ [-0.05 -0.02 -0.01 -0.    0.01  0.01  0.02  0.02]
+ [-0.04 -0.01 -0.    0.    0.01  0.01  0.02 -0.01]
+ [-0.01 -0.    0.01  0.01  0.02  0.01  0.   -0.09]
+ [ 0.21  0.05  0.04  0.04  0.   -0.03 -0.11 -1.  ]]

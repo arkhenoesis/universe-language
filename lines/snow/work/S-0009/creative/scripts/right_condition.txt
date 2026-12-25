@@ -1,0 +1,23 @@
+1. first order, 200 random sheets, ln sigma = eps*(random -1..1):
+   eps 1e-02: largest relative error of the formula 1.8e-02
+   eps 1e-03: largest relative error of the formula 1.8e-03
+   eps 1e-04: largest relative error of the formula 1.5e-04
+2. inner spot (critic 1): largest P_n, n=2..40
+   sheet 2.00 spot 0.5 radius 0.1: -1.97e-04 at n=40
+   sheet 2.00 spot 0.5 radius 0.3: -1.77e-04 at n=40
+   sheet 2.00 spot 0.5 radius 0.6: 3.10e-02 at n=2
+   sheet 1.05 spot 0.5 radius 0.1: -1.91e-06 at n=40
+   sheet 1.05 spot 0.5 radius 0.3: 4.22e-02 at n=2
+   sheet 1.05 spot 0.5 radius 0.6: 2.31e-01 at n=2
+3. critical radius of a spot c in a sheet s: exact, and from ln, 1-1/sigma, sigma-1 averages (n=2)
+   s=1.05 c=0.95: exact 0.450 | ln 0.447 | 1-1/s 0.440 | s-1 0.454
+   s=1.2 c=0.8: exact 0.437 | ln 0.425 | 1-1/s 0.396 | s-1 0.454
+   s=2 c=0.5: exact 0.530 | ln 0.454 | 1-1/s 0.356 | s-1 0.554
+   s=10 c=0.1: exact 0.823 | ln 0.454 | 1-1/s 0.177 | s-1 0.742
+   s=2 c=0.01: exact 0.391 | ln 0.214 | 1-1/s 0.041 | s-1 0.456
+   s=100 c=0.5: exact 0.987 | ln 0.702 | 1-1/s 0.453 | s-1 0.910
+   s=10000 c=0.0001: exact 0.999 | ln 0.454 | 1-1/s 0.006 | s-1 0.977
+4. random strong ring sheets, rim ring >= 1.05: which average decides K?
+   ln     K and average ok 761 | K, average fails 77 | no K, average ok 3 | both fail 659
+   1-1/s  K and average ok 623 | K, average fails 215 | no K, average ok 0 | both fail 662
+   s-1    K and average ok 830 | K, average fails 8 | no K, average ok 58 | both fail 604

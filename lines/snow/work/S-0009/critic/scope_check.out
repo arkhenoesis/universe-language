@@ -1,0 +1,17 @@
+check: tiny contacts, four alike: exp-law sum - 1 = 2.5e-07 (0 for points)
+(a) wide contacts, up to 0.30 of their share of the rim    cases   600  broken     0  largest second eigenvalue -4.31e-07
+      largest change between 24 and 36 terms 7e-14
+(a) wide contacts, up to 0.90 of their share of the rim    cases   600  broken     0  largest second eigenvalue -6.97e-05
+      largest change between 24 and 36 terms 4e-14
+(a) wide contacts, up to 0.99 of their share of the rim    cases   600  broken     0  largest second eigenvalue -6.74e-05
+      largest change between 24 and 36 terms 2e-06
+(b) point contacts inside, 1-r^2 up to 0.02                cases  4000  broken     0  largest second eigenvalue -2.48e-09
+(b) point contacts inside, 1-r^2 up to 0.10                cases  4000  broken     0  largest second eigenvalue -8.28e-08
+(b) point contacts inside, 1-r^2 up to 1.00                cases  4000  broken     0  largest second eigenvalue -8.95e-05
+(c) round hole of radius 0.1, rim contacts                 cases  1500  broken  1500  largest second eigenvalue +1.98e-02
+(c) round hole of radius 0.3, rim contacts                 cases  1500  broken  1500  largest second eigenvalue +1.79e-01
+(c) round hole of radius 0.6, rim contacts                 cases  1500  broken  1500  largest second eigenvalue +6.82e-01
+(d) even sheet 1.05, errors of 0.001/m in each d           cases  4000  broken   428  largest second eigenvalue +2.54e-03
+(d) even sheet 1.05, errors of 0.010/m in each d           cases  4000  broken  2960  largest second eigenvalue +4.71e-02
+(d) even sheet 1.20, errors of 0.001/m in each d           cases  4000  broken    99  largest second eigenvalue +1.82e-03
+(d) even sheet 1.20, errors of 0.010/m in each d           cases  4000  broken  1048  largest second eigenvalue +3.59e-02

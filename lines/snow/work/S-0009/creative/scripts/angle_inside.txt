@@ -1,0 +1,7 @@
+5 contacts, 1 inside (depth 0.02-0.60 of the radius): 682 cases, 35 with a negative reading | least v < 0.999: 0, lowest 1.000 | q* < 0.999: 0, lowest 1.000
+5 contacts, 2 inside (depth 0.02-0.60 of the radius): 657 cases, 54 with a negative reading | least v < 0.999: 0, lowest 1.000 | q* < 0.999: 0, lowest 1.000
+5 contacts, 5 inside (depth 0.02-0.60 of the radius): 658 cases, 63 with a negative reading | least v < 0.999: 0, lowest 1.008 | q* < 0.999: 0, lowest 1.008
+8 contacts, 1 inside (depth 0.02-0.60 of the radius): 208 cases, 45 with a negative reading | least v < 0.999: 0, lowest 1.000 | q* < 0.999: 0, lowest 1.000
+8 contacts, 2 inside (depth 0.02-0.60 of the radius): 190 cases, 86 with a negative reading | least v < 0.999: 0, lowest 1.000 | q* < 0.999: 0, lowest 1.000
+8 contacts, 8 inside (depth 0.02-0.60 of the radius): 153 cases, 99 with a negative reading | least v < 0.999: 0, lowest 1.005 | q* < 0.999: 0, lowest 1.005
+8 contacts, 8 inside (depth 0.02-0.10 of the radius): 289 cases, 0 with a negative reading | least v < 0.999: 0, lowest 1.001 | q* < 0.999: 0, lowest 1.001

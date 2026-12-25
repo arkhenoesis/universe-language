@@ -1,0 +1,2 @@
+control c=0.90 1200 tables: {'broken': 1200, 'obey': 0, 'unresolved': 0, 'only_K': 0} | largest value +2.4e-02 | largest breach with all quartets good 0.0e+00
+good    c=1.01 1200 tables: {'broken': 0, 'obey': 1200, 'unresolved': 0, 'only_K': 0} | largest value -7.5e-04 | largest breach with all quartets good 0.0e+00

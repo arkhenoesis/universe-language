@@ -1,0 +1,4 @@
+cut sigma>=1 : cases 500 positive lam2 0 unresolved (below 1e-50) 4 | lam2 closest to 0 -6.7e-62, median -1.8e-05, largest -6.7e-62 | 87s
+cut sigma<1 used : cases 100 positive lam2 86 unresolved (below 1e-50) 2 | lam2 closest to 0 0.0e+00, median 4.9e-03, largest 1.0e+00 | 107s
+rings sigma>=1 : cases 500 positive lam2 0 unresolved (below 1e-50) 0 | lam2 closest to 0 -1.1e-13, median -1.6e-02, largest -1.1e-13 | 269s
+rings sigma<1 used : cases 100 positive lam2 77 unresolved (below 1e-50) 1 | lam2 closest to 0 0.0e+00, median 1.6e-02, largest 1.0e+00 | 352s

@@ -1,0 +1,5 @@
+poor sheet 0, least rim conductance 0.81: violations 0, obey 398, unresolved 2
+poor sheet 1, least rim conductance 0.86: violations 0, obey 400, unresolved 0
+poor sheet 2, least rim conductance 1.00: violations 0, obey 400, unresolved 0
+poor sheet 3, least rim conductance 0.97: violations 0, obey 400, unresolved 0
+control, all: violations 0, obey 1598, unresolved 2; largest violation 0.0e+00; largest err 2.3e-03

@@ -1,0 +1,6 @@
+{'12|34': 0.14778, '23|45': 0.14778, '34|51': 0.14778, '45|12': 0.14778, '51|23': 0.00148}
+m=1.0000 angles 34, 35, 45: 37.03 77.92 37.03 ; largest minus the two others +3.86 ; sum 151.98
+m=0.9600 angles 34, 35, 45: 38.41 77.53 38.41 ; largest minus the two others +0.72 ; sum 154.34
+m=0.9506 angles 34, 35, 45: 38.72 77.44 38.72 ; largest minus the two others +0.00 ; sum 154.88
+m=0.9400 angles 34, 35, 45: 39.07 77.33 39.07 ; largest minus the two others -0.81 ; sum 155.47
+m=0.9000 angles 34, 35, 45: 40.35 76.92 40.35 ; largest minus the two others -3.79 ; sum 157.62

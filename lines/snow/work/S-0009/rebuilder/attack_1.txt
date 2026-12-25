@@ -1,0 +1,54 @@
+unresolved L spots at contacts 10000.0 anywhere 10 lam2 1.33e-17 err 5.3e-14 floor 5.3e-14
+unresolved strip one cell 100 anywhere 12 lam2 4.58e-16 err 2.7e-13 floor 2.7e-13
+unresolved L one cell 1.01 even 11 lam2 8.84e-16 err 1.6e-13 floor 1.6e-13
+unresolved disc one cell 1.1 anywhere 12 lam2 8.96e-16 err 3.7e-13 floor 3.7e-13
+unresolved strip one cell 2 neighbours 11 lam2 -2.61e-15 err 6.9e-15 floor 6.9e-15
+unresolved L needles 1000000.0 two groups 9 lam2 -1.54e-15 err 6.3e-14 floor 6.3e-14
+unresolved triangle one cell 10 two groups 10 lam2 1.27e-15 err 3.5e-13 floor 3.5e-13
+unresolved L sectors 1.01 anywhere 6 lam2 -1.34e-13 err 3.1e-13 floor 3.1e-13
+unresolved L one cell 10000.0 anywhere 12 lam2 1.29e-13 err 2.3e-13 floor 1.7e-13
+unresolved disc sectors 1.1 neighbours 11 lam2 -1.04e-15 err 1.9e-13 floor 1.9e-13
+unresolved strip one cell 1.01 two groups 5 lam2 -9.08e-18 err 4.6e-15 floor 4.6e-15
+unresolved L needles 100 even 12 lam2 2.34e-16 err 9.7e-14 floor 9.7e-14
+unresolved strip rim layer 10000.0 even 10 lam2 9.34e-19 err 1.1e-15 floor 1.1e-15
+unresolved square one cell 2 anywhere 11 lam2 -1.31e-15 err 5.1e-14 floor 5.1e-14
+unresolved strip needles 1000000.0 neighbours 8 lam2 -3.26e-15 err 3.3e-14 floor 3.3e-14
+unresolved L one cell 10 neighbours 6 lam2 4.85e-16 err 5.4e-13 floor 5.4e-13
+unresolved L rim layer 1.1 two groups 11 lam2 2.92e-16 err 3.4e-13 floor 3.4e-13
+unresolved disc one cell 100 two groups 7 lam2 -1.05e-16 err 3.4e-13 floor 3.4e-13
+unresolved L spots at contacts 1000000.0 even 10 lam2 -5.38e-18 err 4.3e-15 floor 4.3e-15
+unresolved strip one cell 10000.0 even 12 lam2 1.66e-16 err 6.5e-14 floor 6.5e-14
+seed 1  1739s
+all                  cases 140 holds 120 unresolved  20 POSITIVE   0 | smallest resolved -lam2 1.0e-13, largest err 2.0e-04
+disc                 cases  28 holds  25 unresolved   3 POSITIVE   0 | smallest resolved -lam2 1.0e-09, largest err 9.7e-05
+two values           cases  18 holds  18 unresolved   0 POSITIVE   0 | smallest resolved -lam2 3.2e-07, largest err 7.3e-05
+contrast 1.01        cases  20 holds  17 unresolved   3 POSITIVE   0 | smallest resolved -lam2 2.6e-11, largest err 7.8e-11
+two groups           cases  36 holds  31 unresolved   5 POSITIVE   0 | smallest resolved -lam2 1.0e-13, largest err 1.0e-04
+n 8                  cases  15 holds  14 unresolved   1 POSITIVE   0 | smallest resolved -lam2 2.1e-11, largest err 3.8e-05
+triangle             cases  28 holds  27 unresolved   1 POSITIVE   0 | smallest resolved -lam2 3.6e-13, largest err 3.6e-05
+walls                cases  18 holds  18 unresolved   0 POSITIVE   0 | smallest resolved -lam2 5.5e-06, largest err 9.7e-05
+contrast 1.1         cases  20 holds  17 unresolved   3 POSITIVE   0 | smallest resolved -lam2 3.6e-13, largest err 5.6e-09
+n 10                 cases  21 holds  17 unresolved   4 POSITIVE   0 | smallest resolved -lam2 9.4e-09, largest err 9.7e-05
+L                    cases  28 holds  19 unresolved   9 POSITIVE   0 | smallest resolved -lam2 1.0e-11, largest err 1.0e-04
+one cell             cases  18 holds   7 unresolved  11 POSITIVE   0 | smallest resolved -lam2 9.1e-12, largest err 1.9e-06
+contrast 2           cases  20 holds  18 unresolved   2 POSITIVE   0 | smallest resolved -lam2 1.0e-11, largest err 1.3e-06
+n 5                  cases  15 holds  14 unresolved   1 POSITIVE   0 | smallest resolved -lam2 9.1e-12, largest err 2.0e-04
+strip                cases  28 holds  22 unresolved   6 POSITIVE   0 | smallest resolved -lam2 9.4e-11, largest err 7.3e-05
+many values          cases  18 holds  18 unresolved   0 POSITIVE   0 | smallest resolved -lam2 3.0e-07, largest err 2.0e-04
+contrast 10          cases  20 holds  18 unresolved   2 POSITIVE   0 | smallest resolved -lam2 1.0e-13, largest err 3.8e-05
+square               cases  28 holds  27 unresolved   1 POSITIVE   0 | smallest resolved -lam2 1.0e-13, largest err 2.0e-04
+spots at contacts    cases  17 holds  15 unresolved   2 POSITIVE   0 | smallest resolved -lam2 1.0e-09, largest err 7.5e-06
+contrast 100         cases  20 holds  17 unresolved   3 POSITIVE   0 | smallest resolved -lam2 8.9e-07, largest err 1.0e-04
+even                 cases  40 holds  35 unresolved   5 POSITIVE   0 | smallest resolved -lam2 3.6e-13, largest err 9.7e-05
+n 6                  cases  21 holds  19 unresolved   2 POSITIVE   0 | smallest resolved -lam2 5.5e-10, largest err 7.3e-05
+sectors              cases  17 holds  15 unresolved   2 POSITIVE   0 | smallest resolved -lam2 7.7e-11, largest err 1.1e-05
+contrast 10000       cases  20 holds  16 unresolved   4 POSITIVE   0 | smallest resolved -lam2 9.1e-12, largest err 2.0e-04
+n 9                  cases  17 holds  16 unresolved   1 POSITIVE   0 | smallest resolved -lam2 2.6e-11, largest err 9.0e-05
+needles              cases  17 holds  14 unresolved   3 POSITIVE   0 | smallest resolved -lam2 1.0e-13, largest err 5.9e-06
+contrast 1e+06       cases  20 holds  17 unresolved   3 POSITIVE   0 | smallest resolved -lam2 1.9e-10, largest err 9.0e-05
+rim layer            cases  17 holds  15 unresolved   2 POSITIVE   0 | smallest resolved -lam2 3.6e-13, largest err 9.8e-07
+n 11                 cases  16 holds  11 unresolved   5 POSITIVE   0 | smallest resolved -lam2 3.6e-13, largest err 3.9e-05
+n 12                 cases  22 holds  17 unresolved   5 POSITIVE   0 | smallest resolved -lam2 1.0e-13, largest err 7.5e-06
+n 7                  cases  13 holds  12 unresolved   1 POSITIVE   0 | smallest resolved -lam2 1.9e-10, largest err 6.0e-05
+anywhere             cases  32 holds  26 unresolved   6 POSITIVE   0 | smallest resolved -lam2 2.1e-08, largest err 2.0e-04
+neighbours           cases  32 holds  28 unresolved   4 POSITIVE   0 | smallest resolved -lam2 9.1e-12, largest err 9.7e-05

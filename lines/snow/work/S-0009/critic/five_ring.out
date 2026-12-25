@@ -1,0 +1,33 @@
+the table
+  quartet [1, 2, 3, 4] R 0.1608194935 0.1465084706  v = 1.436912067  exp-sum - 1 = 0.23448
+  quartet [1, 2, 3, 5] R 0.3212800806 0.0001565876167  v = 5.80559727  exp-sum - 1 = 0.363971
+  quartet [1, 2, 4, 5] R 0.1604605871 0.1462302051  v = 1.439889628  exp-sum - 1 = 0.235713
+  quartet [1, 3, 4, 5] R 0.3068124701 0.1460736174  v = 1.020509694  exp-sum - 1 = 0.0133863
+  quartet [2, 3, 4, 5] R 0.1463518829 0.3068931109  v = 1.01949941  exp-sum - 1 = 0.0127374
+  eigenvalues of L      : ['-3.91044344', '-1.682895312', '-0.1901778677', '0.08031394848', '5.703202671']
+  eigenvalues, scaled   : ['-2.456445558', '-1.52384851', '-0.474966814', '0.07369721279', '4.381563669']
+  det L = -0.573261619 (one positive eigenvalue of 5 needs det > 0)
+  second way: matrix f_i4+f_j4-f_ij must be >= 0 for K; leading determinants ['3.6472923', '1.7512558', '-0.073759682']
+ring x_12, x_23, x_34, x_45, x_51 = ['0.321813172702', '0.293517334219', '273.809255717', '273.198186312', '0.292305449203']
+own resistors s_i (one common number may be added): ['-0.33708292', '-0.33628388', '-0.24238619', '-136.58183', '-0.24137394']  largest misfit of all ten d_ij: 2.78e-59
+all ten resistors positive: True ; own resistors s_i + 140; Kirchhoff - (table + 280): largest misfit 1.19e-58
+ring x_12, x_23, x_34, x_45, x_51 = 0.3, 0.3, 30, 30, 0.3
+  quartet [1, 2, 3, 4] R 0.1477832512 0.1492610837  v = 1.485552605  exp-sum - 1 = 0.25427
+  quartet [1, 2, 3, 5] R 0.2955665025 0.001477832512  v = 4.240569677  exp-sum - 1 = 0.390494
+  quartet [1, 2, 4, 5] R 0.1477832512 0.1492610837  v = 1.485552605  exp-sum - 1 = 0.25427
+  quartet [1, 3, 4, 5] R 0.2955665025 0.1477832512  v = 1.036480657  exp-sum - 1 = 0.0237172
+  quartet [2, 3, 4, 5] R 0.1477832512 0.2955665025  v = 1.036480657  exp-sum - 1 = 0.0237172
+  eigenvalues of L      : ['-1.178009911e+21', '-17.25082437', '-1.513950242', '0.4268489697', '1.178009911e+21']
+  eigenvalues, scaled   : ['-2.355406338', '-1.548809528', '-0.494221226', '0.0535687119', '4.34486838']
+  det L = -1.547011641e+43 (one positive eigenvalue of 5 needs det > 0)
+ring x_12, x_23, x_34, x_45, x_51 = 0.6, 0.6, 0.6, 0.6, 0.6
+  quartet [1, 2, 3, 4] R 0.12 0.24  v = 1.276454011  exp-sum - 1 = 0.156411
+  quartet [1, 2, 3, 5] R 0.24 0.12  v = 1.276454011  exp-sum - 1 = 0.156411
+  quartet [1, 2, 4, 5] R 0.12 0.24  v = 1.276454011  exp-sum - 1 = 0.156411
+  quartet [1, 3, 4, 5] R 0.24 0.12  v = 1.276454011  exp-sum - 1 = 0.156411
+  quartet [2, 3, 4, 5] R 0.12 0.24  v = 1.276454011  exp-sum - 1 = 0.156411
+  eigenvalues of L      : ['-12.74399408', '-12.74399408', '-1.375294643', '-1.375294643', '28.23857745']
+  eigenvalues, scaled   : ['-1.934994562', '-1.934994562', '-0.2088189651', '-0.2088189651', '4.287627054']
+  det L = 8674.519747 (one positive eigenvalue of 5 needs det > 0)
+ring 0.3, 0.3, 30, 30, 0.3 : K fails for every m tried down to m = 0.95057747 ; least v of the quartets 1.0364807  two at m=1: True
+ring 0.3, 0.3, 3000, 3000, 0.3 : K fails for every m tried down to m = 0.93532039 ; least v of the quartets 1.0213164  two at m=1: True

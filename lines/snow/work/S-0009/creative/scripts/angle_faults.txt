@@ -1,0 +1,25 @@
+even sheet, exact readings + noise (relative e, floor 2e-4): draws with a false claim, and the smallest t
+  n= 5 e=1%:  quartets 0/1000 (least 1.002); all at once 0/1000 (least 1.000); fives 0/1000 (least 1.000)
+  n= 5 e=3%:  quartets 0/1000 (least 1.008); all at once 0/1000 (least 1.007); fives 0/1000 (least 1.007)
+  n= 8 e=1%:  quartets 0/300 (least 1.002); all at once 3/300 (least 0.997); fives 1/300 (least 0.999)
+  n= 8 e=3%:  quartets 2/300 (least 0.999); all at once 3/300 (least 0.993); fives 2/300 (least 0.997)
+  n=12 e=1%:  quartets 1/100 (least 0.996); all at once 9/100 (least 0.992)
+  n=12 e=3%:  quartets 3/100 (least 0.998); all at once 18/100 (least 0.980)
+  n=5 all contacts good                                          least v 1.0000, all contacts q* 1.0000, readings below 0: 0
+  n=5 contact 1 inside, 0.008 from the rim                       least v 1.0000, all contacts q* 1.0000, readings below 0: 0
+  n=5 contact 1 inside, 0.050 from the rim                       least v 1.0000, all contacts q* 1.0000, readings below 0: 0
+  n=5 contact 1 inside, 0.150 from the rim                       least v 1.0000, all contacts q* 1.0000, readings below 0: 0
+  n=5 contact 1 wide: metal over 0.05 of a side                  least v 1.0000, all contacts q* 1.0000, readings below 0: 0
+  n=5   the same, with a poor layer (0.02) around the metal      least v 0.9997, all contacts q* 0.9997, readings below 0: 0
+  n=5 contact 1 wide: metal over 0.15 of a side                  least v 1.0000, all contacts q* 1.0000, readings below 0: 0
+  n=5   the same, with a poor layer (0.02) around the metal      least v 0.9994, all contacts q* 0.9993, readings below 0: 0
+  n=5 contacts 1 and 2 exchanged by mistake                      least v 1.0000, all contacts q* 1.0000, readings below 0: 3
+  n=8 all contacts good                                          least v 1.0000, all contacts q* 1.0000, readings below 0: 0
+  n=8 contact 1 inside, 0.008 from the rim                       least v 1.0000, all contacts q* 1.0000, readings below 0: 0
+  n=8 contact 1 inside, 0.050 from the rim                       least v 1.0000, all contacts q* 1.0000, readings below 0: 0
+  n=8 contact 1 inside, 0.150 from the rim                       least v 1.0000, all contacts q* 1.0000, readings below 0: 0
+  n=8 contact 1 wide: metal over 0.05 of a side                  least v 1.0000, all contacts q* 1.0000, readings below 0: 0
+  n=8   the same, with a poor layer (0.02) around the metal      least v 0.9987, all contacts q* 0.9985, readings below 0: 0
+  n=8 contact 1 wide: metal over 0.15 of a side                  least v 1.0000, all contacts q* 1.0000, readings below 0: 0
+  n=8   the same, with a poor layer (0.02) around the metal      least v 0.9969, all contacts q* 0.9965, readings below 0: 0
+  n=8 contacts 1 and 2 exchanged by mistake                      least v 0.9999, all contacts q* 0.9998, readings below 0: 6
