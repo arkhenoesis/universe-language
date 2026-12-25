@@ -29,7 +29,7 @@ Wrong if: a solver with finer grids gave v <= 1 for the square. 900 random sheet
 
 ## Known before
 
-That van der Pauw's calculation is not valid in a field for uneven samples is said in a maker's manual (Lake Shore, Hall systems, appendix A). That swapping leads equals reversing the field: Sample and others 1987 (abstract read). In our searches on 25 December 2026 we found no statement that averaging fails in this way, and no bound that it should obey; Two works are near. Hu, Parish and Rosenbaum (arXiv:0705.0393, read in part): uneven thick samples show a negative magnetoresistance from bent current paths, with readings averaged over both field directions. Koon and others (J. Appl. Phys. 116, 133706, 2014, abstract only) announce exact formulas for uneven van der Pauw samples in a field; our effect may follow from them. We do not call it new.
+That van der Pauw's calculation is not valid in a field is said in a maker's manual (Lake Shore, 7500/9500 Series Hall System, appendix A; seen once, not found again). That swapping leads equals reversing the field: Sample and others 1987 (abstract read). In a few searches on 25 December 2026 we found no statement that averaging fails in this way, and no bound that it should obey. Two works are near. Hu, Parish and Rosenbaum (arXiv:0705.0393, read in part): uneven thick samples show a negative magnetoresistance from bent current paths, with the field along the current and readings averaged over both field directions; our field is at right angles to the sheet. Koon, Wang, Petersen and Hansen (J. Appl. Phys. 116, 133706, 2014, abstract only) give the sensitivity to local faults in a field, with a correction for strong ones; our effect may follow from them. We do not call it new.
 
 ## Against it
 

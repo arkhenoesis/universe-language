@@ -19,7 +19,7 @@
 
 ## What is known and what may be ours
 
-The proof of point 1 rests on a lemma of B. H. Neumann (1954). A tree with a continuous group law is a line (arXiv:1910.04589, read in part); this is near to point 1 for real sizes. Sets of answers: Bowler and Su classify the case in which only opposites give a set (arXiv:2003.03751, read in part); with our conditions added to theirs this gives 2, 4, 6, ... kinds, also for real sizes, and their Lemma 3.1 shows that every even number occurs. For points 2 to 5 we found no source in a few searches ([list](digger/prior_art_stability.md)). Finding: [sizes-with-differences-allow-two-signs](../../findings/sizes-with-differences-allow-two-signs.md), `ready: false`. Point 2 was first written as a finding of its own; critic 2 showed that it is too small for that, and it is now a paragraph there.
+The proof of point 1 rests on a lemma of B. H. Neumann (1954). A tree with a continuous group law is a line (arXiv:1910.04589, read in part); this is near to point 1 for real sizes. Sets of answers: Bowler and Su classify the case in which only opposites give a set (arXiv:2003.03751, read in part); with our conditions added to theirs this gives 2, 4, 6, ... kinds, also for real sizes, and with their Lemma 3.1 one can build every even number. For points 2 to 5 we found no source in a few searches ([list](digger/prior_art_stability.md)). Finding: [sizes-with-differences-allow-two-signs](../../findings/sizes-with-differences-allow-two-signs.md), `ready: false`. Point 2 was first written as a finding of its own; critic 2 showed that it is too small for that, and it is now a paragraph there.
 
 ## What failed
 

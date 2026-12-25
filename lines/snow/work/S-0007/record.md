@@ -19,11 +19,11 @@
 
 ## What it means
 
-An uneven Hall resistance can fool a measurement of the resistance *in a field* with van der Pauw contacts, also when each resistance is averaged over both field directions. The standard measurement of resistance is made without a field; it is not touched, there S-0006 holds. A maker's manual (Lake Shore, Hall systems, appendix A, read by critic 1) already warns that van der Pauw's calculation is not valid in a field. What we add is that averaging does not cure it. In very long shapes, if the resistances are averaged first, the error is of first order in the Hall angle, not of second.
+An uneven Hall resistance can fool a measurement of the resistance *in a field* with van der Pauw contacts, also when each resistance is averaged over both field directions. The standard measurement of resistance is made without a field; it is not touched, there S-0006 holds. A maker's manual (Lake Shore, Hall systems, appendix A, read by critic 1) already warns that van der Pauw's calculation is not valid in a field. What we add is that averaging does not cure it; in a few searches we found nobody who says so. In very long shapes, if the resistances are averaged first, the error is of first order in the Hall angle, not of second.
 
 **How near is the model to a real sheet?** In our model rho_xx is the same everywhere and only the Hall part varies. In a sheet with one sort of carriers this needs density and mobility that vary in opposite ways. If only the density varies, the one pattern that critic 2 tried passes the best spot only in strong fields (mobility times field about 7 or more; [density_only.out](critic/density_only.out)). Another pattern may need less.
 
-**Can a laboratory see it?** In the square all readings at one field agree with each other, so the usual checks are silent. What shows is a change with the field: the sheet seems to conduct better in a field than without. Such a "negative magnetoresistance" from bent current paths is known for other shapes (Hu, Parish, Rosenbaum, arXiv:0705.0393, read in part). A change of the carriers' sign is not needed: adding a constant to rho_xy changes nothing.
+**Can a laboratory see it?** In the square all readings at one field agree with each other, so the usual checks are silent. What shows is a change with the field: the sheet seems to conduct better in a field than without. Such a "negative magnetoresistance" from bent current paths is known for thick samples with the field along the current (Hu, Parish, Rosenbaum, arXiv:0705.0393, read in part). A change of the carriers' sign is not needed: adding a constant to rho_xy changes nothing.
 
 ## What failed, and what we learned from it
 
