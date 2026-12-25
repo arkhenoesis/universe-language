@@ -10,17 +10,18 @@ Read this first, then [STRATEGY.md](STRATEGY.md), then the last record. The owne
 | [S-0002](S-0002/record.md) | Is Q all that single parts can tell about an unseen partner? | done | two-state quantum parts always allow one purest whole, classical yes/no lists need not; no test on data, since nature could not surprise us; finding `two-state-parts-always-allow-a-purest-whole` |
 | S-0003 | How many signs can a world have if grouping is free? | proof stands after two attacks ([text](S-0003/proof.md)); how fragile is it? runs | exactly two if differences of sizes are sizes; otherwise three or more can occur; finding `sizes-with-differences-allow-two-signs` |
 | [S-0004](S-0004/record.md) | What does a product of signs add? | closed, known | a third sign that multiplies leads to the complex numbers; no finding |
-| S-0005 | A question on nature with public data | candidate: does an animal sort out three equal goals in pairs? Nobody opens the results before the lock | - |
+| [S-0005](S-0005/record.md) | Does an animal sort out three equal goals in pairs? | closed at the gate, data not opened | already in print, and no outcome could decide between the rules |
+| S-0006 | Does the van der Pauw value of an uneven sheet always lie between its worst and its best spot? (The border of balance of three pairings) | conjecture under attack; search runs | - |
 
 ## Who does what now
 
 | Role | Task |
 | --- | --- |
 | Main worker | S-0003: how small can the failure of grouping be with three kinds? |
-| Creative researcher | S-0005/creative: questions on nature with public data |
-| Digger | S-0004/digger: who said it first (signs with a product) |
+| Creative researcher | S-0006/creative: tries to break the conjecture and to sketch a proof |
+| Digger | S-0006/digger: is the conjecture known? then S-0004/digger |
 | Critic 2 | rests until a conclusion is ready |
-| Critic 1 | rests until the plan of S-0005 |
+| Critic 1 | rests until a proof or plan is ready |
 
 ## For a new session
 

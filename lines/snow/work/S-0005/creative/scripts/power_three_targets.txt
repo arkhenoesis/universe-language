@@ -1,0 +1,20 @@
+share of sets with an arrival 1.0 overlap 0.0
+  neighbours cancel first (zip)    mean 0.000 scatter 0.000
+  nearest to a random heading      mean 0.097 scatter 0.017
+  no order, all equal              mean 0.333 scatter 0.027
+  halving, mean of the last two    mean 0.500 scatter 0.029
+share of sets with an arrival 1.0 overlap 0.3
+  neighbours cancel first (zip)    mean 0.000 scatter 0.000
+  nearest to a random heading      mean 0.097 scatter 0.022
+  no order, all equal              mean 0.333 scatter 0.034
+  halving, mean of the last two    mean 0.500 scatter 0.037
+share of sets with an arrival 0.6 overlap 0.0
+  neighbours cancel first (zip)    mean 0.000 scatter 0.000
+  nearest to a random heading      mean 0.098 scatter 0.022
+  no order, all equal              mean 0.333 scatter 0.035
+  halving, mean of the last two    mean 0.500 scatter 0.038
+share of sets with an arrival 0.6 overlap 0.3
+  neighbours cancel first (zip)    mean 0.000 scatter 0.000
+  nearest to a random heading      mean 0.097 scatter 0.026
+  no order, all equal              mean 0.334 scatter 0.041
+  halving, mean of the last two    mean 0.500 scatter 0.044

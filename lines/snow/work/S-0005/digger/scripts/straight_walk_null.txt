@@ -1,0 +1,16 @@
+35 3 0.1 hit any 0.032 middle share 0.333
+35 3 0.5 hit any 0.160 middle share 0.333
+35 3 0.8 hit any 0.258 middle share 0.333
+35 3 1.0 hit any 0.303 middle share 0.321
+30 5 0.1 hit any 0.019 middle share 0.333
+30 5 0.5 hit any 0.096 middle share 0.333
+30 5 0.8 hit any 0.153 middle share 0.333
+30 5 1.0 hit any 0.192 middle share 0.333
+40 5 0.1 hit any 0.019 middle share 0.333
+40 5 0.5 hit any 0.096 middle share 0.333
+40 5 0.8 hit any 0.153 middle share 0.333
+40 5 1.0 hit any 0.192 middle share 0.333
+120 5 0.1 hit any 0.019 middle share 0.333
+120 5 0.5 hit any 0.096 middle share 0.333
+120 5 0.8 hit any 0.153 middle share 0.333
+120 5 1.0 hit any 0.192 middle share 0.333
