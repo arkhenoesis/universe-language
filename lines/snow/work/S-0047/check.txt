@@ -1,0 +1,2 @@
+see-saw, 64 labels x 4 starts: best T = 6.000000; bound 7.242641; real limit 7.6605
+steps on 20,000 random sources (all must be >= 0): concurrence = d, n >= d, d <= 1/4, phi part separable: ['9.9e-13', '4.0e-04', '7.1e-03', '1.0e-12']
