@@ -2,6 +2,22 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0035: the shop bill (done, 25 December 2026)
+
+**Question.** Do the numbers on one page of ours fit each other?
+
+**How.** 57 pages, two readers who did not know of each other. In 8 more pages we had hidden a wrong number, to test the readers. Both found 7 of the 8.
+
+**Answer.** Almost always yes. One page has a number that is wrong by a factor of two (the bending of starlight). The calculations behind it used the right one, so the limits we checked stand. One core page lacks a few words; its number is right.
+
+**Honest limit.** Numbers that fit can still all be wrong.
+
+**Learned.** Readers who are too kind find an excuse for a wrong number.
+
+**Look back.** 28 pages wait for your yes. Nobody outside has read our eight findings. That would help most now.
+
+[All of it](S-0035/record.md). [Look back](LOOKBACK-7.md).
+
 ## S-0034: crossings in maize (closed, 25 December 2026)
 
 **Question.** Before pollen is made, chromosomes swap pieces. The microscope counts 20 swaps for each cell, gene readers count 38. Do the two ways of counting really disagree?

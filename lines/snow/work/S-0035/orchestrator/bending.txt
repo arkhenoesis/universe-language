@@ -1,0 +1,3 @@
+angle 0.3: signal 1.288015 GM/(c^2 d), sum of r^p sin(p angle) 0.322004, ratio 4.000000 (the page prints 2)
+angle 1.0: signal 1.925758 GM/(c^2 d), sum of r^p sin(p angle) 0.481440, ratio 4.000000 (the page prints 2)
+angle 2.0: signal 0.993572 GM/(c^2 d), sum of r^p sin(p angle) 0.248393, ratio 4.000000 (the page prints 2)

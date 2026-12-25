@@ -1,0 +1,167 @@
+{
+ "salt": "e672c20ddc5a1138fd7e9de000028a0c",
+ "key": {
+  "01": "clm-j9hfj6gk",
+  "02": "clm-4zc8zrh9",
+  "03": "clm-wug7rwb5",
+  "04": "clm-vk7bpj8q",
+  "05": "clm-pmvpcsfx",
+  "06": "clm-8mjvjz5n",
+  "07": "clm-s2s6apxe",
+  "08": "clm-bw79ry4v",
+  "09": "clm-sedj73nd",
+  "10": "clm-m5afc9vx",
+  "11": "clm-ahgnp3jg",
+  "12": "clm-zy7e8gcs",
+  "13": "clm-jf3butbz",
+  "14": "clm-c3zuj24g",
+  "15": "clm-nkkmtjyw",
+  "16": "clm-ap8c9hms",
+  "17": "clm-tw5zhaub",
+  "18": "clm-fdsgcb9p",
+  "19": "clm-mkch4zbw",
+  "20": "clm-ehbwzue9",
+  "21": "clm-ynwsafr2",
+  "22": "clm-9pvxypg4",
+  "23": "clm-tfwf5wmz",
+  "24": "clm-8rq5u8mp",
+  "25": "clm-su7weyhh",
+  "26": "clm-xbjpqyws",
+  "27": "clm-utex3wvb",
+  "28": "clm-93qktk6e",
+  "29": "clm-nm4yv2rd",
+  "30": "clm-37sqsqyw",
+  "31": "clm-2pbsuev5",
+  "32": "clm-fxaxkwaj",
+  "33": "clm-65mk339g",
+  "34": "clm-64b9rf4h",
+  "35": "clm-ad4vzyh8",
+  "36": "clm-5etcvs9c",
+  "37": "clm-vbre6y72",
+  "38": "clm-v5u7qxug",
+  "39": "clm-2bb69sah",
+  "40": "clm-hasjk98x",
+  "41": "clm-td5uzca5",
+  "42": "clm-zg5bkxxs",
+  "43": "clm-c5s97wvy",
+  "44": "clm-cb4esfbd",
+  "45": "clm-22grcasj",
+  "46": "clm-abbnvwh6",
+  "47": "clm-sg8uas7n",
+  "48": "clm-exavkdwc",
+  "49": "clm-7r3kva29",
+  "50": "clm-gm7mcakq",
+  "51": "clm-hf789bd9",
+  "52": "clm-54b94a5h",
+  "53": "clm-xb3qvvgp",
+  "54": "clm-a9fyfrg9",
+  "55": "clm-eehfpgrz",
+  "56": "clm-k3fer4ks",
+  "57": "clm-s5ce7tdu",
+  "58": "clm-gbtc6a3b",
+  "59": "clm-bjrrxt29",
+  "60": "clm-rzpytz2y",
+  "61": "clm-mjdq7u2u",
+  "62": "clm-bz62s7n6",
+  "63": "clm-rg3ge7rj",
+  "64": "clm-hmmwgm7j",
+  "65": "clm-mnrkrjz9"
+ },
+ "plants": {
+  "clm-zy7e8gcs": {
+   "size": "small",
+   "change": [
+    [
+     "gamma - 3;",
+     "gamma - 4;"
+    ]
+   ]
+  },
+  "clm-nm4yv2rd": {
+   "size": "small",
+   "change": [
+    [
+     "0.55",
+     "0.75"
+    ]
+   ]
+  },
+  "clm-sedj73nd": {
+   "size": "small",
+   "change": [
+    [
+     "/13 refutes",
+     "/17 refutes"
+    ],
+    [
+     "about 13,",
+     "about 17,"
+    ]
+   ]
+  },
+  "clm-8rq5u8mp": {
+   "size": "large",
+   "change": [
+    [
+     "0.1447",
+     "0.3347"
+    ]
+   ]
+  },
+  "clm-2pbsuev5": {
+   "size": "small",
+   "change": [
+    [
+     "counting explains 2",
+     "counting explains 3"
+    ]
+   ]
+  },
+  "clm-9pvxypg4": {
+   "size": "large",
+   "change": [
+    [
+     "0.26",
+     "0.62"
+    ]
+   ]
+  },
+  "clm-a9fyfrg9": {
+   "size": "large",
+   "change": [
+    [
+     "+0.0024",
+     "+0.0058"
+    ]
+   ]
+  },
+  "clm-hasjk98x": {
+   "size": "large",
+   "change": [
+    [
+     "about 3% relative",
+     "about 7% relative"
+    ]
+   ]
+  }
+ },
+ "core": [
+  "clm-c5s97wvy",
+  "clm-j9hfj6gk",
+  "clm-zg5bkxxs",
+  "clm-td5uzca5",
+  "clm-4zc8zrh9",
+  "clm-exavkdwc",
+  "clm-c3zuj24g",
+  "clm-rg3ge7rj",
+  "clm-ahgnp3jg",
+  "clm-5etcvs9c",
+  "clm-7r3kva29",
+  "clm-gm7mcakq",
+  "clm-s5ce7tdu",
+  "clm-v5u7qxug",
+  "clm-93qktk6e",
+  "clm-bz62s7n6",
+  "clm-bw79ry4v"
+ ]
+}
