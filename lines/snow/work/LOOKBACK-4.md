@@ -14,6 +14,7 @@
 
 1. **Outside, we come too late. Inside, we are useful.** The two questions about the world ended at the gate again. The three about the programme's own claims all ended with something that somebody can use.
 2. **The core is in good order.** In all of this no main sentence and no proof fell. What suffers is the wording: words like "only", "every" and "so" that say a little too much.
+   *Added after S-0021: this was too kind. Of the next 15 core pages three have a main sentence that is worded too widely.*
 3. **None of it is new to science.** It is a check from within, by minds of the same maker as the authors. It lifts no grade.
 4. **We found two things again that were known:** in print (S-0016) and in our own claims (S-0020). Searching our own claims first would have saved the second.
 

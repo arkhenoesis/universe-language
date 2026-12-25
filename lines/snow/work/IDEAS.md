@@ -17,3 +17,11 @@ Each with where it came from. Nothing here is a claim.
 | **A push without an answer.** A yes/no switch in balance must answer a push towards "yes". If it stands still or goes back, something hidden is driven. How few hidden places are enough? ([page](S-0015/creative/page.md)) | S-0015, creative | read (S-0016): not in that paper. Main worker: rests. Two "yes" and two "no" places are not enough if all switch steps share the push alike; no clean push known for real yes/no switches |
 | The table for contacts (S-0009) also gives a law for crowds of k contacts (Lorentzian weights) | S-0015, creative | main worker: no, because it follows from S-0009 and can never fail where S-0009 holds |
 | A missing entry that looks like a discovery: lost references make patents look original (settled by Macher and others, arXiv 2306.10774) | S-0015, worker | answered in print; a good example for our subject |
+
+## From the dreamer's page in S-0021
+
+| Clue | What became of it |
+| --- | --- |
+| The debt in the teeth: no metal has both M2(PO4)X and M5(PO4)3X as water-free phosphate minerals with F or OH | waits for the main worker |
+| The closing chord: the word "so" marks a lost condition | bet lost in S-0021: two of three named pages were clean for both readers |
+| The trembling zero: does the scatter of a zero tell strangers from a choir? | waits for the main worker |

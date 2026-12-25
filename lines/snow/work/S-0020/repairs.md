@@ -11,5 +11,12 @@
 | clm-kmm94wtp | also steps that lose something vanish when done twice | see [the draft check](../../checks/a-silent-step-must-be-undoable.md) | S-0019 |
 | clm-s862emys | the same | see [the draft check](../../checks/the-fourth-sentence-must-say-undoable.md) | S-0019 |
 | clm-zheqcecr | "twice" was measured | see [the draft check](../../checks/twice-on-the-chips-is-calculated.md) | S-0019 |
+| clm-bfsd2cvf | **main sentence.** as soon as any copy is missing, nothing can be undone. False: if a poor copy is missing, much can still be restored | "a missing perfect copy makes it final" | both readers, judge, and the main worker of S-0021 without knowing of them |
+| clm-evwnyd9t | **main sentence.** the either-or also holds where places copy others. False: copying does the opposite | "On a lattice where each place takes a weighted mean and adds a fresh push, with weights that depend only on the shift, ..." | both readers, judge |
+| clm-qwkqagac | **main sentence.** the third sentence is strong enough as it stands. Not shown to be false; the record needs the exact form | "one part surely in a sharp state leaves exactly the product states, as a copy of the other part" | both readers, judge |
+| clm-yw27zptm | the new margin is some fifty times larger. False: on one scale it is about eight times | "... the margin is 9.9-11.8, or 1.4-1.7 in units of F, against -0.76 to 0.21 in units of F for ..." | both readers, judge |
+| clm-mzqtmmd9 | growth in short ticks is impossible. False: it has a price | "Where growth keeps up with K on average, as in flat space, a staircase of steps d = KT needs d above 8, so such space cannot ..." | one reader, judge |
+| clm-85az8sar | the chain differs from the square grid by 32 to 82 percent. False, but small: that is its distance from the longer chain | "... while it differs from the plain chain by 32 to 82 percent" | one reader, judge |
+| clm-mkm5h8km | the share left is always the product over the missing copies. False for copies of a copy | add: "This holds if the fact made each copy separately, from its own fresh, fully known state, and the copies never met. Otherwise, what counts is how well all missing copies together tell the alternatives apart (root fidelity)." | S-0021: main worker, critic, lead by hand |
 
 Not judged, from the trial of the form (not core): clm-r7c44gr7 (a middle distance reads like a limit), clm-axnuecvm, clm-x2ms3jw6. Main worker and critic did not agree on how serious the last two are.

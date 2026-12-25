@@ -1,0 +1,15 @@
+reader a verdicts {'clean': 10, 'hit': 5, 'cannot say': 0} pages with hits ['25', '26', '31', '33', '34']
+   a 25 page quote found True | record quote found True | begins at a sentence True
+   a 26 page quote found True | record quote found True | begins at a sentence True
+   a 31 page quote found True | record quote found True | begins at a sentence True
+   a 33 page quote found True | record quote found True | begins at a sentence True
+   a 34 page quote found True | record quote found True | begins at a sentence True
+   a 34 page quote found True | record quote found True | begins at a sentence True
+reader b verdicts {'clean': 10, 'hit': 5, 'cannot say': 0} pages with hits ['24', '25', '26', '31', '33']
+   b 33 page quote found True | record quote found True | begins at a sentence True
+   b 33 page quote found True | record quote found True | begins at a sentence True
+   b 31 page quote found True | record quote found True | begins at a sentence True
+   b 26 page quote found True | record quote found True | begins at a sentence True
+   b 25 page quote found True | record quote found True | begins at a sentence True
+   b 24 page quote found True | record quote found True | begins at a sentence True
+pages on which both agree (hit or no hit): 13 of 15

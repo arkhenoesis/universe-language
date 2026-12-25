@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0021: the missing notes (done, 25 December 2026)
+
+**Question.** A quantum coin is tossed, and many notes are made of the result. Can it be undone? Our claim gives a rule. Is it right?
+
+**Answer.** The main message is right: one perfect note missing, and nothing can be undone. None missing, and all can. But the rule for "in between" counts copies of copies too often. One added sentence repairs it.
+
+**15 more pages** compared with the old reports: 9 with nothing found, 6 need a word. This time also three main sentences. The old reports have the lost words, so no proof falls.
+
+**You decide:** corrected versions? There are now 14 pages on [the list](S-0020/repairs.md).
+
+**Next.** The main worker chooses, and answers the dreamer.
+
+[All of it](S-0021/record.md).
+
 ## S-0020: do the pages say more than the old reports? (done for 20 pages, 25 December 2026)
 
 **Question.** An AI made our short claim pages from long old reports. Did words get lost?

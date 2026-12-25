@@ -1,0 +1,33 @@
+case                              n missing    prod    joint     done   search
+unlinked, random                  4    0    1.000000 1.000000 1.000000      nan
+unlinked, random                  4    1    0.758156 0.758156 0.758156 0.758156
+unlinked, random                  4    2    0.668525 0.668525 0.668525 0.668525
+unlinked, random                  4    3    0.504478 0.504478 0.504478 0.504478
+note 90% right, then passed on    4    1    0.600000 0.600000 0.600000 0.599999
+note 90% right, then passed on    4    2    0.360000 0.600000 0.600000 0.600000
+note 90% right, then passed on    4    3    0.216000 0.600000 0.600000 0.600000
+note 90% right, then passed on    4    4    0.129600 0.600000 0.600000 0.600000
+note 90% right, then passed on   10    1    0.600000 0.600000 0.600000      nan
+note 90% right, then passed on   10    5    0.077760 0.600000 0.600000      nan
+note 90% right, then passed on   10   10    0.006047 0.600000 0.600000 0.600000
+linked start, sign only           2    1    1.000000 1.000000 1.000000 1.000000
+linked start, sign only           2    2    1.000000 0.000000 0.000000 0.000000
+linked start, sign only           4    3    1.000000 1.000000 1.000000 1.000000
+linked start, sign only           4    4    1.000000 0.000000 0.000000 0.000000
+stirred, nothing unknown          8    2    0.994613 0.974785 0.974785      nan
+stirred, nothing unknown          8    4    0.994636 0.743337 0.743337      nan
+stirred, nothing unknown          8    6    0.977250 0.207579 0.207579 0.207579
+stirred, nothing unknown          8    8    0.974047 0.000000 0.000000 0.000000
+one perfect copy, 1 missing       4    1    0.000000 0.000000 0.000000 0.000000
+one perfect copy, 0 missing       4    0    1.000000 1.000000 1.000000      nan
+
+Many random cases, 2 to 6 copies, every number of missing ones
+unlinked : rule too low     0, rule too high     0, joint wrong 0, joint above smallest single 0, largest gap joint-done 5.6e-14
+linked   : rule too low    15, rule too high   847, joint wrong 0, joint above smallest single 0, largest gap joint-done 5.5e-15
+passed on: rule too low   865, rule too high     0, joint wrong 0, joint above smallest single 0, largest gap joint-done 1.0e-15
+
+Can the test fail?
+ planted: product rule with one missing copy left out, unlinked: rule 0.4072 true 0.3955
+ forbidden step (throw the system away, make a new one with the same chances): share 1.0 although a perfect copy is missing. It gives the same state for fact 0 and fact 1, so it touches the fact.
+
+Mixed joint state, nothing missing: half |00>, half |11>, no link to anything we hold: coherence block = 0.0 of 0.5. The page excludes this case by 'pure'.

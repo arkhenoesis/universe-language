@@ -1,0 +1,21 @@
+poor note passed on, 10 notes:
+  missing  1: rule 0.6000 true 0.6000  largest off-diagonal of the missing part 0.00
+  missing  2: rule 0.3600 true 0.6000  largest off-diagonal of the missing part 0.00
+  missing  5: rule 0.0778 true 0.6000  largest off-diagonal of the missing part 0.00
+  missing 10: rule 0.0060 true 0.6000  largest off-diagonal of the missing part 0.30
+sign only, 2 notes: what one note tells (0 = nothing): 0.0
+each note right in 90%, linked pair:
+  missing 1 rule 0.6 true 0.6
+  missing 2 rule 0.36 true 0.0
+random linked states: how often the rule is off, by number missing
+  missing 0 off in 0 of 300
+  missing 1 off in 0 of 300
+  missing 2 off in 300 of 300
+  missing 3 off in 300 of 300
+  missing 4 off in 300 of 300
+general steps with a helper, 3 copies, 2 missing:
+  formula 0.5667 best random step 0.4446
+  formula 0.6868 best random step 0.5122
+  formula 0.5294 best random step 0.4273
+one perfect missing copy inside a linked rest:
+  largest share: 0

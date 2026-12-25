@@ -28,12 +28,13 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 | [S-0018](S-0018/record.md) | Attack on a core claim: can an influence that nobody sees always be imitated by dice? (clm-qd9bwk8k) | done; attacked by the critic; draft check `four-sectors-are-not-dice`, not ready | the main sentence held; the side sentence on superselection is false from four sectors on (known since 2005) |
 | [S-0019](S-0019/record.md) | Attack: does every step that no answer shows vanish in a real world when done twice? (clm-kmm94wtp) | done; attacked by the critic; three draft checks, not ready | true only for undoable steps; the word is lost on this page and on that of the core claim clm-s862emys; "twice" on the chips (clm-zheqcecr) is calculated, the conclusion stands |
 | [S-0020](S-0020/record.md) | Do the core pages say more than their founding records? | 20 of 65 compared by two readers and a judge; the other 45 follow | three pages need a word, no main sentence is touched; [list of repairs](S-0020/repairs.md) |
+| [S-0021](S-0021/record.md) | Attack: is what can be undone set by the missing copies? (clm-mkm5h8km); and 15 more core pages | done; attacked by the critic | the main message held, the product rule needs copies made separately; six of the 15 pages need a word, three in a main sentence |
 
 ## Who does what now
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: S-0021:** attack on the core claim clm-mkm5h8km (missing copies): does it silently need copies that are not linked among themselves? A clue of the main worker from S-0019. Beside it the next 15 core pages (numbers 21 to 35 of the draw with seed 20), and one free page of the dreamer. The view back over S-0016 to S-0020: [LOOKBACK-4.md](LOOKBACK-4.md).
+**Now: S-0022:** the main worker answers the dreamer's two open clues and chooses the next question. Beside it the last 30 core pages (36 to 65 of the draw with seed 20), 15 for each of the next two questions. The view back over S-0016 to S-0020: [LOOKBACK-4.md](LOOKBACK-4.md); next one after S-0025.
 
 **Waits for the owner:** whether we write corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records become public; whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
 
@@ -41,7 +42,7 @@ The way of working since S-0012 is the default for every line, in `main`. This l
 
 **Nobody opens station records of the eclipses of 2023 and 2024, or the sealed file in S-0005, before a plan is locked.**
 
-Usage after S-0018: 50 percent. At the start of S-0016: 49 percent of the week (S-0015: 48 to 49) (reset 27 December, 18:00 UTC).
+Usage after S-0021: 51 percent. At the start of S-0016: 49 percent of the week (S-0015: 48 to 49) (reset 27 December, 18:00 UTC).
 
 ## For a new session
 
