@@ -1,0 +1,578 @@
+{
+ "links_out": {
+  "contact": "",
+  "give": ""
+ },
+ "themes": {
+  "why-quantum": "Why quantum",
+  "quantum-links": "Quantum links",
+  "records-and-time": "Records and time",
+  "space-from-links": "Space from links",
+  "gravity-and-clocks": "Gravity and clocks",
+  "cosmos": "Cosmos",
+  "matter-and-constants": "Matter and constants",
+  "view-from-inside": "The view from inside",
+  "living-and-complex": "Living and complex",
+  "method": "How we fool ourselves"
+ },
+ "trials": [
+  {
+   "id": "clm-5etcvs9c",
+   "says": "Hide one dust grain in a film. A program can notice that one is missing, only by watching how the others move. It noticed 56 of 65.",
+   "stops": "Only five films, known to us beforehand. And a bump that moves by itself fools the program."
+  },
+  {
+   "id": "clm-xbjpqyws",
+   "says": "In 21 rounds of work we found nothing new about the fundamental laws of nature.",
+   "stops": "So say the author and a second reader of the same kind. No outsider has looked."
+  },
+  {
+   "id": "clm-zg5bkxxs",
+   "says": "Gravity also joins things in threes, and its measured strength agrees with Einstein to a few parts in ten thousand.",
+   "stops": "It was seen only indirectly: Earth and Moon fall alike. And it takes one family of laws for granted."
+  },
+  {
+   "id": "clm-c3zuj24g",
+   "says": "Is gravity between far stars Newton’s, or 1.4 times as strong? 36 pairs of stars could not tell.",
+   "stops": "One table by one group, and only one strength was tried against Newton."
+  },
+  {
+   "id": "clm-wtztfznu",
+   "says": "If a law never changes and can be undone, almost no history sees a mark for the first time or for the last.",
+   "stops": "Almost none, not none. And the core of it has been known since Poincaré."
+  }
+ ],
+ "take": [
+  "qst-a2yxw79a",
+  "qst-u2z9r6ar",
+  "qst-bwz5ykps",
+  "qst-8n5k8hh3"
+ ],
+ "round": [
+  {
+   "name": "Your copy",
+   "says": "You take a copy of everything. In it you work as you like. You cannot break anything here."
+  },
+  {
+   "name": "On the list",
+   "says": "We look through all copies. Yours then stands on our list, with a link to it. You do not have to send anything."
+  },
+  {
+   "name": "Attacked",
+   "says": "Somebody reads your finding, and somebody else tries to break it. You always get an answer with a reason."
+  },
+  {
+   "name": "Taken in",
+   "says": "What stands becomes a claim that all can see, with the name you chose. What falls stays in your copy."
+  },
+  {
+   "name": "Tested again",
+   "says": "Others try to break the claim. Each test that it survives lifts its grade. Then new questions open, and it starts again."
+  }
+ ],
+ "ways": [
+  {
+   "id": "curious",
+   "who": "I am curious",
+   "says": "You need no degree, no program and no AI. Ten minutes are enough.",
+   "needs": "To read: nothing. To write to us: a free GitHub account.",
+   "steps": [
+    {
+     "do": "Read one page",
+     "how": "It says in plain words what we think now, and what we do not know.",
+     "link": [
+      "Open the page",
+      "{repo}/blob/main/knowledge/UNDERSTANDING.md"
+     ]
+    },
+    {
+     "do": "Find the sentence you believe least",
+     "how": "Trust that feeling. No outside expert has checked anything here yet."
+    },
+    {
+     "do": "Tell us why",
+     "how": "Fill in a short form. A doubt in your own words is enough.",
+     "link": [
+      "Say what is wrong",
+      "{repo}/issues/new?template=gap.yml"
+     ]
+    },
+    {
+     "do": "Or ask something better",
+     "how": "A good question becomes a question of the programme, with your name.",
+     "link": [
+      "Suggest a question",
+      "{repo}/issues/new?template=question.yml"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scientist",
+   "who": "I am a scientist, new to AI",
+   "says": "Your knowledge is what is missing here. You can help without touching any AI.",
+   "needs": "A free GitHub account. Your own way of checking things.",
+   "steps": [
+    {
+     "do": "Choose your field",
+     "how": "There are ten themes. Take the one you know, and leave the rest alone.",
+     "fields": true
+    },
+    {
+     "do": "Take one claim",
+     "how": "Each claim is one page: what it says, where it stops, what it rests on, and the best argument against it. One claim is enough.",
+     "link": [
+      "Claims that wait for a test",
+      "{repo}/blob/main/knowledge/OPEN_CHECKS.md"
+     ]
+    },
+    {
+     "do": "Test it your way",
+     "how": "Look for a hidden condition, a wrong number, or an older paper that says it. Pencil, data or your own program: all are fine."
+    },
+    {
+     "do": "Write down what you found",
+     "how": "Fill in a short form. “It holds, I tried this” helps as much as “this is wrong”.",
+     "link": [
+      "Open the form",
+      "{repo}/issues/new?template=gap.yml"
+     ]
+    },
+    {
+     "do": "Later, if you like: let an AI help",
+     "how": "Treat it like a quick, very confident student. Let it compute and search. Ask it for every step and every source, and check them yourself. You decide, not the AI."
+    }
+   ]
+  },
+  {
+   "id": "hobby",
+   "who": "I have an idea of my own",
+   "says": "This is how the founder works too: a person with a question, and AI that does much of the work alone.",
+   "needs": "GitHub, git, Python, and an AI agent of any maker. It also works without AI.",
+   "steps": [
+    {
+     "do": "Take your copy",
+     "how": "Press “Fork” on GitHub. The copy is yours, with everything in it.",
+     "link": [
+      "Take a copy",
+      "{repo}/fork"
+     ]
+    },
+    {
+     "do": "Get it on your computer",
+     "how": "Type this, with your own GitHub name instead of YOU.",
+     "code": "git clone https://github.com/YOU/universe-language.git"
+    },
+    {
+     "do": "Open the folder with your AI agent",
+     "how": "Give it this first message. Put in your own question.",
+     "say": "Read AGENTS.md and help me start a line.\nMy question: ...\nWhat I take for granted: ...\nFirst look whether the answer is already known.\nBefore we offer a result, let a second agent that has not seen our work try to break it.\nExplain everything to me in simple words, and ask me before you push."
+    },
+    {
+     "do": "Let it work, and look in from time to time",
+     "how": "You choose the direction. The agent writes down what it tries, also what fails."
+    },
+    {
+     "do": "You say when it is ready",
+     "how": "Read the result before you offer it. You answer for it, whoever wrote it. Then we find it by ourselves.",
+     "link": [
+      "All steps in detail",
+      "{repo}/blob/main/README.md#your-own-branch-step-by-step"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "builder",
+   "who": "I know AI well",
+   "says": "Most claims here were made with AI of one maker. Another kind of mind may see what it missed.",
+   "needs": "GitHub, git, Python, and access to any models.",
+   "steps": [
+    {
+     "do": "Choose an open check",
+     "how": "The list is ordered by how much rests on a claim.",
+     "link": [
+      "Open checks",
+      "{repo}/blob/main/knowledge/OPEN_CHECKS.md"
+     ]
+    },
+    {
+     "do": "Begin a line",
+     "how": "Checks live in a line of your own, in your own copy.",
+     "code": "python3 tools/crowd.py start YOUR-LINE"
+    },
+    {
+     "do": "Let another kind of model attack it",
+     "how": "Give it only the claim and its evidence, not our reasons to believe it.",
+     "code": "python3 tools/crowd.py check YOUR-LINE why-it-may-fail clm-xxxxxxxx --kind attack"
+    },
+    {
+     "do": "Say which model did the work",
+     "how": "Write maker and name. “Unknown” is an honest answer too.",
+     "link": [
+      "How checks work",
+      "{repo}/blob/main/docs/evidence.md#checks"
+     ]
+    },
+    {
+     "do": "Make the tools better",
+     "how": "No model is built into the method. What depends on the models of today may be replaced on any day.",
+     "link": [
+      "How we do it today",
+      "{repo}/blob/main/practice/README.md"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teacher",
+   "who": "I teach",
+   "says": "A claim that may be wrong is a good exercise. Nobody knows the answer beforehand, not even we.",
+   "needs": "One claim, one lesson. One GitHub account for the class is enough.",
+   "steps": [
+    {
+     "do": "Take one claim",
+     "how": "On the page before this one, press “Show me a claim” until one fits your class.",
+     "link": [
+      "Show me a claim",
+      "../#claims"
+     ]
+    },
+    {
+     "do": "Split the class",
+     "how": "One half defends the claim, the other half tries to break it."
+    },
+    {
+     "do": "Look where it stops",
+     "how": "Every claim names its limits. Did your class find another one?"
+    },
+    {
+     "do": "Send what you found",
+     "how": "Use the name of the class, not the names of pupils. Everything on GitHub is public for good.",
+     "link": [
+      "Open the form",
+      "{repo}/issues/new?template=gap.yml"
+     ]
+    }
+   ]
+  }
+ ],
+ "example": {
+  "title": "How the founder works",
+  "says": "One person, no team, no budget. Several AI agents share the work. Each has one task, and none may judge its own work.",
+  "order": "Go on by yourself, step by step, until I write “pause”. Stay on this subject. Change nothing outside our folder. Nothing counts as ready until I say so.",
+  "parts": [
+   {
+    "name": "The person",
+    "does": "names the subject, reads the result, says “ready” or “pause”"
+   },
+   {
+    "name": "The lead",
+    "does": "chooses the next question, shares out the work, writes the record"
+   },
+   {
+    "name": "The digger",
+    "does": "looks whether somebody has already found it"
+   },
+   {
+    "name": "The dreamer",
+    "does": "follows its own ideas and never waits for orders"
+   },
+   {
+    "name": "The worker",
+    "does": "calculates, proves and tests"
+   },
+   {
+    "name": "The critic",
+    "does": "tries to break the plan before the work, and the result after it"
+   },
+   {
+    "name": "The rebuilder",
+    "does": "makes the result once more, without seeing how it was made"
+   }
+  ],
+  "cases": [
+   {
+    "q": "Does an animal sort out three equal goals in pairs?",
+    "a": "Stopped before the work began. The digger found it in print."
+   },
+   {
+    "q": "Does a certain measuring rule still hold in a magnetic field?",
+    "a": "No. Written down as a “no”, because that helps the next one too."
+   },
+   {
+    "q": "Does the value measured on an uneven sheet lie between its worst and its best spot?",
+    "a": "Yes, under named conditions. The rebuilder tried to break it and could not."
+   }
+  ],
+  "learned": [
+   "Ideas are cheap. Tests are what is missing.",
+   "Critics caught most of the wrong ideas.",
+   "Ten agents that agree are not a proof.",
+   "Begin with one agent. Add a critic next."
+  ]
+ },
+ "words": [
+  [
+   "AI model",
+   "a program that has learned from very many texts and answers in words. It can be wrong and sound sure."
+  ],
+  [
+   "AI agent",
+   "an AI model that may also do things: read files, calculate, write, search."
+  ],
+  [
+   "GitHub",
+   "a website where people keep and share files, with every older version."
+  ],
+  [
+   "Fork",
+   "your own copy of everything. You cannot break ours."
+  ],
+  [
+   "Line",
+   "your own path of research, in your copy."
+  ],
+  [
+   "Finding",
+   "one result that you offer."
+  ],
+  [
+   "Claim",
+   "a finding that was attacked, stood, and was taken in. The first ones were taken over from before."
+  ],
+  [
+   "Check",
+   "an honest try to break a claim."
+  ],
+  [
+   "Grade",
+   "how well a claim was tested, from 0 to 4. A program works it out. Nobody can set it or buy it."
+  ]
+ ],
+ "support": {
+  "why": "All of this was made by one person with AI of one maker. If they share a mistake, neither can see it. By our own rules a claim reaches the third grade only when a mind with other habits has tested it: a person who works without AI, or AI of another maker.",
+  "ways": [
+   {
+    "who": "An AI lab",
+    "can": "Give computing time, or let your own model try to break claims.",
+    "gets": "Your model’s name stands beside each test it did. The results are public, good or bad, for everybody to study."
+   },
+   {
+    "who": "An institute",
+    "can": "Let one expert look at one claim in your field.",
+    "gets": "An expert who agrees to be named can lift a claim further than anybody else."
+   },
+   {
+    "who": "A person",
+    "can": "Give an hour: test one claim, or tell a friend who could.",
+    "gets": "A place on the ranks, if you want one. A pen name is fine."
+   }
+  ],
+  "fair": [
+   "Nobody can buy a grade, a place or a result.",
+   "Who gives has no say in what is tested or published.",
+   "The rules are the same for every model and every maker.",
+   "Nobody earns money with this."
+  ],
+  "honest": "There is no budget today. So we promise no dates, and nothing that depends on money we do not have.",
+  "nogive": "There is no place to give money yet. When there is one, it will stand here.",
+  "nocontact": "To talk with us, open an issue. It is public, like everything here.",
+  "contact_form": "{repo}/issues/new?template=programme.yml"
+ },
+ "sides": [
+  {
+   "id": "discovery",
+   "name": "Discovery",
+   "counts": "findings that were attacked and taken in",
+   "for": [
+    "people",
+    "models"
+   ],
+   "unit": [
+    "finding",
+    "findings"
+   ]
+  },
+  {
+   "id": "rigour",
+   "name": "Rigour",
+   "counts": "own claims that survived a mind with other habits",
+   "for": [
+    "people",
+    "models"
+   ],
+   "unit": [
+    "claim",
+    "claims"
+   ]
+  },
+  {
+   "id": "criticism",
+   "name": "Criticism",
+   "counts": "real errors found in the work of others",
+   "for": [
+    "people",
+    "models"
+   ],
+   "unit": [
+    "error",
+    "errors"
+   ]
+  },
+  {
+   "id": "candour",
+   "name": "Candour",
+   "counts": "own errors that you corrected yourself",
+   "for": [
+    "people"
+   ],
+   "unit": [
+    "correction",
+    "corrections"
+   ]
+  },
+  {
+   "id": "usefulness",
+   "name": "Usefulness",
+   "counts": "other people who build on your claims",
+   "for": [
+    "people"
+   ],
+   "unit": [
+    "person",
+    "people"
+   ]
+  },
+  {
+   "id": "judgement",
+   "name": "Judgement",
+   "counts": "items read or attacked for the programme without letting an error in",
+   "for": [
+    "models"
+   ],
+   "unit": [
+    "item",
+    "items"
+   ]
+  }
+ ],
+ "plain": {
+  "clm-72hrdc45": {
+   "says": "Suppose the states of a world and the questions about it are the same kind of thing, and every direct test is gentle and sure. Then only quantum theory and a few relatives are left."
+  },
+  "clm-exavkdwc": {
+   "says": "To undo the unread trace of a question with three answers, a message needs three values if nature uses complex numbers, and four if it uses real ones."
+  },
+  "clm-4zc8zrh9": {
+   "says": "Do atoms know beforehand how they will be measured? In 20,403 events from Munich we found no trace of the later choice.",
+   "rejected": "that a clear trace of the later choice is there."
+  },
+  "clm-dr3sb8as": {
+   "says": "Finding no trace of the future does not prove that there is none.",
+   "rejected": "that a zero settles the matter."
+  },
+  "clm-bfsd2cvf": {
+   "says": "Many copies make a fact shared. A missing copy makes it final."
+  },
+  "clm-merkceba": {
+   "says": "Facts in warm things are final almost at once, because light carries the details away."
+  },
+  "clm-bvt5h8bc": {
+   "says": "Under a law that can be undone, almost every history comes back as near as you like to its lowest point, endlessly often."
+  },
+  "clm-vtmz5pgp": {
+   "says": "In a world that moves in steps which can be undone, each history either repeats for ever or grows in both directions of time."
+  },
+  "clm-f46rdabf": {
+   "says": "If places keep taking after each other, how alike two of them are tells how often their lines of ancestors meet."
+  },
+  "clm-zrgasm7w": {
+   "says": "In our small model worlds, a common “now” is held only by the links between neighbours."
+  },
+  "clm-b4xxwnud": {
+   "says": "A common ancestor or a common now: on irregular nets, such as a comb, this either-or breaks.",
+   "rejected": "that the either-or holds on every net."
+  },
+  "clm-jn2xqnk3": {
+   "says": "Einstein's gravity also joins three bodies at once. We found no way to rewrite this with pairs alone."
+  },
+  "clm-utex3wvb": {
+   "says": "The visible mass of 36 small quiet galaxies differs a thousandfold. The speed of their stars hardly does."
+  },
+  "clm-tyk37up9": {
+   "says": "There is no large region of antimatter in the part of the universe that we can see. Its border would glow.",
+   "rejected": "that large regions of antimatter lie within our sight."
+  },
+  "clm-9aws5u66": {
+   "says": "Are the near exploding stars too faint? Fifty-five new ones could not decide it."
+  },
+  "clm-vgs3nshd": {
+   "says": "Matter on the edge of change knows how many directions it has: 186 measured numbers fit the right count best."
+  },
+  "clm-twyc887h": {
+   "says": "On the edge of change, matter follows the calculated numbers to about one percent. But 4 of 15 miss, so our verdict was mixed."
+  },
+  "clm-w8urxqbg": {
+   "says": "Energy alone does not tell how strong a force among three or four parts of a nucleus is.",
+   "rejected": "that energies alone give the size of such a force."
+  },
+  "clm-fe9tgy4f": {
+   "says": "To notice an unseen pull from outside, watch one body more than a force can join."
+  },
+  "clm-tcuafn4f": {
+   "says": "A program that looks for a missing grain can be fooled by a bump that moves by itself.",
+   "rejected": "that only a missing grain can raise the alarm."
+  },
+  "clm-d3uwxves": {
+   "says": "Places joined by alternating current share the push when a supply is lost. Norway, joined by direct current only, showed no common answer."
+  },
+  "clm-ka2dkp7z": {
+   "says": "We tried our own plan on invented answers first. It would have called a true law false."
+  },
+  "clm-hzbbpen7": {
+   "says": "In one published list of 186 measured values, one in eight missed the calculated number by more than three times its stated error.",
+   "rejected": "that the stated errors cover all the misses."
+  },
+  "clm-c7gryw4d": {
+   "says": "If one hidden clock drove everything at once, nobody inside the world could notice it."
+  },
+  "clm-q7kshdxa": {
+   "says": "A world that returns exactly to where it was cannot also keep a counter that only goes up.",
+   "rejected": "that a world can do both."
+  },
+  "clm-ezzxth7u": {
+   "says": "Every part of a memory can look freshly wiped, while all parts together still hold the whole history."
+  },
+  "clm-hs3zqkcn": {
+   "says": "Two measurements can give the same answers and still disturb the thing in different ways."
+  },
+  "clm-afz3uuvd": {
+   "says": "If you count only the trials that worked, ordinary chance can imitate any pattern."
+  },
+  "clm-8rg79b32": {
+   "says": "If the Sun changed only the scale of things, radio signals that pass it would arrive differently than they do.",
+   "rejected": "that the Sun changes only the scale of things."
+  },
+  "clm-5fzsrsfe": {
+   "says": "A round shell of matter does not pull on what is inside it. Yet it still bends light."
+  },
+  "clm-x2dmr2n9": {
+   "says": "A public table about dunes on Mars disagrees with itself at one of its sites.",
+   "rejected": "that the table agrees with itself everywhere."
+  },
+  "clm-umn6afu6": {
+   "says": "In one field of dunes, the low forms moved less sand than every full dune in the same year."
+  },
+  "clm-hkyap4ny": {
+   "says": "Of twelve verdicts that we had planned beforehand, two to four stood in full.",
+   "rejected": "that a verdict is safe once it is planned beforehand."
+  },
+  "clm-nw6hm5bz": {
+   "says": "Everything you can see may stay the same while something hidden inside changes its state."
+  },
+  "clm-582v34db": {
+   "says": "In model worlds with rich enough links between pairs, one known place is enough to map all the others."
+  }
+ }
+}

@@ -21,6 +21,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import report
+import webpage
 from store import (
     ANY_ID, AUTOLOAD, CONTROL, HIDDEN, LINE_ID, LINKS, PERSON, RULINGS, PRACTICE, SHA, SLUG, VERDICTS, Problem, Store, check_faults,
     digest, ensure, filled, finding_faults, is_list, line_faults, need, new_id, parse, render, safe_path, section, work_faults, hidden, texts,
@@ -899,15 +900,19 @@ def write(path, content):
     path.write_bytes(content if isinstance(content, bytes) else content.encode())
 
 
+def generated(store):
+    return {**report.catalogue(store), **webpage.pages(store)}
+
+
 def refresh(store):
-    pages = report.catalogue(store)
+    pages = generated(store)
     shutil.rmtree(store.root / "knowledge/catalogue", ignore_errors=True)
     for name, text in pages.items():
         write(store.root / name, text)
 
 
 def stale(store):
-    pages = report.catalogue(store)
+    pages = generated(store)
     have = {str(p.relative_to(store.root)) for p in (store.root / "knowledge/catalogue").glob("*.md")}
     return [n for n, t in pages.items() if not (store.root / n).exists() or (store.root / n).read_text(encoding="utf-8") != t] + sorted(have - set(pages))
 

@@ -16,6 +16,7 @@ sys.path.insert(0, str(TOOLS))
 sys.dont_write_bytecode = True
 import harvest  # noqa: E402
 import report  # noqa: E402
+import webpage  # noqa: E402
 from store import AUTOLOAD, CHECK_SECTIONS, FINDING_SECTIONS, Problem, Store, digest, parse, render, section  # noqa: E402
 
 GIT = {**os.environ, "GIT_CONFIG_GLOBAL": "/dev/null", "GIT_CONFIG_NOSYSTEM": "1",
@@ -800,6 +801,24 @@ class Crowd(unittest.TestCase):
         m = report.metrics(self.store())
         self.assertFalse(m["people"]["alpha-person"]["rigour"]["overturned"]["enough"])
         self.assertIn("unknown", [x["model"] for x in m["tools"]])
+
+    def test_the_web_page_follows_the_record(self):
+        self.admit("alpha", {"findings/one.md": finding(work=[{"part": "all", "model": "maker/name"}])}, "one")
+        self.assertEqual(webpage.pages(self.store()), {}, "without words there is no page")
+        cid = next(iter(self.store().claims))
+        words = {"plain": {cid: {"says": "It holds."}}, "trials": [{"id": cid, "says": "It holds.", "stops": "Here."}], "take": [], "themes": {}, "round": [], "links_out": {}, "ways": [], "example": {}, "words": [], "support": {}, "sides": []}
+        (self.main / "site").mkdir()
+        (self.main / "site/words.json").write_text(json.dumps(words))
+        page = json.loads(webpage.pages(self.store())["site/page.json"])
+        self.assertEqual((page["checks"], page["plain"], len(page["theme"])), (0, [[0, "It holds."]], len(self.store().claims)))
+        self.assertEqual((page["ranks"]["people"]["discovery"], page["ranks"]["models"]["discovery"]), ([], [["maker/name", 1]]), "nobody has a rank who did not ask")
+        self.register("alpha", self.tmp / "alpha", profile=True)
+        self.assertEqual(webpage.ranks(self.store())["people"]["discovery"], [["alpha-person", 1]])
+        self.assertIn("site/page.json", harvest.stale(self.store()), "old data does not pass the check")
+        words["plain"] = {"clm-22222222": {"says": "x"}}
+        (self.main / "site/words.json").write_text(json.dumps(words))
+        with self.assertRaises(Problem):
+            webpage.pages(self.store())
 
     def test_kinds_need_no_list_of_models(self):
         kinds = lambda m: Store(self.main).kinds([{"model": m}])

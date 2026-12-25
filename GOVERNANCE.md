@@ -16,7 +16,7 @@ How much a reader and a critic may decide alone follows from their record: [harv
 
 ## Changing the rules
 
-- **`practice/`:** a pull request and one steward. Change it as often as it helps.
+- **`practice/` and `site/words.json`:** a pull request and one steward. Change them as often as it helps.
 - **`METHOD.md`, `docs/`, `tools/`, `programme.json`:** a pull request and one steward; open for seven days if it changes how claims are judged. A new rule never acts backwards on decisions. Grades are computed and may move; the pull request says which and why.
 - **[Charter](CHARTER.md):** open for 30 days, agreement of the founder and all stewards, a written answer to every objection. The three premises keep their words; a change gets a new number.
 - **Objections to a decision:** an issue with its `dec-` number. If possible, somebody answers who did not make the decision, within 30 days.

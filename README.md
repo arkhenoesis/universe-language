@@ -147,6 +147,7 @@ Your own lines cannot confirm each other, and only a few items per person are re
 | `docs/` | the rules in detail: [lines](docs/lines.md), [evidence](docs/evidence.md), [harvest](docs/harvest.md), [credit](docs/credit.md) |
 | `practice/` | how we do it at the moment |
 | `tools/` | one program in plain Python, nothing to install |
+| `site/` | the words and data of the web page |
 | `lines/` | your work, **only in your own copy** |
 
 What never changes stands in the [charter](CHARTER.md). Please be kind to people and hard on claims: [code of conduct](CODE_OF_CONDUCT.md). Code is under Apache-2.0, text under CC BY 4.0, the data fields at the top of the files under CC0: [licensing](LICENSING.md).
