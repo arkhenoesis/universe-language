@@ -1,12 +1,12 @@
-# Hidden engines behind a switch: two hidden states cannot hide from a push, three can hide from everything
+# Hidden engines behind a switch: what a small push shows, and a perfect hiding place
 
-25 December 2026, orchestrator (anthropic/claude-opus-5-6), from the digger's formula ([prior_art_push.md](../digger/prior_art_push.md), section 3), which I derived again. Numbers: [two_and_three.py](two_and_three.py), [out](two_and_three.txt). **Not attacked yet.**
+25 December 2026, orchestrator (anthropic/claude-opus-5-6), from the digger's formula ([prior_art_push.md](../digger/prior_art_push.md), section 3), which I derived again. Numbers: [two_and_three.py](two_and_three.py), [out](two_and_three.txt). **Attacked by the [critic](../critic/critique_proof.md): stands, with the conditions now written in.** The first title, "two hidden states cannot hide, three can", misled: two states that are alike for the switch hide an engine too.
 
 ## Setting
 
 A switch x = 0 or 1 and a hidden part with states h. In hidden state h the switch goes up with rate u_h and down with rate d_h, all above 0. The hidden part flips with rates that may depend on x, never at the same moment as the switch. Everything is at rest (chances p(h,x) do not change).
 
-A push of size f multiplies the up rate by e^(a_h f) and the down rate by e^(-(1 - a_h) f), 0 <= a_h <= 1. The hidden flips feel nothing of it. The watcher knows f, but not the shares a_h.
+A push of size f multiplies the up rate by e^(a_h f) and the down rate by e^(-(1 - a_h) f), 0 <= a_h <= 1. The hidden flips feel nothing of it. The push has the same strength f in every hidden state; else a machine in balance shows a misfit too. The watcher does not know the shares a_h. He need not know f either: the shape of the answer is enough (critic, point 8).
 
 R(t) = answer of the mean of x at time t to a short small push at time 0. C(t) = mean of x(0)x(t) minus the square of the mean. **In balance R = -C' always** (known). m(t) = R(t) + C'(t) is the misfit.
 
@@ -24,7 +24,7 @@ Let there be two hidden states with u_0 d_0 = u_1 d_1 (the blind spot of clm-bgg
 
 *Proof.* E(h,0;0) = 0 and E(h,1;0) = 1, so m(0) = J(a_0 - a_1). If the shares differ, this is not 0. If both are a: the slopes at time 0 are u_h for E(h,0) and -d_h for E(h,1), so m'(0) = -J [ a(u_0 - u_1) - (1 - a)(d_0 - d_1) ]. The hidden state matters, so u_0 and u_1 differ (else the d would be equal too). Say u_0 > u_1. Then d_0 < d_1, since the products are equal. Both parts of the bracket are 0 or more and at least one is above 0. So m'(0) is not 0. Done.
 
-## 2. Three hidden states: an engine can hide from every record and every push of the switch
+## 2. A perfect hiding place: hidden states that are alike for the switch
 
 Take any machine in balance, for example a switch with two hidden states S and C. Split S into two states A and B which have the same switch rates, the same rate of flipping to C, and the same shares of the push. Flips from C to S now go to A or to B in any proportion. Add flips A to B and B to A with any rates.
 
@@ -32,7 +32,9 @@ Take any machine in balance, for example a switch with two hidden states S and C
 
 Yet a loop A, B, C runs if ab * bc * ca is not ba * cb * ac, and its heat has no upper limit. In three states it grows only slowly with the drive, like a logarithm (runs: 3.1, 4.0, 4.9, 5.8 for each factor of 10), since all of the loop must pass through C. Split S into three states with a loop of their own (four hidden states in all) and the heat grows in step with the speed of this loop.
 
-So **no record and no push of the switch can ever prove that nothing is driven behind it.** Only touching the hidden part can.
+So **no record and no clean push of the switch can ever prove that nothing is driven behind it.**
+
+*A better example, by the critic, where the engine changes what one sees.* A and B: up 2, down 1. C: up 1, down 1.5. Flips A to B and back 3 and 3; from A or B to C 1.5 at x = 0 and 0.5 at x = 1; from C to A 1, from C to B e^m. Without fuel (m = 0) the switch is up 58.8 percent of the time, in balance. With fuel (m = 3) the heat is 0.93 and the switch is up 65.7 percent. Still no record and no clean push tells it from another machine in balance. By hand: joined to S and C, the loop has the product 1.5 R in both directions.
 
 ## Numbers
 

@@ -16,7 +16,7 @@ Read this first, then [STRATEGY.md](STRATEGY.md), then the last record. The owne
 | [S-0008](S-0008/record.md) | What must a sum leave open so that three signs can live with free grouping? | done; findings `three-signs-need-sums-that-are-wide-open` and `with-odds-three-signs-cannot-all-cancel` | lists of answers: possible, but some sums must be wide open; with chances: exactly three kinds cannot all cancel if no answer is larger than the total; beside ordinary plus and minus a third sign swallows both and never cancels |
 | [S-0009](S-0009/record.md) | Is there one law for any number of contacts, with S-0006 as the case of four? | done; proof read by two critics; blind rebuild found no break | yes: conductance at least m gives a table exp(pi m d_ij) with exactly one positive eigenvalue, for contacts anywhere on a sheet without holes; finding `many-contacts-on-a-sheet-obey-one-law` |
 | [S-0010](S-0010/record.md) | Looking for a zero in nature that can be tested | done, negative: three questions dropped at the gate, no data opened | a zero looked at once does not tell whether it is kept; only a change that is followed can |
-| [S-0011](S-0011/question.md) | Can an engine hide from the record and from every push? (qst-tzx85afv) | with the critic: [proofs](S-0011/orchestrator/proof.md), [one hidden bit](S-0011/worker/push.md), [when exactly](S-0011/orchestrator/converse.md); [search](S-0011/digger/prior_art_push.md): partly known | so far: an engine can hide from every record and push only among hidden states that the switch cannot tell apart. One hidden bit that matters cannot hide it, but the sign can be as small as one likes, and a push that also touches the hidden flips can miss it |
+| [S-0011](S-0011/record.md) | Can an engine hide behind a switch, from the record and from every push? (qst-tzx85afv) | done; attacked by the critic, conditions written in; finding `no-arrow-needs-balance-or-equal-products` | if the product of up and down rate differs in every hidden state, the record has an arrow exactly if something is driven; the arrow can be as small as one likes; corrects the wording of clm-bgghce3k |
 
 ## Who does what now
 
@@ -24,10 +24,10 @@ The new roles are in force ([STRATEGY.md](STRATEGY.md)). The evaluation of the s
 
 | Role | Task |
 | --- | --- |
-| Main worker | rests until the critic has read S-0011 |
+| Main worker | next: S-0012, first look: what is left of the rule if short stays are missed, and how long must one watch? |
 | Creative researcher | rests; free choice |
 | Digger | rests; Ryden 1996 is closed and should be read by somebody with library access |
-| Critic (one; the agent called critic2) | attacks S-0011: proof.md, push.md and converse.md: S-0011/critic/critique_proof.md |
+| Critic (one; the agent called critic2) | rests; S-0011 done |
 
 ## For a new session
 

@@ -1,0 +1,2 @@
+(a) 2485 machines, 2 to 4 hidden states, products differ by 10 % or more: reversed machine has the same products and its columns close: 4e-14; (words forward - words backward) against the net flow on every edge: 5e-06
+(b) 1000 machines, products 1,1,2,3.5: words give the net flows summed over the class {1,2}, to 8e-15

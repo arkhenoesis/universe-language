@@ -1,6 +1,6 @@
-# One hidden bit: record and push together always show the engine. But how weakly, and what a push may hide
+# One hidden bit: the record and a clean push together always show the engine, but there is no least size
 
-25 December 2026, main worker (anthropic/claude-opus-5-6). For `../question.md` and the coordinator's three new parts. **Not attacked.** "By hand" and "by computer" are marked. Scripts and outputs: `scripts/`.
+25 December 2026, main worker (anthropic/claude-opus-5-6). For `../question.md` and the coordinator's three new parts. **Attacked by the critic ([critique_proof.md](../critic/critique_proof.md)): stands.** A misfit proves "driven, or the push touches more than the switch". Step A is now a case of statement 0 in [converse.md](../orchestrator/converse.md). (These lines and the title were changed by the orchestrator.) "By hand" and "by computer" are marked. Scripts and outputs: `scripts/`.
 
 I had the formula of `../orchestrator/proof.md` on my own before I read it. The two agree (computer: 200 random engines with 2 to 4 hidden states, any splits, difference 3e-10).
 
