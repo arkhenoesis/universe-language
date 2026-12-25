@@ -1,0 +1,8 @@
+hole, push with side effect g=(1,0):   J 0.3571 heat 1.280 per event 0.814  misfit 5.1e-12  steady 6.7e-11
+same engine, no side effect:           J 0.3571 heat 1.280 per event 0.814  misfit 3.7e-02  steady 1.0e-01
+useless push (all leaving rates of a visible state by one factor): J 0.0672 heat 0.108 per event 0.137  misfit 3.6e-12  steady 2.1e-11
+fast hidden flips x1: heat per event 0.814, steady misfit 1.0e-01
+fast hidden flips x10: heat per event 1.211, steady misfit 1.7e-02
+fast hidden flips x100: heat per event 1.273, steady misfit 1.7e-03
+fast hidden flips x1000: heat per event 1.279, steady misfit 1.7e-04
+three jumps in one instant, 3000 machines, largest gap 2.1e-13

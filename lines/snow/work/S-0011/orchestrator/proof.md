@@ -47,3 +47,11 @@ So **no record and no push of the switch can ever prove that nothing is driven b
 - An objection to part 2: the drive in the loop A, B changes nothing at all outside. That is no accident. A perfect hider is by definition one whose drive changes nothing that is seen.
 - Assumed: the push does not change the hidden flips. A real push might.
 - Part 1 says "not zero", not "large enough to be measured". How small the misfit can be for a given heat is open.
+
+## Later the same day: part 1 without the special condition
+
+The main worker went further ([push.md](../worker/push.md)); I repeated these points by hand and with my own code ([check_worker.py](check_worker.py), [out](check_worker.txt)):
+
+- **Equal products are the only way to a record without an arrow, if a loop runs.** Three jumps in one instant: "down, up, down" minus "up, down, up" has the density -J(u_0 d_0 - u_1 d_1). So with one hidden bit that matters and a running loop, the record or a small push of the switch always shows the engine.
+- **"Shows" means "not zero", not "can be measured".** With hidden flips s times faster the misfit falls like 1/s while the heat for each event stays the same (0.81, 1.21, 1.27, 1.28 against a misfit of 10, 1.7, 0.17, 0.017 percent of the variance).
+- **The assumption on the push is needed.** If the push also changes the speed of the hidden flips, an engine with heat 0.81 per event has misfit 0 at all times. And a push that multiplies all leaving rates of a visible state by one factor, hidden flips included, obeys the rule for every engine.
