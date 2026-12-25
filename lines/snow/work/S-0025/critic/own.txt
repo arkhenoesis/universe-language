@@ -1,0 +1,55 @@
+== 1. common part f of the source lists at the real cuts (model), by assumed spectral slope and spread
+  slope -0.75 spread 0.20 | RACS-low/NVSS counts 1.36 (printed 1.43) VLASS/NVSS 1.13 (printed 1.05) | NVSS-RACSlow 0.86 NVSS-RACSmid 0.97 NVSS-VLASS 0.92 RACSlow-RACSmid 0.86 RACSlow-VLASS 0.88 RACSmid-VLASS 0.93
+  slope -0.85 spread 0.20 | RACS-low/NVSS counts 1.42 (printed 1.43) VLASS/NVSS 1.05 (printed 1.05) | NVSS-RACSlow 0.84 NVSS-RACSmid 0.97 NVSS-VLASS 0.94 RACSlow-RACSmid 0.85 RACSlow-VLASS 0.85 RACSmid-VLASS 0.94
+  slope -0.95 spread 0.24 | RACS-low/NVSS counts 1.48 (printed 1.43) VLASS/NVSS 0.99 (printed 1.05) | NVSS-RACSlow 0.82 NVSS-RACSmid 0.97 NVSS-VLASS 0.93 RACSlow-RACSmid 0.83 RACSlow-VLASS 0.81 RACSmid-VLASS 0.93
+  slope -0.75 spread 0.35 | RACS-low/NVSS counts 1.38 (printed 1.43) VLASS/NVSS 1.15 (printed 1.05) | NVSS-RACSlow 0.85 NVSS-RACSmid 0.97 NVSS-VLASS 0.89 RACSlow-RACSmid 0.86 RACSlow-VLASS 0.83 RACSmid-VLASS 0.89
+== correlation along the motion: free fit, fixed direction, share of common sky
+  NVSS     RACSlow  f 0.84 free 0.72 fixed 0.73 common sky 0.74 (naive f x sky 0.62)
+  NVSS     RACSmid  f 0.97 free 0.83 fixed 0.85 common sky 0.74 (naive f x sky 0.72)
+  NVSS     VLASS    f 0.94 free 0.93 fixed 0.93 common sky 1.00 (naive f x sky 0.93)
+  RACSlow  RACSmid  f 0.85 free 0.85 fixed 0.85 common sky 1.00 (naive f x sky 0.85)
+  RACSlow  VLASS    f 0.85 free 0.73 fixed 0.75 common sky 0.74 (naive f x sky 0.63)
+  RACSmid  VLASS    f 0.94 free 0.81 fixed 0.82 common sky 0.74 (naive f x sky 0.70)
+== 2. main number
+independent                                  |R| 0.71 +- 0.17 tau 0.30 (none shared 0.54) chi2  30.2/12 min -2lnL -11.4 chance 0.019 0.020 0.019 = 2.3 to 2.3 errors
+    weights, no scatter NVSS +0.09 RACSlow +0.12 RACSmid +0.09 VLASS +0.09 LoTSS +0.05 CatWISE +0.44 MALS +0.12
+    weights, fitted scatter NVSS +0.13 RACSlow +0.15 RACSmid +0.12 VLASS +0.12 LoTSS +0.08 CatWISE +0.24 MALS +0.15
+own correlation matrix                       |R| 0.69 +- 0.23 tau 0.39 (none shared 0.51) chi2 121.2/12 min -2lnL -8.8 chance 0.077 0.074 0.076 = 1.8 to 1.8 errors
+    weights, no scatter NVSS -0.06 RACSlow +0.10 RACSmid +0.01 VLASS +0.13 LoTSS +0.07 CatWISE +0.59 MALS +0.16
+    weights, fitted scatter NVSS +0.08 RACSlow +0.13 RACSmid +0.08 VLASS +0.09 LoTSS +0.13 CatWISE +0.29 MALS +0.21
+== one correlation for the four radio surveys
+correlation 0.1                              |R| 0.70 +- 0.17 tau 0.30 (none shared 0.54) chi2  31.3/12 min -2lnL -11.1 chance 0.025 0.021 0.021 = 2.2 to 2.3 errors
+correlation 0.2                              |R| 0.70 +- 0.18 tau 0.30 (none shared 0.51) chi2  33.0/12 min -2lnL -10.7 chance 0.030 0.029 0.027 = 2.2 to 2.2 errors
+correlation 0.3                              |R| 0.70 +- 0.19 tau 0.33 (none shared 0.51) chi2  35.3/12 min -2lnL -10.4 chance 0.040 0.033 0.036 = 2.1 to 2.1 errors
+correlation 0.4                              |R| 0.70 +- 0.20 tau 0.33 (none shared 0.51) chi2  38.6/12 min -2lnL -10.0 chance 0.051 0.039 0.048 = 1.9 to 2.1 errors
+correlation 0.5                              |R| 0.69 +- 0.21 tau 0.36 (none shared 0.51) chi2  43.4/12 min -2lnL -9.7 chance 0.054 0.048 0.047 = 1.9 to 2.0 errors
+correlation 0.6                              |R| 0.69 +- 0.21 tau 0.36 (none shared 0.51) chi2  50.8/12 min -2lnL -9.4 chance 0.061 0.058 0.057 = 1.9 to 1.9 errors
+correlation 0.7                              |R| 0.69 +- 0.22 tau 0.39 (none shared 0.51) chi2  63.4/12 min -2lnL -9.1 chance 0.070 0.057 0.064 = 1.8 to 1.9 errors
+correlation 0.8                              |R| 0.69 +- 0.23 tau 0.39 (none shared 0.51) chi2  88.9/12 min -2lnL -8.8 chance 0.085 0.072 0.072 = 1.7 to 1.8 errors
+    weights, no scatter NVSS -0.01 RACSlow +0.10 RACSmid +0.03 VLASS +0.05 LoTSS +0.07 CatWISE +0.60 MALS +0.16
+    weights, fitted scatter NVSS +0.08 RACSlow +0.12 RACSmid +0.08 VLASS +0.09 LoTSS +0.13 CatWISE +0.29 MALS +0.21
+== scatter models
+independent, scatter: radio half shared      |R| 0.70 +- 0.18 tau 0.27 (none shared 0.51) chi2  30.2/12 min -2lnL -9.7 chance 0.087 0.082 0.072 = 1.7 to 1.8 errors
+independent, scatter: only radio             |R| 0.78 +- 0.13 tau 0.45 (none shared 0.66) chi2  30.2/12 min -2lnL -12.8 chance 0.000 0.000 0.000 = 3.8 to 3.8 errors
+own matrix, scatter: radio half shared       |R| 0.68 +- 0.28 tau 0.48 (none shared 0.60) chi2 121.2/12 min -2lnL -5.2 chance 0.256 0.224 0.214 = 1.1 to 1.2 errors
+own matrix, scatter: only radio              |R| 0.78 +- 0.13 tau 0.51 (none shared 0.57) chi2 121.2/12 min -2lnL -12.4 chance 0.000 0.000 0.000 = 3.8 to 3.8 errors
+== leave one out
+without NVSS, independent                    |R| 0.65 +- 0.19 tau 0.33 (none shared 0.54) chi2  28.9/9 min -2lnL -8.5 chance 0.091 0.083 0.078 = 1.7 to 1.8 errors
+without NVSS, own matrix                     |R| 0.64 +- 0.22 tau 0.36 (none shared 0.51) chi2  47.4/9 min -2lnL -7.6 chance 0.141 0.137 0.127 = 1.5 to 1.5 errors
+without RACSlow, independent                 |R| 0.80 +- 0.12 tau 0.00 (none shared 0.45) chi2  11.1/9 min -2lnL -18.6 chance 0.003 0.006 0.008 = 2.7 to 2.9 errors
+without RACSlow, own matrix                  |R| 0.72 +- 0.20 tau 0.27 (none shared 0.42) chi2  62.4/9 min -2lnL -12.8 chance 0.054 0.055 0.055 = 1.9 to 1.9 errors
+without RACSmid, independent                 |R| 0.70 +- 0.18 tau 0.30 (none shared 0.54) chi2  30.2/11 min -2lnL -9.8 chance 0.044 0.042 0.038 = 2.0 to 2.1 errors
+without RACSmid, own matrix                  |R| 0.69 +- 0.24 tau 0.42 (none shared 0.54) chi2 111.0/11 min -2lnL -7.3 chance 0.108 0.111 0.101 = 1.6 to 1.6 errors
+without VLASS, independent                   |R| 0.80 +- 0.17 tau 0.27 (none shared 0.57) chi2  26.9/11 min -2lnL -11.9 chance 0.012 0.014 0.011 = 2.5 to 2.5 errors
+without VLASS, own matrix                    |R| 0.76 +- 0.21 tau 0.33 (none shared 0.51) chi2  53.9/11 min -2lnL -10.2 chance 0.044 0.038 0.035 = 2.0 to 2.1 errors
+without LoTSS, independent                   |R| 0.68 +- 0.18 tau 0.30 (none shared 0.51) chi2  29.6/11 min -2lnL -10.6 chance 0.050 0.048 0.049 = 2.0 to 2.0 errors
+without LoTSS, own matrix                    |R| 0.64 +- 0.24 tau 0.39 (none shared 0.48) chi2 120.2/11 min -2lnL -8.1 chance 0.165 0.166 0.154 = 1.4 to 1.4 errors
+without CatWISE, independent                 |R| 0.72 +- 0.18 tau 0.24 (none shared 0.54) chi2  17.3/9 min -2lnL -8.8 chance 0.023 0.038 0.039 = 2.1 to 2.3 errors
+without CatWISE, own matrix                  |R| 0.70 +- 0.28 tau 0.42 (none shared 0.51) chi2 106.7/9 min -2lnL -6.1 chance 0.122 0.140 0.152 = 1.4 to 1.5 errors
+without MALS, independent                    |R| 0.80 +- 0.18 tau 0.30 (none shared 0.60) chi2  25.4/9 min -2lnL -8.7 chance 0.028 0.035 0.030 = 2.1 to 2.2 errors
+without MALS, own matrix                     |R| 0.81 +- 0.27 tau 0.42 (none shared 0.57) chi2 116.9/9 min -2lnL -6.4 chance 0.092 0.082 0.075 = 1.7 to 1.8 errors
+== one bright radio survey only
+only NVSS with LoTSS CatWISE MALS            |R| 0.85 +- 0.13 tau 0.00 (none shared 0.48) chi2   8.5/7 min -2lnL -16.8 chance 0.006 0.011 0.014 = 2.4 to 2.7 errors
+only RACSlow with LoTSS CatWISE MALS         |R| 0.75 +- 0.22 tau 0.33 (none shared 0.57) chi2  25.9/7 min -2lnL -7.0 chance 0.143 0.138 0.134 = 1.5 to 1.5 errors
+only RACSmid with LoTSS CatWISE MALS         |R| 0.82 +- 0.13 tau 0.00 (none shared 0.45) chi2   7.2/5 min -2lnL -14.4 chance 0.018 0.042 0.051 = 2.0 to 2.4 errors
+only VLASS with LoTSS CatWISE MALS           |R| 0.75 +- 0.13 tau 0.00 (none shared 0.42) chi2   9.1/5 min -2lnL -12.6 chance 0.103 0.135 0.132 = 1.5 to 1.6 errors

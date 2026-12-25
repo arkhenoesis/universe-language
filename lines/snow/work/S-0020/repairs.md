@@ -25,6 +25,7 @@
 | clm-6azpv78x | **derivation.** Adds a sum that holds only from the Earth to one that holds only from the Sun | see [the draft check](../../checks/clock-speed-against-what.md) | main worker, critic, lead (S-0024) |
 | clm-fn9ndfe6 | the two tests give both misfits whatever speed is counted against. True only from the Earth's centre; the limits stand | "If all clocks respond alike and speed is counted from the Earth's centre, ..." | main worker, critic, lead (S-0024) |
 | clm-3c2e7u4q | yearly tests bound the sum in every frame. True only with speed counted from the Sun | "With speed counted from the Sun, annual tests bound only ..." | main worker, critic (S-0024) |
+| clm-3ukb5c4r | **number.** 2.4 standard errors is too high: four of the seven surveys count largely the same sources. The scatter clause of clm-26vw976x changes with it | see [the draft check](../../checks/four-surveys-one-newspaper.md); theme page and qst-ahfafuyy too | main worker, critic, lead (S-0025) |
 
 To look at together with clm-j74b35b3: clm-5mchabqp and clm-pcztkm8w, which also read Cassini as one distance ([S-0023](../S-0023/record.md); calculated by the main worker, not attacked).
 

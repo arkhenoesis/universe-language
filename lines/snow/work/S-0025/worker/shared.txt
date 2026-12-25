@@ -1,0 +1,53 @@
+== tests
+  mask NVSS        8405 cells; paper  8364
+  mask VLASS       8473 cells; paper  8369
+  mask RACS-low    7448 cells; paper  7347
+  mask RACS-mid    7448 cells; paper  7365
+  mask LoTSS-DR2   1150 cells; paper  1267
+  full sky, equal sources: correlation 1.000000; error 0.2853, by hand sqrt(3/N) = 0.2853
+  full sky, fixed direction: reads [-0.9708  0.2074 -0.1208] direction of motion [-0.9708  0.2074 -0.1208]
+  invented skies, 60 percent common: correlation [-0.514  0.142 -0.051] formula [-0.52   0.094 -0.049]
+  planted dipole of 3e-2 towards (200, 60): fixed-direction fit in LoTSS mask reads 1.853e-2, formula 1.853e-2, plain projection 0.948e-2
+== common sources
+  density relative to NVSS, model: {'NVSS': 1.0, 'RACS-low': 1.42, 'RACS-mid': 1.02, 'VLASS': 1.05}  printed: {'NVSS': 1.0, 'RACS-low': 1.43, 'RACS-mid': 1.02, 'VLASS': 1.05}
+  NVSS      RACS-low  common part 0.81 (half to high: 0.41 to 0.84)
+  NVSS      LoTSS-DR2 common part 0.29 (half to high: 0.15 to 0.29)
+  NVSS      RACS-mid  common part 0.96 (half to high: 0.48 to 0.97)
+  NVSS      VLASS     common part 0.76 (half to high: 0.38 to 0.94)
+  RACS-low  LoTSS-DR2 common part 0.35 (half to high: 0.18 to 0.35)
+  RACS-low  RACS-mid  common part 0.82 (half to high: 0.41 to 0.85)
+  RACS-low  VLASS     common part 0.69 (half to high: 0.34 to 0.85)
+  LoTSS-DR2 RACS-mid  common part 0.30 (half to high: 0.15 to 0.30)
+  LoTSS-DR2 VLASS     common part 0.30 (half to high: 0.15 to 0.30)
+  RACS-mid  VLASS     common part 0.76 (half to high: 0.38 to 0.94)
+== what the fixed-direction rows read: along the motion (must be 1) and sideways
+  LoTSS-DR2  along 1.000 sideways 0.34 towards gal (80, 42)
+  RACS-mid   along 1.000 sideways 0.15 towards gal (82, 42)
+  VLASS      along 1.000 sideways 0.14 towards gal (79, 42)
+== correlation of errors along the direction of motion, best estimate
+    ['NVSS', 'RACS-low', 'CatWISE', 'MALS', 'LoTSS-DR2', 'RACS-mid', 'VLASS']
+[[1.   0.7  0.   0.   0.09 0.84 0.75]
+ [0.7  1.   0.   0.   0.05 0.8  0.59]
+ [0.   0.   1.   0.   0.   0.   0.  ]
+ [0.   0.   0.   1.   0.   0.   0.  ]
+ [0.09 0.05 0.   0.   1.   0.04 0.09]
+ [0.84 0.8  0.   0.   0.04 1.   0.67]
+ [0.75 0.59 0.   0.   0.09 0.67 1.  ]]
+  smallest eigenvalue of C: 0.0130
+== fits. Last three numbers: scatter 0.3, best, 1.3 x best
+-- nothing subtracted
+founding: independent, plain projection        |R| 0.71 +- 0.16 tau 0.28 | gal (238, 44) 19 deg off | scatter: chi2 30.2 p 0.0085 simulated 0.0015 | nothing shared: chance 0.0205 0.0232 0.0170 (2.3 to 2.4)
+true projection only                           |R| 0.71 +- 0.16 tau 0.28 | gal (238, 44) 19 deg off | scatter: chi2 30.2 p 0.0087 simulated 0.0017 | nothing shared: chance 0.0202 0.0227 0.0190 (2.3 to 2.3)
+shared sources only                            |R| 0.68 +- 0.22 tau 0.38 | gal (236, 45) 19 deg off | scatter: chi2 66.2 p 0.0000 simulated 0.0002 | nothing shared: chance 0.0717 0.0760 0.0682 (1.8 to 1.8)
+BOTH, best estimate                            |R| 0.68 +- 0.22 tau 0.38 | gal (236, 44) 20 deg off | scatter: chi2 64.3 p 0.0000 simulated 0.0002 | nothing shared: chance 0.0850 0.0770 0.0662 (1.7 to 1.8)
+both, half the overlap                         |R| 0.69 +- 0.19 tau 0.32 | gal (237, 43) 20 deg off | scatter: chi2 36.0 p 0.0010 simulated 0.0005 | nothing shared: chance 0.0507 0.0477 0.0397 (2.0 to 2.1)
+both, high overlap                             |R| 0.69 +- 0.23 tau 0.40 | gal (237, 45) 19 deg off | scatter: chi2 115.3 p 0.0000 simulated 0.0002 | nothing shared: chance 0.0797 0.0907 0.0805 (1.7 to 1.8)
+both, scatter not scaled by sideways part      |R| 0.68 +- 0.22 tau 0.38 | gal (236, 44) 19 deg off | scatter: chi2 64.3 p 0.0000 simulated 0.0002 | nothing shared: chance 0.0737 0.0735 0.0697 (1.8 to 1.8)
+-- nearby structure subtracted
+founding: independent, plain projection        |R| 0.62 +- 0.19 tau 0.32 | gal (215, 49) 32 deg off | scatter: chi2 32.5 p 0.0047 simulated 0.0002 | nothing shared: chance 0.0847 0.0790 0.0790 (1.7 to 1.8)
+true projection only                           |R| 0.61 +- 0.19 tau 0.32 | gal (214, 50) 32 deg off | scatter: chi2 32.5 p 0.0047 simulated 0.0002 | nothing shared: chance 0.0810 0.0837 0.0730 (1.7 to 1.8)
+shared sources only                            |R| 0.63 +- 0.23 tau 0.38 | gal (211, 49) 34 deg off | scatter: chi2 65.5 p 0.0000 simulated 0.0002 | nothing shared: chance 0.1525 0.1602 0.1395 (1.4 to 1.5)
+BOTH, best estimate                            |R| 0.62 +- 0.23 tau 0.38 | gal (211, 49) 34 deg off | scatter: chi2 64.3 p 0.0000 simulated 0.0002 | nothing shared: chance 0.1552 0.1442 0.1435 (1.4 to 1.5)
+both, half the overlap                         |R| 0.62 +- 0.21 tau 0.34 | gal (212, 49) 34 deg off | scatter: chi2 38.1 p 0.0006 simulated 0.0002 | nothing shared: chance 0.1292 0.1207 0.1135 (1.5 to 1.6)
+both, high overlap                             |R| 0.62 +- 0.24 tau 0.40 | gal (211, 50) 34 deg off | scatter: chi2 106.0 p 0.0000 simulated 0.0002 | nothing shared: chance 0.1630 0.1620 0.1572 (1.4 to 1.4)
+both, scatter not scaled by sideways part      |R| 0.62 +- 0.24 tau 0.40 | gal (210, 50) 34 deg off | scatter: chi2 64.3 p 0.0000 simulated 0.0002 | nothing shared: chance 0.1527 0.1602 0.1390 (1.4 to 1.5)

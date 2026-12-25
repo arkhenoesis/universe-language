@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0025: four that read the same newspaper (done, 25 December 2026)
+
+**Question.** Seven sky surveys seem to see a few more distant sources on one side of the sky. Do they share one cause? Our page treats them as seven separate witnesses.
+
+**Answer.** Four of them count mostly the same radio sources. If four people read the same newspaper, that is not four reports. So the hint becomes weaker: such a picture comes by chance in about 4 to 8 of 100 cases, not in 2.
+
+**What stays.** The page's conclusion is right: nothing is proven. It is now even firmer.
+
+**How sure?** That the number is too high: sure. How much too high depends on how the surveys' own faults are modelled.
+
+**Also done:** a look back over five questions, [here](LOOKBACK-5.md).
+
+[All of it](S-0025/record.md).
+
 ## S-0024: speed, but against what? (done, 25 December 2026)
 
 **Question.** Clocks run slower at high speed. A main page of ours says how well this is tested. But speed against what: the Earth, or the Sun?

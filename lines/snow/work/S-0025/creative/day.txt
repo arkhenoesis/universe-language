@@ -1,0 +1,22 @@
+check, today must come back: 384.4 thousand km, 23.93 h
+
+The rule holds since the standstill ended (Moon at a_end, day = closed value).
+During the standstill the true day is fixed; the Moon still went out.
+
+true day 20.39 h all the time
+Moon true | Moon read | day read
+   357.5  |    357.5  |  20.39
+   353.6  |    355.5  |  20.16
+   349.8  |    353.4  |  19.93
+   346.0  |    351.3  |  19.71
+   342.1  |    349.2  |  19.48
+   338.3  |    347.0  |  19.25
+
+true day 21.30 h all the time
+Moon true | Moon read | day read
+   365.2  |    365.2  |  21.30
+   361.3  |    363.2  |  21.07
+   357.5  |    361.2  |  20.83
+   353.6  |    359.2  |  20.59
+   349.8  |    357.1  |  20.35
+   346.0  |    355.0  |  20.11

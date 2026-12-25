@@ -32,12 +32,13 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 | [S-0022](S-0022/record.md) | What can Cassini not see? (clm-j74b35b3); and 15 more core pages | done; attacked by the critic; draft check, not ready; no measured data | the page's example would be seen by the whole pass (forecast); pairs with both ranges above about 1 au can hide behind the orbit fit; two of the 15 pages need a word |
 | [S-0023](S-0023/record.md) | Is the belt beyond Neptune weighed too light with a lopsided list of bodies? | closed at the gate, no data opened | the best ranges to Saturn fit better with the list, not worse; why the masses differ stays open |
 | [S-0024](S-0024/record.md) | Clocks: speed, but against what? (clm-fn9ndfe6, clm-6azpv78x) | done; attacked by the critic, repeated by a formula; draft check, not ready | clm-6azpv78x adds two sums that hold in different frames; the core claim needs the words "from the Earth's centre", its limits stand |
+| [S-0025](S-0025/record.md) | Do seven sky surveys count seven different things? (clm-26vw976x, clm-3ukb5c4r) | done; attacked by the critic, repeated by the lead; draft check, not ready; no measured data | four count largely the same sources; the hint of a shared unevenness drops from 2.4 to about 1.8 to 2.1 standard errors; "nothing established" stands |
 
 ## Who does what now
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: S-0025:** the main worker chooses again; beside it one free page of the dreamer. The comparison of the 65 core pages is finished. The view back over S-0016 to S-0020: [LOOKBACK-4.md](LOOKBACK-4.md); next one after S-0025.
+**Now: S-0026:** the main worker weighs the standing day (dreamer, S-0025) against one more claim that joins measurements. The view back over S-0021 to S-0025: [LOOKBACK-5.md](LOOKBACK-5.md); next one after S-0030.
 
 **Waits for the owner:** whether the public website says "a missing perfect copy makes it final" (`site/words.json`, now without "perfect"); whether the trade question (S-0022) may be followed; whether we write corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records become public; whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
 

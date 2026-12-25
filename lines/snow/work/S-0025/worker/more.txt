@@ -1,0 +1,30 @@
+== printed error against pure counting noise, along the motion
+  NVSS       printed 0.36 counting 0.31
+  RACS-low   printed 0.31 counting 0.28
+  LoTSS-DR2  printed 0.44 counting 0.32
+  RACS-mid   printed 0.33 counting 0.32
+  VLASS      printed 0.32 counting 0.30
+  smallest eigenvalue with counting noise only: 0.0172
+== all seven
+correlation of the counting noise, scaled      |R| 0.68 +- 0.22 tau 0.38 | gal (236, 44) 20 deg off | scatter: chi2 64.3 p 0.0000 simulated 0.0002 | nothing shared: chance 0.0850 0.0770 0.0662 (1.7 to 1.8)
+only counting noise is shared                  |R| 0.68 +- 0.22 tau 0.36 | gal (236, 44) 19 deg off | scatter: chi2 49.2 p 0.0000 simulated 0.0002 | nothing shared: chance 0.0697 0.0637 0.0615 (1.8 to 1.9)
+== rows without common sources, or fewer rows
+independent: NVSS CatWISE MALS                 |R| 0.82 +- 0.13 tau 0.00 | gal (227, 18) 43 deg off | scatter: chi2 7.8 p 0.5000 simulated 1.0000 | nothing shared: chance 0.0177 0.0317 0.0337 (2.1 to 2.4)
+independent: RACS-low CatWISE MALS             |R| 0.70 +- 0.24 tau 0.34 | gal (240, 54) 16 deg off | scatter: chi2 25.3 p 0.0032 simulated 0.0005 | nothing shared: chance 0.2944 0.2892 0.2672 (1.0 to 1.1)
+independent: NVSS CatWISE MALS LoTSS-DR2       |R| 0.85 +- 0.13 tau 0.00 | gal (227, 20) 41 deg off | scatter: chi2 8.9 p 0.5000 simulated 1.0000 | nothing shared: chance 0.0070 0.0125 0.0172 (2.4 to 2.7)
+independent: RACS-low CatWISE MALS LoTSS-DR2   |R| 0.74 +- 0.22 tau 0.32 | gal (241, 54) 15 deg off | scatter: chi2 26.1 p 0.0032 simulated 0.0007 | nothing shared: chance 0.1520 0.1357 0.1292 (1.4 to 1.5)
+founding errors: NVSS RACS- CatWI MALS         |R| 0.78 +- 0.20 tau 0.30 | gal (241, 45) 16 deg off | scatter: chi2 26.5 p 0.0082 simulated 0.0010 | nothing shared: chance 0.0705 0.0755 0.0657 (1.8 to 1.8)
+shared sources: NVSS RACS- CatWI MALS          |R| 0.74 +- 0.24 tau 0.36 | gal (238, 44) 18 deg off | scatter: chi2 40.4 p 0.0000 simulated 0.0002 | nothing shared: chance 0.1225 0.1190 0.1175 (1.5 to 1.6)
+founding errors: NVSS RACS- CatWI              |R| 0.94 +- 0.23 tau 0.30 | gal (242, 41) 17 deg off | scatter: chi2 21.0 p 0.0168 simulated 0.0007 | nothing shared: chance 0.0982 0.1162 0.0967 (1.6 to 1.7)
+shared sources: NVSS RACS- CatWI               |R| 0.93 +- 0.28 tau 0.36 | gal (240, 40) 19 deg off | scatter: chi2 34.8 p 0.0000 simulated 0.0002 | nothing shared: chance 0.1635 0.1507 0.1327 (1.4 to 1.5)
+founding errors: NVSS RACS- CatWI MALS LoTSS RACS- |R| 0.80 +- 0.17 tau 0.28 | gal (240, 45) 17 deg off | scatter: chi2 27.1 p 0.0112 simulated 0.0010 | nothing shared: chance 0.0107 0.0147 0.0145 (2.4 to 2.6)
+shared sources: NVSS RACS- CatWI MALS LoTSS RACS- |R| 0.76 +- 0.22 tau 0.34 | gal (238, 44) 18 deg off | scatter: chi2 48.0 p 0.0000 simulated 0.0002 | nothing shared: chance 0.0420 0.0307 0.0425 (2.0 to 2.2)
+founding errors: NVSS RACS- CatWI LoTSS RACS- VLASS |R| 0.81 +- 0.19 tau 0.30 | gal (239, 39) 20 deg off | scatter: chi2 25.2 p 0.0189 simulated 0.0010 | nothing shared: chance 0.0315 0.0355 0.0342 (2.1 to 2.2)
+shared sources: NVSS RACS- CatWI LoTSS RACS- VLASS |R| 0.81 +- 0.26 tau 0.40 | gal (238, 38) 21 deg off | scatter: chi2 59.2 p 0.0000 simulated 0.0002 | nothing shared: chance 0.0952 0.0760 0.0890 (1.7 to 1.8)
+== by hand: four surveys, all with the direction held fixed (table 3, negative binomial), minus the expected value
+  NVSS      minus RACS-low  -0.35   correlation: errors apart  0.00: -0.8 | 0.36: -1.1 | 0.71: -1.6
+  NVSS      minus RACS-mid  +0.22   correlation: errors apart  0.00: 0.5 | 0.42: 0.6 | 0.84: 1.2
+  NVSS      minus VLASS     +0.83   correlation: errors apart  0.00: 1.9 | 0.38: 2.4 | 0.76: 3.7
+  RACS-low  minus RACS-mid  +0.57   correlation: errors apart  0.00: 1.3 | 0.41: 1.7 | 0.82: 3.0
+  RACS-low  minus VLASS     +1.18   correlation: errors apart  0.00: 2.7 | 0.30: 3.2 | 0.60: 4.3
+  RACS-mid  minus VLASS     +0.61   correlation: errors apart  0.00: 1.3 | 0.33: 1.6 | 0.67: 2.3

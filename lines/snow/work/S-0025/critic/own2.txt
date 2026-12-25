@@ -1,0 +1,7 @@
+== the worker's printed matrix in my fit
+worker's matrix                              |R| 0.68 +- 0.22 tau 0.39 (none shared 0.48) chi2  65.1/12 min -2lnL -9.2 chance 0.072 0.066 0.070 = 1.8 to 1.8 errors
+    weights, no scatter NVSS -0.02 RACSlow +0.11 RACSmid +0.02 VLASS +0.08 LoTSS +0.07 CatWISE +0.59 MALS +0.16
+    weights, fitted scatter NVSS +0.08 RACSlow +0.13 RACSmid +0.08 VLASS +0.10 LoTSS +0.12 CatWISE +0.28 MALS +0.20
+== two free scatters: radio (NVSS, RACS, VLASS, LoTSS) and other (CatWISE, MALS)
+  independent      |R| 0.78 scatter radio 0.5 other 0.0 | none shared: radio 0.7 other 0.4 | chance 0.033 (own best scatter), 0.034 (0.5 for all) = 2.1, 2.1 errors
+  worker's matrix  |R| 0.77 scatter radio 0.5 other 0.0 | none shared: radio 0.6 other 0.4 | chance 0.064 (own best scatter), 0.056 (0.5 for all) = 1.9, 1.9 errors
