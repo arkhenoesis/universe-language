@@ -860,6 +860,19 @@ class Crowd(unittest.TestCase):
         self.assertTrue(all(v["default"] for v in rows.values()), "each setting has a default")
         self.assertTrue(re.search(r"^Version \S+", page, re.MULTILINE))
 
+    def test_the_web_page_shows_the_default_way(self):
+        """The drawing on the page puts the second part in the middle and the others around it."""
+        words = json.loads((TOOLS.parent / "site/words.json").read_text(encoding="utf-8"))
+        roles = re.findall(r"^\| \*\*(.+?)\*\* \|", (TOOLS.parent / "practice/way.md").read_text().split("## The roles")[1].split("\n## ")[0], re.MULTILINE)
+        parts = [p["name"].removeprefix("The ").lower() for p in words["example"]["parts"]]
+        self.assertEqual(sorted(parts), sorted("person" if r == "You" else r.lower() for r in roles), "the page and practice/way.md name the same roles")
+        self.assertEqual(parts[1], "main worker", "who holds the main line stands in the middle")
+        for case in words["example"]["cases"]:
+            self.assertTrue(all(0 <= i < len(parts) for i in case["way"]) and all(a != b for a, b in zip(case["way"], case["way"][1:])), case["q"])
+        hobby = json.dumps(next(w for w in words["ways"] if w["id"] == "hobby"))
+        for x in ("practice/way.md", "WAY.md", "crowd.py way", "pause", "subscription"):
+            self.assertIn(x, hobby)
+
     # ------------------------------------------------ hostile material
 
     def test_hostile_items_never_pass(self):
