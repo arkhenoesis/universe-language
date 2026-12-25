@@ -1,0 +1,9 @@
+one slope                                                T -0.2 +- 0.8  L -0.1 +- 0.9  T-L -0.1 +- 0.5
+bend                                                     T 9.7 +- 1.1  L 8.6 +- 1.0  T-L 1.1 +- 0.9
+no bend, slope falls with mother                         T 9.7 +- 1.2  L 10.9 +- 1.0  T-L -1.2 +- 1.0
+patchy list: a fifth of places complete only from 3.7    T 1.0 +- 0.8  L 1.0 +- 0.9  T-L 0.0 +- 0.6
+common error 0.2 of mother and child                     T -0.2 +- 0.9  L -0.2 +- 0.9  T-L 0.0 +- 0.7
+
+real	0m24.545s
+user	0m27.118s
+sys	0m0.474s

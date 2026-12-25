@@ -2,7 +2,7 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
-## S-0014: does an earthquake know the size of the one that set it off? (chosen by the main worker, 25 December 2026; being attacked)
+## S-0014: does an earthquake know the size of the one that set it off? (chosen by the main worker, 25 December 2026; attacked: go only with conditions; resting while the research is paused)
 
 **Question.** Does an earthquake "know" the size of the one that set it off? One group says yes and gives numbers from California. Another says no: small quakes are missed after big ones, and this only looks like memory. Both sides are serious; a review of 2026 calls it open.
 

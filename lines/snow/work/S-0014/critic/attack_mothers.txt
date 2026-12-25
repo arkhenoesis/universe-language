@@ -1,0 +1,12 @@
+world, rule for the mother | children | true mother right | T for 4,000 children: mean +- scatter
+one slope                                  nearest  |  1670 of  14732 |  72% |   0.1 +- 0.9
+published bend                             nearest  |  1995 of  15061 |  71% |   6.8 +- 1.9
+one slope                                  first    |  2113 of  14732 |  57% |   0.3 +- 1.0
+published bend                             first    |  2199 of  15061 |  57% |   6.2 +- 1.4
+one slope                                  largest  |  1433 of  14732 |  64% |  16.7 +- 0.8
+one slope, quakes missed after great ones  nearest  |  3152 of  20560 |  52% |   1.3 +- 0.7
+the same, 30 days after size 6 left out    nearest  |  1864 of  20560 |  73% |   0.4 +- 1.0
+
+real	0m36.200s
+user	0m39.020s
+sys	0m0.117s
