@@ -2,6 +2,22 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0032: our own house (done, 25 December 2026)
+
+**Question.** We corrected many pages of others. Do our own eight results stand up to the same questions?
+
+**Answer.** No proof fell. Four needed a few words, and they have them now.
+
+**The most important one** is about a switch and the direction of time. We had forgotten: a switch can go up by one way and come down by another. Then it can burn fuel all the time, and nobody sees it in its record. The page now says that each jump must have only one way.
+
+**Three titles** left out a condition that stood in the text below.
+
+**The result on uneven sheets held.** That is the one for an outside expert.
+
+**A new question for the list:** is the title still true if somebody reads only the title?
+
+[All of it](S-0032/record.md).
+
 ## S-0031: a list of questions (done, 25 December 2026)
 
 **Question.** We learned seven short questions from our own mistakes. Do they help others to find mistakes?

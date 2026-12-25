@@ -39,12 +39,13 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 | [S-0029](S-0029/record.md) | Can counted ice judge the half-life of argon-39 (268 or 302 years)? | closed at the gate, no table opened | even good data would mostly say "cannot tell"; the air of the past is the wall |
 | [S-0030](S-0030/record.md) | Does a correction for ageing supernovae look like a longer ruler? (clm-3sq9h8sr) | done; attacked by the critic; no table opened, no new test | the limit on lost light needs "if supernovae are equally bright at all times"; a published figure shows agreement inside one law, about two errors |
 | [S-0031](S-0031/record.md) | Does a list of questions help to find faults? | list written; experiment stopped by the critic before any reader began | too few planted faults can be known from a page alone; the list is used on our own findings instead |
+| [S-0032](S-0032/record.md) | The list of questions on our own eight findings | done; cases repeated by the lead; drafts corrected | four needed a word, the switch in its main sentence (each jump only one way); no proof fell; four held |
 
 ## Who does what now
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: S-0032:** the [list of questions](S-0031/worker/list.md) used on the eight findings of this line. The view back over S-0026 to S-0030: [LOOKBACK-6.md](LOOKBACK-6.md); next one after S-0035.
+**Now: S-0033:** the main worker chooses again. The view back over S-0026 to S-0030: [LOOKBACK-6.md](LOOKBACK-6.md); next one after S-0035.
 
 **Waits for the owner:** whether corrected pages get a line "Corrected by ..." from the tool (S-0027; a change in `main`); whether the public website says "a missing perfect copy makes it final" (`site/words.json`, now without "perfect"); whether the trade question (S-0022) may be followed; whether we write corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records become public; whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
 

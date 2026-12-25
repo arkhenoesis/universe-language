@@ -1,0 +1,17 @@
+1a. one hidden state; way A up 1 down 1, way B (with fuel) up 3 down 1
+    chances 1/3 2/3 | net flow way A -1/3 way B 1/3 | heat per time 0.3662 | record: up 4, down 2, no memory, so no arrow
+1b. two hidden states, products [2.   0.75] | heat of the joined rates 7.5e-17 | heat with the two ways counted apart 0.549 | largest arrow in 200 rows 5.3e-15
+1c. two hidden states, equal products, 100 machines (some with a one-way flip): largest arrow 7.1e-15
+2.  sizes 2,3,4,..: kinds v = step x size on the whole numbers, 1 to 4 kinds, steps -6..6: worlds that name every value once: 0 (by hand: none, the value 1 has no name)
+3.  C swallows plus and minus: one answer per sum; triples where grouping matters 0 of 4096 []; answers above the total 0; can cancel {'A': True, 'B': True, 'C': False}
+3.  different signs: the larger keeps the difference: one answer per sum; triples where grouping matters 630 of 4096 [(('A', 1), ('B', 1), ('C', 1))]; answers above the total 0; can cancel {'A': True, 'B': True, 'C': True}
+    rule 'nothing or any part of one': grouping fails in 0 of 4096
+4.  largest sums of 1, 2, 3 cells: 0.500 0.800 0.950 ; three cells if 0.5 and 0.8 are both reached: 0.900
+    quantum, 3000 random wholes of three bits: least value of (1-Q) - largest eigenvalue: -1.1e-15
+5.  even sheet, 0 contacts on the rim, rest inside: second eigenvalue largest -4.2e-04, median -5.5e-02
+5.  even sheet, 1 contacts on the rim, rest inside: second eigenvalue largest -1.1e-04, median -4.0e-02
+5.  even sheet, 2 contacts on the rim, rest inside: second eigenvalue largest -1.6e-07, median -2.3e-02
+5.  even sheet, 3 contacts on the rim, rest inside: second eigenvalue largest -1.4e-11, median -2.7e-03
+5.  even sheet, 4 contacts on the rim, rest inside: second eigenvalue largest +7.3e-16, median +1.3e-18
+5.  even sheet, 5 contacts on the rim, rest inside: second eigenvalue largest +6.8e-16, median +6.9e-17
+6.  ring of five: least value from four contacts 1.0365, from all five 0.9506

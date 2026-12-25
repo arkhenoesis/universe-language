@@ -1,5 +1,5 @@
 ---
-title: "If equal signs add and grouping is free, three or more signs need sums whose answers lie almost as far apart as all that was put in"
+title: "If equal signs add and grouping is free, three or more, but finitely many, signs that can all cancel need sums whose answers lie almost as far apart as all that was put in"
 type: "argument"
 result: "positive"
 ready: false
@@ -7,7 +7,7 @@ assumes: []
 depends: []
 corrects: []
 answers: []
-evidence: ["work/S-0008/worker/hand_proofs.md", "work/S-0008/record.md", "work/S-0008/critic/critique.md", "work/S-0008/critic/critique_new.md", "work/S-0008/critic/critique_two_ends.md", "work/S-0008/critic/critique_digger.md", "work/S-0008/critic/critique_conclusion.md", "work/S-0008/orchestrator/own_check.md", "work/S-0008/orchestrator/rest_rule.py", "work/S-0008/orchestrator/rest_rule.txt", "work/S-0008/digger/prior_art_open_sums.md", "work/S-0008/digger/prior_art_two_ends.md"]
+evidence: ["work/S-0008/worker/hand_proofs.md", "work/S-0008/record.md", "work/S-0008/critic/critique.md", "work/S-0008/critic/critique_new.md", "work/S-0008/critic/critique_two_ends.md", "work/S-0008/critic/critique_digger.md", "work/S-0008/critic/critique_conclusion.md", "work/S-0008/orchestrator/own_check.md", "work/S-0008/orchestrator/rest_rule.py", "work/S-0008/orchestrator/rest_rule.txt", "work/S-0008/digger/prior_art_open_sums.md", "work/S-0008/digger/prior_art_two_ends.md", "work/S-0032/critic/own_findings.md", "work/S-0032/orchestrator/repeat.txt"]
 plan: null
 work: [{"part": "proofs", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "question, own checks, writing", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "critics, repairs, worlds without adding", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "search of the literature", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}]
 ---
@@ -33,7 +33,7 @@ Suppose every spread stays below a share w < 1 of what was put in. Write A, C, E
 
 Wrong if: a world with three or more, but finitely many, kinds obeys all conditions and all its spreads stay below a share smaller than 1.
 
-Our finding on sizes with differences says that more than two kinds come only in pairs. That is for single answers, where each value has one opposite. Here a value has many opposites, so odd numbers of kinds are possible too.
+Our finding on sizes with differences says: with single answers there are exactly two kinds; with several answers, but exactly one opposite for each value, kinds come only in pairs. Here a value may have many opposites, so odd numbers of kinds are possible too.
 
 ## Known before
 

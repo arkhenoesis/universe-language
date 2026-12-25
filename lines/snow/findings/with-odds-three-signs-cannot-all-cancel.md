@@ -1,5 +1,5 @@
 ---
-title: "If equal signs add and the answers of a sum have chances and are never larger than the total, three signs cannot all cancel"
+title: "If equal signs add, grouping is free and the answers of a sum have chances and are never larger than the total, three signs cannot all cancel"
 type: "argument"
 result: "positive"
 ready: false
@@ -7,7 +7,7 @@ assumes: []
 depends: []
 corrects: []
 answers: []
-evidence: ["work/S-0008/proof_odds.md", "work/S-0008/record.md", "work/S-0008/worker/hand_proofs.md", "work/S-0008/orchestrator/own_check.md", "work/S-0008/critic/critique_N10.md", "work/S-0008/critic/critique_odds_conclusion.md", "work/S-0008/critic/check_odds.py", "work/S-0008/critic/check_odds.out", "work/S-0008/critic/critique_plan3.md", "work/S-0008/critic/critique_plan4.md", "work/S-0008/plan_test_of_N10.md", "work/S-0008/worker/test_N10.py", "work/S-0008/worker/test_N10_summary.out", "work/S-0008/digger/prior_art_odds.md", "work/S-0012/orchestrator/swallow.md", "work/S-0012/critic/critique_swallow.md"]
+evidence: ["work/S-0008/proof_odds.md", "work/S-0008/record.md", "work/S-0008/worker/hand_proofs.md", "work/S-0008/orchestrator/own_check.md", "work/S-0008/critic/critique_N10.md", "work/S-0008/critic/critique_odds_conclusion.md", "work/S-0008/critic/check_odds.py", "work/S-0008/critic/check_odds.out", "work/S-0008/critic/critique_plan3.md", "work/S-0008/critic/critique_plan4.md", "work/S-0008/plan_test_of_N10.md", "work/S-0008/worker/test_N10.py", "work/S-0008/worker/test_N10_summary.out", "work/S-0008/digger/prior_art_odds.md", "work/S-0012/orchestrator/swallow.md", "work/S-0012/critic/critique_swallow.md", "work/S-0032/critic/own_findings.md", "work/S-0032/orchestrator/repeat.txt"]
 plan: null
 work: [{"part": "proof of most cases, test run", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "a part of the same proof and test run", "model": "anthropic/claude-opus-5-5", "tool": "Claude Code"}, {"part": "question, one closing step, own check, writing", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "second critic, the simple case, a shorter step", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "search of the literature", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "critic, one case, frame of the proof", "model": "anthropic/claude-opus-5-5", "tool": "Claude Code"}]
 ---

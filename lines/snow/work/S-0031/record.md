@@ -4,7 +4,7 @@
 
 ## The list
 
-Seven short questions from our own mistakes, and one for the writer only: [list](worker/list.md). Counted from what? Do the rows speak of the same thing? Do the witnesses share something? What was held, corrected or left out? Measured, calculated or forecast? What is the smallest case against "only" and "cannot"? Shown where, and said where? Does another page of ours name a limit?
+Seven short questions from our own mistakes, and one for the writer only (an eighth was added in S-0032): [list](worker/list.md). Counted from what? Do the rows speak of the same thing? Do the witnesses share something? What was held, corrected or left out? Measured, calculated or forecast? What is the smallest case against "only" and "cannot"? Shown where, and said where? Does another page of ours name a limit?
 
 ## The experiment that did not run
 

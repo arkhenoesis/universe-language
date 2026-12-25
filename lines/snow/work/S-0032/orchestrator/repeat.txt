@@ -1,0 +1,4 @@
+one hidden state: chances 0.333 0.667, flows by way -0.333 0.333, heat 0.366 per time; joined net flow 0.0e+00 -> no arrow
+two hidden states, products 8 and 1: largest forward/backward difference in 400 records 1.6e-15; heat of the two ways in state 1: 0.183
+larger keeps the difference : free grouping broken in 324 of 2197 triples; first [(('A', 1), ('B', 1), ('C', 1))]; kinds that can cancel: ['A', 'B', 'C']
+C swallows plus and minus   : free grouping broken in 0 of 2197 triples; first []; kinds that can cancel: ['A', 'B']

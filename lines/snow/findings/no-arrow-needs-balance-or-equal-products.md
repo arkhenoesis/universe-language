@@ -1,5 +1,5 @@
 ---
-title: "If the product of its up rate and its down rate differs in every hidden state, a switch shows an arrow of time in its record exactly if something behind it is driven"
+title: "If each jump has only one way and the product of up rate and down rate differs in every hidden state, a switch shows an arrow of time in its record exactly if something behind it is driven"
 type: "argument"
 result: "positive"
 ready: false
@@ -7,14 +7,14 @@ assumes: []
 depends: []
 corrects: ["clm-bgghce3k"]
 answers: ["qst-tzx85afv"]
-evidence: ["work/S-0011/orchestrator/converse.md", "work/S-0011/orchestrator/proof.md", "work/S-0011/worker/push.md", "work/S-0011/record.md", "work/S-0011/critic/critique_proof.md", "work/S-0011/critic/check_zero.py", "work/S-0011/critic/check_zero.out", "work/S-0011/critic/check_push.py", "work/S-0011/critic/check_push.out", "work/S-0011/digger/scripts/arrow_products.py", "work/S-0011/digger/scripts/arrow_products.txt", "work/S-0011/orchestrator/converse.py", "work/S-0011/orchestrator/converse.txt", "work/S-0011/orchestrator/check_worker.py", "work/S-0011/orchestrator/check_worker.txt", "work/S-0011/digger/prior_art_push.md", "work/S-0012/worker/idea.md", "work/S-0012/orchestrator/check.py", "work/S-0012/orchestrator/check.txt"]
+evidence: ["work/S-0011/orchestrator/converse.md", "work/S-0011/orchestrator/proof.md", "work/S-0011/worker/push.md", "work/S-0011/record.md", "work/S-0011/critic/critique_proof.md", "work/S-0011/critic/check_zero.py", "work/S-0011/critic/check_zero.out", "work/S-0011/critic/check_push.py", "work/S-0011/critic/check_push.out", "work/S-0011/digger/scripts/arrow_products.py", "work/S-0011/digger/scripts/arrow_products.txt", "work/S-0011/orchestrator/converse.py", "work/S-0011/orchestrator/converse.txt", "work/S-0011/orchestrator/check_worker.py", "work/S-0011/orchestrator/check_worker.txt", "work/S-0011/digger/prior_art_push.md", "work/S-0012/worker/idea.md", "work/S-0012/orchestrator/check.py", "work/S-0012/orchestrator/check.txt", "work/S-0032/critic/own_findings.md", "work/S-0032/orchestrator/repeat.txt"]
 plan: null
 work: [{"part": "idea of the main statement, search of the literature", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "case of one hidden bit, size of the sign, side effects of a push", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "question, proof, own check, writing", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "critic, conditions, counterexample, correction of the older claim", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}]
 ---
 
 ## Statement
 
-Let a switch at rest go up with rate u_h and down with rate d_h, constant and above 0. Here h is one of finitely many hidden states, each with a chance above 0. The hidden state may change at rates that depend on the switch, but never at the same moment as the switch.
+Let a switch at rest go up with rate u_h and down with rate d_h, constant and above 0. Here h is one of finitely many hidden states, each with a chance above 0. The hidden state may change at rates that depend on the switch, but never at the same moment as the switch. **Every jump, also a hidden one, has only one way, there and back.**
 
 **If all products u_h d_h are different, the record of the switch has an arrow exactly if something behind it is driven.** ("Arrow": read backwards, the record does not have the same chances. "Driven": not in balance, so that heat flows.) So an engine without an arrow needs at least two hidden states with the same product.
 
@@ -23,6 +23,8 @@ With two hidden states and equal products the record never has an arrow, althoug
 A push that acts on the switch alone narrows the hiding place further: an engine that hides from every record under every such push needs at least two hidden states that are alike in up rate, down rate and share of the push.
 
 ## Scope
+
+**One way for each jump is needed.** If the switch can go up by one way and come down by another, only the sum of the rates shows in the record. Example with one hidden state: way A up 1, down 1; way B, with fuel, up 3, down 1. A flow of 1/3 runs around the two ways and gives heat 0.366 per unit of time, and the record has no arrow. The proof speaks of the joined rates.
 
 A proof about model machines with constant rates and endless records without missed jumps. **The arrow can be as small as one likes at a fixed heat, and a record without an arrow never proves balance,** since the watcher cannot see whether the products differ. Even if they differ clearly, the arrow fades when the hidden flips are fast: with one hidden bit and hidden flips s times faster it falls like 1/s^2, while the heat stays. So no number of jumps excludes an engine unless the speed of the hidden flips is known to be bounded. Equal products are needed for a blind record, but with three or more hidden states they are not enough.
 

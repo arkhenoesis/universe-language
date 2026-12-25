@@ -1,4 +1,4 @@
-# Seven questions for a claim, and one for its writer
+# Eight questions for a claim, and one for its writer
 
 Ask them of each sentence that carries a number or a rule. "None applies" is a good answer.
 
@@ -10,10 +10,11 @@ Ask them of each sentence that carries a number or a rule. "None applies" is a g
 5. **Measured, calculated or forecast?** "Done twice" on a chip was calculated from one step (clm-zheqcecr).
 6. **"Only", "every", "always", "cannot", "so": what is the smallest case against it?** A rule for lost copies fails for ten copies of one poor note (clm-mkm5h8km).
 7. **Shown where, and said where?** A test with four sites was told as if made with three to six (clm-zy8s4uvu).
+8. **Is the title still true if somebody reads only the title?** Three titles of our own left out a condition that stood in the text below (S-0032).
 <!-- end -->
 
 **For the writer only,** since it needs our other pages:
 
-8. **Does the record, or another page of ours, name a limit that this page does not?** One page offers three ways out; another page closes one of them (clm-b3jx6ymj).
+9. **Does the record, or another page of ours, name a limit that this page does not?** One page offers three ways out; another page closes one of them (clm-b3jx6ymj).
 
 **Sharper forms of old habits:** 3 ("two methods with the same assumption are one method") and 6 ("build a case that fools your program", now for sentences). Question 4 is near "size, condition and limit in the same sentence" in our own WAY.md. The others are not in the habits.
