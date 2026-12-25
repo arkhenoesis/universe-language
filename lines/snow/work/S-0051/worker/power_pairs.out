@@ -1,0 +1,25 @@
+PART 1 look-back in days, all |dt|<15 s: 3.18 ; with 2 s<|dt|<15 s: 0.67
+twins expected per million meteors if every loss leaves a visible twin in 1 of 3 cases:
+   lifetime    1500 years: 1.934
+   lifetime   14000 years: 0.207
+   lifetime   21700 years: 0.134
+   lifetime  300000 years: 0.010
+PART 2 1900000 meteors, 33.2 / 1.9 planted groups expected
+run; nothing planted in 'true order'
+  0  kept 0.75  background    4.9  true order    5  share of twins found 0.434
+  1  kept 0.75  background    5.0  true order    5  share of twins found 0.432
+  2  kept 0.75  background    5.5  true order    5  share of twins found 0.432
+  3  kept 0.75  background    5.4  true order    7  share of twins found 0.429
+  4  kept 0.75  background    5.5  true order    2  share of twins found 0.437
+  5  kept 0.75  background    5.6  true order    7  share of twins found 0.431
+background 5.3, true order without twins 5.2, share of planted twins found 0.43
+-- as simulated
+  truth frequent 17.5/million    {'not frequent': 0.0, 'cannot tell': 0.023, 'frequent': 0.976}
+  truth a third of it            {'not frequent': 0.125, 'cannot tell': 0.563, 'frequent': 0.312}
+  truth rare 1/million           {'not frequent': 0.582, 'cannot tell': 0.396, 'frequent': 0.022}
+  truth none                     {'not frequent': 0.713, 'cannot tell': 0.277, 'frequent': 0.01}
+-- network loses half of close twins, and we know it
+  truth frequent 17.5/million    {'not frequent': 0.002, 'cannot tell': 0.299, 'frequent': 0.699}
+  truth a third of it            {'not frequent': 0.052, 'cannot tell': 0.788, 'frequent': 0.16}
+  truth rare 1/million           {'not frequent': 0.177, 'cannot tell': 0.791, 'frequent': 0.032}
+  truth none                     {'not frequent': 0.223, 'cannot tell': 0.759, 'frequent': 0.018}

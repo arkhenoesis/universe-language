@@ -1,0 +1,5 @@
+groups outside showers: 3 of 16 = 3.3 per million of all meteors; 95% range 0.7 to 9.6
+as proposed, 17.5 per million                    frequent 0.98  not frequent 0.00  cannot tell 0.02
+fitting forecast, 4.4 per million of those kept  frequent 0.19  not frequent 0.22  cannot tell 0.60
+rare, 1 per million                              frequent 0.02  not frequent 0.59  cannot tell 0.39
+of the 16 printed groups, widest angle within 1.2 degrees: 1 ; within 5: 16

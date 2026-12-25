@@ -1,0 +1,12 @@
+1900000 0.43 17.5 per million {'not frequent': 0.0, 'cannot tell': 0.03, 'frequent': 0.97}
+1900000 0.43 1.0 per million {'not frequent': 0.59, 'cannot tell': 0.39, 'frequent': 0.02}
+1900000 0.43 0.0 per million {'not frequent': 0.72, 'cannot tell': 0.27, 'frequent': 0.01}
+1900000 0.215 17.5 per million {'not frequent': 0.0, 'cannot tell': 0.3, 'frequent': 0.7}
+1900000 0.215 1.0 per million {'not frequent': 0.18, 'cannot tell': 0.79, 'frequent': 0.03}
+1900000 0.215 0.0 per million {'not frequent': 0.23, 'cannot tell': 0.75, 'frequent': 0.02}
+3800000 0.43 17.5 per million {'not frequent': 0.0, 'cannot tell': 0.0, 'frequent': 1.0}
+3800000 0.43 1.0 per million {'not frequent': 0.89, 'cannot tell': 0.1, 'frequent': 0.01}
+3800000 0.43 0.0 per million {'not frequent': 0.96, 'cannot tell': 0.04, 'frequent': 0.0}
+3800000 0.215 17.5 per million {'not frequent': 0.0, 'cannot tell': 0.09, 'frequent': 0.9}
+3800000 0.215 1.0 per million {'not frequent': 0.41, 'cannot tell': 0.56, 'frequent': 0.02}
+3800000 0.215 0.0 per million {'not frequent': 0.51, 'cannot tell': 0.48, 'frequent': 0.01}
