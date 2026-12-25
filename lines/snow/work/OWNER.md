@@ -2,6 +2,18 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0037: real dust grains (closed at the gate, 25 December 2026)
+
+**Question.** Hide one real dust grain of a public film. Does our method see that it gives way?
+
+**Answer.** We did not try, and we know why. On invented films like the real ones the program said "gives way" for all 13 grains, but also for two of five hills. So a "yes" would prove nothing.
+
+**Learned.** The camera is good enough. But the program does not find the path of the hidden thing well enough. And the path that explains the seen grains best was almost never the true one.
+
+**Taken back.** In S-0036 I wrote that a better search would solve it. That was too bold. It is open.
+
+[All of it](S-0037/record.md).
+
 ## S-0036: body or hill? (closed, 25 December 2026)
 
 **Question.** Nine things move on a film, something unseen pushes them. Is it a body or a moving hill in the ground?

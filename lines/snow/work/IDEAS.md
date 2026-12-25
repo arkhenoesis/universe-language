@@ -44,8 +44,8 @@ Each with where it came from. Nothing here is a claim.
 
 | Idea | State |
 | --- | --- |
-| Do real dust grains give way? Hide one grain of a public film and measure b; the truth is known | offered to the main worker for S-0037 |
-| Learn the charge too, several starts, keep the path with the smallest leftover | engineering; only if the first idea lives |
+| Do real dust grains give way? Hide one grain of a public film and measure b; the truth is known | closed at the gate in S-0037: the path is found too badly, and "yes" would teach nothing |
+| Learn the charge too, several starts, keep the path with the smallest leftover | the smallest leftover does not lead to the true path in films like the real ones (S-0037); rests |
 
 ## From S-0034
 

@@ -29,6 +29,8 @@ So "it does not give way" means "less than so much", never "it is a hill": **a h
 
 The planned 20 and 20 films would have judged one search program. The critic's trials already show how it ends with a better search. That is engineering, not a test.
 
+**Corrected by [S-0037](../S-0037/record.md), the same day:** this was too bold. In films made like real ones, a wrong path left less than the true one in 17 of 18. So the smallest leftover does not lead to the true path there, and it is open whether a better search can.
+
 ## For the open question
 
 qst-sfhrknhm should say: "Obeying a law of its own does not part a body from a hill that glides freely. Giving way to the pushes of the seen ones does, for things like the seen ones and with their charge known or learned." For a steward; we change nothing in main.

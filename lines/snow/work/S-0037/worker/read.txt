@@ -1,0 +1,18 @@
+films 18
+cloud kind | films | b, true path, reading error 0.003 / 0.005 / 0.010 mm (middle) | each film: place error mm / b / leftover minus that of the true path (path with the smaller leftover) | words
+10 body   | 3 | +0.97 / +0.98 / +1.04 | 0.17/+1.71/-1.4  0.15/+1.58/-1.6  0.14/+1.48/-1.2 | gives way, gives way, gives way
+10 low    | 2 | +0.96 / +0.92 / +0.93 | 0.19/+1.85/-1.5  0.13/+1.44/-1.4 | gives way, gives way
+10 glider | 2 | -0.01 / -0.01 / -0.01 | 0.48/+0.50/+4.5  0.15/+0.16/-1.0 | gives way, open
+9  body   | 3 | +0.91 / +0.91 / +0.92 | 0.17/+0.65/-27.7  0.18/+0.56/-30.2  0.19/+0.55/-28.9 | gives way, gives way, gives way
+9  low    | 2 | +0.53 / +0.54 / +0.54 | 0.14/+0.40/-33.3  0.16/+0.43/-34.0 | gives way, gives way
+9  glider | 2 | +0.00 / +0.00 / +0.00 | 0.14/+0.02/-29.9  0.14/+0.01/-32.4 | does not, does not
+13 body   | 2 | +0.96 / +0.96 / +0.97 | 0.21/+0.84/-5.0  0.21/+0.89/-6.4 | gives way, gives way
+13 low    | 1 | +0.59 / +0.60 / +0.60 | 0.19/+0.96/-5.2 | gives way
+13 glider | 1 | +0.00 / +0.01 / +0.01 | 0.23/+0.35/-6.9 | gives way
+
+body    all: {'gives way': 8, 'open': 0, 'does not': 0} | path within 0.15 mm: 2 of 8, b there [1.48 1.58], with word: 2
+        b on the true path, 0.005 mm: [0.84 0.88 0.91 0.91 0.96 0.97 0.98 1.02] | the two starts gave the same word in 8 of 8
+low     all: {'gives way': 5, 'open': 0, 'does not': 0} | path within 0.15 mm: 2 of 5, b there [0.4  1.44], with word: 2
+        b on the true path, 0.005 mm: [0.52 0.56 0.6  0.9  0.95] | the two starts gave the same word in 5 of 5
+glider  all: {'gives way': 2, 'open': 1, 'does not': 2} | path within 0.15 mm: 3 of 5, b there [0.01 0.02 0.16], with word: 0
+        b on the true path, 0.005 mm: [-0.01 -0.    0.    0.    0.01] | the two starts gave the same word in 2 of 5
