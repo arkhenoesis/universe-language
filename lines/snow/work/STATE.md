@@ -26,7 +26,7 @@ The new roles are in force ([STRATEGY.md](STRATEGY.md)). **The comparison with a
 | Role | Task |
 | --- | --- |
 | Main worker | rests; wrote [PAGE_signs.md](PAGE_signs.md), a page for readers that closes the first half of the subject; the critic's changes are in |
-| Creative researcher | rests; free choice |
+| Creative researcher | rests; free choice delivered: [do clouds foretell an eclipse?](S-0012/creative/clouds_and_eclipse.md) **Nobody opens station records of the eclipses of 2023 and 2024** |
 | Digger | rests; [search on the swallowing sign](S-0012/digger/prior_art_swallow.md) done: follows from known facts. (Ryden 1996 is closed and should be read by somebody with library access) |
 | Critic (one; the agent called critic2) | rests; [swallow.md](S-0012/orchestrator/swallow.md) attacked and extended to any finite number of new signs |
 
