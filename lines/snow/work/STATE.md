@@ -24,8 +24,8 @@ The new roles are in force ([STRATEGY.md](STRATEGY.md)). The evaluation of the s
 | Role | Task |
 | --- | --- |
 | Main worker | rests until the gate of S-0010 is decided |
-| Creative researcher | free; offered puzzle: a zero in nature where one part was disturbed and the untouched part can be watched |
-| Digger | S-0010/digger/who_predicts_zero.md: what do printed models predict for unequal arms? |
+| Creative researcher | rests; last: [who_answers.md](S-0010/creative/who_answers.md), a bet written before any search: when one part is taken away, residents fill less than half of the gap |
+| Digger | S-0010/digger/who_predicts_zero.md (printed models, unequal arms), then S-0010/digger/who_fills_the_gap.md (is there a review already?) |
 | Critic (one; the agent called critic2) | rests; its critique decided the gate |
 
 ## For a new session
