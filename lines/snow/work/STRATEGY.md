@@ -8,21 +8,26 @@ Our version of the way of working that the founding line agreed on 23 and 24 Dec
 
 ## Roles
 
-**In force since S-0008 and S-0009 were closed**, by order of the owner, 25 December 2026:
+**In force since S-0012 was closed**, agreed with the owner on 25 December 2026. There is one main line, and the main worker holds it.
 
 | Role | Does | Does not |
 | --- | --- | --- |
-| Orchestrator | as before: chooses questions, repeats decisive checks, writes findings and commits, reports | judge its own work alone |
-| Main worker (one) | works on the main direction; writes and runs the programs, also the heavy ones | commit; open data before the lock |
-| Creative researcher (one) | decides alone where to look, by its own intuition, also away from the main subject | run programs, except very short and light ones |
+| Owner | names the subject; says "ready" and "pause"; may stop or turn any choice | - |
+| **Main worker** (one) | **holds the main line.** Chooses the next question by its own instinct and by what could be worth most, says why, and why not the others. Then plans, calculates, proves and tests; also the heavy runs | commit; open data before the lock; pass its own choice without the critic |
+| Creative researcher (one) | a side line that never stops: follows its own intuition, also away from the subject, and brings back clues | steer the main line; run programs, except very short and light ones |
 | Digger (one at most) | was it done before? | hunt for new ideas |
-| Critic (one at most) | attacks the plan before the lock and the conclusion before the commit | repair what it attacks |
+| Critic (one at most) | attacks **the choice**, the plan before the lock, and the conclusion before the commit | repair what it attacks |
+| Orchestrator (lead) | serves the main line: passes messages on, repeats decisive checks in another way, writes findings, this file and commits, reports to the owner | choose the question; judge its own work alone |
+
+Clues of the creative researcher go into [IDEAS.md](IDEAS.md). The main worker decides which to pick up. The step from one subject to another stays with the owner.
+
+*Why this changed:* the owner had already said on this day that the main worker is responsible for the main direction. The orchestrator wrote only "works on the main direction" and kept the choice of questions. The owner noticed it on a picture of the roles.
 
 There is no standing rebuilder any more. A decisive result is repeated by the orchestrator or the critic, in another way than the worker's.
 
 **The subject was weighed** in [LOOKBACK-2.md](LOOKBACK-2.md). Whether to change it is for the owner to say. Until then: stay inside it, in its second half (what can a zero hide?).
 
-The older table, in force until S-0009, for the record. Where the text below says critic 1, critic 2 or rebuilder, read: the critic, or the orchestrator.
+The oldest table, in force until S-0009, for the record. (Between S-0010 and S-0012 the orchestrator still chose the questions.) Where the text below says critic 1, critic 2 or rebuilder, read: the critic, or the orchestrator.
 
 | Role | Does | Does not |
 | --- | --- | --- |
@@ -34,11 +39,11 @@ The older table, in force until S-0009, for the record. Where the text below say
 | Critic 2 | attacks each conclusion before the commit, and builds a case that fools it | the same |
 | Rebuilder | on demand: repeats a main result from the written method and raw data alone | see our programs or numbers first |
 
-When the creative researcher or the digger reports, it gets its next task in the same turn. If the owner pauses one role, only that one rests.
+When the creative researcher reports, it goes on with its own next idea in the same turn. If the owner pauses one role, only that one rests.
 
 ## One question
 
-1. **Idea**, one page: question, what is measured or proved, rival, what would surprise, strongest reason against.
+1. **Idea**, one page by the main worker, with its choice and why, attacked by the critic: question, what is measured or proved, rival, what would surprise, strongest reason against.
 2. **Search**: our claims, then primary literature.
 3. **Gate.** Go only if all are yes: a proof or real measurement can answer it; a serious rival says something else; we do not know the answer; somebody outside would care; it can be done here in days.
 4. **Plan**, trials on invented data, attack by critic 1, then **lock** (hash written down and pushed). Then the data are opened once.

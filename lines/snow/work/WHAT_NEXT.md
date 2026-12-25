@@ -35,7 +35,9 @@ D. *Do clouds foretell an eclipse?* Added later the same day; the creative resea
 2. If the second bet fails, weather has many more reasons to offer: wet ground, wind, the season, cold air that comes with clouds. "Watching misleads" would then be true but not explained. The plan must name these beforehand.
 3. One eclipse is one event, however many stations saw it.
 
-## My recommendation
+## My recommendation (withdrawn)
+
+**Withdrawn on 25 December 2026:** under the new roles the main worker chooses, the critic attacks the choice, and the owner sees both. The text stays for the record.
 
 *Changed on 25 December 2026, after D came in. Before, it was B.*
 

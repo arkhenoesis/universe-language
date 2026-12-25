@@ -21,7 +21,7 @@ Read this first, then [STRATEGY.md](STRATEGY.md), then the last record. The owne
 
 ## Who does what now
 
-The new roles are in force ([STRATEGY.md](STRATEGY.md)). **The comparison with a bigger question stands in [WHAT_NEXT.md](WHAT_NEXT.md) and waits for the owner.** Until then nothing outside "what can a zero hide?" is started.
+New roles since S-0012: **the main worker holds the main line and chooses the question** ([STRATEGY.md](STRATEGY.md)). The options stand in [WHAT_NEXT.md](WHAT_NEXT.md). An independent review of the way of working comes first.
 
 | Role | Task |
 | --- | --- |
