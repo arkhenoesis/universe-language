@@ -1,0 +1,48 @@
+pairs within 5 km and 2 s at the same height: 17297
+
+A. gap across, by gap along (pairs below 5 km across). Real pieces in fixed or random directions: across grows with along.
+  along   0 to   1 km:  1267 pairs, across median 0.71 km, 90 percent below 2.63; brightness differs 0.40 mag, end height 1.3 km
+  along   1 to   3 km:  2351 pairs, across median 0.73 km, 90 percent below 2.59; brightness differs 0.40 mag, end height 1.3 km
+  along   3 to  10 km:  4728 pairs, across median 0.81 km, 90 percent below 2.90; brightness differs 0.40 mag, end height 1.4 km
+  along  10 to  20 km:  3120 pairs, across median 0.78 km, 90 percent below 2.83; brightness differs 0.40 mag, end height 1.4 km
+  along  20 to  40 km:  3236 pairs, across median 0.79 km, 90 percent below 2.78; brightness differs 0.40 mag, end height 1.4 km
+  along  40 to 150 km:  2595 pairs, across median 0.78 km, 90 percent below 2.61; brightness differs 0.40 mag, end height 1.4 km
+
+B. the same cut (across < 5 km, < 2 s) laid on invented pieces in random directions; no error of place added
+  distance 0.01 to 1000 km, log-even along median   0.1, across median 0.19, along > 10 x across 0.007; for along above 10 km: across median 3.46
+  distance 0 to 150 km, even         along median   2.0, across median 2.49, along > 10 x across 0.047; for along above 10 km: across median 3.48
+  even in space, 0 to 150 km         along median  50.2, across median 3.58, along > 10 x across 0.655; for along above 10 km: across median 3.61
+  SEEN                               along median  10.7, across median 0.78, along > 10 x across 0.563; for along above 10 km: across median 0.78
+
+C. pieces pushed along the sun line, or strung along their orbit: gap across they must show, for the gap along that is seen (along above 10 km)
+  sun line  angle to the flight: median 68 deg, 5 percent below 17; gap across expected median 74.5 km, seen 0.78 km; seen gap less than a third of the expected in 0.975
+  orbit     angle to the flight: median 27 deg, 5 percent below 9; gap across expected median 15.2 km, seen 0.78 km; seen gap less than a third of the expected in 0.924
+
+D. is the time gap a property of the clocks? pairs below 3 km. |difference of the two time gaps|, median in s; the two events more than 60 s apart, so never the same meteor
+  same night, within 20 km             0.199 (1306 comparisons)
+  same night, more than 150 km         0.275 (114513 comparisons)
+  1 to 10 nights away, within 20 km    0.280 (356 comparisons)
+  more than 200 nights, within 20 km   0.335 (39711 comparisons)
+  more than 200 nights, over 150 km    0.300 (4927748 comparisons)
+
+E. quality of the worse entry of each pair (within 2 s): crossing angle Qc, Er, error of declination; brightness difference; time gap
+  all entries: Qc 34, Er 1.15, sd 0.64
+  two entries at random, the worse: Qc 18, Er 2.32, sd 1.37
+   0.0 to  0.5 km:  5800  Qc 35  Er 2.00  sd 1.09  dmag 0.40  dt 0.23 s  direction 1.5 deg
+   0.5 to  1.0 km:  4496  Qc 29  Er 2.33  sd 1.24  dmag 0.40  dt 0.24 s  direction 1.7 deg
+   1.0 to  2.0 km:  3969  Qc 20  Er 3.15  sd 1.63  dmag 0.40  dt 0.22 s  direction 2.0 deg
+   2.0 to  5.0 km:  3032  Qc 12  Er 4.53  sd 2.13  dmag 0.50  dt 0.22 s  direction 2.7 deg
+   5.0 to 10.0 km:   981  Qc 8  Er 6.36  sd 2.96  dmag 0.50  dt 0.26 s  direction 3.6 deg
+  10.0 to 20.0 km:   449  Qc 8  Er 6.92  sd 3.17  dmag 0.70  dt 0.34 s  direction 4.9 deg
+
+F. pairs below 1 km by time gap at the same height (all years), 1 s steps from 0 to 10: [9531, 765, 212, 47, 11, 1, 3, 1, 1, 1]
+   the same, 2007 only: [367, 46, 12, 2, 3, 1, 3, 1, 0, 0]
+
+G. does the later entry look like a small piece held back by the air (fainter, ends higher)? pairs below 5 km across
+  along   1 to   3 km: later minus earlier: brightness +0.023 +- 0.016 mag, end height +0.013 +- 0.079 km
+  along   3 to  10 km: later minus earlier: brightness -0.029 +- 0.011 mag, end height +0.275 +- 0.054 km
+  along  10 to  40 km: later minus earlier: brightness -0.029 +- 0.009 mag, end height +0.758 +- 0.050 km
+  along  40 to 150 km: later minus earlier: brightness -0.024 +- 0.014 mag, end height +0.599 +- 0.069 km
+
+H. chance: pairs below 1 km across with a time gap of 2 to 3 s, clocks shifted (mean of 1, 2, 5 min, both signs): all years, and 2007
+  0.33, 0.00

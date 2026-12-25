@@ -1,0 +1,22 @@
+### group 7
+  1 CAMS entry 184006 CAMS California 2014-4-23 10:03:52.70 HB 84.3+-0.09 HE 73.2+-0.07 brightest at 77.2 Vi 15.46+-0.11 vg 10.79+-0.14 RA 87.57+-5.66 Dec 74.82+-2.38 dur 1.31 mag 1.9 cZ empty
+  2 CAMS entry 184007 CAMS California 2014-4-23 10:03:53.57 HB 82.9+-0.07 HE 73.1+-0.08 brightest at 76.0 Vi 15.45+-0.11 vg 10.79+-0.16 RA 89.34+-12.27 Dec 75.34+-3.88 dur 1.14 mag 2.0 cZ empty
+  3 CAMS entry 184008 CAMS California 2014-4-23 10:03:53.57 HB 84.3+-1.72 HE 73.3+-1.31 brightest at 77.2 Vi 15.28+-0.2 vg 10.54+-0.3 RA 86.29+-11.17 Dec 74.37+-4.5 dur 1.32 mag 1.9 cZ empty
+  4 CAMS entry 184009 CAMS California 2014-4-23 10:03:55.30 HB 78.6+-0.73 HE 73.1+-0.55 brightest at 76.1 Vi 15.63+-0.63 vg 11.05+-0.9 RA 90.07+-33.31 Dec 75.68+-10.1 dur 0.66 mag 2.0 cZ empty
+     1-2: dt +0.86 s, begin -1.4 km (12 sigma), end -0.1 km (1 sigma), speed -0.01 (0.1 sigma) -> open
+     1-3: dt +0.86 s, begin +0.0 km (0 sigma), end +0.1 km (0 sigma), speed -0.18 (0.8 sigma) -> open
+     1-4: dt +2.59 s, begin -5.7 km (8 sigma), end -0.1 km (0 sigma), speed +0.17 (0.3 sigma) -> open
+     2-3: dt +0.00 s, begin +1.4 km (1 sigma), end +0.2 km (0 sigma), speed -0.17 (0.7 sigma) -> open
+     2-4: dt +1.73 s, begin -4.3 km (6 sigma), end +0.0 km (0 sigma), speed +0.18 (0.3 sigma) -> open
+     3-4: dt +1.73 s, begin -5.7 km (3 sigma), end -0.2 km (0 sigma), speed +0.35 (0.5 sigma) -> open
+### group 8
+  1 CAMS entry 185088 CAMS California 2014-5-1 09:10:09.98 HB 86.0+-0.07 HE 72.7+-0.07 brightest at 75.1 Vi 17.7+-0.1 vg 13.8+-0.13 RA 71.47+-19.49 Dec 80.26+-4.05 dur 1.39 mag -1.2 cZ empty
+  2 CAMS entry 185089 CAMS California 2014-5-1 09:10:09.98 HB 85.4+-0.68 HE 72.7+-0.11 brightest at 75.0 Vi 17.43+-0.34 vg 13.44+-0.48 RA 64.71+-80.05 Dec 78.33+-21.59 dur 1.39 mag -1.2 cZ empty
+  3 CAMS entry 185090 CAMS California 2014-5-1 09:10:10.85 HB 85.6+-0.24 HE 72.7+-0.13 brightest at 75.0 Vi 17.68+-0.1 vg 13.77+-0.14 RA 67.38+-84.27 Dec 79.07+-12.49 dur 1.39 mag -1.2 cZ empty
+  4 CAMS entry 185091 CAMS California 2014-5-1 09:10:10.85 HB 86.0+-0.03 HE 72.7+-0.02 brightest at 75.1 Vi 17.77+-0.02 vg 13.88+-0.03 RA 70.83+-4.83 Dec 80.17+-2.56 dur 1.38 mag -1.2 cZ empty
+     1-2: dt +0.00 s, begin -0.6 km (1 sigma), end +0.0 km (0 sigma), speed -0.27 (0.8 sigma) -> open
+     1-3: dt +0.86 s, begin -0.4 km (2 sigma), end +0.0 km (0 sigma), speed -0.02 (0.1 sigma) -> open
+     1-4: dt +0.86 s, begin +0.0 km (0 sigma), end +0.0 km (0 sigma), speed +0.07 (0.7 sigma) -> open
+     2-3: dt +0.86 s, begin +0.2 km (0 sigma), end +0.0 km (0 sigma), speed +0.25 (0.7 sigma) -> open
+     2-4: dt +0.86 s, begin +0.6 km (1 sigma), end +0.0 km (0 sigma), speed +0.34 (1.0 sigma) -> open
+     3-4: dt +0.00 s, begin +0.4 km (2 sigma), end +0.0 km (0 sigma), speed +0.09 (0.9 sigma) -> open

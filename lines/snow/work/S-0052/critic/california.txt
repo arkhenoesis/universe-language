@@ -1,0 +1,15 @@
+Californian entries 2014: 67714
+
+group 7: 4 entries, span of end height 0.2 km, of brightness 0.1 mag, of speed 0.35 km/s
+  speed within 0.5 km/s, any direction                1030 other meteors: end height as close 17 (0.017), brightness too 1; three further ones by chance: end height alone 1 in 187914, both 1 in 136989099
+  speed within 1 km/s, direction within 20 deg         119 other meteors: end height as close 0 (0.000), brightness too 0; three further ones by chance: end height alone 1 in 1728000, both 1 in 1728000
+  speed within 0.5 km/s, brightness within 0.5 mag     304 other meteors: end height as close 4 (0.013), brightness too 1; three further ones by chance: end height alone 1 in 226981, both 1 in 3546578
+
+group 8: 4 entries, span of end height 0.0 km, of brightness 0.0 mag, of speed 0.34 km/s
+  speed within 0.5 km/s, any direction                1169 other meteors: end height as close 6 (0.005), brightness too 0; three further ones by chance: end height alone 1 in 4669426, both 1 in 1601613000
+  speed within 1 km/s, direction within 20 deg         149 other meteors: end height as close 2 (0.013), brightness too 0; three further ones by chance: end height alone 1 in 125000, both 1 in 3375000
+  speed within 0.5 km/s, brightness within 0.5 mag      45 other meteors: end height as close 0 (0.000), brightness too 0; three further ones by chance: end height alone 1 in 97336, both 1 in 97336
+
+Californian pairs 2014 with end height within 0.25 km, brightness within 0.15 mag, speed within 1 km/s, by clock steps of 0.864 s: 0, 1, 2, 3, 4, 5-7, 8-11
+  seen   [378.0, 60.0, 11.0, 7.0, 2.0, 1.0, 1.0]
+  chance [0.0, 0.17, 0.0, 0.17, 0.0, 0.17, 1.33]

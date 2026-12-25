@@ -1,0 +1,49 @@
+A. duration zero: year, day, n entries, mean RA Dec speed, true meteors (sets joined by pairs under 5 km and 2 s)
+  2009 day 249.71775 n=4 RA 50 Dec 24 v 67 spo true 1 
+  2009 day 356.78770 n=5 RA 164 Dec 29 v 63 COM_ja true 2 row 4
+  2010 day 348.69669 n=4 RA 114 Dec 32 v 34 GEM_ja true 2 
+  2010 day 348.73763 n=4 RA 114 Dec 32 v 33 GEM_ja true 2 
+  2010 day 350.68927 n=4 RA 116 Dec 31 v 33 GEM_ja true 1 
+  2011 day 67.84727 n=4 RA 252 Dec 27 v 54 spo true 1 
+  2011 day 345.70528 n=4 RA 111 Dec 33 v 34 GEM_ja true 1 
+  2012 day 295.77627 n=4 RA 96 Dec 16 v 68 ORI_ja true 2 
+  2012 day 348.71705 n=4 RA 113 Dec 32 v 33 GEM_ja true 1 
+  2018 day 111.76913 n=4 RA 273 Dec 35 v 47 LYR_ja true 1 row 10
+  2018 day 307.72955 n=4 RA 102 Dec 1 v 60 spo true 1 
+  2019 day 211.78903 n=4 RA 6 Dec 32 v 62 spo true 1 row 11
+  2019 day 256.79656 n=4 RA 53 Dec 40 v 65 SPE_ja true 1 row 12
+  2019 day 347.70363 n=4 RA 113 Dec 33 v 33 GEM_ja true 1 
+  2021 day 347.67823 n=4 RA 114 Dec 33 v 34 GEM_ja true 1 
+  2021 day 347.72042 n=4 RA 113 Dec 32 v 34 GEM_ja true 2 
+  2021 day 348.68698 n=4 RA 114 Dec 32 v 33 GEM_ja true 1 
+  2022 day 348.73865 n=4 RA 114 Dec 32 v 33 GEM_ja true 2 
+  sum 18, below four true meteors 18
+B/C. row | true n, duration (own clock) | B: chance groups of true n in that duration, merged list | C: chance groups of the printed n entries (two or more meteors), double entries kept together
+  1 | 4 in 6.73 s | 0.03 | 0.034
+  2 | 4 in 10.50 s | 0.25 | 0.606
+  3 | 2 in 7.86 s | 218.68 | 0.077
+  4 | 2 in 0.93 s | 0.20 | 0.001
+  5 | 2 in 0.18 s | 43.03 | 1.671
+  6 | 2 in 0.25 s | 59.37 | 0.034
+  9 | 4 in 8.00 s | 2.90 | 0.010
+ 10 | one meteor | - | -
+ 11 | one meteor | - | -
+ 12 | one meteor | - | -
+ 13 | 5 in 4.27 s | 0.02 | 0.013
+ 14 | 2 in 0.71 s | 55.13 | 0.000
+ 15 | 3 in 6.81 s | 0.81 | 0.489
+ 16 | one meteor | - | -
+ 17 | 2 in 0.19 s | 29.68 | 0.509
+ 18 | 2 in 0.58 s | 90.24 | 0.439
+D. CAMS: year network entries | pairs, per 10,000 | expected by chance (half the count at +1 min, +2 min)
+  2010 CAMS California 2582 | 0 = 0 | 0.0, 0.0
+  2011 CAMS California 44998 | 10 = 2 | 2.5, 3.5
+  2012 CAMS California 53401 | 12 = 2 | 6.5, 7.0
+  2013 CAMS California 70515 | 636 = 90 | 7.0, 6.5
+  2013 other 5698 | 331 = 581 | 0.0, 0.0
+  2014 CAMS California 67714 | 777 = 115 | 1.0, 1.5
+  2014 other 15622 | 44 = 28 | 1.0, 0.0
+  2015 CAMS California 72903 | 1914 = 263 | 5.0, 4.0
+  2015 other 27797 | 39 = 14 | 1.5, 0.0
+  2016 CAMS California 38963 | 58 = 15 | 0.0, 0.5
+  2016 other 71389 | 346 = 48 | 2.0, 5.0

@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0052: broken pebbles, or one shooting star written down several times? (done, 26 December 2026)
+
+**Question.** A published list has 16 groups of shooting stars that may be pebbles broken in space. Are some of them one shooting star, listed more than once?
+
+**Answer.** Yes, most of them. Five groups are almost certainly a single one, six hold only two. Three groups keep four or more, and chance can explain those. In the whole Japanese list about 4 of 100 entries are repeats.
+
+**Honest limit.** Our plan also asked which camera saw what. The lists do not say, so by the letter our verdict is "cannot tell". Another argument takes its place; we found it after we saw the result.
+
+**Checked.** Two programs, two attacks. The critic struck out one sentence of mine.
+
+**For you to decide.** This would help the authors. Shall I prepare a short, friendly letter? Nothing is sent without you.
+
+[All of it](S-0052/record.md).
+
 ## S-0051: do pebbles in space break up shortly before the Earth? (dropped, 25 December 2026)
 
 **Question.** If they do, the pieces arrive as groups of shooting stars. A public camera network has millions of records. Are there such groups?

@@ -1,0 +1,5 @@
+13 found by the rule, open pairs count as two: 7 of 13 below four [3, 5, 6, 11, 15, 17, 18]; third = 4.3
+13 found by the rule, open pairs count as one: 10 of 13 below four [1, 3, 5, 6, 7, 8, 11, 15, 17, 18]; third = 4.3
+16 with the three "8.000 s" rows, open pairs count as two: 10 of 16 below four [3, 4, 5, 6, 10, 11, 12, 15, 17, 18]; third = 5.3
+16 with the three "8.000 s" rows, open pairs count as one: 13 of 16 below four [1, 3, 4, 5, 6, 7, 8, 10, 11, 12, 15, 17, 18]; third = 5.3
+{1: (4, 3), 2: (4, 4), 3: (2, 2), 4: (2, 2), 5: (2, 2), 6: (2, 2), 7: (4, 1), 8: (4, 1), 9: (4, 4), 10: (1, 1), 11: (1, 1), 12: (1, 1), 13: (5, 5), 14: (2, 1), 15: (3, 3), 16: (1, 1), 17: (2, 2), 18: (2, 2)}

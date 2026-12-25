@@ -1,0 +1,3 @@
+group 10: 4 entries; largest gap along 28 km, across for that pair 2.5 km (largest of all 2.5); expected across: sun line 121 km (77 deg), orbit 23 km (39 deg)
+group 11: 5 entries; largest gap along 43 km, across for that pair 2.5 km (largest of all 2.5); expected across: sun line 154 km (74 deg), orbit 18 km (23 deg)
+group 12: 4 entries; largest gap along 32 km, across for that pair 0.2 km (largest of all 0.9); expected across: sun line 98 km (72 deg), orbit 12 km (20 deg)

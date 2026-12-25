@@ -1,0 +1,109 @@
+entries 443187
+pairs within 2 s, by distance of the tracks at the same height
+    0.0 to   0.5 km: seen   5784  by chance      0.0
+    0.5 to   1.0 km: seen   4475  by chance      0.5
+    1.0 to   2.0 km: seen   3952  by chance      0.8
+    2.0 to   5.0 km: seen   3017  by chance      4.2
+    5.0 to  10.0 km: seen    976  by chance     17.0
+   10.0 to  20.0 km: seen    445  by chance     54.0
+   20.0 to  50.0 km: seen    554  by chance    294.2
+   50.0 to 100.0 km: seen   1042  by chance    816.2
+  100.0 to 200.0 km: seen   2605  by chance   2435.2
+  200.0 to 400.0 km: seen   4471  by chance   4309.8
+pairs below 5 km: 17228 = 389 per 10,000 entries
+  medians: time 0.27 s, direction 1.83 deg, speed 1.47 km/s, brightness 0.40 mag, distance 0.78 km, begin height 2.70 km
+pairs 20 to 200 km apart, by time difference (all / similar direction and speed): seen, chance
+  0.00 to 0.25 s:   1619    509.0   /    424   156.0
+  0.25 to 0.50 s:    578    367.2   /    168   108.2
+  0.50 to 1.00 s:    821    890.8   /    192   268.0
+  1.00 to 2.00 s:   1183   1778.8   /    329   535.8
+  2.00 to 4.00 s:   2432   3524.5   /    650  1058.8
+  4.00 to 8.00 s:   6779   7099.8   /   1985  2130.5
+the groups: entries of the densest 11 s in that minute (or the next), time, begin and end height, speed, brightness, distance to the first entry
+ row 1, printed 4 entries, here 6
+    + 0.00 s  109.1  99.1 km   65.7 km/s  -0.3 mag     0.0 km  ORI_ja cameras 2
+    + 2.93 s  113.6  91.5 km   69.8 km/s  -2.8 mag   708.6 km  spo cameras 2
+    + 3.00 s  109.0  98.6 km   66.1 km/s  -1.2 mag   718.6 km  ORI_ja cameras 2
+    + 4.00 s  109.8 102.9 km   67.7 km/s  -0.0 mag   287.7 km  ORI_ja cameras 2
+    + 6.73 s  108.4 102.4 km   67.1 km/s  -0.3 mag   287.3 km  ORI_ja cameras 3
+    +11.00 s  112.1  99.2 km   62.3 km/s  -0.6 mag   338.4 km  ORI_ja cameras 2
+ row 3, printed 4 entries, here 6
+    + 0.00 s  103.9  99.1 km   49.3 km/s   0.5 mag     0.0 km  spo cameras 2
+    + 1.35 s  110.6 100.0 km   66.8 km/s  -0.7 mag   354.6 km  ORI_ja cameras 2
+    + 2.35 s  112.4  95.8 km   66.5 km/s  -1.8 mag   354.5 km  ORI_ja cameras 4
+    + 2.52 s  109.7 100.1 km   66.8 km/s  -1.1 mag   354.2 km  ORI_ja cameras 3
+    + 8.76 s   98.1  74.3 km   29.3 km/s  -2.3 mag   421.5 km  STA_ja cameras 2
+    + 9.21 s  111.0  97.8 km   67.1 km/s  -2.2 mag   328.9 km  ORI_ja cameras 3
+ row 4, printed 5 entries, here 5
+    + 0.00 s  110.1  92.3 km   62.6 km/s  -2.5 mag     0.0 km  COM_ja cameras 2
+    + 0.00 s  111.1  94.9 km   63.3 km/s  -2.7 mag     1.4 km  COM_ja cameras 2
+    + 0.27 s  107.3  93.1 km   62.7 km/s  -3.0 mag     1.6 km  COM_ja cameras 2
+    + 0.93 s  100.7  95.2 km   64.2 km/s   0.3 mag   184.1 km  COM_ja cameras 2
+    + 0.96 s  102.9  95.4 km   62.3 km/s   0.5 mag   183.8 km  COM_ja cameras 2
+ row 5, printed 4 entries, here 8
+    + 0.00 s   95.9  84.3 km   33.8 km/s   0.8 mag     0.0 km  GEM_ja cameras 2
+    + 0.18 s   91.6  79.8 km   34.3 km/s  -0.1 mag   227.9 km  GEM_ja cameras 2
+    + 0.42 s   90.3  80.3 km   33.5 km/s  -0.4 mag   228.4 km  GEM_ja cameras 2
+    + 0.79 s   91.4  80.1 km   33.4 km/s  -0.5 mag   228.2 km  GEM_ja cameras 2
+    + 4.07 s   97.4  80.5 km   42.1 km/s  -3.0 mag   489.7 km  MON_ja cameras 2
+    + 4.29 s  106.9  83.0 km   40.5 km/s  -1.8 mag   487.0 km  MON_ja cameras 2
+    +10.01 s   91.9  82.2 km   33.0 km/s  -0.6 mag   335.3 km  GEM_ja cameras 2
+    +10.19 s   92.1  83.7 km   33.2 km/s  -0.5 mag   335.3 km  GEM_ja cameras 2
+ row 6, printed 5 entries, here 6
+    + 0.00 s   93.4  79.2 km   33.8 km/s  -0.8 mag     0.0 km  GEM_ja cameras 2
+    + 0.25 s   94.5  70.3 km   33.6 km/s  -4.3 mag   143.4 km  GEM_ja cameras 2
+    + 0.30 s   92.1  72.2 km   33.8 km/s  -3.0 mag   143.1 km  GEM_ja cameras 2
+    + 0.35 s   89.0  80.5 km   34.3 km/s  -0.9 mag     0.9 km  GEM_ja cameras 2
+    + 0.46 s   89.1  73.3 km   34.1 km/s  -2.1 mag   143.2 km  GEM_ja cameras 2
+    + 2.51 s   90.5  84.0 km   32.4 km/s   0.2 mag   289.2 km  GEM_ja cameras 2
+ row 9, printed 7 entries, here 7
+    + 0.00 s   95.1  84.7 km   33.3 km/s   1.1 mag     0.0 km  GEM_ja cameras 2
+    + 4.16 s  101.1  78.5 km   33.5 km/s  -0.6 mag   228.9 km  GEM_ja cameras 2
+    + 4.32 s   94.1  80.1 km   34.9 km/s  -2.0 mag   229.6 km  GEM_ja cameras 2
+    + 5.62 s   89.1  76.3 km   33.5 km/s  -3.6 mag   198.2 km  GEM_ja cameras 3
+    + 6.29 s   89.7  77.1 km   33.4 km/s  -2.9 mag   197.4 km  GEM_ja cameras 2
+    + 6.49 s   86.8  76.0 km   33.8 km/s  -2.3 mag   198.4 km  GEM_ja cameras 2
+    + 8.00 s   90.5  83.3 km   34.2 km/s   0.3 mag    72.3 km  GEM_ja cameras 2
+ row 10, printed 4 entries, here 4
+    + 0.00 s  106.3  82.8 km   46.0 km/s  -2.6 mag     0.0 km  LYR_ja cameras 3
+    + 0.47 s  108.2  82.3 km   47.1 km/s  -2.5 mag     1.1 km  LYR_ja cameras 2
+    + 0.54 s  104.7  81.4 km   46.4 km/s  -3.3 mag     0.7 km  LYR_ja cameras 3
+    + 0.68 s  101.9  84.5 km   46.9 km/s  -4.5 mag     2.5 km  LYR_ja cameras 2
+ row 11, printed 5 entries, here 5
+    + 0.00 s   96.3  75.4 km   61.6 km/s  -3.4 mag     0.0 km  spo cameras 2
+    + 0.46 s   99.3  80.3 km   60.3 km/s  -3.1 mag     1.4 km  spo cameras 2
+    + 0.48 s  100.1  79.0 km   62.6 km/s  -3.8 mag     2.1 km  spo cameras 2
+    + 0.58 s   98.6  77.5 km   62.5 km/s  -4.1 mag     1.9 km  spo cameras 3
+    + 0.62 s   99.8  80.7 km   62.6 km/s  -4.7 mag     2.5 km  spo cameras 2
+ row 12, printed 4 entries, here 4
+    + 0.00 s  111.3  93.9 km   64.9 km/s  -1.5 mag     0.0 km  SPE_ja cameras 2
+    + 0.48 s  111.8 104.2 km   64.8 km/s  -2.0 mag     0.2 km  SPE_ja cameras 2
+    + 0.53 s  106.5  97.6 km   65.6 km/s  -2.1 mag     0.4 km  SPE_ja cameras 2
+    + 0.55 s  106.4  97.7 km   65.3 km/s  -1.8 mag     0.6 km  SPE_ja cameras 2
+ row 13, printed 6 entries, here 6
+    + 0.00 s   97.7  82.7 km   35.2 km/s  -0.8 mag     0.0 km  GEM_ja cameras 2
+    + 2.06 s   93.6  80.0 km   33.9 km/s  -0.6 mag   207.2 km  GEM_ja cameras 2
+    + 2.95 s   95.8  82.4 km   33.5 km/s  -1.1 mag   182.6 km  GEM_ja cameras 2
+    + 3.05 s   95.9  82.8 km   33.0 km/s  -0.7 mag   182.5 km  GEM_ja cameras 2
+    + 3.20 s   89.9  73.8 km   33.3 km/s  -1.2 mag   326.3 km  GEM_ja cameras 2
+    + 4.27 s   94.6  79.7 km   34.1 km/s  -1.2 mag   431.5 km  GEM_ja cameras 2
+ row 15, printed 4 entries, here 4
+    + 0.00 s  110.1  98.5 km   64.5 km/s  -0.7 mag     0.0 km  ORI_ja cameras 3
+    + 5.20 s  107.6  97.3 km   63.9 km/s  -1.5 mag   135.4 km  ORI_ja cameras 2
+    + 6.81 s  108.2  99.5 km   66.6 km/s  -2.0 mag   289.7 km  ORI_ja cameras 3
+    + 7.53 s  113.2  95.2 km   66.1 km/s  -1.6 mag   290.0 km  ORI_ja cameras 2
+ row 17, printed 4 entries, here 5
+    + 0.00 s   96.8  81.8 km   33.9 km/s  -2.0 mag     0.0 km  GEM_ja cameras 4
+    + 0.19 s   90.4  81.2 km   32.8 km/s  -0.4 mag   236.3 km  GEM_ja cameras 2
+    + 0.27 s   93.3  81.4 km   33.5 km/s  -0.6 mag   236.4 km  GEM_ja cameras 2
+    + 0.60 s   98.0  81.5 km   33.5 km/s  -1.8 mag     1.0 km  GEM_ja cameras 2
+    + 5.82 s   93.6  80.7 km   33.6 km/s  -2.1 mag   331.1 km  GEM_ja cameras 2
+ row 18, printed 4 entries, here 8
+    + 0.00 s   95.7  77.6 km   34.4 km/s  -2.9 mag     0.0 km  GEM_ja cameras 2
+    + 0.36 s   90.8  75.2 km   44.6 km/s  -1.9 mag   508.7 km  spo cameras 2
+    + 4.21 s   93.0  59.1 km   32.9 km/s  -4.1 mag   647.9 km  GEM_ja cameras 3
+    + 6.63 s   98.4  70.3 km   33.8 km/s  -1.0 mag   415.7 km  GEM_ja cameras 3
+    + 7.21 s   93.6  83.1 km   32.9 km/s   0.8 mag   290.2 km  GEM_ja cameras 2
+    + 7.21 s   94.4  71.6 km   33.9 km/s  -2.0 mag   415.3 km  GEM_ja cameras 2
+    + 7.53 s   88.5  75.8 km   34.0 km/s  -2.3 mag   415.8 km  GEM_ja cameras 2
+    + 9.38 s   87.6  80.1 km   32.8 km/s  -1.1 mag   535.6 km  GEM_ja cameras 2

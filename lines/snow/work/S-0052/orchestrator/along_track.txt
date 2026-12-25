@@ -1,0 +1,5 @@
+pairs below 5 km across: 17228
+median gap along the flight 10.3 km, across 0.78 km
+gap along more than  3 times the gap across: seen 0.794, pieces in random directions 0.0514
+gap along more than 10 times the gap across: seen 0.554, pieces in random directions 0.0049
+gap along more than 30 times the gap across: seen 0.307, pieces in random directions 0.0005

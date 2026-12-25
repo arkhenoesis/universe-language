@@ -1,0 +1,17 @@
+2007 SonotaCo 19229 own list 19229 rows that differ 0; clock MDC-own max 1.43 s; year in list [2007]; missing: cz=19229
+2008 SonotaCo 19416 own list 19416 rows that differ 0; clock MDC-own max 1.43 s; year in list [2008]; missing: cz=19416
+2009 SonotaCo 25911 own list 25911 rows that differ 0; clock MDC-own max 1.42 s; year in list [2009]; missing: cz=25911
+2010 SonotaCo 25912 own list 25912 rows that differ 0; clock MDC-own max 1.42 s; year in list [2010]; missing: cz=25912 | CAMS 2582 years [2010] networks {'CAMS California': 2582} missing: cz=2582
+2011 SonotaCo 24605 own list 24605 rows that differ 0; clock MDC-own max 1.43 s; year in list [2011]; missing: cz=24605 | CAMS 44998 years [2011] networks {'CAMS California': 44998} missing: cz=44998
+2012 SonotaCo 29200 own list 29200 rows that differ 0; clock MDC-own max 1.43 s; year in list [2012]; missing: cz=29200 | CAMS 53401 years [2012] networks {'CAMS California': 53401} missing: cz=53401
+2013 SonotaCo 26855 own list 26855 rows that differ 0; clock MDC-own max 1.43 s; year in list [2013]; missing: cz=26855 | CAMS 76213 years [2013] networks {'CAMS BeNeLux': 5698, 'CAMS California': 70515} missing: cz=76213
+2014 SonotaCo 22079 own list 22079 rows that differ 0; clock MDC-own max 1.42 s; year in list [2014]; missing: cz=22079 | CAMS 83336 years [2014] networks {'CAMS BeNeLux': 10981, 'CAMS California': 67714, 'CAMS Florida': 1580, 'CAMS Mid Atlantic': 637, 'CAMS New Zealand': 2424} missing: cz=83336
+2015 SonotaCo 19087 own list 19087 rows that differ 0; clock MDC-own max 1.42 s; year in list [2015]; missing: cz=19087 | CAMS 100700 years [2015] networks {'CAMS BeNeLux': 16906, 'CAMS California': 72903, 'CAMS Florida': 2034, 'CAMS Mid Atlantic': 911, 'CAMS New Zealand': 7946} missing: cz=100700
+2016 SonotaCo 22943 own list 22943 rows that differ 0; clock MDC-own max 1.43 s; year in list [2016]; missing: cz=22943 | CAMS 110352 years [2016] networks {'CAMS BeNeLux': 24128, 'CAMS California': 38963, 'CAMS Florida': 3255, 'CAMS Mid Atlantic': 915, 'CAMS New Zealand': 15660, 'Lowell Observatory CAMS, Ari': 16291, 'UAE Astronomical Camera Netw': 11140} missing: cz=110352
+2017 SonotaCo 26241 own list 26241 rows that differ 0; clock MDC-own max 1.42 s; year in list [2017]; missing: cz=26241
+2018 SonotaCo 29720 own list 29720 rows that differ 0; clock MDC-own max 1.43 s; year in list [2018]; missing: cz=29720
+2019 SonotaCo 28587 own list 28587 rows that differ 0; clock MDC-own max 1.42 s; year in list [2019]; missing: cz=28587
+2020 SonotaCo 33446 own list 33446 rows that differ 0; clock MDC-own max 1.43 s; year in list [2020]; missing: cz=33446
+2021 SonotaCo 41177 own list 41177 rows that differ 4; clock MDC-own max 1.43 s; year in list [2021]; missing: cz=41177
+2022 SonotaCo 48788 own list 48788 rows that differ 0; clock MDC-own max 1.42 s; year in list [2022]; missing: cz=48788
+SonotaCo 443196 CAMS 471582 sum 914778 paper 914778

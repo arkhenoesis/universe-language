@@ -1,0 +1,39 @@
+# invented lists, rates x1.0, 60 lists; per group: right one found, right and the only one, wrong sets per list, DBSCAN gives exactly the planted set
+  1 ORI n=4  1.00  0.98    0.02  0.40
+  2 ORI n=4  1.00  0.97    0.03  0.00
+  3 ORI n=4  1.00  0.98    0.02  0.87
+  4 COM n=5  1.00  1.00    0.00  0.03
+  5 GEM n=4  1.00  0.93    0.08  0.00
+  6 GEM n=5  1.00  1.00    0.00  0.83
+  7 spo n=4  1.00  1.00    0.00  0.98
+  8 spo n=4  1.00  1.00    0.00  0.87
+  9 GEM n=7  1.00  0.65    1.40  0.05
+ 10 LYR n=4  1.00  1.00    0.00  0.40
+ 11 spo n=5  1.00  1.00    0.00  0.23
+ 12 SPE n=4  1.00  1.00    0.00  0.15
+ 13 GEM n=6  1.00  0.95    0.10  0.30
+ 14 spo n=4  1.00  1.00    0.00  0.00
+ 15 ORI n=4  1.00  1.00    0.00  0.00
+ 16 spo n=4  1.00  1.00    0.00  0.00
+ 17 GEM n=4  1.00  1.00    0.00  0.00
+ 18 GEM n=4  1.00  0.98    0.02  0.00
+# invented lists, rates x2.0, 60 lists; per group: right one found, right and the only one, wrong sets per list, DBSCAN gives exactly the planted set
+  1 ORI n=4  1.00  0.98    0.02  0.32
+  2 ORI n=4  1.00  0.95    0.05  0.02
+  3 ORI n=4  1.00  1.00    0.00  0.77
+  4 COM n=5  1.00  1.00    0.00  0.00
+  5 GEM n=4  1.00  0.92    0.10  0.00
+  6 GEM n=5  1.00  0.97    0.05  0.73
+  7 spo n=4  1.00  1.00    0.00  0.98
+  8 spo n=4  1.00  1.00    0.00  0.72
+  9 GEM n=7  1.00  0.48    4.32  0.02
+ 10 LYR n=4  1.00  0.98    0.02  0.33
+ 11 spo n=5  1.00  1.00    0.00  0.17
+ 12 SPE n=4  1.00  1.00    0.00  0.20
+ 13 GEM n=6  1.00  0.78    0.55  0.13
+ 14 spo n=4  1.00  1.00    0.00  0.00
+ 15 ORI n=4  1.00  0.95    0.05  0.00
+ 16 spo n=4  1.00  1.00    0.00  0.00
+ 17 GEM n=4  1.00  0.98    0.02  0.00
+ 18 GEM n=4  1.00  0.97    0.05  0.00
+seconds 90

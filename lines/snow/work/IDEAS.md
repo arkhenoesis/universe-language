@@ -73,6 +73,7 @@ Each with where it came from. Nothing here is a claim.
 | Idea | State |
 | --- | --- |
 | What breaks keeps its ceiling (long wait after a big event), what burns keeps its floor (long wait before it). Does this hold across geysers, stars, fires, flares? | candidate for S-0053; nothing on it in our own claims; first ask the main worker what the likeliest answer would teach, and whether burning is not true by book-keeping alone |
+| Groups of four Orionids in the Japanese list: 6 seen, 2.4 expected after merging repeats. Does it stand in another network? | small numbers, seen afterwards; first merge repeats there too |
 | Does the bare list of stays between flips of the Earth's magnet have an arrow? | about 180 stays; silence would teach little (S-0012) |
 
 ## Waits for the owner: another subject
