@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0029: can old ice judge a radioactive clock? (stopped at the gate, 25 December 2026)
+
+**Question.** Argon in old ice fades slowly. Half is gone after 268 years, say old measurements. A new one says 302. Ice with countable yearly layers could tell who is right.
+
+**Answer.** Not fairly. We tried it with invented ice. Even with good samples the answer is "cannot tell" in about 60 of 100 cases. Nobody knows well enough how much of this argon was in the air long ago.
+
+**So we did not open the tables.**
+
+**What we took back.** We feared that the old researchers had forgotten extra argon from bomb tests. They had not: they looked for it and found little.
+
+**Reopen** when the air of the past is better known.
+
+[All of it](S-0029/record.md).
+
 ## S-0028: three experiments, one pass mark (done, 25 December 2026)
 
 **Question.** One page compares three experiments with one pass mark. Were all three measured in the same way?
