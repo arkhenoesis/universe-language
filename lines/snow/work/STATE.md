@@ -17,6 +17,7 @@ Read this first, then [STRATEGY.md](STRATEGY.md), then the last record. The owne
 | [S-0009](S-0009/record.md) | Is there one law for any number of contacts, with S-0006 as the case of four? | done; proof read by two critics; blind rebuild found no break | yes: conductance at least m gives a table exp(pi m d_ij) with exactly one positive eigenvalue, for contacts anywhere on a sheet without holes; finding `many-contacts-on-a-sheet-obey-one-law` |
 | [S-0010](S-0010/record.md) | Looking for a zero in nature that can be tested | done, negative: three questions dropped at the gate, no data opened | a zero looked at once does not tell whether it is kept; only a change that is followed can |
 | [S-0011](S-0011/record.md) | Can an engine hide behind a switch, from the record and from every push? (qst-tzx85afv) | done; attacked by the critic, conditions written in; finding `no-arrow-needs-balance-or-equal-products` | if the product of up and down rate differs in every hidden state, the record has an arrow exactly if something is driven; the arrow can be as small as one likes; corrects the wording of clm-bgghce3k |
+| S-0012 | Proposed: a real switch shows no arrow in its record. What may we conclude? (clm-a8mcdktf: 31 channel records) | gate page and search asked; no measured data opened | - |
 
 ## Who does what now
 
@@ -24,9 +25,9 @@ The new roles are in force ([STRATEGY.md](STRATEGY.md)). The evaluation of the s
 
 | Role | Task |
 | --- | --- |
-| Main worker | next: S-0012, first look: what is left of the rule if short stays are missed, and how long must one watch? |
+| Main worker | S-0012/worker/idea.md: how long must one watch, what do missed jumps do, could any outcome surprise? |
 | Creative researcher | rests; free choice |
-| Digger | rests; Ryden 1996 is closed and should be read by somebody with library access |
+| Digger | S-0012/digger/prior_art_channels.md. (Ryden 1996 is closed and should be read by somebody with library access) |
 | Critic (one; the agent called critic2) | rests; S-0011 done |
 
 ## For a new session
