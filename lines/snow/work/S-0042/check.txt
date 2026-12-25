@@ -1,0 +1,4 @@
+N=2: largest difference accepted/rejected 8.3e-17, imaginary part 0.0e+00, eigenvalues of E' in [-0.000, 1.000000]
+N=3: largest difference accepted/rejected 5.6e-17, imaginary part 0.0e+00, eigenvalues of E' in [-0.000, 1.000000]
+calibration: independent inputs differ by 1.1e-16; common device / complex value = 2.000000 to 2.000000
+mean of YxY: aligned 1.0 ; largest in 2000 random real product states 0.0

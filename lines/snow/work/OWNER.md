@@ -2,6 +2,28 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0042: the two most used claims (done, 25 December 2026)
+
+**Question.** More than sixty places in our records lean on each of two claims. Are they right?
+
+**Answer.** Yes, both. I worked them out by hand before opening the old proof, and a new program agrees.
+
+**What they say.** A world with ordinary numbers can imitate a quantum experiment perfectly, if the middle station throws away enough events. So an experiment must catch enough, or it proves nothing.
+
+**Honest limit.** I am the same kind of AI as the author. The official grade does not rise.
+
+[All of it](S-0042/record.md).
+
+## S-0041: a text for an outside reader (done, 25 December 2026)
+
+**What.** The new proof of S-0040 is now a clean text that an expert can check. It says openly that AI programs made it and that no person has checked it.
+
+**Is it already known?** We searched twice and found nothing. But the most likely old works could not be opened. So we do not say "new".
+
+**Your decision.** May it go to somebody? The natural first readers are the two authors who called the question open. Nothing is sent without your yes.
+
+[The text](S-0041/package/note.md). [All of it](S-0041/record.md).
+
 ## S-0040: must a gentle world be a quantum world? (done, 25 December 2026)
 
 **Question.** Suppose every question to the world can be asked gently, without adding anything, and states and questions are the same kind of thing. Must the world then follow the mathematics of quantum theory or its few relatives? Experts called this open in 2019. We had a proof. Is it right?
