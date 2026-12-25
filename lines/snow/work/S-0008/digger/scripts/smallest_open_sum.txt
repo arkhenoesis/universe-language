@@ -1,0 +1,32 @@
+kinds interchangeable
+  totals <= 3 only equal sizes cancel: yes | cancel only if sizes differ by <= 1: yes | <= 2: yes | ratio <= 2: yes | ratio <= 3: yes | no answer smaller than the difference of sizes: yes
+  totals <= 4 only equal sizes cancel: no | cancel only if sizes differ by <= 1: no | <= 2: yes | ratio <= 2: no | ratio <= 3: yes | no answer smaller than the difference of sizes: no
+  totals <= 5 only equal sizes cancel: no | cancel only if sizes differ by <= 1: no | <= 2: yes | ratio <= 2: no | ratio <= 3: yes | no answer smaller than the difference of sizes: no
+  totals <= 6 only equal sizes cancel: no | cancel only if sizes differ by <= 1: no | <= 2: no | ratio <= 2: no | ratio <= 3: no | no answer smaller than the difference of sizes: no
+  totals <= 7 only equal sizes cancel: no | cancel only if sizes differ by <= 1: no | <= 2: no | ratio <= 2: no | ratio <= 3: no | no answer smaller than the difference of sizes: no
+kinds may differ
+  totals <= 3 only equal sizes cancel: yes | cancel only if sizes differ by <= 1: yes | <= 2: yes | ratio <= 2: yes | ratio <= 3: yes | no answer smaller than the difference of sizes: yes
+  totals <= 4 only equal sizes cancel: no | cancel only if sizes differ by <= 1: no | <= 2: yes | ratio <= 2: no | ratio <= 3: yes | no answer smaller than the difference of sizes: no
+  totals <= 5 only equal sizes cancel: no | cancel only if sizes differ by <= 1: no | <= 2: yes | ratio <= 2: no | ratio <= 3: yes | no answer smaller than the difference of sizes: no
+fewest answers in all, totals <= 4 (proved least)
+   a1 + b1 = {0, a2, b2}
+   a2 + b1 = {a1, a3, b1, b3}
+   a2 + b2 = {0, a2, a4, b2, b4}
+   a3 + b1 = {0, a2, a4, b2, b4}
+fewest answers in all, totals <= 5 (proved least)
+   a1 + b1 = {0, a2, b2}
+   a2 + b1 = {a1, a3, b1, b3}
+   a2 + b2 = {0, a2, a4, b2, b4}
+   a3 + b1 = {0, a2, a4, b2, b4}
+   a3 + b2 = {a1, a3, a5, b1, b3, b5}
+   a4 + b1 = {a1, a3, a5, b1, b3, b5}
+fewest answers in all, totals <= 6 (proved least)
+   a1 + b1 = {0, a2, b2}
+   a2 + b1 = {a1, a3, b1, b3}
+   a2 + b2 = {0, a2, a4, b2, b4}
+   a3 + b1 = {0, a2, a4, b2, b4}
+   a3 + b2 = {a1, a3, a5, b1, b3, b5}
+   a3 + b3 = {0, a2, a4, a6, b2, b4, b6}
+   a4 + b1 = {a1, a3, a5, b1, b3, b5}
+   a4 + b2 = {0, a2, a4, a6, b2, b4, b6}
+   a5 + b1 = {0, a2, a4, a6, b2, b4, b6}

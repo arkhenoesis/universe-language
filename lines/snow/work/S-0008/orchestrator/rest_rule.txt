@@ -1,0 +1,6 @@
+0 always possible | kinds 2 sizes to 6 triples 2197 failures 0 
+0 always possible | kinds 3 sizes to 6 triples 6859 failures 0 
+0 always possible | kinds 4 sizes to 5 triples 9261 failures 0 
+0 only if sizes are equal | kinds 2 sizes to 6 triples 2197 failures 584 ((0, 1), (0, 1), (1, 1))
+0 only if sizes are equal | kinds 3 sizes to 6 triples 6859 failures 2412 ((0, 1), (0, 1), (1, 1))
+0 only if sizes are equal | kinds 4 sizes to 5 triples 9261 failures 3480 ((0, 1), (0, 1), (1, 1))

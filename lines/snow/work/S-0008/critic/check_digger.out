@@ -1,0 +1,24 @@
+A. sizes 1..6: (6859, 2268, 864, {'+-L': '216 of 216', '+LL': '216 of 216', '-+L': '216 of 216', '-LL': '216 of 216', 'L+-': '216 of 216', 'L+L': '180 of 216', 'L-+': '216 of 216', 'L-L': '180 of 216', 'LL+': '216 of 216', 'LL-': '216 of 216', 'LLL': '180 of 216'})
+   sizes of no common pattern: (6859, 2268, 864, {'+-L': '216 of 216', '+LL': '216 of 216', '-+L': '216 of 216', '-LL': '216 of 216', 'L+-': '216 of 216', 'L+L': '180 of 216', 'L-+': '216 of 216', 'L-L': '180 of 216', 'LL+': '216 of 216', 'LL-': '216 of 216', 'LLL': '180 of 216'})
+B. three kinds, must cancel: a-c and b-c; only if sizes differ by <= 0: order free: impossible at total 4 order not asked: impossible at total 4  1s
+B. three kinds, must cancel: a-c and b-c; only if sizes differ by <= 1: order free: impossible at total 4 order not asked: impossible at total 4  1s
+B. three kinds, must cancel: a-c and b-c; only if sizes differ by <= 2: order free: impossible at total 6 order not asked: impossible at total 6  5s
+B. three kinds, must cancel: all pairs; only if sizes differ by <= 0: order free: impossible at total 4 order not asked: impossible at total 4  6s
+B. three kinds, must cancel: all pairs; only if sizes differ by <= 1: order free: impossible at total 4 order not asked: impossible at total 4  6s
+B. three kinds, must cancel: all pairs; only if sizes differ by <= 2: order free: impossible at total 6 order not asked: impossible at total 6  10s
+B. interchangeable, all pairs cancel, no 0 in a2 + b1:  possible to total 6
+B. interchangeable, all pairs cancel, no 0 in a3 + b1:  impossible at total 4
+B. interchangeable, all pairs cancel, no 0 in a4 + b1:  possible to total 6
+B. interchangeable, all pairs cancel, no 0 in a3 + b2:  possible to total 6
+B. interchangeable, all pairs cancel, no 0 in a4 + b2:  impossible at total 6
+B. interchangeable, all pairs cancel, no 0 in a5 + b1:  impossible at total 6
+B. FOUR kinds, only equal sizes cancel, must cancel: a-b, c-d: possible to total 5  35s
+B. FOUR kinds, only equal sizes cancel, must cancel: a-c, b-c, d-c: impossible at total 4  36s
+B. FOUR kinds, only equal sizes cancel, must cancel: a-c, c-b, b-d: impossible at total 4  37s
+B. FOUR kinds, only equal sizes cancel, must cancel: a-b, b-c, c-d, d-a: impossible at total 4  38s
+B. FOUR kinds, only equal sizes cancel, must cancel: all pairs: impossible at total 4  39s
+B. FIVE kinds, only equal sizes cancel, must cancel: a-c, b-c, d-e: possible to total 4  42s
+C. digger, totals <= 6, nothing forbidden: yes; (triples, failures, no empty sum) = (540, 0, True)
+C. digger, totals <= 5, 0 only if sizes differ by <= 2: yes; (triples, failures, no empty sum) = (270, 0, True)
+C. digger, totals <= 5, ratio <= 3: yes; (triples, failures, no empty sum) = (270, 0, True)
+C. an empty clause gives: False  (must be False)

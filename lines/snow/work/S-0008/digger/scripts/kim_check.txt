@@ -1,0 +1,2 @@
+triples 64 groupings differ 0 nothing in common 0 []
+triples 6859 groupings differ 2268 nothing in common 864 ['+-L', '+LL', '-LL', 'LLL']

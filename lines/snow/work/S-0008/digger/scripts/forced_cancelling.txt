@@ -1,0 +1,24 @@
+part 1: is 0 in a_r + b_s forced?
+  a2 + b1: not forced up to 7  9s
+  a3 + b1: FORCED (totals <= 4)  9s
+  a3 + b2: not forced up to 7  16s
+  a4 + b1: not forced up to 7  25s
+  a4 + b2: FORCED (totals <= 6)  27s
+  a5 + b1: FORCED (totals <= 6)  30s
+  a6 + b1: not forced up to 7  37s
+  a5 + b2: not forced up to 7  44s
+  a4 + b3: not forced up to 7  51s
+part 2: is this answer forced in a_r + b_s?  (own kinds a or b / size)
+  a1 + b1, some answer of size 1: free up to 6
+  a1 + b1, some answer of size 2: free up to 6
+  a2 + b1, some answer of size 1: FORCED (totals <= 3)
+  a2 + b1, some answer of size 2: free up to 6
+  a2 + b1, some answer of size 3: free up to 6
+  a2 + b2, some answer of size 1: free up to 6
+  a2 + b2, some answer of size 2: FORCED (totals <= 4)
+  a2 + b2, some answer of size 3: free up to 6
+  a2 + b2, some answer of size 4: free up to 6
+  a3 + b1, some answer of size 1: free up to 6
+  a3 + b1, some answer of size 2: FORCED (totals <= 4)
+  a3 + b1, some answer of size 3: free up to 6
+  a3 + b1, some answer of size 4: free up to 6

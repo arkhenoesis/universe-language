@@ -1,0 +1,7 @@
+--- below: new rules
+kinds 3
+  rest of one partner                    triples   2268  sets differ      0  sets even disjoint     0  first: None
+  the same with parity                   triples   2268  sets differ    792  sets even disjoint    78  first: ((0, 1), (0, 1), (1, 1), [(1, 1)])
+kinds 4
+  rest of one partner                    triples   5376  sets differ      0  sets even disjoint     0  first: None
+  the same with parity                   triples   5376  sets differ   2064  sets even disjoint   312  first: ((0, 1), (0, 1), (1, 1), [(1, 1)])

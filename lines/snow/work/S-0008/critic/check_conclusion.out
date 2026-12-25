@@ -1,0 +1,9 @@
+remainder world, kinds 3 m 2 triples 4096 grouping fails 0 empty sums 0 all have opposites True | A1+B1 = ['(0, 2)', '(1, 2)', '(2, 2)', '0']
+remainder world, kinds 3 m 3 triples 4096 grouping fails 0 empty sums 0 all have opposites True | A1+B1 = ['(0, 2)', '(1, 2)', '(2, 2)']
+remainder world, kinds 3 m 5 triples 4096 grouping fails 0 empty sums 0 all have opposites True | A1+B1 = ['(0, 2)', '(1, 2)', '(2, 2)']
+remainder world, kinds 3 m 7 triples 4096 grouping fails 0 empty sums 0 all have opposites True | A1+B1 = ['(0, 2)', '(1, 2)', '(2, 2)']
+remainder world, kinds 4 m 2 triples 9261 grouping fails 0 empty sums 0 all have opposites True | A1+B1 = ['(0, 2)', '(1, 2)', '(2, 2)', '(3, 2)', '0']
+remainder world, kinds 4 m 3 triples 9261 grouping fails 0 empty sums 0 all have opposites True | A1+B1 = ['(0, 2)', '(1, 2)', '(2, 2)', '(3, 2)']
+remainder world, kinds 4 m 5 triples 9261 grouping fails 0 empty sums 0 all have opposites True | A1+B1 = ['(0, 2)', '(1, 2)', '(2, 2)', '(3, 2)']
+remainder world, kinds 4 m 7 triples 9261 grouping fails 0 empty sums 0 all have opposites True | A1+B1 = ['(0, 2)', '(1, 2)', '(2, 2)', '(3, 2)']
+rest rule, whole partner left out: (2197, 1224, 0, True, ((0, 1), (0, 1), (1, 1), ['(0, 1)', '0'], ['(0, 1)']))

@@ -1,0 +1,5 @@
+kinds sizes | triples, grouping failures, order failures, 0 failures, all have opposites, max(reach-2|y|), (K)
+2 5 | 1331 0 0 0 True 0 True
+3 5 | 4096 0 0 0 True 0 True
+4 5 | 9261 0 0 0 True 0 True
+5 4 | 9261 0 0 0 True 0 True

@@ -1,0 +1,6 @@
+sizes 1, 2, 4, ... only, layers of four                    values  13 | grouping fails 0, order 0 of all | opposites True | higher level keeps its kind True | openness 1/2 = 0.500
+sizes 1, 10, 100, ... only, layers of four                 values  13 | grouping fails 0, order 0 of all | opposites True | higher level keeps its kind True | openness 1/10 = 0.100
+sizes 1, 100, 10000, ... only, layers of four              values  13 | grouping fails 0, order 0 of all | opposites True | higher level keeps its kind True | openness 1/100 = 0.010
+all sizes 1 to 26, blocks 1-2, 3-8, 9-26                   values  79 | grouping fails 0, order 0 of all | opposites True | higher level keeps its kind True | openness 16/35 = 0.457
+all sizes 1 to 24, blocks 1-4, 5-24                        values  73 | grouping fails 0, order 0 of all | opposites True | higher level keeps its kind True | openness 8/29 = 0.276
+all sizes 1 to 44, blocks 1-4, 5-44                        values 133 | grouping fails 0, order 0 of all | opposites True | higher level keeps its kind True | openness 8/49 = 0.163

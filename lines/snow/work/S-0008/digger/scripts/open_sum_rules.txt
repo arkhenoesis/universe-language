@@ -1,0 +1,12 @@
+kinds 3
+  M: two kinds, same parity              triples   2268  sets differ      0  sets even disjoint     0  first: None
+  M': two kinds, any size to the total   triples   2268  sets differ      0  sets even disjoint     0  first: None
+  all kinds, same parity                 triples   2268  sets differ      0  sets even disjoint     0  first: None
+  all kinds, difference to total         triples   2268  sets differ    768  sets even disjoint     0  first: ((0, 1), (0, 1), (1, 1), [(None, 0)])
+  pleccative, one answer                 triples   2268  sets differ    384  sets even disjoint   384  first: ((0, 1), (1, 1), (2, 1), [(0, 1), (2, 1)])
+kinds 4
+  M: two kinds, same parity              triples   5376  sets differ      0  sets even disjoint     0  first: None
+  M': two kinds, any size to the total   triples   5376  sets differ      0  sets even disjoint     0  first: None
+  all kinds, same parity                 triples   5376  sets differ      0  sets even disjoint     0  first: None
+  all kinds, difference to total         triples   5376  sets differ   1536  sets even disjoint     0  first: ((0, 1), (0, 1), (1, 1), [(None, 0)])
+  pleccative, one answer                 triples   5376  sets differ   1536  sets even disjoint  1536  first: ((0, 1), (1, 1), (2, 1), [(0, 1), (2, 1)])

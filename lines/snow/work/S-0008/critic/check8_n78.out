@@ -1,0 +1,21 @@
+1. A = x, B = 1/2 + 1/(2x), C = d x^2/(x-1+d): exact weights on 1, A, B, C, AA, BB, CC
+   d = 1/10 [['1/2', '1/2', '0', '0', '0', '0', '0'], ['0', '0', '0', '9/10', '1/10', '0', '0'], ['0', '-1/18', '0', '19/18', '0', '0', '0']]
+   d = 1/1000000 [['1/2', '1/2', '0', '0', '0', '0', '0'], ['0', '0', '0', '999999/1000000', '1/1000000', '0', '0'], ['0', '-1/1999998', '0', '1999999/1999998', '0', '0', '0']]
+2. A with one pole. Largest common weight of 0 in two products when negative weights down to -tol are allowed
+   places real         tol 1e-01 0 in AB and AC | best 1.94e-01 cond 9e+02 (3 starts)
+   places real         tol 1e-01 0 in AB and BC | best 2.28e-01 cond 9e+02 (4 starts)
+   places real         tol 1e-02 0 in AB and AC | best 9.00e-03 cond 2e+08 (2 starts)
+   places real         tol 1e-02 0 in AB and BC | best 2.04e-02 cond 2e+05 (4 starts)
+   places real         tol 1e-03 0 in AB and AC | best -9.00e+00 cond 0e+00 (2 starts)
+   places real         tol 1e-03 0 in AB and BC | best 2.00e-03 cond 9e+06 (3 starts)
+   places real         tol 1e-05 0 in AB and AC | best -9.00e+00 cond 0e+00 (3 starts)
+   places real         tol 1e-05 0 in AB and BC | best -9.00e+00 cond 0e+00 (4 starts)
+   places complex pair tol 1e-01 0 in AB and AC | best 5.59e-02 cond 4e+04 (2 starts)
+   places complex pair tol 1e-01 0 in AB and BC | best -9.00e+00 cond 0e+00 (2 starts)
+   places complex pair tol 1e-02 0 in AB and AC | best -9.00e+00 cond 0e+00 (4 starts)
+   places complex pair tol 1e-02 0 in AB and BC | best -9.00e+00 cond 0e+00 (5 starts)
+   places complex pair tol 1e-03 0 in AB and AC | best -9.00e+00 cond 0e+00 (5 starts)
+   places complex pair tol 1e-03 0 in AB and BC | best -9.00e+00 cond 0e+00 (4 starts)
+   places complex pair tol 1e-05 0 in AB and AC | best -9.00e+00 cond 0e+00 (4 starts)
+   places complex pair tol 1e-05 0 in AB and BC | best -9.00e+00 cond 0e+00 (3 starts)
+3. spectral radius of the rewriting step, 200 random weight lists, size 6: at most 0.8423 (< 1 means: inverse = sum of powers >= 0)

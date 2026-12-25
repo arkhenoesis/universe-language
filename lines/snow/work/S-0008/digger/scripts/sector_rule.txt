@@ -1,0 +1,3 @@
+equal kinds add to one value: True
+ratios s/r at which a_r and b_s can cancel: from 0.714 to 2.000
+triples 5832 | the two groupings differ 3750 | have nothing in common 0 | first ((0, 1), (0, 1), (1, 2), [(1, 1)])

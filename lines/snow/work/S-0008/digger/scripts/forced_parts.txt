@@ -1,0 +1,13 @@
+a1 + b1 with 0 and answers of size 1 only: possible up to 6
+a1 + b1 with 0 and answers of size 2 only: possible up to 6
+a1 + b1 = {0} only: impossible (totals <= 3)
+interchangeable kinds, 0 in a3 + b1: FORCED at totals <= 4 8s
+interchangeable kinds, 0 in a4 + b2: FORCED at totals <= 6 11s
+interchangeable kinds, 0 in a5 + b1: FORCED at totals <= 6 14s
+interchangeable kinds, 0 in a5 + b3: FORCED at totals <= 8 27s
+interchangeable kinds, 0 in a6 + b2: FORCED at totals <= 8 36s
+interchangeable kinds, 0 in a7 + b1: FORCED at totals <= 8 55s
+kinds may differ, 0 in a3 + b1: not forced at totals <= 4 55s
+kinds may differ, 0 in a3 + b1: not forced at totals <= 5 55s
+kinds may differ, 0 in a3 + b1: not forced at totals <= 6 57s
+kinds may differ, 0 in a4 + b2: not forced at totals <= 6 58s

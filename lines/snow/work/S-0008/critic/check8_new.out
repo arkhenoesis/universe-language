@@ -1,0 +1,3 @@
+1. AB = 9/10 AA + 1/20 BB + 1/20: grouping fails 0 of 2197 | least weight > 0: True | rows add to 1: True | charge 9, 8 kept on average: True | 0 in A^n B^n, n = 1..6: True
+2. grid points: equal kinds add their whole sizes: True | kinds seen: 48 | one answer each, so openness 0
+3. N4 against the tables: [(3, '1/3', '2/3'), (4, '1/2', '3/4'), (5, '3/5', '4/5'), (6, '2/3', '5/6'), (7, '5/7', '6/7'), (8, '3/4', '7/8')]
