@@ -1,0 +1,1 @@
+seed 351 | core 17 other 40 | drawn [('clm-2bb69sah', 'other'), ('clm-eehfpgrz', 'other'), ('clm-mjdq7u2u', 'other'), ('clm-22grcasj', 'other'), ('clm-fxaxkwaj', 'other'), ('clm-tw5zhaub', 'other'), ('clm-hmmwgm7j', 'other'), ('clm-vbre6y72', 'other'), ('clm-hf789bd9', 'other'), ('clm-54b94a5h', 'other')]

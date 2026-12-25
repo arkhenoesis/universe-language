@@ -1,0 +1,33 @@
+1 clm-uhpjbew9
+  w 0.5: D = w - 1/2 = 0.00; border eta_c^2 = 1/2 + D = 0.50 = w
+  w 0.6: D = w - 1/2 = 0.10; border eta_c^2 = 1/2 + D = 0.60 = w
+  w 0.75: D = w - 1/2 = 0.25; border eta_c^2 = 1/2 + D = 0.75 = w
+  w 0.9: D = w - 1/2 = 0.40; border eta_c^2 = 1/2 + D = 0.90 = w
+  w 1: D = w - 1/2 = 0.50; border eta_c^2 = 1/2 + D = 1.00 = w
+2 clm-dxap27tk
+  17 percent = 15/88: allowed 16.5 to 17.5, calculated 17.05 -> fits | sharp
+  5 percent = 5/98: allowed 4.5 to 5.5, calculated 5.102 -> fits | sharp
+  p = 0.008, Fisher, two sides: allowed 0.0075 to 0.0085, calculated 0.009633 -> DOES NOT FIT | sharp
+  p = 0.008, Fisher, one side: allowed 0.0075 to 0.0085, calculated 0.007952 -> fits | sharp
+  p = 0.008, normal, two sides: allowed 0.0075 to 0.0085, calculated 0.008659 -> DOES NOT FIT | sharp
+  p = 0.008, normal, corrected, two sides: allowed 0.0075 to 0.0085, calculated 0.01693 -> DOES NOT FIT | blunt
+  p = 0.008, normal, one side: allowed 0.0075 to 0.0085, calculated 0.004329 -> DOES NOT FIT | sharp
+3 clm-983pdy2n: no formula and no errors on the page -> not testable. Beside the rule: if the shift goes like a^2 x memory,
+  0.18^2 x 300 = 9.72 | 0.55^2 x 30 = 9.08 | at 3 s a = 1.8 (above 1: no limit)
+4 clm-zatqhs3w
+  2.5e-4 = 7.8e-4 less 0.5 dex: allowed 0.000245 to 0.000255, calculated 0.0002467 -> fits | sharp
+  2.5e-3 = 7.8e-4 plus 0.5 dex: allowed 0.00245 to 0.00255, calculated 0.002467 -> fits | sharp
+  2.0e-4 = 6.2e-5 plus 0.5 dex: allowed 0.000195 to 0.000205, calculated 0.0001961 -> fits | sharp
+  f2/fs = (1-0)/(1-3/4), couplings 0 and 3/4: allowed 3.8 to 4.217, calculated 4 -> fits | sharp
+  title: below about 1e-3: allowed 0 to 0.0011, calculated 0.00078 -> fits | blunt
+  bound for every range not below the one for long ranges: allowed 4.75e-05 to 9, calculated 6.2e-05 -> fits | blunt
+  beside the rule (Cassini gamma - 1 = 2.1 +- 2.3 e-5, from memory, not on the page): fs = (z x 2.3 - 2.1)/2 e-5 = {1.645: 0.84, 1.96: 1.2, 2: 1.25} page: 1.2
+5 clm-vfgqq3y5
+  r -4: lower -1.828 upper 0.250 ok
+  r -2: lower -0.414 upper 0.500 ok
+  r -1: lower 0.000 upper 0.707 ok
+  r 0: lower 0.293 upper 1.000 ok
+  r 1: lower 0.500 upper 1.414 ok
+  r 2: lower 0.646 upper 2.000 ok
+  r 4: lower 0.823 upper 4.000 ok
+  r = 0 at k = (N - S)/2: half of the known N - S. With k or 4k instead of 2k: all, or a quarter -> sharp

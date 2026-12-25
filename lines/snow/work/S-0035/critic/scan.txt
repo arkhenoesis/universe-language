@@ -1,0 +1,8 @@
+pages 879 {'share pair': 92, 'share tested': 3, 'share fits': 1, 'share misses': 2, 'range': 7, 'sigma': 2}
+pages with a link this program can test: 12
+SIGMA | clm-8c9gdyh6 | 786.0/78.0=10.08 not 4.5 |  | on denies. The DESI quasar redshift dipole alone disfavours 786 +- 78 km/s at 4.5 sigma; conclusion unchanged. ## Scope Publish
+SIGMA | clm-qq447zj3 | 365.0/51.0=7.16 not 4.6 |  |  the DESI quasar redshift dipole 358 +- 55 km/s, combine to 365 +- 51 and disfavour it at 4.6 sigma. ## Scope Published values, Gaussian er
+SHARE | clm-jkn8rfjt | 2/3=66.67% | ['23'] | s is uncertain by 11.8-23%. Since d beta = -(2/3) dM/M, a useful anchor needs dM/M of at most
+RANGE | clm-z4ymhgf5 | 2019 (0.027 to 0.028) |  | oined by any cable, look alike minute by minute in 2018 and 2019 (0.027 to 0.028) and a look at two successive minutes sh
+SHARE | clm-a8mcdktf | 9/20=45.00% | ['10', '20'] | rs in all trials at 10 percent and in 15 and 9 of 20 trials at 20 percent. For 31 channel records
+RANGE | clm-ddqnr7k6 | 2026 (93–96% |  | 28 and a conditional 82.8% heralding figure. Grayson et al. 2026 (93–96% SNSPDs) test HOM with successive pulses

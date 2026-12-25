@@ -1,0 +1,21 @@
+TEN DRAWN
+2bb69sah: post-swap fid 0.86237275 (0.862) link fid 0.9277016766247521 (0.928); needs F=(1+3v)/4, not printed
+tw5zhaub: Planck/reduced = sqrt(8 pi) 5.0132565492620005 6.4/that 1.2766152972845848 (1.3)
+hf789bd9: 1.1+1.645*.4 1.758 (1.8); two-sided 1.8840000000000001 ; distance from zero 2.75 errors
+vbre6y72: at 45 deg 0.9101797211244548 0.9101797211244547 (0.910); the angle is not printed
+CORE 17
+4zc8zrh9: chi2 sf(4.50,6) 0.6093392669982781 (0.61)
+td5uzca5: -ln(.539)/99 0.006242825334072119 with 1.645 err 0.006398152286385646 1.96 0.006428170169104409 (0.0064)
+ahgnp3jg: sqrt(7.6605/6sqrt2) 0.9501571358885458 (0.9502)
+5etcvs9c: 0 of 5 limit 0.4507197283469412 (45 percent)
+7r3kva29:  1.2906101353138129 (1.29)
+gm7mcakq:  [0.7071, 0.63, 0.5946]
+bz62s7n6: (18+6)/2 12
+bw79ry4v:  -3.7 6.1000000000000005 (-3.7, 6.1); sum of weights 1.0
+rg3ge7rj: |x|^p, p=2.01, three equal parts 0.0027366040731611196 two 0.0017257340859231363 (0.3 percent)
+93qktk6e: exp((28.4-12.5)/2) 2835.574950474508 widest rounding 2980.9579870417283 (7,700)
+s5ce7tdu: L from L^-3=7e-6 52.27579585747101
+BESIDE THE POOL, found by scan.py
+qq447zj3: weighted mean 361.5 +- 51.1 allowed 360.9 to 362.1 (365 +- 51); sigma against 786 +- 78: with 365 4.52 with that mean 4.55 (4.6)
+  sigma with 365, all roundings 4.47 to 4.56
+8c9gdyh6: 786 +- 78 against 358 +- 55 4.48 (4.5)

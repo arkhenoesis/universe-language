@@ -1,0 +1,24 @@
+claims 879 | core 71 | not corrected 66 | not on the list of repairs 47 | at least 4 numbers 22
+seed 35
+01 clm-uhpjbew9 numbers 21   <- trial
+02 clm-dxap27tk numbers 7   <- trial
+03 clm-983pdy2n numbers 8   <- trial
+04 clm-zatqhs3w numbers 23   <- trial
+05 clm-vfgqq3y5 numbers 7   <- trial
+06 clm-c5s97wvy numbers 4
+07 clm-j9hfj6gk numbers 6
+08 clm-zg5bkxxs numbers 6
+09 clm-td5uzca5 numbers 9
+10 clm-4zc8zrh9 numbers 7
+11 clm-exavkdwc numbers 10
+12 clm-c3zuj24g numbers 12
+13 clm-rg3ge7rj numbers 9
+14 clm-ahgnp3jg numbers 11
+15 clm-5etcvs9c numbers 12
+16 clm-7r3kva29 numbers 7
+17 clm-gm7mcakq numbers 15
+18 clm-s5ce7tdu numbers 5
+19 clm-v5u7qxug numbers 8
+20 clm-93qktk6e numbers 13
+21 clm-bz62s7n6 numbers 8
+22 clm-bw79ry4v numbers 15

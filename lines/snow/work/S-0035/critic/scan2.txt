@@ -1,0 +1,3 @@
+CHI clm-4zc8zrh9 G 4.50 for 6, chance 0.61 0.6093
+written equations tested 6 on pages 5 | chi pages 1
+clm-8rq5u8mp | pi - 1 = 0.1447 | 2.14159 vs 0.1447 |  axes, 0.0884 for 4, 0.1353 for 12, tending to ln pi - 1 = 0.1447. For x, y, z it is zero, for 

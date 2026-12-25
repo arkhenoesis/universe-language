@@ -1,0 +1,3 @@
+65 pages written: 17 core, 40 others, 8 with one changed number (4 small, 4 large)
+sha256 of the key with the planted faults (salted): 0012a14092b414cd9760f3e329ddcb7c98ec0cb7a8737b6606a5e5d2bd0779ab
+sha256 of the program that planted them: 0628b5515ed6d0e5fd1a2d010117c72aec89cb3380560f1b9a6bfcd7ce989476
