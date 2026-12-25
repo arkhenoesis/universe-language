@@ -15,7 +15,7 @@ Read this first, then [STRATEGY.md](STRATEGY.md), then the last record. The owne
 | [S-0007](S-0007/record.md) | Does the bound survive a magnetic field if the leads are swapped? | done | no, in neither direction; uneven Hall resistance can fool a measurement in a field, also after averaging the resistances; finding `uneven-hall-resistance-fools-the-averaged-value` |
 | [S-0008](S-0008/record.md) | What must a sum leave open so that three signs can live with free grouping? | done; findings `three-signs-need-sums-that-are-wide-open` and `with-odds-three-signs-cannot-all-cancel` | lists of answers: possible, but some sums must be wide open; with chances: exactly three kinds cannot all cancel if no answer is larger than the total; beside ordinary plus and minus a third sign swallows both and never cancels |
 | [S-0009](S-0009/record.md) | Is there one law for any number of contacts, with S-0006 as the case of four? | done; proof read by two critics; blind rebuild found no break | yes: conductance at least m gives a table exp(pi m d_ij) with exactly one positive eigenvalue, for contacts anywhere on a sheet without holes; finding `many-contacts-on-a-sheet-obey-one-law` |
-| S-0010 | Proposed: how long can an imperfect balance hide something from watchers inside, and what must they measure to uncover it? | idea page and search; the gate waits for the owner's word on the direction | - |
+| S-0010 | Two proposals. (a) Is the near zero of G and C on one strand of bacterial DNA kept, or does it just happen? ([page](S-0010/creative/account_or_habit.md), can be refuted by public data; **nobody opens data or plots of skew against arm length before the lock**). (b) How long can an imperfect balance hide something from watchers inside? | (a) digger searches first; (b) idea page asked. The gate waits for the owner's word on the direction | - |
 
 ## Who does what now
 
@@ -24,8 +24,8 @@ The new roles are in force ([STRATEGY.md](STRATEGY.md)). The evaluation of the s
 | Role | Task |
 | --- | --- |
 | Main worker | S-0010/worker/idea.md: how long can an imperfect balance hide something from watchers inside, and what must they measure? One page for the gate |
-| Creative researcher | free choice, by its own intuition, also outside the subject; only very light scripts |
-| Digger | S-0010/digger: is the question of the worker already answered? |
+| Creative researcher | free choice, by its own intuition, also outside the subject; only very light scripts. Last: the DNA question with its rivals |
+| Digger | first S-0010/digger/prior_art_dna_zero.md, then the hiding time |
 | Critic (one; the agent called critic2) | rests until the idea page is there |
 
 ## For a new session

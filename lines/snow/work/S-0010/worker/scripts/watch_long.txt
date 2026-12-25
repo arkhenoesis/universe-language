@@ -1,0 +1,9 @@
+four rings of three: least distance 0.577, curvatures [-0.    1.12  1.12  1.12  1.12  1.12  1.12  3.6   3.6   3.6   4.32  4.32]
+start of the digger: least distance 0.079, curvatures from -0.00 to 47.50
+h after rounds [1, 3, 10, 30, 100]
+mass 0e+00 error 1e-04: 9.3e-03 2.6e-02 8.5e-02 2.6e-01 8.4e-01   (6 s)
+mass 1e-05 error 1e-04: 9.3e-03 2.5e-02 8.0e-02 1.6e-01 5.9e-02   (6 s)
+mass 1e-04 error 1e-04: 9.3e-03 2.4e-02 4.9e-02 1.7e-02 4.0e-02   (8 s)
+mass 1e-03 error 1e-04: 8.9e-03 1.6e-02 6.7e-03 1.3e-02 1.8e-02   (11 s)
+mass 1e-03 error 1e-05: 8.9e-04 1.6e-03 6.7e-04 1.3e-03 1.8e-03   (11 s)
+mass 3e-03 error 1e-05: 8.0e-04 8.5e-04 7.8e-04 1.3e-03 2.7e+00   (14 s)
