@@ -1,0 +1,18 @@
+real 2x2                           k=12.8571 starts= 200 F=  9.00000 P=0.50000 F-kP= 2.571429 7F-90P: here  18.00000, best of all starts 18.000000 hits=159 cpu=18s
+real 3x3                           k=12.8571 starts= 200 F=  9.00000 P=0.50000 F-kP= 2.571429 7F-90P: here  18.00000, best of all starts 18.000000 hits=130 cpu=52s
+real 4x4                           k=12.8571 starts= 200 F=  9.00000 P=0.50000 F-kP= 2.571429 7F-90P: here  18.00000, best of all starts 18.000000 hits=119 cpu=133s
+real 2x4                           k=12.8571 starts= 100 F=  9.00000 P=0.50000 F-kP= 2.571429 7F-90P: here  18.00000, best of all starts 18.000000 hits= 63 cpu=19s
+real 3x4                           k=12.8571 starts= 100 F=  9.00000 P=0.50000 F-kP= 2.571429 7F-90P: here  18.00000, best of all starts 18.000000 hits= 62 cpu=39s
+real 2x2                           k= 6.0000 starts= 100 F= 14.48528 P=1.00000 F-kP= 8.485281 7F-90P: here  11.39697, best of all starts 11.396970 hits= 38 cpu=11s
+real 2x2                           k= 9.0000 starts= 100 F= 14.48528 P=1.00000 F-kP= 5.485281 7F-90P: here  11.39697, best of all starts 18.000000 hits= 22 cpu=11s
+real 2x2                           k=11.3900 starts= 100 F=  9.00000 P=0.50000 F-kP= 3.305000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 73 cpu=10s
+real 2x2                           k=15.0000 starts= 100 F=  9.00000 P=0.50000 F-kP= 1.500000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 78 cpu=10s
+real 3x3                           k= 6.0000 starts= 100 F= 14.48528 P=1.00000 F-kP= 8.485281 7F-90P: here  11.39697, best of all starts 11.396970 hits= 58 cpu=26s
+real 3x3                           k= 9.0000 starts= 100 F= 14.48528 P=1.00000 F-kP= 5.485281 7F-90P: here  11.39697, best of all starts 18.000000 hits= 41 cpu=26s
+real 3x3                           k=11.3900 starts= 100 F=  9.00000 P=0.50000 F-kP= 3.305000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 64 cpu=25s
+real 3x3                           k=15.0000 starts= 100 F=  9.00000 P=0.50000 F-kP= 1.500000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 69 cpu=25s
+real 4x4                           k= 6.0000 starts= 100 F= 14.69694 P=1.00000 F-kP= 8.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits=  4 cpu=62s
+real 4x4                           k= 9.0000 starts= 100 F= 14.69694 P=1.00000 F-kP= 5.696938 7F-90P: here  12.87857, best of all starts 18.000000 hits=  5 cpu=61s
+real 4x4                           k=11.3900 starts= 100 F= 14.69694 P=1.00000 F-kP= 3.306938 7F-90P: here  12.87857, best of all starts 18.000000 hits=  1 cpu=63s
+real 4x4                           k=15.0000 starts= 100 F=  9.00000 P=0.50000 F-kP= 1.500000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 68 cpu=62s
+real 5x5                           k=12.8571 starts=  40 F=  9.00000 P=0.50000 F-kP= 2.571429 7F-90P: here  18.00000, best of all starts 18.000000 hits= 22 cpu=65s

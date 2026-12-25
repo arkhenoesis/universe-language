@@ -1,0 +1,45 @@
+best real start, B never fails: F= 14.696938456699055
+flag model + noise 0.003           k= 6.0000 starts=  25 F=  9.00162 P=0.50027 F-kP= 6.000000 7F-90P: here  17.98702, best of all starts 17.990111 hits= 25 cpu=19s
+flag model + noise 0.01            k= 6.0000 starts=  25 F= 14.69694 P=1.00000 F-kP= 8.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=18s
+flag model + noise 0.03            k= 6.0000 starts=  25 F= 14.69694 P=1.00000 F-kP= 8.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=18s
+flag model + noise 0.1             k= 6.0000 starts=  25 F= 14.69694 P=1.00000 F-kP= 8.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=18s
+flag model + noise 0.003           k= 9.0000 starts=  25 F=  9.00000 P=0.50000 F-kP= 4.500000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=17s
+flag model + noise 0.01            k= 9.0000 starts=  25 F=  9.00000 P=0.50000 F-kP= 4.500000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=17s
+flag model + noise 0.03            k= 9.0000 starts=  25 F=  9.00000 P=0.50000 F-kP= 4.500000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=17s
+flag model + noise 0.1             k= 9.0000 starts=  25 F=  9.00000 P=0.50000 F-kP= 4.500000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=17s
+flag model + noise 0.003           k=11.3900 starts=  25 F=  9.00000 P=0.50000 F-kP= 3.305000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=17s
+flag model + noise 0.01            k=11.3900 starts=  25 F=  9.00000 P=0.50000 F-kP= 3.305000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=16s
+flag model + noise 0.03            k=11.3900 starts=  25 F=  9.00000 P=0.50000 F-kP= 3.305000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=16s
+flag model + noise 0.1             k=11.3900 starts=  25 F=  9.00000 P=0.50000 F-kP= 3.305000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=16s
+flag model + noise 0.003           k=12.0000 starts=  25 F=  9.00000 P=0.50000 F-kP= 3.000000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=16s
+flag model + noise 0.01            k=12.0000 starts=  25 F=  9.00000 P=0.50000 F-kP= 3.000000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=16s
+flag model + noise 0.03            k=12.0000 starts=  25 F=  9.00000 P=0.50000 F-kP= 3.000000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=16s
+flag model + noise 0.1             k=12.0000 starts=  25 F=  9.00000 P=0.50000 F-kP= 3.000000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=16s
+flag model + noise 0.003           k=12.8571 starts=  25 F=  9.00000 P=0.50000 F-kP= 2.571429 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=16s
+flag model + noise 0.01            k=12.8571 starts=  25 F=  9.00000 P=0.50000 F-kP= 2.571429 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=16s
+flag model + noise 0.03            k=12.8571 starts=  25 F=  9.00000 P=0.50000 F-kP= 2.571429 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=16s
+flag model + noise 0.1             k=12.8571 starts=  25 F=  9.00000 P=0.50000 F-kP= 2.571429 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=16s
+flag model + noise 0.003           k=13.5000 starts=  25 F=  9.00000 P=0.50000 F-kP= 2.250000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=16s
+flag model + noise 0.01            k=13.5000 starts=  25 F=  9.00000 P=0.50000 F-kP= 2.250000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=16s
+flag model + noise 0.03            k=13.5000 starts=  25 F=  9.00000 P=0.50000 F-kP= 2.250000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=16s
+flag model + noise 0.1             k=13.5000 starts=  25 F=  9.00000 P=0.50000 F-kP= 2.250000 7F-90P: here  18.00000, best of all starts 18.000000 hits= 25 cpu=17s
+best no-fail model + noise 0.003   k= 9.0000 starts=  25 F= 14.69694 P=1.00000 F-kP= 5.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=16s
+best no-fail model + noise 0.01    k= 9.0000 starts=  25 F= 14.69694 P=1.00000 F-kP= 5.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=16s
+best no-fail model + noise 0.03    k= 9.0000 starts=  25 F= 14.69694 P=1.00000 F-kP= 5.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=16s
+best no-fail model + noise 0.1     k= 9.0000 starts=  25 F= 14.69694 P=1.00000 F-kP= 5.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=17s
+best no-fail model + noise 0.003   k=11.0000 starts=  25 F= 14.69694 P=1.00000 F-kP= 3.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=16s
+best no-fail model + noise 0.01    k=11.0000 starts=  25 F= 14.69694 P=1.00000 F-kP= 3.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=16s
+best no-fail model + noise 0.03    k=11.0000 starts=  25 F= 14.69694 P=1.00000 F-kP= 3.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=16s
+best no-fail model + noise 0.1     k=11.0000 starts=  25 F= 14.69694 P=1.00000 F-kP= 3.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=17s
+best no-fail model + noise 0.003   k=11.3900 starts=  25 F= 14.69694 P=1.00000 F-kP= 3.306938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=16s
+best no-fail model + noise 0.01    k=11.3900 starts=  25 F= 14.69694 P=1.00000 F-kP= 3.306938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=16s
+best no-fail model + noise 0.03    k=11.3900 starts=  25 F= 14.69694 P=1.00000 F-kP= 3.306938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=16s
+best no-fail model + noise 0.1     k=11.3900 starts=  25 F= 14.69694 P=1.00000 F-kP= 3.306938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=17s
+best no-fail model + noise 0.003   k=12.0000 starts=  25 F= 14.69694 P=1.00000 F-kP= 2.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=16s
+best no-fail model + noise 0.01    k=12.0000 starts=  25 F= 14.69694 P=1.00000 F-kP= 2.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=16s
+best no-fail model + noise 0.03    k=12.0000 starts=  25 F= 14.69694 P=1.00000 F-kP= 2.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=16s
+best no-fail model + noise 0.1     k=12.0000 starts=  25 F= 14.69694 P=1.00000 F-kP= 2.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=17s
+best no-fail model + noise 0.003   k=12.8571 starts=  25 F= 14.69694 P=1.00000 F-kP= 1.839796 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=16s
+best no-fail model + noise 0.01    k=12.8571 starts=  25 F= 14.69694 P=1.00000 F-kP= 1.839796 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=16s
+best no-fail model + noise 0.03    k=12.8571 starts=  25 F= 14.69694 P=1.00000 F-kP= 1.839796 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=16s
+best no-fail model + noise 0.1     k=12.8571 starts=  25 F= 14.69694 P=1.00000 F-kP= 1.839796 7F-90P: here  12.87857, best of all starts 12.878569 hits= 25 cpu=15s

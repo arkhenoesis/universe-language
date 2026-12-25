@@ -1,0 +1,9 @@
+real d=2 starts=80 m=12.8571: best F-m*P=2.57143 at P_acc=0.5000 F=9.0000; 18/7=2.57143
+real d=2 starts=80 m=0.0000: best F-m*P=14.48528 at P_acc=1.0000 F=14.4853; 18/7=2.57143
+real d=2 starts=80 m=6.0000: best F-m*P=8.48528 at P_acc=1.0000 F=14.4853; 18/7=2.57143
+real d=2 starts=80 m=9.6969: best F-m*P=4.78834 at P_acc=1.0000 F=14.4853; 18/7=2.57143
+real d=4 starts=8 m=12.8571: best F-m*P=2.57143 at P_acc=0.5000 F=9.0000; 18/7=2.57143
+real d=4 starts=8 m=0.0000: best F-m*P=14.48528 at P_acc=1.0000 F=14.4853; 18/7=2.57143
+real d=3 starts=12 m=12.8571: best F-m*P=2.57143 at P_acc=0.5000 F=9.0000; 18/7=2.57143
+real d=3 starts=12 m=0.0000: best F-m*P=14.48528 at P_acc=1.0000 F=14.4853; 18/7=2.57143
+complex d=2 starts=25 m=12.8571: best F-m*P=5.14286 at P_acc=1.0000 F=18.0000; 18/7=2.57143

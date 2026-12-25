@@ -1,0 +1,16 @@
+classical: A=C=+1, B says 0 for odd eta and fails for even eta                 F=  9.0000 P= 0.5000 7F=  63.000 90P+18=  63.000 excess=   0.000
+flag model, P_acc as mean over eta                                             F=  9.0000 P= 0.5000 7F=  63.000 90P+18=  63.000 excess=  -0.000
+-- P_acc read off from one setting eta only
+classical model above, P_acc read at an even eta                               F=  9.0000 P= 0.0000 7F=  63.000 90P+18=  18.000 excess=  45.000
+-- B always answers Bell outcomes; A fails for x=1
+A's failures not in P (P = B did not fail)                                     F= 12.0000 P= 1.0000 7F=  84.000 90P+18= 108.000 excess= -24.000
+A's failures in P (P = nobody failed)                                          F= 12.0000 P= 0.6667 7F=  84.000 90P+18=  78.000 excess=   6.000
+A and C both silent for setting 1, P = nobody failed                           F=  8.0000 P= 0.4444 7F=  56.000 90P+18=  58.000 excess=  -2.000
+-- sources entangled with each other
+real, flags of all four shares in one joint state                              F= 18.0000 P= 1.0000 7F= 126.000 90P+18= 108.000 excess=  18.000
+-- score divided by P_acc: F/P = 18.0 against real bound without failures 14.6969
+A, B, C may all fail, P = nobody failed, real (1, 1): starts=200 largest 7F-90P=24.000000 hits=90
+A, B, C may all fail, P = nobody failed, real (2, 2): starts=60 largest 7F-90P=24.000000 hits=18
+A, B, C may all fail, P = nobody failed, real (3, 3): starts=30 largest 7F-90P=24.000000 hits=6
+A, B, C may all fail, P = nobody failed, real (2, 4): starts=30 largest 7F-90P=24.000000 hits=8
+A, B, C may all fail, P = nobody failed, real (4, 4): starts=16 largest 7F-90P=24.000000 hits=1

@@ -2,6 +2,24 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0039: does the ground hold? (done, 25 December 2026)
+
+**Question.** Several of our pages rest on one calculation that nobody had checked. Is it right?
+
+**How.** One helper had to prove it, without seeing our proof. Another had to break it by computer.
+
+**Answer.** It holds. The proof worked again, the attack failed, and I followed the steps by hand.
+
+**What it says.** An experiment can show that quantum theory needs complex numbers, if its middle station catches each particle with a chance above 70.71 percent.
+
+**The page needs two small additions.** One of them: it asks for more than is needed.
+
+**Honest limit.** All helpers are the same kind of AI. The official grade does not rise.
+
+**Learned.** There is a list of claims that wait for such a check. We go on with it.
+
+[All of it](S-0039/record.md).
+
 ## S-0038: too little instead of too much (done, 25 December 2026)
 
 **Question.** We always looked for pages that say too much. Do some say too little?

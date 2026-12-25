@@ -1,0 +1,9 @@
+complex 2x2 no failed outcome      k= 0.0000 starts= 100 F= 18.00000 P=1.00000 F-kP=18.000000 7F-90P: here  36.00000, best of all starts 36.000000 hits= 25 cpu=24s
+complex 2x2                        k=12.8571 starts= 100 F= 18.00000 P=1.00000 F-kP= 5.142857 7F-90P: here  36.00000, best of all starts 36.000000 hits= 29 cpu=14s
+complex 3x3                        k=12.8571 starts= 100 F= 18.00000 P=1.00000 F-kP= 5.142857 7F-90P: here  36.00000, best of all starts 36.000000 hits= 15 cpu=44s
+real 2x2 no failed outcome         k= 0.0000 starts= 100 F= 14.48528 P=1.00000 F-kP=14.485281 7F-90P: here  11.39697, best of all starts 11.396970 hits= 42 cpu=11s
+real 3x3 no failed outcome         k= 0.0000 starts= 100 F= 14.48528 P=1.00000 F-kP=14.485281 7F-90P: here  11.39697, best of all starts 11.396970 hits= 68 cpu=25s
+real 4x4 no failed outcome         k= 0.0000 starts= 100 F= 14.69694 P=1.00000 F-kP=14.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits=  7 cpu=66s
+real 2x4 no failed outcome         k= 0.0000 starts= 100 F= 14.69694 P=1.00000 F-kP=14.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits=  4 cpu=18s
+real 3x4 no failed outcome         k= 0.0000 starts= 100 F= 14.69694 P=1.00000 F-kP=14.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits=  5 cpu=44s
+real 5x5 no failed outcome         k= 0.0000 starts= 100 F= 14.69694 P=1.00000 F-kP=14.696938 7F-90P: here  12.87857, best of all starts 12.878569 hits=  7 cpu=148s

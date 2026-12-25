@@ -34,6 +34,7 @@
 | clm-vbre6y72 (not core) | **number.** For general relativity the sum has the factor 4, not 2, in units of GM/(c²d) | "For one unit of gamma it is 2 Σ r^p sin pθ (GM/c²d), for GR twice that" | second reader, defender, lead (S-0035) |
 | clm-ahgnp3jg | **overtaken.** Title: "the bracket between is open". Closed since by another test | "...; another witness closes the bracket (clm-yw27zptm)" | main worker, checker, lead (S-0038) |
 | clm-34se6y4a, clm-jgyxguc6 (not core) | **overtaken.** Both call open what clm-yw27zptm has settled | "Answered: down to 0.7071, clm-yw27zptm" | checker, lead (S-0038) |
+| clm-8mjvjz5n (not core) | P_acc is the mean over six settings; with one setting the sentence is false. "Perfect" at A and C is not needed for the bound | see [the check](../../checks/loss-bound-proved-again.md) | rebuilder, critic, lead (S-0039) |
 
 To look at together with clm-j74b35b3: clm-5mchabqp and clm-pcztkm8w, which also read Cassini as one distance ([S-0023](../S-0023/record.md); calculated by the main worker, not attacked).
 
