@@ -1,0 +1,9 @@
+A. no noise: largest gap between the two halves over 40 sheets each
+ unevenness 0: best/worst conductance (median) 1; zero-field gap 4.0e-15; in field, averaged over +B and -B 2.0e-14; Hall gap 1.3e-14; median R_A/R_B 1.00
+ unevenness 0.5: best/worst conductance (median) 32.4; zero-field gap 3.6e-14; in field, averaged over +B and -B 2.5e-13; Hall gap 1.5e-13; median R_A/R_B 1.33
+ unevenness 1: best/worst conductance (median) 1.5e+03; zero-field gap 1.0e-12; in field, averaged over +B and -B 1.3e-11; Hall gap 2.4e-11; median R_A/R_B 2.14
+ unevenness 2: best/worst conductance (median) 1.44e+06; zero-field gap 6.2e-10; in field, averaged over +B and -B 6.3e-06; Hall gap 3.9e-06; median R_A/R_B 3.95
+B. with noise: share of sheets sent back by the 10 percent rule (200 each)
+ noise 0.01: even 0.000, very uneven 0.000, even with one bad reading (+30 percent) 1.000
+ noise 0.03: even 0.000, very uneven 0.000, even with one bad reading (+30 percent) 0.845
+ noise 0.05: even 0.030, very uneven 0.060, even with one bad reading (+30 percent) 0.730

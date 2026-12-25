@@ -28,7 +28,7 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: the search before the choice of S-0016.** Candidate: a push without an answer gives a hidden engine away ([dreamer](S-0015/creative/page.md), clue 1). First somebody reads arXiv 2507.07295 in full. The view back over S-0010 to S-0015: [LOOKBACK-3.md](LOOKBACK-3.md).
+**Now: S-0016, what can the evenness check of four-contact measurements not tell?** [First gate](S-0016/orchestrator/gate_1.md): the bare objection is right but small; a second form (the same check in a field of one direction does see an uneven Hall resistance) is being searched in print. The silent push rests: no clean push known for real yes/no switches. The view back over S-0010 to S-0015: [LOOKBACK-3.md](LOOKBACK-3.md).
 
 **Waits for the owner:** whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
 

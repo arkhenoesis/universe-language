@@ -1,0 +1,5 @@
+spread of the slope when nothing is there: 0.081; cut (5 percent, one side): 0.131
+planted slope 0.05 found in 0.144
+planted slope 0.1 found in 0.365
+planted slope 0.2 found in 0.791
+planted slope 0.3 found in 0.986

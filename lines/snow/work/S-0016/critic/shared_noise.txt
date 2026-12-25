@@ -1,0 +1,14 @@
+slope of the gap (in units of its scatter) on unevenness; mean of 200 worlds; share above the cut 0.131 of the worker
+ true scatter 0.02, noise varies 0.0: from the same readings 0.002 (0.00 above); from the true ground 0.000 (0.00 above); beyond 10 percent 0.000
+ true scatter 0.02, noise varies 1.0: from the same readings 0.258 (1.00 above); from the true ground -0.005 (0.00 above); beyond 10 percent 0.025
+ true scatter 0.02, noise varies 1.5: from the same readings 0.357 (1.00 above); from the true ground 0.001 (0.00 above); beyond 10 percent 0.076
+ true scatter 0.10, noise varies 0.0: from the same readings 0.004 (0.00 above); from the true ground 0.001 (0.00 above); beyond 10 percent 0.000
+ true scatter 0.10, noise varies 1.0: from the same readings 0.223 (0.99 above); from the true ground 0.002 (0.00 above); beyond 10 percent 0.024
+ true scatter 0.10, noise varies 1.5: from the same readings 0.322 (1.00 above); from the true ground 0.001 (0.00 above); beyond 10 percent 0.076
+ true scatter 0.30, noise varies 0.0: from the same readings -0.001 (0.00 above); from the true ground 0.003 (0.00 above); beyond 10 percent 0.000
+ true scatter 0.30, noise varies 1.0: from the same readings 0.140 (0.64 above); from the true ground -0.000 (0.00 above); beyond 10 percent 0.026
+ true scatter 0.30, noise varies 1.5: from the same readings 0.249 (1.00 above); from the true ground 0.004 (0.00 above); beyond 10 percent 0.075
+wrong factor needed for a gap of 10 percent, even square, else no noise: one of eight readings 1.44; both current directions wrong alike 1.22
+ +30 percent, noise 0.01 per reading: caught if one of eight is wrong 0.00, if both directions are wrong 1.00
+ +30 percent, noise 0.03 per reading: caught if one of eight is wrong 0.09, if both directions are wrong 0.94
+ +30 percent, noise 0.05 per reading: caught if one of eight is wrong 0.20, if both directions are wrong 0.83
