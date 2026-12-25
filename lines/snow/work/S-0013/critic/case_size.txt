@@ -1,0 +1,20 @@
+share of the toy eclipse, 2023: [0.35 0.49 0.45 0.28 0.51 0.21 0.35]  2024: [0.93 0.66 0.49 0.42 0.92 0.77 0.69]  median 0.49
+cases with cooling above 7 degrees (scaled from the toy): 3  below 5: 8  median 4.9
+error of the day without eclipse 0.0 deg, shared by one eclipse 0.00: uncertainty of middle ratio 0.055
+error of the day without eclipse 0.0 deg, shared by one eclipse 0.05: uncertainty of middle ratio 0.067
+error of the day without eclipse 0.0 deg, shared by one eclipse 0.10: uncertainty of middle ratio 0.097
+error of the day without eclipse 0.5 deg, shared by one eclipse 0.00: uncertainty of middle ratio 0.074
+error of the day without eclipse 0.5 deg, shared by one eclipse 0.05: uncertainty of middle ratio 0.085
+error of the day without eclipse 0.5 deg, shared by one eclipse 0.10: uncertainty of middle ratio 0.107
+error of the day without eclipse 1.0 deg, shared by one eclipse 0.00: uncertainty of middle ratio 0.112
+error of the day without eclipse 1.0 deg, shared by one eclipse 0.05: uncertainty of middle ratio 0.116
+error of the day without eclipse 1.0 deg, shared by one eclipse 0.10: uncertainty of middle ratio 0.135
+error of the day without eclipse 1.5 deg, shared by one eclipse 0.00: uncertainty of middle ratio 0.148
+error of the day without eclipse 1.5 deg, shared by one eclipse 0.05: uncertainty of middle ratio 0.154
+error of the day without eclipse 1.5 deg, shared by one eclipse 0.10: uncertainty of middle ratio 0.174
+uncertainty 0.02: chance that the true winner is clearly shown 98%
+uncertainty 0.03: chance that the true winner is clearly shown 80%
+uncertainty 0.05: chance that the true winner is clearly shown 44%
+uncertainty 0.07: chance that the true winner is clearly shown 28%
+uncertainty 0.10: chance that the true winner is clearly shown 19%
+uncertainty 0.11: chance that the true winner is clearly shown 17%

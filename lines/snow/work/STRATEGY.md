@@ -25,7 +25,7 @@ The main worker answers every clue of the dreamer in IDEAS.md: "yes", "later" or
 
 ## One question
 
-1. **Choice** by the main worker, one page. The critic attacks it. Owner's page.
+1. **Choice** by the main worker, one page. Begin with an open quarrel in print, where two sides give different numbers, and with public data; not with an idea that then looks for data (lesson of six stopped questions). The critic attacks it. Owner's page.
 2. **Search.**
 3. **Gate.** Go only if all are yes: a real measurement can answer it; a serious rival says something else; we do not know the answer; somebody outside would care; it can be done here. The lead decides and writes down why.
 4. **Plan** with trials on invented data, attack, **lock** (hash pushed). Then the data are opened once.

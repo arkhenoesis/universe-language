@@ -1,0 +1,12 @@
+world | drop | sunlight rule | sum rule | runs won by sum rule | foretold gap (sum/sunlight - 1)
+as_worker         -10.0 | 1.13 +- 0.11 | 0.99 +- 0.09 |  8 of 12 | 0.13
+air_mass_2K       -10.2 | 1.17 +- 0.20 | 1.00 +- 0.17 |  7 of 12 | 0.16
+air_mass_4K       -10.2 | 1.17 +- 0.21 | 0.93 +- 0.17 |  7 of 12 | 0.25
+stability          -8.8 | 1.11 +- 0.11 | 0.98 +- 0.10 |  7 of 12 | 0.14
+wet_cloudy_days   -10.0 | 1.12 +- 0.10 | 0.99 +- 0.09 |  9 of 12 | 0.13
+cold_clouds_3     -10.0 | 1.00 +- 0.10 | 0.88 +- 0.08 |  3 of 12 | 0.13
+air4_stab_wet      -9.1 | 1.15 +- 0.23 | 0.90 +- 0.17 |  7 of 12 | 0.27
+
+real	0m27.216s
+user	0m39.086s
+sys	0m0.324s

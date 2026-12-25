@@ -2,7 +2,11 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
-## S-0013: can clouds foretell an eclipse? (chosen by the main worker, 25 December 2026; being attacked)
+## S-0013: can clouds foretell an eclipse? (stopped at the gate, 25 December 2026)
+
+**Stopped.** The test could not have named the winner clearly, and specialists probably know the answer already. No eclipse data were opened. [Why](S-0013/record.md). The main worker is choosing again.
+
+*The page as it was:*
 
 **Question.** A weather station knows only clouds. Can it foretell how much the ground cools when the moon covers the sun? Clouds take sunlight but send heat back; the moon does not. We compare two rules: sunlight alone, or sunlight plus heat from the sky.
 

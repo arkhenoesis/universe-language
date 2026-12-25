@@ -18,16 +18,17 @@ Read this first, then [STRATEGY.md](STRATEGY.md), then the last record. The owne
 | [S-0010](S-0010/record.md) | Looking for a zero in nature that can be tested | done, negative: three questions dropped at the gate, no data opened | a zero looked at once does not tell whether it is kept; only a change that is followed can |
 | [S-0011](S-0011/record.md) | Can an engine hide behind a switch, from the record and from every push? (qst-tzx85afv) | done; attacked by the critic, conditions written in; finding `no-arrow-needs-balance-or-equal-products` | if the product of up and down rate differs in every hidden state, the record has an arrow exactly if something is driven; the arrow can be as small as one likes; corrects the wording of clm-bgghce3k |
 | [S-0012](S-0012/record.md) | A real switch shows no arrow in its record. What may we conclude? | closed at the gate, no data opened | very little without a bound on the speed of the hidden flips; a real channel with a known drive was silent |
+| [S-0013](S-0013/record.md) | Can clouds foretell an eclipse? | closed at the gate, no data opened | the design could not name the winner, and no specialist would defend the rival; lesson: begin with a quarrel in print |
 
 ## Who does what now
 
 **New way of working since S-0012** ([STRATEGY.md](STRATEGY.md)): the main worker holds the main line; fresh agents for each question; the work does not wait for the owner between questions.
 
-**Now: S-0013.** A fresh main worker chooses the next question: `S-0013/worker/choice.md`. Then the critic attacks the choice, then the page in [OWNER.md](OWNER.md). The options stand in [WHAT_NEXT.md](WHAT_NEXT.md) and [IDEAS.md](IDEAS.md).
+**Now: S-0014.** The main worker chooses again, this time beginning with an open quarrel in print and public data: `S-0014/worker/choice.md`. Then the critic, then the page in [OWNER.md](OWNER.md).
 
 **Nobody opens station records of the eclipses of 2023 and 2024, or the sealed file in S-0005, before a plan is locked.**
 
-Usage at the start of S-0013: 46 percent of the week (reset 27 December, 18:00 UTC).
+Usage at the start of S-0014: 47 percent of the week (S-0013: 46 to 47) (reset 27 December, 18:00 UTC).
 
 ## For a new session
 
