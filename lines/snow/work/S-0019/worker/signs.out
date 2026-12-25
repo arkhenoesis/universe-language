@@ -1,0 +1,10 @@
+real, 2 levels: sign tables 2, not nothing after two times 0, proper steps 2, expected 2
+real, 3 levels: sign tables 8, not nothing after two times 0, proper steps 4, expected 4
+real, 4 levels: sign tables 64, not nothing after two times 0, proper steps 8, expected 8
+real, 5 levels: sign tables 1024, not nothing after two times 0, proper steps 16, expected 16
+quaternions, step diag(1, i): place 12 goes from [1. 0. 0. 0.] after two times to [-1.  0.  0.  0.]
+ball of dimension 3: answer axis kept True, twice is nothing False
+ball of dimension 4: answer axis kept True, twice is nothing False
+ball of dimension 5: answer axis kept True, twice is nothing False
+ball of dimension 6: answer axis kept True, twice is nothing False
+ball of dimension 7: answer axis kept True, twice is nothing False

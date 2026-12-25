@@ -26,14 +26,15 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 | [S-0016](S-0016/record.md) | What can the evenness check of four-contact measurements not tell? | closed at the gate, no data opened | without a field the check is blind to unevenness (right, but small); with a field of one direction it sees some, in print since 2015 |
 | [S-0017](S-0017/record.md) | Can a blinding index of zero hide patients who found out? (one of ten ideas in a sieve) | closed at the gate, no results collected | yes by arithmetic, but only about 8 trials asked twice, and 15 were needed |
 | [S-0018](S-0018/record.md) | Attack on a core claim: can an influence that nobody sees always be imitated by dice? (clm-qd9bwk8k) | done; attacked by the critic; draft check `four-sectors-are-not-dice`, not ready | the main sentence held; the side sentence on superselection is false from four sectors on (known since 2005) |
+| [S-0019](S-0019/record.md) | Attack: does every step that no answer shows vanish in a real world when done twice? (clm-kmm94wtp) | done; attacked by the critic; three draft checks, not ready | true only for undoable steps; the word is lost on this page and on that of the core claim clm-s862emys; "twice" on the chips (clm-zheqcecr) is calculated, the conclusion stands |
 
 ## Who does what now
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: S-0019, one more attack** on a claim of the programme, since S-0018 gave a clear result. After S-0020 comes the next look back. The last one: [LOOKBACK-3.md](LOOKBACK-3.md).
+**Now: S-0020:** how often did a claim page lose a condition that its founding record has? (S-0019 found two such pages by accident.) Then the look back over S-0016 to S-0020. The last one: [LOOKBACK-3.md](LOOKBACK-3.md).
 
-**Waits for the owner:** how the check of S-0018 enters the record; whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
+**Waits for the owner:** how the checks of S-0018 and S-0019 enter the record; whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
 
 **Closed until a lock:** the quake lists of New Zealand and Alaska, all years, and of California after March 2022.
 

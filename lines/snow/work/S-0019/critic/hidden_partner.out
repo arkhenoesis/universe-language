@@ -1,0 +1,11 @@
+A  look and forget on 'both', once and twice, place 12: 0.0 0.0
+B  factor 0.9: way back on paper turns 'both' into a table with smallest chance -0.0556 (below 0: no state)
+C  real and undoable on both together: True
+   answer 1 of the thing moves by 0.0
+   answer 2 of the thing moves by 0.0
+   partner sharp : place 12 of the thing before, once, twice: [0.5, 0.0, -0.5] | pair is back after two times: False
+   partner unknown : place 12 of the thing before, once, twice: [0.5, 0.0, -0.5] | pair is back after two times: False
+D  n levels, positive steps, answers spared. Largest size any other place can get in the image of 'i and j' (bound by positivity):
+   2 levels: own place at most 1.000, any other place at most 0.000 (grid of test states, so an upper bound)
+   3 levels: own place at most 1.000, any other place at most 0.000 (grid of test states, so an upper bound)
+   4 levels: own place at most 1.000, any other place at most 0.000 (grid of test states, so an upper bound)

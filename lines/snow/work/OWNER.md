@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0019: one missing word (done, 25 December 2026)
+
+**Question.** The programme says: in a world with ordinary numbers, every change that no answer shows is gone after doing it twice. This is one reason why nature needs complex numbers. Is it right?
+
+**Answer.** Only for changes that can be undone. Look and forget: no answer changes, but something is lost for good. The old record has the word "undoable". The public page lost it, and so did the page of one core claim.
+
+**Real chips:** the conclusion stands. But the number called "twice" was calculated from one step, not measured after two. The page should say so.
+
+**Next.** How many other pages lost a condition? We will count.
+
+**You decide:** whether we write corrected versions.
+
+[All of it](S-0019/record.md).
+
 ## S-0018: we tried to break a core claim (done, 25 December 2026)
 
 **Question.** The programme says how an influence from outside can stay invisible to everybody inside. Is that right?

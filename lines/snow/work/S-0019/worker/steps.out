@@ -1,0 +1,14 @@
+world    levels  steps allowed   far from nothing after two times | change of answers | lost | factors of 'both i and j' after two times
+complex  2       undoable only   1.4142  |  1.3e-07  |  0.0000  |  [-1.-0.j]
+complex  2       all             1.4142  |  1.1e-09  |  0.0000  |  [-1.+0.j]
+real     2       undoable only   0.0000  |  2.4e-05  |  0.0000  |  [1.+0.j]
+real     2       all             0.7071  |  6.8e-06  |  0.5000  |  [0.+0.j]
+complex  3       undoable only   1.4142  |  4.0e-07  |  0.0000  |  [-0.5-0.866j -0.5+0.866j -0.5-0.866j]
+complex  3       all             1.4142  |  3.5e-09  |  0.0000  |  [-0.5+0.866j -0.5-0.866j -0.5+0.866j]
+real     3       undoable only   0.0000  |  1.9e-05  |  0.0000  |  [1.+0.j 1.+0.j 1.+0.j]
+real     3       all             0.8165  |  1.4e-05  |  0.6667  |  [-0.+0.j -0.+0.j -0.+0.j]
+
+Example by hand, real, two levels: look at the question and forget the result.
+  change of answers, twice, lost: [0.     0.7071 0.5   ]
+  weak form, 'both' shrinks by 0.9: change of answers, twice, lost: [0.     0.1344 0.095 ]
+  weak form, 'both' shrinks by 0.5: change of answers, twice, lost: [0.     0.5303 0.375 ]
