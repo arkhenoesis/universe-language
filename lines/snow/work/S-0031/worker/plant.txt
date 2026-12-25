@@ -1,0 +1,10 @@
+$ plant.py candidates
+core pages 65 | no mark by either reader 50 | of these fell later 8 | pool 42
+pages with a candidate 40 | candidates 104: scope 91, opening 13
+$ plant.py packets --trial
+core pages 65 | no mark by either reader 50 | of these fell later 8 | pool 42
+pages with a candidate 40 | candidates 104: scope 91, opening 13
+words of help: {'list': 162, 'neutral': 158}
+packet A | planted 10 | words of pages 1719
+packet B | planted 10 | words of pages 1718
+sha256 of the four packets e1c5281896105abb1688496cd96fbdc8ceb6e6f8274c4cdfe47f0235188fa97c | TRIAL, not for use

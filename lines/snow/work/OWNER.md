@@ -2,6 +2,18 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0031: a list of questions (done, 25 December 2026)
+
+**Question.** We learned seven short questions from our own mistakes. Do they help others to find mistakes?
+
+**Answer.** We do not know. We planned a test: take a needed condition away from 20 pages and let fresh readers search. The critic stopped it. On most pages nothing false arises when a condition is taken away. Then nobody can find a fault, and the test measures only suspicion.
+
+**What we learned.** The one condition that carries a claim does not stand out among the others. It belongs into the sentence itself.
+
+**Next.** We use the list on our own eight results.
+
+[The list](S-0031/worker/list.md). [All of it](S-0031/record.md).
+
 ## S-0030: lamps and ruler (done, 25 December 2026)
 
 **Question.** Exploding stars serve as lamps, a length in the galaxy map as a ruler. A team says: far lamps are fainter, and once this is corrected both match. Does this match say much?

@@ -1,0 +1,41 @@
+Percent of 1500 invented worlds with each verdict. Page spread 1.0 | spread of the help 0.5 | reader spread 0.3 (logit)
+
+THE PLAN: 8 readers, 20 pages, each page planted for 4 readers and whole for the other 4
+invented world: hits without, with; complaints without, with   helps  price  only-noise  no-use  cannot-tell (of it unfit)
+no effect at all (0.3, 0.3, 0.25, 0.25)                              3       0       2      67      28       0
+only more complaints (0.3, 0.3, 0.25, 0.55)                          1       2      63      13      20       0
+helps much (0.3, 0.6, 0.25, 0.3)                                    73       1       0       2      24       0
+helps, middle (0.3, 0.5, 0.25, 0.3)                                 41       1       2      11      46       0
+helps a little (0.3, 0.4, 0.25, 0.27)                               15       0       2      34      50       0
+both rise much (0.3, 0.6, 0.25, 0.55)                               39      32       5       0      24       0
+hurts (0.3, 0.2, 0.25, 0.25)                                         1       0       3      88       8       0
+very hard faults, doubled (0.08, 0.16, 0.25, 0.3)                    3       0       3      33      61      43
+very easy faults (0.8, 0.9, 0.25, 0.3)                              16       1       2      12      69      34
+
+The same packet for all 8: 10 planted pages, 10 other whole pages, 4 readers of each group
+invented world: hits without, with; complaints without, with   helps  price  only-noise  no-use  cannot-tell (of it unfit)
+no effect at all (0.3, 0.3, 0.25, 0.25)                              3       0       2      65      30       1
+only more complaints (0.3, 0.3, 0.25, 0.55)                          0       2      62      16      20       0
+helps much (0.3, 0.6, 0.25, 0.3)                                    58       1       0       2      39       0
+helps, middle (0.3, 0.5, 0.25, 0.3)                                 32       1       1      11      55       0
+
+16 readers instead of 8 (over the budget)
+invented world: hits without, with; complaints without, with   helps  price  only-noise  no-use  cannot-tell (of it unfit)
+no effect at all (0.3, 0.3, 0.25, 0.25)                              3       0       2      86       9       0
+only more complaints (0.3, 0.3, 0.25, 0.55)                          0       2      88       3       6       0
+helps much (0.3, 0.6, 0.25, 0.3)                                    92       0       0       1       7       0
+helps, middle (0.3, 0.5, 0.25, 0.3)                                 59       1       1      13      26       0
+
+THE PLAN, but readers differ much from each other (0.8)
+invented world: hits without, with; complaints without, with   helps  price  only-noise  no-use  cannot-tell (of it unfit)
+no effect at all (0.3, 0.3, 0.25, 0.25)                              7       1       3      63      27       1
+only more complaints (0.3, 0.3, 0.25, 0.55)                          1       6      51      23      20       0
+helps much (0.3, 0.6, 0.25, 0.3)                                    58       1       0       7      34       0
+helps, middle (0.3, 0.5, 0.25, 0.3)                                 35       2       1      19      43       1
+
+THE PLAN, but pages differ very much (2.0)
+invented world: hits without, with; complaints without, with   helps  price  only-noise  no-use  cannot-tell (of it unfit)
+no effect at all (0.3, 0.3, 0.25, 0.25)                              3       0       1      77      20       0
+only more complaints (0.3, 0.3, 0.25, 0.55)                          0       2      75       8      14       0
+helps much (0.3, 0.6, 0.25, 0.3)                                    79       0       0       2      18       0
+helps, middle (0.3, 0.5, 0.25, 0.3)                                 46       1       1      12      39       0
