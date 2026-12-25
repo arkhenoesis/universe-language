@@ -113,6 +113,38 @@ class Crowd(unittest.TestCase):
     def files(self):
         return {p: p.read_bytes() for p in self.main.rglob("*") if p.is_file() and ".harvest" not in str(p)}
 
+    # ------------------------------------------------ papers
+
+    def test_papers_need_a_yes_and_forget_no_claim(self):
+        import papers
+        claim = self.admit("alpha", {"findings/one.md": finding()}, "one")
+        for folder in papers.STAGES:
+            shutil.rmtree(self.main / "papers" / folder, ignore_errors=True)
+            (self.main / "papers" / folder).mkdir(parents=True)
+        head = {"title": "A law for sheets", "stage": "searched", "kind": "short-note", "theme": "cosmos", "claims": [claim], "sources": [],
+                "potential": 4, "novelty": 3, "soundness": 3, "readiness": 2, "odds": 50, "weeks": 2, "waits_for": ["text", "yes"], "overlaps": [],
+                "agreed": [], "links": [], "judged": {"model": "north/judge-1", "date": DAY}}
+        body = "\n\n".join(f"## {s}\n\nSome words that say it." for s in papers.SECTIONS)
+
+        def put(folder, looked=True, **more):
+            for old in (self.main / "papers").glob("*/law.md"):
+                old.unlink()
+            (self.main / f"papers/{folder}/law.md").write_text(render({**head, **more}, body))
+            (self.main / papers.LOOKED).write_text(f"{claim}\tlaw\tthe main claim\n" if looked else "")
+            papers.validate(self.store())
+
+        put("candidates")
+        self.assertIn("| 2.0 | 4 | 50 % |", papers.pages(self.store())["papers/CATALOGUE.md"])
+        self.assertEqual(papers.unseen(self.store()), [])
+        yes = [{"step": "draft", "by": "ada", "date": DAY}]
+        put("in-work", stage="draft", agreed=yes)
+        for wrong in ({"folder": "in-work", "stage": "draft"}, {"folder": "in-work", "stage": "draft", "agreed": [{**yes[0], "by": "eve"}]},
+                      {"folder": "candidates", "stage": "draft", "agreed": yes}, {"folder": "candidates", "looked": False},
+                      {"folder": "candidates", "odds": 120}, {"folder": "candidates", "claims": ["clm-aaaaaaaa"]},
+                      {"folder": "published", "stage": "preprint", "agreed": [{**yes[0], "step": "preprint"}]}):
+            with self.assertRaises(Problem, msg=str(wrong)):
+                put(**wrong)
+
     # ------------------------------------------------ knowledge
 
     def test_bias_is_inherited_and_can_be_removed(self):

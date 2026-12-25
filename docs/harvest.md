@@ -92,6 +92,10 @@ Steering decides what is looked at first. It never decides what is true: a stewa
 
 **One agent or many?** Many may read, criticise, check and write proposals at the same time. One writes to `main` and to the branch `answers`; let a ruleset allow only that account. If two harvests run at once, the second push is refused and its answers are used again in the next run, so nothing breaks; it only costs money.
 
+## Papers
+
+After a harvest the new claims are asked: could this become a paper? `python3 tools/crowd.py unasked` lists them. The answer goes into [papers/](../papers/README.md). This decides nothing about a claim and lifts no grade.
+
 ## Issues
 
 Anybody can [open an issue](https://github.com/arkhenoesis/universe-language/issues/new/choose), without a line or Python.
