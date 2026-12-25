@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0030: lamps and ruler (done, 25 December 2026)
+
+**Question.** Exploding stars serve as lamps, a length in the galaxy map as a ruler. A team says: far lamps are fainter, and once this is corrected both match. Does this match say much?
+
+**Answer.** A little less than it seems. In one figure the ruler's length was held. The correction looks almost like a ruler 6 percent longer. That is about two errors. Their other calculations are not touched.
+
+**Our own page** says that little light is lost on the way. That needs lamps equally bright at all times. One half sentence is missing.
+
+**Whether the lamps really change** we cannot decide with printed numbers.
+
+**Also done:** a look back, [here](LOOKBACK-6.md). It proposes something new: a list of questions, and a test whether it helps.
+
+[All of it](S-0030/record.md).
+
 ## S-0029: can old ice judge a radioactive clock? (stopped at the gate, 25 December 2026)
 
 **Question.** Argon in old ice fades slowly. Half is gone after 268 years, say old measurements. A new one says 302. Ice with countable yearly layers could tell who is right.

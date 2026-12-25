@@ -1,0 +1,34 @@
+A. False tilt if the ageing is true and no light is lost
+world, delay law                         | age drop z=0->1 | dm 0.295->0.934 | false e
+BAO+CMB world   start 0.3 Gyr, median    |  4.44 Gyr | 0.056 mag | +0.065
+BAO+CMB world   start 0.3 Gyr, mean      |  3.97 Gyr | 0.055 mag | +0.064
+BAO+CMB world   start 0.04 Gyr, mean     |  2.92 Gyr | 0.039 mag | +0.045
+standard world  start 0.3 Gyr, median    |  4.68 Gyr | 0.060 mag | +0.069
+standard world  start 0.3 Gyr, mean      |  4.22 Gyr | 0.060 mag | +0.069
+standard world  start 0.04 Gyr, mean     |  3.09 Gyr | 0.042 mag | +0.048
+The same shapes, stretched so that the drop is the printed 5.3 Gyr:
+BAO+CMB world   start 0.3 Gyr, median    | +0.077
+BAO+CMB world   start 0.3 Gyr, mean      | +0.085
+BAO+CMB world   start 0.04 Gyr, mean     | +0.082
+standard world  start 0.3 Gyr, median    | +0.078
+standard world  start 0.3 Gyr, mean      | +0.086
+standard world  start 0.04 Gyr, mean     | +0.083
+age falls like looking back in time      | +0.095
+age falls evenly with z                  | +0.116
+
+B. Distance of our printed tilts from no ageing (0) and from the printed ageing, in errors
+Pantheon+    e=-0.061 +- 0.060 | from 0: -1.0 | from ageing: 2.3 to 2.9 | after their correction e = -0.138 to -0.177
+Union3       e=+0.006 +- 0.052 | from 0: +0.1 | from ageing: 1.3 to 2.0 | after their correction e = -0.071 to -0.110
+DES-Dovekie  e=+0.009 +- 0.043 | from 0: +0.2 | from ageing: 1.5 to 2.3 | after their correction e = -0.068 to -0.107
+
+C. Share of light lost between 0.295 and 0.934 (95 percent, one-sided steps as on the page: e+1.96s)
+Pantheon+    no ageing: at most  4.4 % | far lamps fainter by ageing:  -1.7 % | far lamps brighter by as much: 10.2 %
+Union3       no ageing: at most  8.3 % | far lamps fainter by ageing:   2.4 % | far lamps brighter by as much: 13.8 %
+DES-Dovekie  no ageing: at most  7.2 % | far lamps fainter by ageing:   1.3 % | far lamps brighter by as much: 12.8 %
+
+D. Can both sides win? Chance that a set lies 2 errors from the wrong side, at the middle prediction
+error 0.060: gap 1.6 errors, right in 35 percent of worlds
+error 0.052: gap 1.9 errors, right in 44 percent of worlds
+error 0.043: gap 2.3 errors, right in 60 percent of worlds
+error 0.030: gap 3.2 errors, right in 89 percent of worlds
+error 0.020: gap 4.8 errors, right in 100 percent of worlds

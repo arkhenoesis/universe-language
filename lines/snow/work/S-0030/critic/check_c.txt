@@ -1,0 +1,19 @@
+1. Pantheon+, printed differences lamps minus ruler, errors of stars and ruler added in squares
+   four points: e = -0.066 +- 0.061 (printed -0.061 +- 0.060)
+   without 0.295: e = +0.206 +- 0.147;  without 0.510: e = -0.039 +- 0.063
+   printed there: with a fifth point at 1.321 e = +0.010 +- 0.047; Union3 +0.022 +- 0.044
+
+2. Invented tables, no tilt in truth; the ruler points and stars in common are shared
+   like Pantheon+                 our error 0.058, theirs 0.049, correlation -0.16, error of the difference 0.082; gap 0.131 or more: 11 %; gap 0.151 or more: 7 %
+   like Union3, node error 0.030  our error 0.048, theirs 0.040, correlation +0.15, error of the difference 0.058; gap 0.064 or more: 27 %; gap 0.084 or more: 15 %
+   like Union3, node error 0.045  our error 0.064, theirs 0.047, correlation +0.15, error of the difference 0.073; gap 0.064 or more: 39 %; gap 0.084 or more: 25 %
+
+3. The same by hand, if the correlation r is not known (Pantheon+, errors 0.060 and 0.065)
+   r = 0: error 0.088; 0.131: 14 %, 0.151: 9 %
+   r = 0.3: error 0.074; 0.131: 8 %, 0.151: 4 %
+   r = 0.5: error 0.063; 0.131: 4 %, 0.151: 2 %
+   r = 0.7: error 0.049; 0.131: 1 %, 0.151: 0 %
+
+4. The fifth point worked back from the printed fits (value and error chosen so that e and its error come out as printed), then 0.295 left out
+   Pantheon+: difference at 1.321 +0.115 +- 0.074; chi-square of the five 8.0 (printed 8.05)
+   0.510 to 1.321: e = +0.196 +- 0.081 (Das and others, 0.510 to 1.484: +0.07 +- 0.06 or +0.09 +- 0.07)

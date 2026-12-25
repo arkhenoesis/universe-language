@@ -1,0 +1,4 @@
+0.1 of tilt = 0.087 mag between z 0.295 and 0.934; a step of 0.13 mag = a ruler longer by 6.2 percent
+Pantheon+    lamps equal: 7% ; far lamps fainter by tilt 0.10: 4% ; far lamps brighter by 0.10: 11%
+Union3       lamps equal: 8% ; far lamps fainter by tilt 0.10: 5% ; far lamps brighter by 0.10: 14%
+DES-Dovekie  lamps equal: 7% ; far lamps fainter by tilt 0.10: 3% ; far lamps brighter by 0.10: 13%

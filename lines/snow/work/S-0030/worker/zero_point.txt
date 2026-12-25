@@ -1,0 +1,19 @@
+A. The correction itself, magnitudes at z = [0.295 0.51  0.706 0.934]
+like looking back in time  [0.071 0.106 0.131 0.153] mean 0.115, rest 0.031, share of squares in the constant 93 %
+evenly with z              [0.047 0.081 0.112 0.149] mean 0.097, rest 0.038, share of squares in the constant 87 %
+Printed error of the fixed scale, 2.8/93.9, in magnitudes: 0.064
+
+B. Lamps minus ruler (magnitudes): constant step / tilt e of the rest
+ruler, BAO+CMB, changing dark energy   DES5Y, standard law (0.352)  before +0.115 / +0.011 | after -0.001 / -0.084 | after +0.017 / -0.106
+ruler, BAO+CMB, changing dark energy   DES5Y, their w0wa fit        before +0.110 / +0.044 | after -0.005 / -0.051 | after +0.013 / -0.073
+ruler, BAO+CMB, changing dark energy   Pantheon+, their w0wa fit    before +0.145 / +0.059 | after +0.029 / -0.036 | after +0.047 / -0.057
+ruler alone, standard law              DES5Y, standard law (0.352)  before -0.046 / -0.046 | after -0.161 / -0.141 | after -0.143 / -0.162
+ruler alone, standard law              DES5Y, their w0wa fit        before -0.051 / -0.013 | after -0.166 / -0.107 | after -0.148 / -0.129
+ruler alone, standard law              Pantheon+, their w0wa fit    before -0.016 / +0.003 | after -0.131 / -0.092 | after -0.113 / -0.114
+
+C. Error of the tilt e, invented lamps of error s_l at each ruler step, ruler errors 0.9, 1.2, 1.0, 0.7 %
+   (sizes from memory; steps 1.32 and 1.48 with 1.2 and 1.5 % and twice the lamp error)
+lamp error 0.00 mag: four steps 0.028, six steps 0.020, four steps with ruler errors 1.4 times smaller 0.020
+lamp error 0.01 mag: four steps 0.032, six steps 0.023, four steps with ruler errors 1.4 times smaller 0.025
+lamp error 0.02 mag: four steps 0.042, six steps 0.030, four steps with ruler errors 1.4 times smaller 0.037
+lamp error 0.03 mag: four steps 0.054, six steps 0.040, four steps with ruler errors 1.4 times smaller 0.051
