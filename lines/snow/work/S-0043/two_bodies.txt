@@ -1,0 +1,4 @@
+clock 0, partner 1.0: dK/dU = 1.000000, m2/(m1+m2) = 1.000000, rest 3e-16
+clock 1.4, partner 1.4: dK/dU = 0.500000, m2/(m1+m2) = 0.500000, rest 8e-16
+clock 1.4, partner 0.3: dK/dU = 0.176471, m2/(m1+m2) = 0.176471, rest 5e-17
+clock 1.338, partner 1.249: dK/dU = 0.482799, m2/(m1+m2) = 0.482799, rest 4e-16
