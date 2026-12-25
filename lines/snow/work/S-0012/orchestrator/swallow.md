@@ -20,7 +20,7 @@
 
 # Any finite number of new signs
 
-The claim and the proof are the critic's (part D of the critique). I attacked it by hand, step by step, and found no gap. Nobody else has read it, and it has not been searched for in the literature.
+The claim and the proof are the critic's (part D of the critique). I attacked it by hand, step by step, and found no gap. The digger searched for it: for whole numbers with one answer per sum it follows from printed theorems, and the case of one new sign is itself in print (Abu-Ghazalh, thesis, St Andrews 2013, Theorem 5.5.1); see the second part of the [search](../digger/prior_art_swallow.md). What this proof adds: it needs no theory and covers fractions, reals and several answers at once.
 
 **Claim.** Keep plus and minus exactly as we know them. Add any finite number of new signs, with all whole, all fractional or all real sizes above 0. Equal signs add, 0 changes nothing, grouping and order are free. **Then every new sign swallows plus and minus. If besides every sum has only finitely many answers, no new sign can ever cancel.**
 
@@ -31,6 +31,6 @@ The claim and the proof are the critic's (part D of the critique). I attacked it
 3. *So g changes nothing.* From x = y: h + E y = E y, and so h + C s = C s. Let k = n - m and g + C s = K w. Add k copies: K(kw) = k g + C(ks) = (k g + C s) + C((k-1)s) = C(ks). So K = C and w = s. (For k = 1 there is nothing to do.)
 4. *Nothing cancels.* If 0 were an answer of C s + y, adding any g would not change this sum. So every plus and minus value would be an answer, endlessly many.
 
-**Both conditions are needed.** Endlessly many new signs: take the points of a grid in a plane, plus and minus on one line through the middle, every other direction a sign of its own. Nothing is swallowed, and opposite directions cancel. Endless lists: the second plus and minus on a higher level, above.
+**All three conditions are needed.** All sizes (the digger's example, checked by me): let the new values be pairs (n, k), n a whole number, k = 1, 2, 3, ..., added place by place. Call them C if n is 0 or more and D if n is below 0, with size |n| + k times the root of 2. Equal signs add, each sum has one answer, there are two new signs. Yet +1 moves (0, 1) to (1, 1), and -1 turns it into a D. Step 2 breaks, since not every size occurs. With one new sign this cannot happen. Endlessly many new signs: take the points of a grid in a plane, plus and minus on one line through the middle, every other direction a sign of its own. Nothing is swallowed, and opposite directions cancel. Endless lists: the second plus and minus on a higher level, above.
 
 This does not settle four or more signs with chances: there plus and minus need not be the ordinary ones.

@@ -61,7 +61,7 @@ No proof here says how charges in nature must behave.
 
 ## Known, not found, open
 
-*Known:* the proof for two signs rests on a theorem of B. H. Neumann (1954). For whole sizes it is a short exercise.
+*Known:* the proof for two signs rests on a theorem of B. H. Neumann (1954). For whole sizes it is a short exercise. One new sign beside plus and minus, with whole sizes and one answer per sum, is in a thesis (Abu-Ghazalh 2013).
 
 *Not found in our searches:* the price of several answers, and the result with chances. That does not mean new. AI models wrote and checked the proofs; no outside expert has read them.
 
