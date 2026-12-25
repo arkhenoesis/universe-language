@@ -1,0 +1,5 @@
+table norm of the swap-like X: 1.000000000000 (must be 1)
+size of U minus half sqrt((1+a^2)(1+b^2)): largest -4.44e-16; mixed case minus 1: -2.37e-03
+T minus 6-12(sqrt2-1)d bound: largest -6.73e-02; largest random T 5.9332
+(1+P)(1+Q) under (1-P)(1-Q) >= 4/9: grid maximum 1.777555, claimed 16/9 = 1.777778
+end value 4 sqrt(13)/3 + 2 = 6.807402 < 4+2 sqrt2 = 6.828427

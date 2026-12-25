@@ -2,6 +2,18 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0049: the light measurement, settled (done, 25 December 2026)
+
+**Question.** S-0047 compared with a published limit that may be too high. Can we do without it?
+
+**Answer.** Yes. The simple light station never gets more than 6. A world with ordinary numbers can reach 6.83; we have an example that can be checked by hand. So with this score the station can never show that nature needs complex numbers.
+
+**Checked.** I did every line of the proof again by hand. No separate referee yet.
+
+**Honest limit.** One score, one kind of station. Other scores can work.
+
+[All of it](S-0049/record.md).
+
 ## S-0048: does time's arrow show hidden heat? (done, 25 December 2026)
 
 **Question.** Something visible jumps back and forth and swaps energy with hidden parts. One of our conjectures says: read the record backwards, and the difference shows whether the hidden parts are hotter or colder. True?
@@ -10,7 +22,7 @@ The newest question stands on top, at most 150 words each. The work goes on with
 
 **A warning.** I had calculated about 90,000 random cases without one miss, and it looked true. The counterexample sits in a corner that chance does not find. A helper found it.
 
-**Harm.** The page called itself a conjecture. It goes on the list of corrections.
+**My mistake.** Another page of ours (clm-7s9sqd2y) had already replaced this conjecture and says the same. I had not searched our own collection first. So this was a repetition, with exact examples.
 
 [All of it](S-0048/record.md).
 

@@ -14,6 +14,8 @@ The page is a conjecture from three simulations of one model. The arrow was calc
 
 ## What I found
 
+**This was known in our own collection:** clm-7s9sqd2y already replaces the page and says the same in the main points. I saw it only after the work. So this check confirms that page.
+
 **In general the conjecture is false.**
 
 - One bath for all hidden parts, two parts with very uneven speeds: the arrow is plus (0.00018) though the bath is hotter. Small, but exact.

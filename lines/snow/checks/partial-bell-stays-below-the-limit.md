@@ -4,7 +4,7 @@ kind: "proof"
 outcome: "holds"
 ready: false
 drops: []
-evidence: ["work/S-0047/proof.md", "work/S-0047/check.py", "work/S-0047/check.txt", "work/S-0047/critic/referee.md", "work/S-0047/critic/search.py", "work/S-0047/critic/search.txt"]
+evidence: ["work/S-0047/proof.md", "work/S-0047/check.py", "work/S-0047/check.txt", "work/S-0047/critic/referee.md", "work/S-0047/critic/search.py", "work/S-0047/critic/search.txt", "work/S-0049/worker/proof.md", "work/S-0049/orchestrator/reading.md"]
 work: [{"part": "all", "model": "anthropic/claude-opus-5-6", "effort": "unknown", "tool": "Claude Code", "hours": "unknown", "cost": "unknown"}]
 ---
 
@@ -18,7 +18,9 @@ The page is a conjecture from a search over qubits. The lead looked for a proof.
 
 **The reason in short:** the merged events leave the ends without entanglement, and the two named events cannot carry more than a small amount of it.
 
-**Two words for the page.** (1) "Unable to refute" holds against the published limit, which is an upper limit; the best real models found reach only 6.828. (2) All runs are counted; with selected runs neither number applies.
+**Without the published limit** (S-0049): the station that merges two Bell states never passes T = 6, with a proof by hand, and an explicit real model reaches 4 + 2 sqrt2 = 6.828. So no better limit can help it.
+
+**A word for the page.** All runs are counted; with selected runs none of these numbers applies.
 
 **Not covered:** helper photons, several degrees of freedom of one photon, sources with more pairs or with a coherent "no photon" part. Another score can work: arXiv:2111.15128.
 

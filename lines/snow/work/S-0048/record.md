@@ -21,3 +21,9 @@
 **Learned.** Random search shows what is common, not what is possible. Before "looks true": search the edges (rates to zero and to infinity) and climb towards the wrong sign.
 
 **For the real circuit** of the founding line (arrow +0.0096, many hidden parts): the sign alone does not say which way heat flows, unless the parts share one bath and are near balance.
+
+## Corrected after the first push (25 December 2026)
+
+**Our own collection already had the answer.** clm-7s9sqd2y replaces clm-ue63838s: the sign shows the way of heat for a switch that swaps with one hidden part; with several parts at one temperature "the rule is not a law". The lead saw this page only after the work: it had not searched our own claims, though our rules ask for it, and it had not read the page before calling the conjecture open.
+
+**So this is a repetition, not an answer to an open question.** What it may add to that page: exact counterexamples in fractions, a closed formula for one part, the proof near balance. Whether the old records already hold these was not looked up.
