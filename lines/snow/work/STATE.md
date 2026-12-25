@@ -24,7 +24,7 @@ Read this first, then [STRATEGY.md](STRATEGY.md), then the last record. The owne
 
 **New way of working since S-0012** ([STRATEGY.md](STRATEGY.md)): the main worker holds the main line; fresh agents for each question; the work does not wait for the owner between questions.
 
-**Now: S-0014.** The main worker chooses again, this time beginning with an open quarrel in print and public data: `S-0014/worker/choice.md`. Then the critic, then the page in [OWNER.md](OWNER.md).
+**Now: S-0014, do aftershock sizes bend at the size of the quake that set them off?** [Choice](S-0014/worker/choice.md) made; the critic attacks it, the digger reads the nearest papers. Then the gate. **Closed until a lock:** the quake lists of New Zealand and Alaska, all years, and of California after March 2022.
 
 **Nobody opens station records of the eclipses of 2023 and 2024, or the sealed file in S-0005, before a plan is locked.**
 

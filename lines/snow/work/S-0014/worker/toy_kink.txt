@@ -1,0 +1,41 @@
+T: published kinked law, L: plain slope; both in chance errors, mean +- scatter over 60 invented catalogues
+children 1000
+  independent                                      T -0.1 +- 1.0   L 0.0 +- 0.9
+  place                                            T 1.0 +- 1.0   L 1.2 +- 1.0
+  place         {'spread': 0.15}                   T 0.4 +- 1.0   L 0.5 +- 1.1
+  missing                                          T -0.1 +- 0.9   L 0.0 +- 0.9
+  missing_worse                                    T 0.2 +- 1.0   L 0.6 +- 1.1
+  scale                                            T -0.1 +- 1.0   L 0.0 +- 0.9
+  half                                             T 0.8 +- 1.2   L 0.7 +- 1.1
+  memory                                           T 2.2 +- 1.2   L 1.9 +- 1.1
+  memory        {'direct': 0.3, 'backg': 0.3}      T 1.1 +- 1.3   L 1.0 +- 1.2
+children 2000
+  independent                                      T 0.2 +- 1.1   L 0.2 +- 1.1
+  place                                            T 1.5 +- 1.3   L 1.6 +- 1.2
+  place         {'spread': 0.15}                   T 0.6 +- 1.1   L 0.7 +- 1.0
+  missing                                          T 0.1 +- 0.9   L 0.1 +- 0.9
+  missing_worse                                    T 0.5 +- 1.1   L 0.9 +- 1.1
+  scale                                            T 0.2 +- 1.1   L 0.2 +- 1.1
+  half                                             T 1.6 +- 1.0   L 1.5 +- 1.0
+  memory                                           T 3.5 +- 1.1   L 3.1 +- 1.0
+  memory        {'direct': 0.3, 'backg': 0.3}      T 2.1 +- 1.0   L 1.9 +- 0.9
+children 4000
+  independent                                      T -0.1 +- 1.0   L -0.1 +- 1.2
+  place                                            T 2.2 +- 1.1   L 2.5 +- 1.1
+  place         {'spread': 0.15}                   T 0.8 +- 1.1   L 1.0 +- 1.2
+  missing                                          T -0.0 +- 1.1   L 0.0 +- 1.3
+  missing_worse                                    T 0.4 +- 1.0   L 1.0 +- 1.1
+  scale                                            T -0.1 +- 1.0   L -0.1 +- 1.2
+  half                                             T 2.1 +- 1.0   L 1.7 +- 1.0
+  memory                                           T 4.8 +- 1.0   L 4.1 +- 1.1
+  memory        {'direct': 0.3, 'backg': 0.3}      T 2.8 +- 1.2   L 2.5 +- 1.1
+fitted D = beta2 - beta1, and K = D minus D with random mothers
+  independent                                      D 0.21 +- 0.16  K 0.04 +- 0.10
+  place                                            D 0.04 +- 0.16  K 0.14 +- 0.12
+  place         {'spread': 0.15}                   D 0.10 +- 0.15  K 0.05 +- 0.12
+  missing                                          D 0.20 +- 0.14  K 0.03 +- 0.10
+  missing_worse                                    D 0.29 +- 0.14  K 0.07 +- 0.11
+  scale                                            D 0.70 +- 0.17  K 0.04 +- 0.11
+  half                                             D 0.56 +- 0.14  K 0.21 +- 0.14
+  memory                                           D 1.00 +- 0.15  K 0.46 +- 0.14
+  memory        {'direct': 0.3, 'backg': 0.3}      D 0.72 +- 0.15  K 0.28 +- 0.11
