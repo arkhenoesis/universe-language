@@ -1,0 +1,15 @@
+5 invented years, 6 repeats; link of size with supply before / after, each given the other and the hour on both sides
+driven part x 1.0
+ceiling, size by supply (MSM)    events   1435/yr used   220/yr before +0.001 after +0.323 after-before +0.322 +- 0.040 | true list: +0.08 +0.71
+ceiling, size by luck            events   3386/yr used   163/yr before +0.014 after +0.448 after-before +0.435 +- 0.049 | true list: -0.03 +0.73
+floor, start by luck             events   1718/yr used   301/yr before +0.403 after -0.002 after-before -0.405 +- 0.049 | true list: +0.55 -0.06
+floor, start by northward turn   events   1590/yr used   360/yr before +0.579 after +0.024 after-before -0.555 +- 0.043 | true list: +0.79 +0.07
+both ends loose                  events   2383/yr used   256/yr before +0.248 after +0.101 after-before -0.147 +- 0.042 | true list: +0.30 +0.08
+no store, driven only            events   1465/yr used   170/yr before +0.015 after +0.012 after-before -0.003 +- 0.076 | true list: +0.05 -0.02
+driven part x 2.0
+ceiling, size by supply (MSM)    events   1435/yr used   241/yr before +0.001 after +0.141 after-before +0.140 +- 0.043 | true list: +0.08 +0.71
+ceiling, size by luck            events   3386/yr used   183/yr before +0.033 after +0.279 after-before +0.245 +- 0.044 | true list: -0.03 +0.73
+floor, start by luck             events   1718/yr used   288/yr before +0.390 after +0.043 after-before -0.348 +- 0.038 | true list: +0.55 -0.06
+floor, start by northward turn   events   1590/yr used   337/yr before +0.414 after +0.007 after-before -0.407 +- 0.037 | true list: +0.79 +0.07
+both ends loose                  events   2383/yr used   248/yr before +0.231 after +0.079 after-before -0.152 +- 0.060 | true list: +0.30 +0.08
+no store, driven only            events   1465/yr used   208/yr before +0.026 after +0.007 after-before -0.018 +- 0.073 | true list: +0.05 -0.02

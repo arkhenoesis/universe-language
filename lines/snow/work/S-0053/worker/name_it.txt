@@ -1,0 +1,9 @@
+60 cases of 4 years for each truth; share named
+truth                            used  ceiling none floor | after-before: 5%, middle, 95%
+ceiling, size by supply (MSM)      772   0.48   0.52   0.00 | +0.03 +0.14 +0.36
+ceiling, size by luck              728   0.55   0.45   0.00 | +0.01 +0.17 +0.38
+floor, start by luck              1054   0.00   0.10   0.90 | -0.36 -0.23 -0.11
+floor, start by northward turn    1106   0.00   0.10   0.90 | -0.61 -0.32 -0.14
+both ends loose                    903   0.00   0.72   0.28 | -0.20 -0.12 -0.01
+no store, driven only              666   0.02   0.97   0.02 | -0.10 -0.02 +0.10
+no store, wind jumps start it      630   0.00   0.88   0.12 | -0.16 -0.07 +0.07
