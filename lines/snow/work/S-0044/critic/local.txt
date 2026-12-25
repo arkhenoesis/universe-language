@@ -1,0 +1,16 @@
+real 2x2 no failure        F=14.4852814 critical slope=14.485281 (values of 6 eig: [np.float64(14.485)]) dual gap=5e-15
+real 3x3 no failure        F=14.4852814 critical slope=14.485281 (values of 6 eig: [np.float64(14.485)]) dual gap=3e-15
+real 2x4 no failure        F=14.6969385 critical slope=14.696937 (values of 6 eig: [np.float64(14.697)]) dual gap=2e-13
+real 3x4 no failure        F=14.6969385 critical slope=14.696938 (values of 6 eig: [np.float64(14.697)]) dual gap=3e-14
+real 4x4 no failure        F=14.6969385 critical slope=14.696938 (values of 6 eig: [np.float64(14.697)]) dual gap=1e-14
+real 5x5 no failure        F=14.6969385 critical slope=14.696938 (values of 6 eig: [np.float64(14.697)]) dual gap=1e-14
+real 6x6 no failure        F=14.6969385 critical slope=14.696938 (values of 6 eig: [np.float64(14.697)]) dual gap=3e-14
+real 8x8 no failure        F=14.6969385 critical slope=14.696938 (values of 6 eig: [np.float64(14.697)]) dual gap=6e-15
+k=0 all 2x2                F=14.4852814 critical slope=14.485281 (values of 6 eig: [np.float64(14.485)]) dual gap=2e-15
+k=0 all 3x3                F=14.4852814 critical slope=14.485281 (values of 6 eig: [np.float64(14.485)]) dual gap=3e-15
+k=0 all 2x4                F=14.4852814 critical slope=14.485281 (values of 6 eig: [np.float64(14.485)]) dual gap=4e-15
+k=0 all 3x4                F=14.4852814 critical slope=14.485281 (values of 6 eig: [np.float64(14.485)]) dual gap=4e-15
+k=0 all 4x4                F=14.6969385 critical slope=14.696938 (values of 6 eig: [np.float64(14.697)]) dual gap=2e-14
+k=0 all 5x5                F=14.6969385 critical slope=14.696938 (values of 6 eig: [np.float64(14.697)]) dual gap=3e-14
+k=0 all 6x6                F=14.6969385 critical slope=14.696938 (values of 6 eig: [np.float64(14.697)]) dual gap=7e-14
+k=0 all 8x8                F=14.6969385 critical slope=14.696938 (values of 6 eig: [np.float64(14.697)]) dual gap=6e-14

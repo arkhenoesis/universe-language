@@ -2,6 +2,24 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0044: an open conjecture of ours is proved (done, 25 December 2026)
+
+**Question.** An experiment shall show that nature needs complex numbers. How well can a world with ordinary numbers cheat, if the middle station loses events? We had a guess, seen only by computer search.
+
+**Answer.** The guess is right, for worlds of every size. The proof is a long exact calculation. Two programs confirm it; I wrote the second without looking at the first. A search for a counterexample failed.
+
+**Honest limits.** Nobody can check it by hand yet; one must run a program. It is about one kind of experiment, no law of nature. We have not yet looked whether it is in print.
+
+**Next.** It seems to follow from something much smaller. We look for a short proof.
+
+[All of it](S-0044/record.md).
+
+## S-0043: six much used claims (done, 25 December 2026)
+
+**Answer.** All six are right in what they mean. One page forgets a condition: it is true for a light clock on an orbit, not for a heavy star. As far as I looked, nothing built on it is wrong.
+
+[All of it](S-0043/record.md).
+
 ## S-0042: the two most used claims (done, 25 December 2026)
 
 **Question.** More than sixty places in our records lean on each of two claims. Are they right?

@@ -1,0 +1,7 @@
+X: 78 words, all with odd letter counts and reversal = swap of two letters
+acc: block 185x185: positive definite = True, least pivot 8.072457115273906e-05
+acc: words on the square side 82, words that differ from the goal: 0
+fail: block 48x48: positive definite = True, least pivot 0.00010586214564525932
+fail: block 46x46: positive definite = True, least pivot 0.00012145890009650807
+fail: words on the square side 79, words that differ from the goal: 0
+RESULT: BOTH INEQUALITIES PROVED

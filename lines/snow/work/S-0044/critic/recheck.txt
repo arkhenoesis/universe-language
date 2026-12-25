@@ -1,0 +1,15 @@
+complex 2x2 no failure F 18.0 P 1.0 F-line 3.303062 viol 2e-15 imag 1.0
+complex 2x2 slope* F 18.0 P 1.0 F-line 3.303062 viol 2e-15 imag 1.0
+complex 3x3 slope* F 18.0 P 1.0 F-line 3.303062 viol 1e-15 imag 0.8
+controls.pkl 11 models, worst mismatch or violation 3.0e-14
+pattern.pkl 72 models, worst mismatch or violation 3.2e-14
+pattern2.pkl 59 models, worst mismatch or violation 2.5e-14
+near.pkl 36 models, worst mismatch or violation 2.8e-14
+main.pkl 37 models, worst mismatch or violation 3.0e-14
+edge.pkl 32 models, worst mismatch or violation 2.5e-14
+slopes.pkl 36 models, worst mismatch or violation 4.3e-14
+pair complex 2x2 F 6.0 P 0.333333333 F-line -1.101021 viol 2e-15 imag 0.9
+pair.pkl 30 models, worst mismatch or violation 4.4e-15
+pairedge.pkl 27 models, worst mismatch or violation 3.1e-15
+last1.pkl 14 models, worst mismatch or violation 2.4e-15
+last2.pkl 12 models, worst mismatch or violation 1.1e-14

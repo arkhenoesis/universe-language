@@ -1,0 +1,3 @@
+all six settings: starts, best F-line [17208, np.float64(3.9968028886505635e-14)] 
+k settings dead [11028, np.float64(1.9539925233402755e-14)] 
+pair with failure [10002, np.float64(7.105427357601002e-15)]

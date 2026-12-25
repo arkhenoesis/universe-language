@@ -1,0 +1,4 @@
+real models: least eigenvalue accepted -8.993e-16, failed -3.791e-16; largest |sum_h <X_h>| 2.2e-16; X depends on b by 0.0e+00
+with nearly commuting ones: -8.993e-16 -3.791e-16
+control, complex Pauli model: sum_h <X_h> = 3.3031 (not 0, as it must be; inequalities still: -8.993e-16 -3.791e-16)
+control, random complex models: largest |sum_h <X_h>| 3.58e-01

@@ -1,0 +1,20 @@
+same X in both parts: True
+  X word 01020 coefficient 0.00017051 allowed: True
+  X word 0102101 coefficient -0.00335940 allowed: True
+  X word 010210212 coefficient -0.00060000 allowed: True
+  X word 012012012 coefficient -0.00260000 allowed: True
+  X word 012021201 coefficient -0.00510000 allowed: True
+  X word 012102120 coefficient -0.00120000 allowed: True
+  X word 012120201 coefficient -0.00060000 allowed: True
+  X word 01010121212 coefficient 0.00050000 allowed: True
+  X word 01010210101 coefficient 0.00070000 allowed: True
+  X word 01012012020 coefficient -0.00090000 allowed: True
+  X word 01021021020 coefficient 0.00080000 allowed: True
+  X word 01201020120 coefficient 0.00230000 allowed: True
+  X word 012 coefficient 0.10164060 allowed: True
+acc identity exact: True (15 word classes)
+acc Y size 185 positive definite, exact: True (least eigenvalue about 3.38e-06, proved margin 1.69e-06)
+fail identity exact: True (14 word classes)
+fail Y size 48 positive definite, exact: True (least eigenvalue about 4.75e-05, proved margin 2.37e-05)
+fail Y size 46 positive definite, exact: True (least eigenvalue about 4.38e-05, proved margin 2.19e-05)
+ALL CHECKED
