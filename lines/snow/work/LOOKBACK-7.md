@@ -12,7 +12,7 @@
 
 ## What this says
 
-1. **Questions to pages that exist give something each time; questions to nature with printed numbers end at the gate.** Now five of the last six since S-0023. This is no accident: what printed numbers can decide, the specialists have mostly decided.
+1. **Questions to pages that exist give something each time; questions to nature with printed numbers end at the gate.** So it went with all five since S-0023 (S-0023, S-0029, S-0030, S-0033, S-0034). This is no accident: what printed numbers can decide, the specialists have mostly decided.
 2. **The best find was in our own house.** The gap in the switch finding had passed two critics and the lead.
 3. **The faults get smaller.** S-0035 found no core number wrong. The core pages are in better shape than we feared; what they lack are conditions and words.
 4. **28 pages wait** with a proposed wording, and nobody outside has read any of our eight findings. More checking by the same kind of mind adds less and less. **What would help most now is not ours to do: a yes to the corrections, and one reader from outside.**
