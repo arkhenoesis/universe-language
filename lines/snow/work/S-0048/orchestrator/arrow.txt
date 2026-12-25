@@ -1,0 +1,11 @@
+balance, r = p: 6.938893903907228e-18 1.1449174941446927e-16
+1 defects, log: 19580 cases with |D|>1e-7, wrong sign 0
+1 defects, length: 19229 cases with |D|>1e-7, wrong sign 0
+2 defects, log: 19938 cases with |D|>1e-7, wrong sign 0
+2 defects, length: 19898 cases with |D|>1e-7, wrong sign 0
+3 defects, log: 5994 cases with |D|>1e-7, wrong sign 0
+3 defects, length: 5986 cases with |D|>1e-7, wrong sign 0
+
+real	0m31.549s
+user	0m31.655s
+sys	0m0.019s

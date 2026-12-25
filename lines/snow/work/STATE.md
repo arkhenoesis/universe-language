@@ -54,12 +54,13 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 | [S-0044](S-0044/record.md) | Is the line between the two reached points the limit for real models with loss (clm-hhdag5qn, a conjecture)? | exact certificate, two checking programs, a blind search | proved in every dimension |
 | [S-0045](S-0045/record.md) | Is there a short proof through two settings? | half a page without loss, referee and lead; the bound is reached exactly | yes without loss; with loss in part; two settings with loss open |
 | [S-0046](S-0046/record.md) | A short text on real numbers in the network test for outside readers | [draft note](S-0046/package/note.md), tested by a cold reader, corrected | proof and model hold; 0.7071 needs lossless ends, else 0.92; not sent |
+| [S-0047](S-0047/record.md) | Can a station that names two of four Bell states refute real models with the score of Renou and others (clm-y8kt55rj)? | proof by hand, referee, two searches; draft check | never against the published limit: 7.243 < 7.6605 |
 
 ## Who does what now
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: S-0046:** a short text for outside readers on real numbers in the network test (half-page proof, a model that reaches the bound, the line with loss), tested by a cold reader, not sent. Then the list of open checks, first pages that say "conjecture" or "numerical". Last look back: [LOOKBACK-9.md](LOOKBACK-9.md); next one after S-0050.
+**Now: S-0048:** does the arrow show which way hidden heat flows (clm-ue63838s)? True in all cases calculated with one hidden bath, false with several; a helper looks for a proof. **S-0049:** S-0047 without the published limit, [statement](S-0049/orchestrator/statement.md). Last look back: [LOOKBACK-9.md](LOOKBACK-9.md); next one after S-0050.
 
 **Waits for the owner:** whether corrected pages get a line "Corrected by ..." from the tool (S-0027; a change in `main`); whether the public website says "a missing perfect copy makes it final" (`site/words.json`, now without "perfect"); whether the trade question (S-0022) may be followed; whether we write corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records become public; whether an outside expert is asked, about which proof first (the lead says: [gentle filters](S-0041/package/note.md), then the [network test](S-0046/package/note.md) and the [package on the sheet](S-0015/package/note.md)), and whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
 

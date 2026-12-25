@@ -39,6 +39,7 @@
 | clm-6n6zey8x (not core) | right only for a light clock in a fixed field; a clock of mass m1 with a partner m2 shows a + b m2/(m1+m2) | see [the check](../../checks/an-orbit-shows-the-sum-for-a-light-clock.md) | lead (S-0043) |
 | clm-hhdag5qn, clm-bjrrxt29 (not core) | the conjecture is proved; "proof open" and "numerical" are out of date | see [the check](../../checks/the-line-is-the-limit.md) | main worker, critic, lead (S-0044) |
 | clm-eymznxxk (not core) | nothing wrong; the bound now has a short proof and is reached; the threshold 0.9036 is overtaken by 0.7071 (clm-yw27zptm) | see [the check](../../checks/six-root-six-in-half-a-page.md) | main worker, referee, lead (S-0045) |
+| clm-y8kt55rj | no longer a conjecture against the published limit; the page should say that this limit is an upper one and that all runs count | see [the check](../../checks/partial-bell-stays-below-the-limit.md) | lead, referee (S-0047) |
 
 To look at together with clm-j74b35b3: clm-5mchabqp and clm-pcztkm8w, which also read Cassini as one distance ([S-0023](../S-0023/record.md); calculated by the main worker, not attacked).
 

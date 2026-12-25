@@ -2,6 +2,16 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0047: can the usual light measurement decide the test? (done, 25 December 2026)
+
+**Question.** A main page says that a common, simple measurement with light "appears" unable to show that nature needs complex numbers. Is that so?
+
+**Answer.** Yes, for this one score. I found a short proof: it reaches at most 7.24, and the published limit is 7.66. A referee confirmed it and found five missing sentences and one wrong reason. All mended.
+
+**Honest limit.** The published limit may be too high. Worlds with ordinary numbers were seen to reach only 6.83. We now try to close this gap too.
+
+[All of it](S-0047/record.md).
+
 ## S-0046: a text on the network test, tested by a cold reader (done, 25 December 2026)
 
 **What.** The half-page proof, the example that reaches the limit, and the case with losses, in one short text for experts.

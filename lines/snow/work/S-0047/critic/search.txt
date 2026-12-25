@@ -1,0 +1,9 @@
+check, full Bell station: best 8.485281 (6 sqrt2 = 8.485281), 25 starts
+part 1, standard station: best 6.000000, bound 7.242641, 90 starts, top [6. 6. 6. 6. 6.]
+part 1b, the same, observables without +-1: best 6.000000, 42 starts, top [6. 6. 6. 6. 6.]
+lemma: largest sum of concurrences 1.995680 (claimed <= 2) in 20000 random stations; completeness error 2.0e-15
+part 2, linear optics, 4 modes: best 6.000000, 21 starts, top [6. 6. 6. 6. 6.]
+part 2, linear optics, 6 modes: best 6.000000, 17 starts, top [6. 6. 6. 6. 6.]
+part 3, REAL models, all systems of size 2: best 6.828427, 367 starts, top [6.      6.      6.      6.82843 6.82843]
+part 3, REAL models, all systems of size 3: best 6.828427, 354 starts, top [6.82843 6.82843 6.82843 6.82843 6.82843]
+part 3, REAL models, all systems of size 4: best 6.828427, 244 starts, top [6.82843 6.82843 6.82843 6.82843 6.82843]

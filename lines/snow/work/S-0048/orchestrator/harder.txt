@@ -1,0 +1,9 @@
+own baths, 2 defects, log: 7990 cases, sign differs from net heat flow in 1321
+    largest: (np.float64(0.04356), np.float64(-0.03616), array([2.134, 2.788]), array([14.303,  0.977]), 0.089, 0.129, array([0.734, 0.069]))
+own baths, 2 defects, length: 7984 cases, sign differs from net heat flow in 1555
+    largest: (np.float64(0.06899), np.float64(-0.01032), array([0.657, 0.567]), array([0.576, 4.226]), 0.066, 0.421, array([0.068, 0.911]))
+own baths, 3 defects, log: 2998 cases, sign differs from net heat flow in 617
+    largest: (np.float64(-0.05519), np.float64(0.01749), array([0.876, 0.457, 0.053]), array([ 0.523, 31.343,  0.529]), 0.052, 0.733, array([0.805, 0.096, 0.121]))
+own baths, 3 defects, length: 3000 cases, sign differs from net heat flow in 749
+    largest: (np.float64(0.07109), np.float64(-0.01279), array([0.313, 0.91 , 0.769]), array([0.821, 6.999, 0.262]), 0.033, 0.307, array([0.461, 0.936, 0.064]))
+second way D = 0.038373260245432264  first way D = 0.038369897709419246
