@@ -26,7 +26,7 @@ The new roles are in force ([STRATEGY.md](STRATEGY.md)). The evaluation of the s
 | --- | --- |
 | Main worker | rests until the critic has read S-0011 |
 | Creative researcher | rests; free choice |
-| Digger | S-0011: is the exact rule (converse.md) in print? |
+| Digger | S-0011: Ryden 1996 and Larget 1998 in full, if openly there; then rests |
 | Critic (one; the agent called critic2) | attacks S-0011: proof.md, push.md and converse.md: S-0011/critic/critique_proof.md |
 
 ## For a new session

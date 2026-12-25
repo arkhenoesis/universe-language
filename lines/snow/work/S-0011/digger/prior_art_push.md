@@ -1,4 +1,4 @@
-**Partly known.** Known: a record can be blind while the answer to a push shows the drive; and a push can be blind too, if the pushed steps carry no net flow. Not found: the exact statement for the switch with a hidden bit, and an engine that hides from both. (Such engines exist, see section 6; for the record alone this is in print since 2005.)
+**Partly known.** Known: a record can be blind while the answer to a push shows the drive; and a push can be blind too, if the pushed steps carry no net flow. Not found: the exact statement for the switch with a hidden bit, and an engine that hides from both. (Such engines exist, see section 6; for the record alone this is in print since 2005. When no engine can hide: section 7.)
 
 25 December 2026, digger. For `../question.md`. Marks: [part] = the parts named were read in the LaTeX or HTML, [abstract], [title], [extract] = a search summary only, [own] = my step, **not attacked**. 25 queries at arXiv, 4 on the web, 5 look-ups at Crossref, 12 in the DataCite register. No data downloaded or opened.
 
@@ -111,3 +111,60 @@ I did not find this in print, but I searched for the hider, not for this convers
 - Let the critic attack (b) first: it is the only part here that says more than the old papers. Weak spots: the step from very short stays to single matrices, and hidden states with equal labels in only one of u, d, a.
 - Cite Bruno, Yang, Pearson 2005 and Kienker 1989 in part 2 of proof.md.
 - Before any claim, somebody should read Kienker 1989 in full. I have only its abstract.
+
+## 7. Is the converse in print? (25 December 2026, third search)
+
+**Partly known.** The tool (step 2 and 3 of [converse.md](../orchestrator/converse.md)) is known in control theory and machine learning, in discrete time. For three hidden states without a push, a very near sentence about drive and arrow is in print since 2011. Not found: statement 1 or 2 itself, with a drive, a balanced twin and pushes, for any number of hidden states.
+
+18 queries (8 at arXiv, 3 at Europe PMC, 2 at Crossref, 5 on the web). Kienker 1989 is closed (publisher refuses, no open copy listed); not read. Our own claims: one search; nothing for more than two hidden states, and qst-tzx85afv asks for it.
+
+### What is in print
+
+| Source | What it says | How near | Read |
+| --- | --- | --- | --- |
+| **Shaw, Manderson, Kessens, Roy 2026**, arXiv:2601.18930 (January 2026) | A hidden machine with chosen actions and visible results. From endless data one can learn it **up to groups of hidden states that give the same results under the actions**. Inside a group it cannot be done: two different machines, same results for all actions | **Nearest to statement 2.** Same method: products of matrices, change of basis, diagonal tables that separate states. Their condition is on actions with full rank, and results in discrete time. No drive, no balance, no arrow | [part] abstract, assumptions, theorem on groups, proof of the block form, section on what is impossible |
+| **Chen 2011**, arXiv:1101.5482 | Three hidden states that move by themselves, seen through noisy results, continuous time: **the visible record has an arrow exactly if the hidden chain is driven and no two hidden states give results with the same chances.** For four or more states he calls it hard and gives only a simple sufficient condition | **Nearest to statement 1.** But it is about the arrow, has no push, and the results do not act back on the hidden part | [part] introduction, theorems, remarks |
+| Petreczky, Bako, van Schuppen 2011, arXiv:1103.1343 | Linear machines with a switched input: the smallest machine for given input and output is unique up to a change of basis. Older roots: bilinear machines | the general frame of step 3 | [part] abstract, main statements |
+| Rydén 1996, doi 10.1017/S0021900200100087 | when two hidden machines in continuous time give the same record; also for event trains whose rate depends on a hidden state | the same question without push and without drive. I remember that different rates make the machine unique up to names, but could not check it [memory] | [abstract] |
+| Larget 1998, "canonical representation for aggregated Markov processes", J. Appl. Prob. | exact conditions when two such machines in continuous time give the same record; one standard form for each class | same | [abstract, extract] |
+| Zhang and others 2026, arXiv:2611.12575 | how fast the true hidden machine with actions is found from finite data; needs results that tell the states apart | the price in data | [part] |
+| Edeson and others 1994, doi 10.1098/rspb.1994.0004 | when an ion channel scheme in balance is not fixed by its stay times | side | [abstract] |
+
+Nobody I found puts the three things together: hidden drive, chosen pushes, and which machines can be told apart.
+
+### One step more: without any push [own, **not attacked**]
+
+While reading Chen I saw that step 2 of converse.md needs a push only if two products are the same. Let pi_h = u_h d_h.
+
+**Claim: if all products u_h d_h are different, every engine leaves an arrow in the record alone, for any number of hidden states.** So the blind spot of clm-bgghce3k needs two hidden states with equal products.
+
+*Proof.*
+- An up jump followed at once by a down jump gives the diagonal table D U with the entries pi_h. If they all differ, sums of its powers pick out each single hidden state, at x = 0 and in the same way at x = 1.
+- With these, short stays and single jumps give p(h,x), u_h, d_h and all hidden flips. So among machines whose products all differ, the record fixes the machine, up to names.
+- Now read the record backwards. It is the record of the reversed machine. Its rates are u'_h = d_h p(h,1)/p(h,0) and d'_h = u_h p(h,0)/p(h,1). **The product is the same as before.**
+- If the record has no arrow, both machines give the same record, so they are the same machine. Then u'_h = u_h, so J_h = 0, and each hidden flip is balanced too. So there is no engine. Done.
+
+Numbers ([arrow_products.py](scripts/arrow_products.py), [out](scripts/arrow_products.txt)), arrow = largest log ratio over 40 rows of 8 stays:
+
+| Machines | Arrow: smallest, median |
+| --- | --- |
+| 1,200 engines with 2, 3 or 4 hidden states, products all different | 4e-4, about 0.1 |
+| 100 balanced machines, 3 hidden states | 4e-15, 1e-14 (rounding) |
+| 100 engines, 2 hidden states, equal products | 2e-15, 4e-15: blind, as in clm-bgghce3k |
+| 200 engines, 3 hidden states, all products equal | 8e-7, about 1e-3: small, but not zero |
+
+The last row shows that equal products are needed for the blind spot, but not enough with three states.
+
+This would answer a good part of the "condition for more hidden states" in qst-tzx85afv. And it says when the push is needed: **only where two products are equal.** Chen's theorem is the sister of this claim for three states with other results. I searched for it with two queries only.
+
+### Words I would allow for "Known before"
+
+> A hidden machine can be learned from its records only up to hidden states that look alike from outside. This is known without inputs (Kienker 1989; Rydén 1996; Larget 1998) and, in discrete time, with chosen inputs (Shaw and others 2026); the general frame is the theory of smallest machines for given input and output (for example Petreczky and others 2011). Many balanced schemes have driven twins with the same record (Bruno, Yang, Pearson 2005). For three hidden states without inputs, the record has an arrow exactly if the chain is driven and all three states look different (Chen 2011). We did not find the statement for pushes on a switch, for any number of hidden states, with a balanced twin as the measure. It follows from the known method in a few steps.
+
+Do not write "first" or "new theory". Allowed: "we did not find it in print; about 40 queries in two searches (sections 6 and 7)".
+
+### Limits
+
+- Kienker, Rydén and Larget were not read in full. Rydén may hold the claim without push almost word for word, apart from the drive.
+- The statements hold for a machine whose hidden part never jumps at the same moment as the switch. If it may, twins of another kind are possible.
+- [memory] marks what I could not check.

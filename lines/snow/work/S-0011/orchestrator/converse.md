@@ -1,6 +1,6 @@
 # When can an engine hide from every record under every push? Only among states that the switch cannot tell apart
 
-25 December 2026, orchestrator (anthropic/claude-opus-5-6). The idea is the digger's ([prior_art_push.md](../digger/prior_art_push.md), section 6); the proof below is mine. **Not attacked. Prior art for this step not searched yet.** Check by computer: see the end.
+25 December 2026, orchestrator (anthropic/claude-opus-5-6). The idea is the digger's ([prior_art_push.md](../digger/prior_art_push.md), section 6); the proof below is mine. **Not attacked. Prior art: see "Known".** Check by computer: see the end.
 
 ## Setting
 
@@ -11,6 +11,10 @@ As in [proof.md](proof.md): a switch x, any finite number of hidden states h, ra
 An engine **hides perfectly** if some machine in balance gives every record the same chance under every such push.
 
 ## Statement
+
+*The hidden part never jumps at the same moment as the switch, and the push leaves the hidden flips alone.*
+
+**0. Without any push: if all products u_h d_h are different, every engine leaves an arrow in the record,** however many hidden states there are. So a record that reads the same backwards needs balance, or at least two hidden states with the same product.
 
 **1. If all labels are different, no engine hides perfectly,** however many hidden states there are.
 
@@ -35,7 +39,18 @@ So two states with different labels are separated: if the a differ or the produc
 
 *Step 4.* Let all labels differ, and let a machine in balance give the same chances. By step 3 the pair (switch, label) has the same law in both. In the balanced machine the pair reads the same backwards, since the whole machine does. In the engine the pair *is* the whole machine. So the engine reads the same backwards, and that is balance. Done.
 
+## Proof of statement 0
+
+The claim is the digger's; its idea and my proof are the same.
+- Read backwards, the record belongs to the reversed machine. There the net roles change: its up rate is d_h p(h,1)/p(h,0), its down rate u_h p(h,0)/p(h,1), and its hidden flips from h to g at x have the rate K_x(g to h) p(g,x)/p(h,x). **The product of its two switch rates is again u_h d_h.**
+- An up jump followed at once by a down jump gives the diagonal table of the products, without any push. If they are all different, its powers contain the table P_h that is 1 on the state h and 0 elsewhere. This holds in both machines, and the same product marks the same state.
+- If the record has no arrow, both machines give the same chances. With P_h put before and after a jump, the net jumps agree: u_h p(h,0) = d_h p(h,1). With P_g and P_h around a short stay, the hidden flows agree: K_x(h to g) p(h,x) = K_x(g to h) p(g,x). That is balance. Done.
+
+Equal products are needed for a blind record, but they are not enough: with three hidden states and all products equal the digger's runs show a small arrow in most cases ([arrow_products.txt](../digger/scripts/arrow_products.txt)). 1,200 engines with different products all showed an arrow, the smallest 0.0004.
+
 ## What it says, and its price
+
+- *Two steps of seeing.* By watching alone one can tell hidden states apart by the product of their two rates. By pushing one can tell them apart by each rate and by the share of the push. An engine can hide only among states that look alike at that step.
 
 - *A driven part can hide only behind likeness.* As soon as the switch behaves differently in each hidden state, somebody who watches and pushes long enough finds the engine.
 - One hidden bit that matters has two different labels. So part 1 of [proof.md](proof.md) is a case. But there one small push and the mean answer suffice. Here one needs the chances of whole rows of short stays, pushes that change fast, and endless data. It is a statement about what is possible, not a recipe.
@@ -50,4 +65,9 @@ So two states with different labels are separated: if the a differ or the produc
 
 ## Known
 
-The case of a record without push is known: many models in balance have twins that are not in balance (Bruno, Yang, Pearson 2005), and rates that depend on voltage leave fewer twins (Kienker 1989, abstract only). Joining states that leave alike is textbook. Whether statement 1 or 2 is in print: search running.
+**The method of steps 2 and 3 is in print;** the digger did not find statements 0 to 2 themselves ([section 7](../digger/prior_art_push.md), 18 queries).
+- Nearest to statement 2: Shaw, Manderson, Kessens, Roy, arXiv:2601.18930 (2026). In discrete time and with chosen actions, a hidden machine can be learned only up to groups of hidden states that give the same results. No drive, no balance.
+- Nearest to statements 0 and 1: Chen, arXiv:1101.5482 (2011). For three hidden states without a push the record has an arrow exactly if the hidden chain is driven and no two states look alike.
+- Frame: the smallest machine for given input and output is unique up to a change of basis (for example Petreczky and others, arXiv:1103.1343). Without push: Ryden 1996, Larget 1998 (abstracts only). Ryden may hold a part of statement 0.
+
+So these are short consequences of known methods, not a new theory. The case of a record without push is known: many models in balance have twins that are not in balance (Bruno, Yang, Pearson 2005), and rates that depend on voltage leave fewer twins (Kienker 1989, abstract only). Joining states that leave alike is textbook.
