@@ -1,0 +1,10 @@
+account           lean 0.012 local 0.04 | all: n 500 S -0.48 E -0.41 | lean>=.01: n 223 S -0.82 E -0.68 | lean>=.02: n 26 | lean>=.02, marks agree: n 26
+account           lean 0.020 local 0.04 | all: n 500 S -0.75 E -0.83 | lean>=.01: n 386 S -0.84 E -0.98 | lean>=.02: n 160 S -1.03 E -1.04 | lean>=.02, marks agree: n 156 S -1.03 E -1.02
+account           lean 0.030 local 0.08 | all: n 500 S -0.55 E -0.57 | lean>=.01: n 449 S -0.60 E -0.65 | lean>=.02: n 292 S -0.76 E -0.76 | lean>=.02, marks agree: n 273 S -0.76 E -0.81
+account           lean 0.050 local 0.04 | all: n 500 S -1.06 E -1.08 | lean>=.01: n 499 S -1.06 E -1.08 | lean>=.02: n 465 S -1.05 E -1.10 | lean>=.02, marks agree: n 461 S -1.05 E -1.10
+habit             lean 0.020 local 0.04 | all: n 500 S  0.00 E  0.04 | lean>=.01: n 399 S  0.02 E  0.05 | lean>=.02: n 173 S  0.06 E  0.08 | lean>=.02, marks agree: n 170 S  0.05 E  0.08
+habit             lean 0.050 local 0.04 | all: n 500 S -0.03 E -0.03 | lean>=.01: n 499 S -0.03 E -0.03 | lean>=.02: n 475 S -0.02 E -0.03 | lean>=.02, marks agree: n 471 S -0.03 E -0.03
+wrong marks       lean 0.050 local 0.04 | all: n 500 S -0.02 E -0.03 | lean>=.01: n 496 S -0.02 E -0.03 | lean>=.02: n 441 S -0.02 E -0.03 | lean>=.02, marks agree: n 369 S -0.04 E -0.02
+meet in long arm  lean 0.050 local 0.04 | all: n 500 S  0.03 E  0.12 | lean>=.01: n 495 S  0.03 E  0.12 | lean>=.02: n 432 S  0.03 E  0.11 | lean>=.02, marks agree: n 170 S  0.01 E -0.07
+moved at end      lean 0.050 local 0.04 | all: n 500 S  0.01 E  0.02 | lean>=.01: n 498 S  0.01 E  0.02 | lean>=.02: n 446 S  0.03 E  0.02 | lean>=.02, marks agree: n 301 S  0.03 E  0.02
+40 s, 500 rings each

@@ -1,0 +1,6 @@
+slope of ln h against mu n t, for mu n t from 1.0 to the last time with h < 0.02;  seed = h / e at t = 0 on that line
+mass 3e-03 start 1: rate/mu = 6.52, seed = 3.3 e, largest misfit factor 1.02
+mass 3e-03 start 2: rate/mu = 6.51, seed = 3.4 e, largest misfit factor 1.02
+mass 3e-03 start 3: rate/mu = 6.51, seed = 8.6 e, largest misfit factor 1.02
+mass 2e-03 start 1: rate/mu = 6.45, seed = 3.2 e, largest misfit factor 1.01
+mass 2e-03 start 2: rate/mu = 6.45, seed = 3.3 e, largest misfit factor 1.01

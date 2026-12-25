@@ -14,17 +14,19 @@ Twelve equal bodies on equal circles, three on each, evenly spaced; the ring axe
 
 1. **No pull between them [P].** A wrong distance gives a wrong round time. So h = 18 e n t, growing evenly.
 2. **With pull, they hold each other [P, N].** For bodies of equal round time, attraction works *like a push apart*: who is pulled forward rises and falls back. The place l along the circle obeys l'' = -3 mu n^2 dU/dl, with U = mean of (1/distance - cos angle) over all pairs. All mean pushes vanish: they are equal by symmetry, and their sum is zero since a common shift is only a shift in time. The curvatures of U are 1.1 to 4.3 [N], none negative. So the places swing and do not run away: **h stays near 5.5 e / sqrt(mu). Heavier bodies leak less.**
-3. **Slower, it breaks [N].** h = 3 e exp(6.8 mu n t), the same rate for mu = 0.001, 0.002, 0.003. Which motion grows (tilt or stretch of the circles) I do not know.
+3. **Slower, it breaks [N].** h = c e exp(6.5 mu n t), with c between 3 and 9 depending on the start error (five runs, mu = 0.002 and 0.003). Which motion grows (tilt or stretch of the circles) I do not know.
 
 Of 1206 other starts with the same symmetry and no near meetings, 1195 also hold at step 2; step 3 was not tried there. This explains the digger's runs: at mu = 1/1000 their bodies pass within 0.08, about the reach of their own pull (0.07).
 
 **What betrays it at once [P]: a wider room, not patience.** Twelve bodies cannot cancel the next order. In a room of half-width s it is up to 4.7 s/r of the potential of one body's tide, and swings three times per round. At s/r = 1/100 that is 5 percent, without waiting.
 
+*Corrected on 25 December 2026, after the coordinator found that the first formula, 3 e exp(6.8 mu n t), lies up to 12 times above the runs.* The runs gave a mean over the last fifth of the time. I had put that mean at the middle of this fifth, but in fast growth its end counts most: this made the rate too high (6.8). Putting it at the end makes the rate too low (6.0). A new run with h at single times gives 6.45 to 6.52 ([rate_check.py](scripts/rate_check.py)).
+
 ## The law I expect
 
 Hiding time = the shorter of two:
 - light bodies, 5.5 e / sqrt(mu) > q: **n t = q / (18 e)**, whatever the mass;
-- heavier ones: **n t = ln(q / 3e) / (6.8 mu)**.
+- heavier ones: **n t = ln(q / c e) / (6.5 mu)**.
 
 So one mass hides longest, near mu = (5.5 e/q)^2, and there the time grows like 1/e^2. That is extrapolated, not tried. More bodies change the numbers, and raise the order that is hidden (24 bodies: also the third [memory]).
 

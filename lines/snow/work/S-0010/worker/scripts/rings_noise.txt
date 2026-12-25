@@ -1,0 +1,12 @@
+as guessed (lean 0.05, pieces of 20)           account: median -0.95  S -1.10  E -1.17 | habit: median  0.01  S  0.02  E -0.00
+lean 0.03                                      account: median -0.74  S -1.04  E -1.04 | habit: median -0.07  S -0.10  E  0.01
+lean 0.02                                      account: median -0.55  S -0.87  E -0.78 | habit: median -0.12  S -0.10  E -0.05
+lean 0.01                                      account: median -0.12  S -0.26  E -0.22 | habit: median  0.02  S -0.05  E  0.09
+lean 0.02, pieces of 10                        account: median -0.40  S -0.78  E -0.71 | habit: median -0.04  S -0.05  E -0.01
+lean 0.02, pieces of 40                        account: median -0.54  S -0.78  E -0.90 | habit: median  0.02  S  0.00  E  0.09
+local ups and downs doubled                    account: median -0.64  S -0.99  E -0.93 | habit: median -0.08  S -0.02  E  0.02
+the same, lean 0.03                            account: median -0.22  S -0.65  E -0.59 | habit: median  0.02  S -0.11  E -0.05
+a fifth of each arm turned                     account: median -0.93  S -1.30  E -1.05 | habit: median -0.00  S  0.02  E -0.05
+a fifth turned, pieces of 40                   account: median -0.93  S -1.12  E -1.22 | habit: median -0.01  S  0.02  E -0.13
+arms scatter 0.25 instead of 0.10              account: median -1.00  S -1.15  E -1.15 | habit: median -0.01  S -0.05  E -0.06
+41 s; 200 rings each, so +-0.05 to 0.1 by chance
