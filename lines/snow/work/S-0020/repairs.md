@@ -26,6 +26,7 @@
 | clm-fn9ndfe6 | the two tests give both misfits whatever speed is counted against. True only from the Earth's centre; the limits stand | "If all clocks respond alike and speed is counted from the Earth's centre, ..." | main worker, critic, lead (S-0024) |
 | clm-3c2e7u4q | yearly tests bound the sum in every frame. True only with speed counted from the Sun | "With speed counted from the Sun, annual tests bound only ..." | main worker, critic (S-0024) |
 | clm-3ukb5c4r | **number.** 2.4 standard errors is too high: four of the seven surveys count largely the same sources. The scatter clause of clm-26vw976x changes with it | see [the draft check](../../checks/four-surveys-one-newspaper.md); theme page and qst-ahfafuyy too | main worker, critic, lead (S-0025) |
+| clm-kaa9hh5y | how much the constants change far away is limited by tests made here, whatever happens to the coupling on the way. True only if the coupling is equally strong everywhere | "If the coupling is equally strong everywhere, the changes out to redshift about 3 are at most ..."; point to clm-47wk68j7 | main worker, lead (S-0026); no critic |
 
 To look at together with clm-j74b35b3: clm-5mchabqp and clm-pcztkm8w, which also read Cassini as one distance ([S-0023](../S-0023/record.md); calculated by the main worker, not attacked).
 

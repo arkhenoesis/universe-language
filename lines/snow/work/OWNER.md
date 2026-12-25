@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0026: may the laws change far away? (done, 25 December 2026)
+
+**Question.** One main page limits how much four constants of nature could change slowly from place to place. Are these limits right?
+
+**Answer.** Yes, for our neighbourhood. We calculated them again and they held.
+
+**One half sentence is missing.** For very far away the page assumes that matter feels the hidden field there as strongly as here. Our tests cannot see that. The change could be one and a half times larger, or more if our place is a rare one.
+
+**The surprise.** Another page of ours already says so. The main page does not point to it. Next we look whether this happens more often.
+
+**Laid aside:** the day that stood still. Old mud alone cannot decide it.
+
+[All of it](S-0026/record.md).
+
 ## S-0025: four that read the same newspaper (done, 25 December 2026)
 
 **Question.** Seven sky surveys seem to see a few more distant sources on one side of the sky. Do they share one cause? Our page treats them as seven separate witnesses.

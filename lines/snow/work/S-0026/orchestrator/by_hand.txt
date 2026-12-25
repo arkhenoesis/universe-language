@@ -1,0 +1,7 @@
+matter only, z 3.2: 1.79e-05 ; with dark energy, moving since early: 1.44e-05 ; at rest until 3.61: 8.59e-06
+with the gradient part 3.2e-5: 4.1e-05 and 4.6e-05
+bend  1.0 s/r: 1.00 of the places pass; change 0.50 to 1.50 times the page's (formula 0.50 to 1.50)
+bend  2.0 s/r: 0.50 of the places pass; change 1.00 to 2.00 times the page's (formula 1.00 to 2.00)
+bend  2.4 s/r: 0.42 of the places pass; change 1.20 to 2.20 times the page's (formula 1.20 to 2.20)
+bend  5.0 s/r: 0.20 of the places pass; change 2.50 to 3.50 times the page's (formula 2.50 to 3.50)
+bend 20.0 s/r: 0.05 of the places pass; change 10.00 to 11.00 times the page's (formula 10.00 to 11.00)

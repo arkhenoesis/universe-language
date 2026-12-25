@@ -30,7 +30,7 @@ Each with where it came from. Nothing here is a claim.
 
 | Clue | What became of it |
 | --- | --- |
-| The clock that was not allowed to stop: old day lengths are read with a rule that forbids a standing day | alive, candidate for S-0026. The warning is in print (Wu and others 2023); a number for the shift was not found |
+| The clock that was not allowed to stop: old day lengths are read with a rule that forbids a standing day | laid aside in S-0026: the wobble alone cannot decide, a good model of the tides would, and specialists use one. The warning is in print (Wu and others 2023) |
 | Two numbers that agree may be one number in two coats | about that was found in S-0025 (four surveys, the same sources) |
 
 ## Waits for the owner: another subject

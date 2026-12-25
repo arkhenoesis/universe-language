@@ -1,0 +1,13 @@
+story G day at .6,1.4,2.46 h: [21.46 18.57 15.42] k: [ 62.5  85.4 136.2]
+story S day at .6,1.4,2.46 h: [21.46 21.46 20.22] k: [ 62.5  73.9 103.9]
+difference in k with the SAME Moon path, in errors, chi2 = 996.2
+truth S, other story with 1 free numbers for the Moon: chi2 = 25.93; Moon at 1.4 moves 3.82 %
+truth G, other story with 1 free numbers for the Moon: chi2 = 39.39; Moon at 1.4 moves -4.57 %
+truth S, other story with 2 free numbers for the Moon: chi2 = 12.29; Moon at 1.4 moves 3.26 %
+truth G, other story with 2 free numbers for the Moon: chi2 = 26.10; Moon at 1.4 moves -4.17 %
+truth S, other story with 3 free numbers for the Moon: chi2 = 0.62; Moon at 1.4 moves 3.61 %
+truth G, other story with 3 free numbers for the Moon: chi2 = 1.27; Moon at 1.4 moves -5.50 %
+truth S, Moon at 1.4 known to 0.2 % beforehand: chi2 = 129.76
+truth S, Moon at 1.4 known to 0.5 % beforehand: chi2 = 41.65
+truth S, Moon at 1.4 known to 1.0 % beforehand: chi2 = 20.30
+truth S, Moon at 1.4 known to 2.0 % beforehand: chi2 = 14.34
