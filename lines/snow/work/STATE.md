@@ -21,14 +21,13 @@ Read this first, then [STRATEGY.md](STRATEGY.md), then the last record. The owne
 
 ## Who does what now
 
-New roles since S-0012: **the main worker holds the main line and chooses the question** ([STRATEGY.md](STRATEGY.md)). The options stand in [WHAT_NEXT.md](WHAT_NEXT.md). An independent review of the way of working comes first.
+**New way of working since S-0012** ([STRATEGY.md](STRATEGY.md)): the main worker holds the main line; fresh agents for each question; the work does not wait for the owner between questions.
 
-| Role | Task |
-| --- | --- |
-| Main worker | rests; wrote [PAGE_signs.md](PAGE_signs.md), a page for readers that closes the first half of the subject; the critic's changes are in |
-| Creative researcher | rests; free choice delivered: [do clouds foretell an eclipse?](S-0012/creative/clouds_and_eclipse.md) **Nobody opens station records of the eclipses of 2023 and 2024** |
-| Digger | rests; [search on new signs](S-0012/digger/prior_art_swallow.md) done in two parts: partly in print, credits corrected. (Ryden 1996 is closed and should be read by somebody with library access) |
-| Critic (one; the agent called critic2) | rests; [swallow.md](S-0012/orchestrator/swallow.md) attacked and extended to any finite number of new signs |
+**Now: S-0013.** A fresh main worker chooses the next question: `S-0013/worker/choice.md`. Then the critic attacks the choice, then the page in [OWNER.md](OWNER.md). The options stand in [WHAT_NEXT.md](WHAT_NEXT.md) and [IDEAS.md](IDEAS.md).
+
+**Nobody opens station records of the eclipses of 2023 and 2024, or the sealed file in S-0005, before a plan is locked.**
+
+Usage at the start of S-0013: 46 percent of the week (reset 27 December, 18:00 UTC).
 
 ## For a new session
 
