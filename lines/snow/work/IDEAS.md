@@ -40,6 +40,13 @@ Each with where it came from. Nothing here is a claim.
 | Counted ice can judge the half-life of argon-39 (268 or 302 years) | closed at the gate in S-0029: past air is not known well enough; mostly "cannot tell". Reopen if that changes |
 | "268 ± 3" only averages old measurements again | seems right (digger, S-0028) |
 
+## From S-0036
+
+| Idea | State |
+| --- | --- |
+| Do real dust grains give way? Hide one grain of a public film and measure b; the truth is known | offered to the main worker for S-0037 |
+| Learn the charge too, several starts, keep the path with the smallest leftover | engineering; only if the first idea lives |
+
 ## From S-0034
 
 | Idea | State |

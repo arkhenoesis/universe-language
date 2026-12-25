@@ -1,0 +1,10 @@
+body like the others       pushes wrong by  0%: b =  1.00  1.00  1.00 | place off by 0.004 0.004 0.004 mm
+body like the others       pushes wrong by 15%: b =  1.20  1.06  1.06 | place off by 0.136 0.082 0.101 mm
+body, 3 times as heavy     pushes wrong by  0%: b =  0.33  0.33  0.33 | place off by 0.002 0.002 0.002 mm
+body, 3 times as heavy     pushes wrong by 15%: b =  0.30  0.30  0.30 | place off by 0.004 0.004 0.004 mm
+body, 10 times as heavy    pushes wrong by  0%: b =  0.10  0.10  0.10 | place off by 0.002 0.002 0.003 mm
+body, 10 times as heavy    pushes wrong by 15%: b =  0.11  0.11  0.11 | place off by 0.010 0.010 0.010 mm
+body, charge 2, mass 2     pushes wrong by  0%: b =  0.04  0.72  0.73 | place off by 0.154 0.161 0.161 mm
+body, charge 2, mass 2     pushes wrong by 15%: b =  0.09  0.76  0.76 | place off by 0.126 0.090 0.090 mm
+gliding hill               pushes wrong by  0%: b =  0.01  0.01  0.00 | place off by 0.003 0.003 0.003 mm
+gliding hill               pushes wrong by 15%: b =  0.08  0.08  0.07 | place off by 0.009 0.009 0.009 mm

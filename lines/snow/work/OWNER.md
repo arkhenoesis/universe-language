@@ -2,6 +2,22 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0036: body or hill? (closed, 25 December 2026)
+
+**Question.** Nine things move on a film, something unseen pushes them. Is it a body or a moving hill in the ground?
+
+**Answer.** Our old idea, "does it follow a rule of its own?", does not help: a gliding hill does so too. A better question: **does it give way when the others push it?** In invented films this works for things like the seen ones.
+
+**Two limits.** A very heavy body hardly gives way either. And a hill could by chance run exactly like a body; then no film can tell.
+
+**Why we stopped.** A big run would only have tested one program.
+
+**My mistake.** My first repeat was worthless, too much noise. The second one agrees with the critic.
+
+**Next.** Perhaps: do real dust grains give way?
+
+[All of it](S-0036/record.md).
+
 ## S-0035: the shop bill (done, 25 December 2026)
 
 **Question.** Do the numbers on one page of ours fit each other?

@@ -1,0 +1,15 @@
+like a seen grain (charge 1, mass 1)        | reach 1.40 mm | path off 0.08 mm | b, found path +0.76 (+0.68 to +0.88) | b, true path +0.80
+charge 1, mass 4                            | reach 0.78 mm | path off 0.04 mm | b, found path +0.17 (+0.14 to +0.19) | b, true path +0.19
+charge 1, mass 10                           | reach 0.75 mm | path off 0.03 mm | b, found path +0.05 (+0.02 to +0.08) | b, true path +0.07
+charge 2, mass 2                            | reach 0.93 mm | path off 0.22 mm | b, found path +0.25 (+0.07 to +0.56) | b, true path +0.91
+radius x0.7 (charge .7, mass .34)           | reach 1.98 mm | path off 0.22 mm | b, found path -0.11 (-0.61 to +0.88) | b, true path +1.70
+radius x1.5 (charge 1.5, mass 3.4)          | reach 0.77 mm | path off 0.11 mm | b, found path +0.11 (+0.08 to +0.19) | b, true path +0.37
+radius x2 (charge 2, mass 8)                | reach 0.76 mm | path off 0.20 mm | b, found path -0.08 (-0.12 to -0.04) | b, true path +0.28
+glider                                      | reach 0.76 mm | path off 0.03 mm | b, found path -0.01 (-0.03 to +0.02) | b, true path -0.01
+glider, charge 2                            | reach 0.77 mm | path off 0.19 mm | b, found path -0.21 (-0.32 to -0.11) | b, true path +0.09
+glider in a weaker trap (0.37)              | reach 5.72 mm | path off 3.87 mm | b, found path -0.02 (-0.05 to +0.52) | b, true path -0.03
+playback of a body as a hill: largest difference of the nine seen paths 0.0e+00 mm
+
+real	3m43.203s
+user	3m18.688s
+sys	0m17.434s

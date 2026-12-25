@@ -1,0 +1,65 @@
+body      speed of the seen 14.7 mm/s, farthest 3.1 mm, reach of the unseen 1.23 mm
+half      speed of the seen 14.7 mm/s, farthest 2.9 mm, reach of the unseen 0.80 mm
+heavy     speed of the seen 14.8 mm/s, farthest 3.0 mm, reach of the unseen 0.79 mm
+tenth     speed of the seen 14.8 mm/s, farthest 3.1 mm, reach of the unseen 0.77 mm
+glider    speed of the seen 14.8 mm/s, farthest 2.9 mm, reach of the unseen 0.75 mm
+circle3   speed of the seen 14.7 mm/s, farthest 3.3 mm, reach of the unseen 0.70 mm
+circle12  speed of the seen 14.7 mm/s, farthest 3.3 mm, reach of the unseen 0.70 mm
+wander    speed of the seen 14.7 mm/s, farthest 3.3 mm, reach of the unseen 0.95 mm
+films of each kind: 6
+path                   kind      place error mm   law of its own: left, mm/s^2     answer b
+given 0.00 mm 0.05 s   body      0.00                 9 (6 to 17)              +0.81 (+0.78 to +0.89)
+given 0.00 mm 0.05 s   half      0.00                 3 (3 to 5)              +0.37 (+0.34 to +0.47)
+given 0.00 mm 0.05 s   heavy     0.00                 2 (2 to 3)              +0.20 (+0.16 to +0.21)
+given 0.00 mm 0.05 s   tenth     0.00                 2 (1 to 2)              +0.06 (+0.05 to +0.09)
+given 0.00 mm 0.05 s   glider    0.00                 1 (1 to 2)              -0.02 (-0.03 to -0.01)
+given 0.00 mm 0.05 s   circle3   0.00                55 (51 to 58)              -0.01 (-0.02 to -0.00)
+given 0.00 mm 0.05 s   circle12  0.00                58 (54 to 58)              +0.01 (-0.01 to +0.02)
+given 0.00 mm 0.05 s   wander    0.00                66 (62 to 74)              +0.00 (-0.01 to +0.01)
+    chance that a body looks more like a body than this kind:
+      law of its own  half 0.03 heavy 0.00 tenth 0.00 glider 0.00 circle3 1.00 circle12 1.00 wander 1.00 
+      answer          half 1.00 heavy 1.00 tenth 1.00 glider 1.00 circle3 1.00 circle12 1.00 wander 1.00
+given 0.05 mm 0.05 s   body      0.05                15 (13 to 19)              +0.61 (+0.48 to +0.74)
+given 0.05 mm 0.05 s   half      0.05                11 (10 to 11)              +0.19 (+0.19 to +0.25)
+given 0.05 mm 0.05 s   heavy     0.05                 9 (9 to 10)              +0.09 (+0.07 to +0.10)
+given 0.05 mm 0.05 s   tenth     0.05                 9 (9 to 10)              +0.02 (+0.01 to +0.04)
+given 0.05 mm 0.05 s   glider    0.05                 9 (9 to 9)              -0.04 (-0.04 to -0.03)
+given 0.05 mm 0.05 s   circle3   0.05                56 (53 to 58)              -0.01 (-0.02 to -0.00)
+given 0.05 mm 0.05 s   circle12  0.05                58 (55 to 60)              +0.01 (-0.01 to +0.01)
+given 0.05 mm 0.05 s   wander    0.05                67 (63 to 75)              +0.00 (-0.00 to +0.01)
+    chance that a body looks more like a body than this kind:
+      law of its own  half 0.00 heavy 0.00 tenth 0.00 glider 0.00 circle3 1.00 circle12 1.00 wander 1.00 
+      answer          half 1.00 heavy 1.00 tenth 1.00 glider 1.00 circle3 1.00 circle12 1.00 wander 1.00
+given 0.10 mm 0.05 s   body      0.10                23 (21 to 26)              +0.36 (+0.27 to +0.61)
+given 0.10 mm 0.05 s   half      0.10                19 (19 to 20)              +0.08 (+0.07 to +0.13)
+given 0.10 mm 0.05 s   heavy     0.10                18 (18 to 18)              +0.04 (+0.02 to +0.05)
+given 0.10 mm 0.05 s   tenth     0.10                18 (17 to 18)              -0.02 (-0.03 to -0.00)
+given 0.10 mm 0.05 s   glider    0.10                18 (17 to 19)              -0.06 (-0.07 to -0.03)
+given 0.10 mm 0.05 s   circle3   0.10                59 (54 to 61)              -0.01 (-0.02 to -0.01)
+given 0.10 mm 0.05 s   circle12  0.10                61 (57 to 61)              +0.00 (-0.01 to +0.02)
+given 0.10 mm 0.05 s   wander    0.10                69 (65 to 77)              +0.01 (+0.00 to +0.01)
+    chance that a body looks more like a body than this kind:
+      law of its own  half 0.03 heavy 0.00 tenth 0.00 glider 0.00 circle3 1.00 circle12 1.00 wander 1.00 
+      answer          half 1.00 heavy 1.00 tenth 1.00 glider 1.00 circle3 1.00 circle12 1.00 wander 1.00
+given 0.10 mm 0.10 s   body      0.10                21 (14 to 28)              +0.20 (+0.08 to +0.48)
+given 0.10 mm 0.10 s   half      0.10                11 (10 to 12)              -0.03 (-0.04 to +0.00)
+given 0.10 mm 0.10 s   heavy     0.10                 9 (8 to 9)              -0.07 (-0.08 to -0.07)
+given 0.10 mm 0.10 s   tenth     0.10                 8 (8 to 9)              -0.09 (-0.09 to -0.09)
+given 0.10 mm 0.10 s   glider    0.10                 7 (7 to 7)              -0.11 (-0.11 to -0.11)
+given 0.10 mm 0.10 s   circle3   0.10                55 (52 to 58)              -0.02 (-0.03 to -0.01)
+given 0.10 mm 0.10 s   circle12  0.10                59 (55 to 59)              +0.00 (-0.01 to +0.01)
+given 0.10 mm 0.10 s   wander    0.10                66 (63 to 75)              -0.00 (-0.01 to +0.00)
+    chance that a body looks more like a body than this kind:
+      law of its own  half 0.00 heavy 0.00 tenth 0.00 glider 0.00 circle3 1.00 circle12 1.00 wander 1.00 
+      answer          half 1.00 heavy 1.00 tenth 1.00 glider 1.00 circle3 1.00 circle12 1.00 wander 1.00
+found                  body      0.05                25 (10 to 35)              +0.70 (+0.61 to +0.74)
+found                  half      0.04                 9 (8 to 10)              +0.34 (+0.28 to +0.41)
+found                  heavy     0.04                 7 (7 to 8)              +0.15 (+0.10 to +0.20)
+found                  tenth     0.03                 8 (8 to 10)              +0.05 (+0.03 to +0.06)
+found                  glider    0.03                 8 (7 to 9)              -0.00 (-0.01 to +0.01)
+found                  circle3   0.07                84 (79 to 89)              +0.04 (+0.02 to +0.06)
+found                  circle12  0.07                81 (77 to 86)              +0.06 (+0.02 to +0.08)
+found                  wander    0.08                99 (91 to 125)              +0.05 (+0.05 to +0.07)
+    chance that a body looks more like a body than this kind:
+      law of its own  half 0.08 heavy 0.00 tenth 0.06 glider 0.03 circle3 1.00 circle12 1.00 wander 1.00 
+      answer          half 1.00 heavy 1.00 tenth 1.00 glider 1.00 circle3 1.00 circle12 1.00 wander 1.00
