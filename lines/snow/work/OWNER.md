@@ -2,7 +2,11 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
-## S-0014: does an earthquake know the size of the one that set it off? (chosen by the main worker, 25 December 2026; attacked: go only with conditions; resting while the research is paused)
+## S-0014: does an earthquake know the size of the one that set it off? (stopped at the gate, 25 December 2026)
+
+**Stopped.** Four weeks ago one researcher from each side printed a law together, half as strong as the one we wanted to test. For that weaker law New Zealand has too few quakes, and gaps in its list could fake the result. No earthquake data were opened. [Why](S-0014/record.md). A new main worker is choosing again.
+
+*The page as it was:*
 
 **Question.** Does an earthquake "know" the size of the one that set it off? One group says yes and gives numbers from California. Another says no: small quakes are missed after big ones, and this only looks like memory. Both sides are serious; a review of 2026 calls it open.
 

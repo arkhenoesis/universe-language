@@ -40,6 +40,7 @@ What is in force: `python3 tools/crowd.py way`
 **Rules we learned from mistakes**
 
 - Before "new": say what was searched. Best: "we found no earlier work in ...".
+- Read the newest paper of each side before the choice, not after it (S-0014).
 - Lock before looking. A known number comes back, zero where zero must be, a planted effect is found, "I do not know" is possible.
 - The rival must match the data in more than the one number tested. Both must be able to win. Name other causes beforehand.
 - Never cut by the measured value when the noise is as large as the cut.

@@ -1,0 +1,5 @@
+2022 law             (a)/(b) for a = 0.6, 1.0, 1.4:     738 /   429      770 /   412      820 /   399
+2026 law             (a)/(b) for a = 0.6, 1.0, 1.4:    2426 /  1218     2498 /  1177     2636 /  1145
+2026 law, low end    (a)/(b) for a = 0.6, 1.0, 1.4:   12850 /  5976    13071 /  5761    13654 /  5594
+2026 law, high end   (a)/(b) for a = 0.6, 1.0, 1.4:    1094 /   585     1136 /   566     1209 /   552
+one slope, 669 quakes from size 4 up: from 3 to 4 expected about 6346 with slope 2.35 ; listed 1931

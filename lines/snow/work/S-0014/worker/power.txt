@@ -1,0 +1,13 @@
+lists given up because a family grew without limit: []
+LAW published (1.6 / 3.1)
+  one slope  quakes  16129 | rule: pairs  1628, right 71%, T(4000)   0.1 +- 1.6 | mother known: children  2860, T(4000)   0.8 +- 1.3
+  no bend    quakes  18637 | rule: pairs  1814, right 70%, T(4000)   5.6 +- 2.1 | mother known: children  3805, T(4000)   7.4 +- 1.0
+  bend       quakes  17772 | rule: pairs  1867, right 69%, T(4000)   7.6 +- 1.4 | mother known: children  3741, T(4000)  10.7 +- 1.2
+  rule          (a) against one slope, T = 4:   1102 children | (b) bend against no bend, 3 errors:    476 (gap 0.0271, spread per child 0.197; from list to list 0.207)
+  mother known  (a) against one slope, T = 4:    564 children | (b) bend against no bend, 3 errors:    323 (gap 0.0324, spread per child 0.194; from list to list 0.213)
+LAW weaker, 2026 (1.81 / 2.59)
+  one slope  quakes  16129 | rule: pairs  1628, right 71%, T(4000)   0.1 +- 1.6 | mother known: children  2860, T(4000)   0.8 +- 1.3
+  no bend    quakes  17923 | rule: pairs  1913, right 69%, T(4000)   3.0 +- 1.3 | mother known: children  3680, T(4000)   4.1 +- 1.3
+  bend       quakes  17456 | rule: pairs  1926, right 69%, T(4000)   3.9 +- 1.4 | mother known: children  3633, T(4000)   5.7 +- 1.0
+  rule          (a) against one slope, T = 4:   4151 children | (b) bend against no bend, 3 errors:   1524 (gap 0.0079, spread per child 0.102; from list to list 0.106)
+  mother known  (a) against one slope, T = 4:   2001 children | (b) bend against no bend, 3 errors:   1067 (gap 0.0094, spread per child 0.103; from list to list 0.102)

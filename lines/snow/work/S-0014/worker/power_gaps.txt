@@ -1,0 +1,8 @@
+LAW published (1.6 / 3.1)
+  one slope  listed  6628  pairs  720  T(4000) 0.1  B 0.0028 (error for these pairs 0.0089)
+  no bend    listed  8127  pairs  858  T(4000) 4.5  B -0.0193 (error for these pairs 0.0103)
+  bend       listed  7750  pairs  873  T(4000) 7.9  B 0.0252 (error for these pairs 0.0074)
+LAW weaker, 2026 (1.81 / 2.59)
+  one slope  listed  6628  pairs  720  T(4000) 0.1  B 0.0103 (error for these pairs 0.0044)
+  no bend    listed  7770  pairs  906  T(4000) 1.5  B 0.0004 (error for these pairs 0.0049)
+  bend       listed  7574  pairs  915  T(4000) 3.6  B 0.0132 (error for these pairs 0.0041)

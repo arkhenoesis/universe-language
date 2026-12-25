@@ -21,24 +21,19 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 | [S-0011](S-0011/record.md) | Can an engine hide behind a switch, from the record and from every push? (qst-tzx85afv) | done; attacked by the critic, conditions written in; finding `no-arrow-needs-balance-or-equal-products` | if the product of up and down rate differs in every hidden state, the record has an arrow exactly if something is driven; the arrow can be as small as one likes; corrects the wording of clm-bgghce3k |
 | [S-0012](S-0012/record.md) | A real switch shows no arrow in its record. What may we conclude? | closed at the gate, no data opened | very little without a bound on the speed of the hidden flips; a real channel with a known drive was silent |
 | [S-0013](S-0013/record.md) | Can clouds foretell an eclipse? | closed at the gate, no data opened | the design could not name the winner, and no specialist would defend the rival; lesson: begin with a quarrel in print |
+| [S-0014](S-0014/record.md) | Do aftershock sizes bend at the size of the quake that set them off? | closed at the gate, no data opened | both sides now share a law half as strong; for that one our lists are too small; lesson: read the newest paper of each side before the choice |
 
 ## Who does what now
 
-**New way of working since S-0012;** since 25 December 2026 it is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md).
+The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Paused by the owner on 25 December 2026.** The way of working is settled now, and the texts of the website follow it. The research goes on when the owner says so; critic and digger of S-0014 have finished, nothing new is started.
-
-**Waiting at the gate: S-0014, do aftershock sizes bend at the size of the quake that set them off?** [Choice](S-0014/worker/choice.md), [critique](S-0014/critic/critique_choice.md): go with five conditions, [search](S-0014/digger/prior_art.md): partly done. Not decided yet. Before the gate, the main worker answers:
-- *How is the mother chosen?* In the critic's invented lists a rule that looks into the future makes a strong false signal (T 16.7) out of nothing; one that uses only the past does not (0.3).
-- *The test does not see a bend,* only that large mothers have larger children.
-- *The "no" side is quoted wrongly in the choice:* the slope 2.4 is Nandan's own number, and Petrillo and Zhuang tested mother and child in Italy. Does that already meet the worker's first stop rule?
-- *Is there enough power?* A test of November 2026 in Southern California (arXiv 2611.41350, as read by the digger) could not tell the laws apart with quakes from 2.5 up.
+**Now: the choice of S-0015,** by a fresh main worker. Two candidates came from S-0014: does something keep the north and south of the Earth equally bright, or is it chance; and wide star pairs. **Due after S-0015:** a page that looks back over S-0010 to S-0015 (LOOKBACK-3).
 
 **Closed until a lock:** the quake lists of New Zealand and Alaska, all years, and of California after March 2022.
 
 **Nobody opens station records of the eclipses of 2023 and 2024, or the sealed file in S-0005, before a plan is locked.**
 
-Usage at the start of S-0014: 47 percent of the week (S-0013: 46 to 47) (reset 27 December, 18:00 UTC).
+Usage at the start of S-0015: 48 percent of the week (S-0014: 47 to 48) (reset 27 December, 18:00 UTC).
 
 ## For a new session
 
