@@ -28,6 +28,7 @@
 | clm-3ukb5c4r | **number.** 2.4 standard errors is too high: four of the seven surveys count largely the same sources. The scatter clause of clm-26vw976x changes with it | see [the draft check](../../checks/four-surveys-one-newspaper.md); theme page and qst-ahfafuyy too | main worker, critic, lead (S-0025) |
 | clm-kaa9hh5y | how much the constants change far away is limited by tests made here, whatever happens to the coupling on the way. True only if the coupling is equally strong everywhere | "If the coupling is equally strong everywhere, the changes out to redshift about 3 are at most ..."; point to clm-47wk68j7 | main worker, lead (S-0026); no critic |
 | clm-b3jx6ymj | a classical reality behind the ion could be saved by a direction of time alone. For this ion that is excluded | "... must keep a trace of the question or be influenced by later questions; a direction of time alone is not enough (clm-v7nzd2fq)"; theme page quantum-links too | reader, main worker, lead (S-0027) |
+| clm-akgjbcsx | a chain of ion traps passes as soon as the middle is better than 0.886. Only if pairs marked as faulty after the reading may be left out | add "with pairs flagged after readout left out; 0.970 is raw, 0.952 and 0.551 are readout-corrected" | main worker, lead (S-0028); no critic; small |
 
 To look at together with clm-j74b35b3: clm-5mchabqp and clm-pcztkm8w, which also read Cassini as one distance ([S-0023](../S-0023/record.md); calculated by the main worker, not attacked).
 

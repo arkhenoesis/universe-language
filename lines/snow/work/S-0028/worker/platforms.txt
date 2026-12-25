@@ -1,0 +1,42 @@
+== Known answers
+perfect parts: Renou 8.4853 (8.4853), Batle 18.0000 (18), quality 1.0000
+white noise 0.96 0.96 1 Batle 16.5888, 18*product 16.5888
+white noise 0.9 0.8 0.7 Batle 9.0720, 18*product 9.0720
+useless reading at A (error 1/2): Renou 0.0e+00 Batle 0.0e+00
+needed middle visibility from 0.970, white noise: 0.8860
+== 1. Is white noise needed? Random noise of any shape on the four qubits
+largest gap to 2 root2 (4F-1): 8.0e-15; to 6(4F-1): 1.6e-14, 40 random cases
+== 2. Chen 2022 (printed: 0.952(1), 8.09(1), both after a reading correction)
+score that belongs to 0.952: 7.942 +- 0.011; printed 8.09; gap 0.148 = 9.8 errors
+quality that belongs to 8.09: 0.9651; both above 0.9271: yes
+score with equal reading error e on all four qubits, start 8.09:
+   e = 0.0000  score 8.090
+   e = 0.0034  score 7.908
+   e = 0.0050  score 7.824
+   e = 0.0100  score 7.563
+   e = 0.0200  score 7.062
+   e = 0.0300  score 6.585
+border e (equal both ways, mean over 0 and 1): 0.0081 from 8.09; 0.0054 from 0.952
+border e (only 1 read as 0, mean over 0 and 1): 0.0081 from 8.09; 0.0054 from 0.952
+== 3. Saha 2024 (printed: raw; P 0.990/0.996, C 0.948/0.949; reading right in more than 99.5 percent)
+both links psi+: links leave 0.9193, middle needs 0.8882
+both links psi-: links leave 0.9284, middle needs 0.8794
+quality 0.970, same direction hurt: middle needs 0.8829
+quality 0.970, other direction hurt: middle needs 0.8875
+quality 0.966: middle needs 0.8959
+quality 0.974: middle needs 0.8762
+middle's own two readings are already in the raw links; at error 0.005 each the demand falls to 0.8683
+if a share d of pairs per link is thrown away after the reading and must count as zero:
+   d = 0.0000  middle needs 0.8860, with the reading credit 0.8683
+   d = 0.0050  middle needs 0.8949, with the reading credit 0.8771
+   d = 0.0100  middle needs 0.9039, with the reading credit 0.8860
+   d = 0.0200  middle needs 0.9225, with the reading credit 0.9041
+   d = 0.0400  middle needs 0.9613, with the reading credit 0.9422
+   border d where even a perfect middle fails: 0.0587
+   d from printed numbers (24 percent wrong decay, polariser passes under 2 percent, 49 percent right decay): under 0.0193 if both kinds are collected alike, under 0.0381 if the wrong kind is collected twice as well
+printed in the journal version: the check that throws pairs away gave at least 0.01 of quality. Without it the quality is at most 0.960:
+   gain 0.01: middle needs 0.9111; with the largest reading credit 0.8930
+   gain 0.02: middle needs 0.9373; with the largest reading credit 0.9187
+   gain 0.03: middle needs 0.9647; with the largest reading credit 0.9455
+   border gain where even a perfect middle fails: 0.0423
+== 4. Pompili 2021 (printed: reading corrected): 0.551 -> Batle 7.22; best single outcome 0.587 -> 8.09; needs 14.70

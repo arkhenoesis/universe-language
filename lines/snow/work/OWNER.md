@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0028: three experiments, one pass mark (done, 25 December 2026)
+
+**Question.** One page compares three experiments with one pass mark. Were all three measured in the same way?
+
+**Answer.** Not quite. Two had corrected their reading errors, the third had not. The third left out some faulty pairs after reading them.
+
+**What stays.** The conclusion: none of the three passes everything. Only one side remark is a little too friendly.
+
+**We stop this kind of attack now.** Three of five hit something, the last mostly held. That was our rule.
+
+**Next: a question about nature.** Old ice with yearly layers could tell which of two values for a radioactive clock is right.
+
+[All of it](S-0028/record.md).
+
 ## S-0027: do our main pages say what we know? (done, 25 December 2026)
 
 **Question.** Sometimes a later page finds a weak spot of a main page. Does the main page say so?
