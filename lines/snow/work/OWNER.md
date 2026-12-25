@@ -2,6 +2,16 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0016: a check for evenness that cannot see unevenness (stopped at the gate, 25 December 2026)
+
+**Question.** Laboratories measure a thin film twice, with the contacts swapped. Some manuals say: if both agree, the film is even. Is that so?
+
+**Answer.** No. Both agree for every film, however patchy. But this follows from an old law, and it is a small remark.
+
+**Better idea:** switch on a magnetic field, and the same check can see patches. We found this ourselves, and then found it in print, from 2015.
+
+**What stays:** one good paragraph for the expert who may read our sheet result. No data were opened. [All of it](S-0016/record.md).
+
 ## S-0015: is our result on uneven sheets ready for an expert? (done, 25 December 2026)
 
 **No new question** was good enough; we looked at five. So we prepared one of our eight results for one person outside.
