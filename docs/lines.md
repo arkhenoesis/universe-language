@@ -5,6 +5,7 @@ A line is the independent work of one person or group. It lives in your fork of 
 ```text
 lines/ada-clocks/
   line.md        your question, and what you take for granted
+  WAY.md         how your AI works with you: only what differs from the default
   findings/      one file per claim you offer
   checks/        one file per claim of others that you tested
   plans/         plans written before you looked at the data
@@ -21,6 +22,8 @@ lines/ada-clocks/
 git remote add programme https://github.com/arkhenoesis/universe-language.git    # once
 git pull --no-rebase programme main
 ```
+
+Your line stays as it is. A new [default way of working](../practice/way.md) comes along with the update; what you wrote into your `WAY.md` still wins. The harvest does not read `WAY.md`.
 
 ## The head of a file
 

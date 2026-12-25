@@ -70,7 +70,7 @@ We call your path of research a **line**. The example is called `ada-clocks`; pu
    ```
 
 3. Open `lines/ada-clocks/line.md` and write what you take for granted. A strong opinion is fine; it only has to be said.
-4. Work in `lines/ada-clocks/work/` as you like. There are no rules in there.
+4. Work in `lines/ada-clocks/work/` as you like. How your AI helps you stands in `lines/ada-clocks/WAY.md`, and you can change it.
 5. Push your branch whenever you want. From then on it is public:
 
    ```sh
@@ -119,17 +119,16 @@ Main holds the common picture and nothing else. **Nobody does research in it, an
 
 More: [how main learns](docs/harvest.md) and [who decides what](GOVERNANCE.md).
 
-## Working with several agents or several lines
+## How your AI works with you
 
-You may work in any way you like. We recommend:
+You may work in any way you like. **An AI in your line begins with our [default way of working](practice/way.md),** so you need not explain it again in each session: a main worker holds the main line, a dreamer brings ideas, a digger looks whether it was done before, a critic tries to break it, and you say "ready" or "pause".
 
-1. **Begin with one agent and one line.** Add more when you notice what is missing.
-2. **One question, one line.** Several agents on the same question share a line. A second question gets a line of its own.
-3. **In a line, one agent leads.** The others each work in a folder of their own, so nobody writes over the work of another.
-4. **Let one agent try to break the result** before you offer it. Ten agents that agree are not proof.
-5. **You say when it is ready.** You answer for what you offer, whoever wrote it.
+- **See it:** `python3 tools/crowd.py way`
+- **Change it:** write what you want differently into `lines/<name>/WAY.md`, or tell your AI. It holds for your line only. Other lines and main are not touched.
+- **Private limits,** such as your computer or your budget: `WAY.local.md` in the same folder stays on your computer.
+- **It goes on alone until you say "pause", and that uses your AI subscription.** You prefer to be asked before each question? Change the first setting.
 
-Your own lines cannot confirm each other, and only a few items per person are read in each round. So offer your best, not your most. Roles, models, commands and limits: [several agents or several lines](practice/many-agents.md).
+Your own lines cannot confirm each other, and only a few items per person are read in each round. So offer your best, not your most. Models, several lines, several people: [our advice](practice/many-agents.md).
 
 ## Good to know
 

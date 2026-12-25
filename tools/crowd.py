@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One tool for contributors and for the main branch. Python 3.9+, no packages.
 
-In your fork:        search, start, finding, check, test
+In your fork:        way, search, start, finding, check, test
 Reading the lines:   scan, ask, judge, decide, rule, rerun, harvest
 The main branch:     validate, catalogue, metrics, trust, registration
 """
@@ -48,6 +48,126 @@ def save(path, meta, text):
     print(path.relative_to(ROOT) if path.is_relative_to(ROOT) else path)
 
 
+# ---------------------------------------------------------------- the way of working
+
+def settings(text):
+    """The rows of a table that begins with the column Setting: name -> the other cells."""
+    rows, inside = {}, False
+    for line in text.splitlines():
+        cells = [c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", line.strip())[1:]] if line.strip().startswith("|") else []
+        if line.strip().endswith("|"):
+            cells = cells[:-1]
+        if not cells or cells[0] == "Setting":
+            inside = bool(cells)
+        elif inside and cells[0].strip("-: "):
+            rows[cells[0]] = cells[1:]
+    return rows
+
+
+def git(*args, at=ROOT):
+    try:
+        return subprocess.run(["git", "-C", str(at), *args], capture_output=True, text=True)
+    except OSError:  # a copy without git
+        return subprocess.CompletedProcess(args, 1, "", "")
+
+
+def place():
+    """Where are we? ("main", None), ("line", name) or ("copy", None)."""
+    branch = git("branch", "--show-current").stdout.strip()
+    if branch.startswith("line/"):
+        return "line", branch[5:]
+    origin = re.sub(r"(\.git)?/*$", "", git("remote", "get-url", "origin").stdout.strip())
+    home = json.loads((ROOT / "programme.json").read_text(encoding="utf-8"))["repository"]
+    if re.search(rf"(^|[/:]){re.escape(home)}$", origin, re.IGNORECASE):
+        return "main", None
+    begun = sorted(p.parent.name for p in (ROOT / "lines").glob("*/line.md"))
+    return ("line", begun[0]) if len(begun) == 1 else ("copy", None)
+
+
+def own_way(base):
+    """Write the file in which a person says what they want differently."""
+    home = json.loads((ROOT / "programme.json").read_text(encoding="utf-8"))["repository"]
+    page = "../../practice/way.md" if base.is_relative_to(ROOT) else f"https://github.com/{home}/blob/main/practice/way.md"
+    rows = "\n".join(f"| {k} | {v[0]} | |" for k, v in settings((ROOT / "practice/way.md").read_text(encoding="utf-8")).items())
+    path = base / "WAY.md"
+    need(not path.exists(), f"{path} exists already")
+    path.write_text(f"""# My way of working
+
+Your AI works in the [default way]({page}). **To change something, write it into the column "Mine", in your own words.** Empty means: the default holds. You may also just tell your AI, and it writes it here.
+
+This file is for your line only. Other lines and the main branch are not touched, whatever you write. Private things, such as the limits of your computer or your budget, belong in a file `WAY.local.md` beside this one, with the same table or in your own words. It stays on your computer.
+
+What is in force: `python3 tools/crowd.py way`
+
+| Setting | Default | Mine |
+| --- | --- | --- |
+{rows}
+
+## In my own words
+
+""", encoding="utf-8")
+    print(path.relative_to(ROOT) if path.is_relative_to(ROOT) else path)
+
+
+def way(a):
+    where, name = ("line", a.line) if a.line else place()
+    if where == "main":
+        print("You are in the main repository. Main collects; it does no research.\n"
+              "Fixed rules: AGENTS.md, with its part on the main repository. Read METHOD.md and docs/harvest.md.\n"
+              "The default way of working (practice/way.md) and the WAY.md of lines are not for you here.\n"
+              "To work in a line, change to its branch line/<name>.")
+        return
+    if where == "copy" or (not a.line and not (ROOT / "lines" / name / "line.md").exists()):
+        begun = sorted(p.parent.name for p in (ROOT / "lines").glob("*/line.md"))
+        print("You are in a copy of the programme" + (f", with the lines {', '.join(begun)}. Change to the branch line/<name> of one, or name it: python3 tools/crowd.py way {begun[0]}" if begun else ". No line has been started here yet: see CONTRIBUTING.md."))
+        print("Fixed rules: AGENTS.md. A line then works in the default way, practice/way.md, until its owner changes it.")
+        return
+    base = own_line(name)
+    if a.own:
+        own_way(base)
+        return
+    show = lambda p: p.relative_to(ROOT) if p.is_relative_to(ROOT) else p  # noqa: E731
+    text = (ROOT / "practice/way.md").read_text(encoding="utf-8")
+    default = {k: v[0] for k, v in settings(text).items()}
+    version = re.search(r"^Version (\S+)", text, re.MULTILINE)
+    names = {k.lower(): k for k in default}
+    mine, moved, words = {}, [], []
+    for file in ("WAY.md", "WAY.local.md"):  # what is private is nearer to the person, so it comes last and wins
+        path = base / file
+        if not path.is_file():
+            continue
+        own = path.read_text(encoding="utf-8")
+        need(not hidden(own), f"{show(path)} contains signs that a reader cannot see")
+        for k, cells in settings(own).items():
+            k = names.get(k.lower(), k)
+            if cells and cells[-1] and cells[-1] != default.get(k):
+                mine[k] = (cells[-1], file)
+            if len(cells) > 1 and k in default and cells[0] != default[k]:
+                moved.append(f"{k}: was \"{cells[0]}\"")
+        free = [x for x in own.partition("## In my own words")[2].splitlines() if x.strip()] if file == "WAY.md" else []
+        words += [f"{show(path)}: read it, it holds words beside the table"] if free or file == "WAY.local.md" else []
+    own = show(base / "WAY.md") if (base / "WAY.md").is_file() else f"no file yet; make it with: python3 tools/crowd.py way {a.line or name} --own"
+    print(f"You are in the line {base.name}. Three layers hold here:\n"
+          f"  1. Fixed rules: AGENTS.md. They always win.\n"
+          f"  2. The default way{', version ' + version[1].rstrip(',') if version else ''}: practice/way.md\n"
+          f"  3. The person's own way, which wins over the default: {own}\n")
+    for k in [*default, *(k for k in mine if k not in default)]:
+        print(f"{'*' if k in mine else ' '} {k}: {mine[k][0] if k in mine else default[k]}" + (f"   [{mine[k][1]}; default: {default.get(k, 'none')}]" if k in mine else ""))
+    print(f"\n{len(mine)} of these changed by the person (*)." if mine else "\nNothing changed: the default holds.")
+    for x in words:
+        print(x)
+    if moved:
+        print("The default has changed since WAY.md was written. Tell the person, then renew the column Default there:")
+        print("\n".join(f"  - {x}" for x in moved))
+    private = base / "WAY.local.md"
+    if private.exists() and not git("rev-parse", at=base).returncode and git("check-ignore", "-q", str(private), at=base).returncode:
+        print(f"warning: git does not leave out {show(private)}. Put *.local.md into .gitignore, and take the file out of git if it is there already.")
+    state = base / "work/STATE.md"
+    print(f"Where the work stands: {show(state)}" if state.is_file() else "No work/STATE.md yet: write it when the first question begins.")
+    if base.is_relative_to(ROOT) and git("branch", "--show-current").stdout.strip() != f"line/{base.name}":
+        print(f"note: the branch of this line is line/{base.name}, and you are on another one.")
+
+
 # ---------------------------------------------------------------- in a fork
 
 def start(a):
@@ -65,6 +185,8 @@ def start(a):
     for name in ("findings", "checks", "plans", "work"):
         (base / name).mkdir(exist_ok=True)
         (base / name / ".gitkeep").touch()
+    own_way(base)
+    print("Your AI now works in the default way, practice/way.md. To change it for this line only, write into WAY.md.")
 
 
 def own_line(line):
@@ -394,6 +516,7 @@ def main():
 
     flag = {"action": "store_true"}
     add(search, "find claims by words or by an old number", (["words"], {"nargs": "+"}), (["--limit"], {"type": int, "default": 8}))
+    add(way, "show where you are and which way of working holds", (["line"], {"nargs": "?", "help": "its name, or the path of a repository of its own"}), (["--own"], {**flag, "help": "write a WAY.md for a line that has none"}))
     add(start, "begin a line of your own", (["line"], {"help": "for example ada-clocks"}), (["--title"], {}), (["--question"], {}))
     add(finding, "write a new finding", (["line"], {"help": "its name, or the path of a repository of its own"}), (["name"], {}))
     add(check, "check a claim", (["line"], {}), (["name"], {}), (["claim"], {"help": "clm-..., chk-... for an objection, or line-name/finding-name for a finding that waits"}),

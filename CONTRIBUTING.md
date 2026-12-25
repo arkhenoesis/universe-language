@@ -13,7 +13,7 @@ You need a GitHub account, git and Python 3.9 or newer. Nothing to install. Any 
 
 2. **Say what you take for granted.** Open `lines/ada-clocks/line.md` and fill in `stance`. A strong opinion is fine. It only has to be said.
 
-3. **Work as you like** in `lines/ada-clocks/work/`. No rules there.
+3. **Work as you like** in `lines/ada-clocks/work/`. An AI begins with our [default way of working](practice/way.md). You need not set anything up. To change it, write into `lines/ada-clocks/WAY.md`; that touches nobody else. `python3 tools/crowd.py way` shows what is in force.
 
 4. **Offer something** when you have it. First look whether it is known here:
 
@@ -31,7 +31,7 @@ You need a GitHub account, git and Python 3.9 or newer. Nothing to install. Any 
 
 That is all. **Do not open a pull request with your work.** The harvest looks through the forks for branches named `line/...`. What it saw and decided about your line, why, and what to do next stands in the [status](record/STATUS.md) of the main repository.
 
-Several agents, or several lines at once? See [our advice](practice/many-agents.md).
+Several lines at once, or several people? See [our advice](practice/many-agents.md).
 
 ## Only a question or a remark?
 
