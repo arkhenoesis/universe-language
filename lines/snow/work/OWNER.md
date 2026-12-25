@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0027: do our main pages say what we know? (done, 25 December 2026)
+
+**Question.** Sometimes a later page finds a weak spot of a main page. Does the main page say so?
+
+**Answer.** Seven of 71 do not. For five our catalogue says it. For two nothing says it. One of them speaks of a single ion: it names three ways out, and a later page has closed one.
+
+**Why?** An accepted page is never changed. So the old page cannot say that it was corrected. 46 pages are in this state.
+
+**What would help.** The tool could write "Corrected by ..." on each old page by itself. That changes the rules for all.
+
+**You decide:** shall we prepare this change?
+
+[All of it](S-0027/record.md).
+
 ## S-0026: may the laws change far away? (done, 25 December 2026)
 
 **Question.** One main page limits how much four constants of nature could change slowly from place to place. Are these limits right?

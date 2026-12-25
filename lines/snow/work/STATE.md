@@ -34,14 +34,15 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 | [S-0024](S-0024/record.md) | Clocks: speed, but against what? (clm-fn9ndfe6, clm-6azpv78x) | done; attacked by the critic, repeated by a formula; draft check, not ready | clm-6azpv78x adds two sums that hold in different frames; the core claim needs the words "from the Earth's centre", its limits stand |
 | [S-0025](S-0025/record.md) | Do seven sky surveys count seven different things? (clm-26vw976x, clm-3ukb5c4r) | done; attacked by the critic, repeated by the lead; draft check, not ready; no measured data | four count largely the same sources; the hint of a shared unevenness drops from 2.4 to about 1.8 to 2.1 standard errors; "nothing established" stands |
 | [S-0026](S-0026/record.md) | May the constants change far away? (clm-kaa9hh5y); and the standing day weighed | done; repeated by the lead, no critic | the limits held; the far-away sentence needs "equally strong everywhere", which clm-47wk68j7 already names; the standing day laid aside |
+| [S-0027](S-0027/record.md) | Does a core page say what our other pages know about it? | done; plan pushed before reading, hidden test passed | seven of 71 do not; for five the catalogue does, for two nothing does (clm-b3jx6ymj, clm-kaa9hh5y); one line written by the tool would mend most |
 
 ## Who does what now
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: S-0027:** which core pages have a weak spot that another page of ours already names, and do not say so? The view back over S-0021 to S-0025: [LOOKBACK-5.md](LOOKBACK-5.md); next one after S-0030.
+**Now: S-0028:** the main worker chooses again; beside it one free page of the dreamer. The view back over S-0021 to S-0025: [LOOKBACK-5.md](LOOKBACK-5.md); next one after S-0030.
 
-**Waits for the owner:** whether the public website says "a missing perfect copy makes it final" (`site/words.json`, now without "perfect"); whether the trade question (S-0022) may be followed; whether we write corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records become public; whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
+**Waits for the owner:** whether corrected pages get a line "Corrected by ..." from the tool (S-0027; a change in `main`); whether the public website says "a missing perfect copy makes it final" (`site/words.json`, now without "perfect"); whether the trade question (S-0022) may be followed; whether we write corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records become public; whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
 
 **Closed until a lock:** the quake lists of New Zealand and Alaska, all years, and of California after March 2022.
 
