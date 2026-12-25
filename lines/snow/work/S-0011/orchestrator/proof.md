@@ -43,7 +43,8 @@ So **no record and no push of the switch can ever prove that nothing is driven b
 ## What is known, what is weak
 
 - "A push shows a drive that the record hides" is known (Netz 2023 and others), and so is "a push can be blind" (Altaner, Polettini, Esposito 2016).
-- Part 2 rests on a well-known fact: states that leave in the same way can be joined into one. Its use here may be in print; to be searched.
+- Part 2 for the record alone is in print: every balanced model has equivalent ones that are driven, and steady records never tell them apart (Bruno, Yang, Pearson 2005). With "and no push either" the digger did not find it, but it is a short step from joining states that leave alike. A remark, not a finding.
+- When exactly an engine can hide: [converse.md](converse.md).
 - An objection to part 2: the drive in the loop A, B changes nothing at all outside. That is no accident. A perfect hider is by definition one whose drive changes nothing that is seen.
 - Assumed: the push does not change the hidden flips. A real push might.
 - Part 1 says "not zero", not "large enough to be measured". How small the misfit can be for a given heat is open.

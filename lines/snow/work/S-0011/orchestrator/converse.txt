@@ -1,0 +1,12 @@
+(a) all labels different: rank found, largest relative error of the hidden flips at x=0 rebuilt from records under pushes
+  2 hidden states, u differs only, a=1/2    rank 2   error 5.3e-15
+  3 hidden states, same products, same a    rank 3   error 1.7e-15
+  3 hidden states, a differs only           rank 3   error 1.0e-13
+  3 hidden states, same products, a=0       rank 3   error 4.7e-14
+  3 hidden states, same products, a=1       rank 3   error 2.0e-13
+  4 hidden states, mixed                    rank 4   error 1.4e-13
+  400 random machines with 2 or 3 hidden states: full rank in 396 ; of these, error below 1e-3 in 396 (the others: see converse_four.py)
+  closest pair of labels in the cases without full rank: [np.float64(1.904), 0.437, np.float64(1.117), np.float64(2.286)] ; median of all cases 1.06
+(b) two equal labels among n: rank found
+  3 hidden states: rank 2, weights found [0.186383 0.262589] ; true weights [0.054707 0.207882 0.186383]
+  4 hidden states: rank 2, weights found [0.168077 0.219133] ; true weights [0.084857 0.083221 0.067795 0.151338]

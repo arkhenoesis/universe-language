@@ -1,0 +1,5 @@
+machines tried 496, with a balanced twin 300
+largest relative gap between ring and twin, rows of 12 stays, new push in each stay: 3.0e-14
+heat of the ring: median 0.106, largest 4.80; of the twin: largest 2.5e-28
+leaving rates A->C and B->C differ by a factor: median 3.7, smallest 1.004
+control, B with an up rate 1.3 times larger: gap above 0.001 in 295 of 300

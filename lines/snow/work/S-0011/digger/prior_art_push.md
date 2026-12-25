@@ -1,4 +1,4 @@
-**Partly known.** Known: a record can be blind while the answer to a push shows the drive; and a push can be blind too, if the pushed steps carry no net flow. Not found: the exact statement for the switch with a hidden bit, and an engine that hides from both.
+**Partly known.** Known: a record can be blind while the answer to a push shows the drive; and a push can be blind too, if the pushed steps carry no net flow. Not found: the exact statement for the switch with a hidden bit, and an engine that hides from both. (Such engines exist, see section 6; for the record alone this is in print since 2005.)
 
 25 December 2026, digger. For `../question.md`. Marks: [part] = the parts named were read in the LaTeX or HTML, [abstract], [title], [extract] = a search summary only, [own] = my step, **not attacked**. 25 queries at arXiv, 4 on the web, 5 look-ups at Crossref, 12 in the DataCite register. No data downloaded or opened.
 
@@ -45,7 +45,7 @@ Let J_h be the net flow upwards on the path with hidden state h. Let a be the pa
 1. **Question 1, two hidden states: no hider, if the hidden bit matters at all.** The misfit starts at zero with slope -J [ a(u0-u1) - (1-a)(d0-d1) ]. In the blind family u0 d0 = u1 d1, so if u0 > u1 then d0 < d1: both parts have the same sign and cannot cancel, for any a from 0 to 1. So a push followed in time always shows it at once. Only the steady push can pass through "right". If u0 = u1 and d0 = d1, the bit has no influence on the switch; an engine there hides from everything, trivially. *Assumed: the push acts equally in both hidden states.*
 2. **Question 2, three hidden states: a hider exists.** If every J_h is zero, the misfit is zero at all times, also if the push acts differently in each hidden state. Example: a driven ring of three hidden states that only speeds the switch up or slows it down (up rate A s, down rate B s, s = 1, 1, 4). Heat 2.6 per unit of time, misfit below 1e-9, arrow in the record 2e-15. **It hides from the arrow and from every small push on the switch.** With three different speeds the push stays blind but the record shows an arrow.
 3. **But a third test catches it.** In balance the law of the stays is a sum of falling exponentials with positive weights. The ring breaks this. In the two-state blind family 8,965 of 20,000 random cases break it too; 5,000 balanced machines never do. So in nearly half of my blind cases **the record alone, without any push, excludes balance** (unless hidden parts are mirrored, clm-a93ck8bq).
-4. So the sharper question is: **is there an engine with real influence that hides from arrow, stays (and rows of stays) and push together?** I do not know.
+4. So the sharper question is: **is there an engine with real influence that hides from arrow, stays (and rows of stays) and push together?** Answered yes by the orchestrator ([proof.md](../orchestrator/proof.md), part 2). Whether that is in print: section 6.
 
 ## 4. Data: an undisturbed record and the answer to a push, for the same small object
 
@@ -68,3 +68,46 @@ Let J_h be the net flow upwards on the path with hidden state h. Let a be the pa
 - Claim no novelty for "a push shows what a blind record hides". Cite Netz, Crisanti, Altaner.
 - What may be ours, after an attack: the exact statement for two hidden states, the three-state hider, and the comparison of three tests.
 - The wording of clm-bgghce3k ("no longer record shows it") should be checked against section 3, point 3.
+
+## 6. Is the perfect hider in print? (25 December 2026, second search)
+
+**Partly known.** Known since 2005 at the latest: for every balanced scheme behind a two-valued record there are driven schemes with the same record. Not found: the same said for every push, or the split-state loop used for it.
+
+25 more queries (13 at arXiv, 9 at Europe PMC, 3 on the web). You were right: the ion channel papers are the strongest.
+
+### What is in print
+
+| Source | What it says | Read |
+| --- | --- | --- |
+| **Bruno, Yang, Pearson 2005**, PNAS, doi 10.1073/pnas.0409110102 | Section "Canonical Forms and Detailed Balance": for any model in balance there are many equivalent ones that are not. Steady records never tell equivalent schemes apart. The other way round: if the fit in their standard form breaks balance, no equivalent model keeps it. Experiments away from rest "might in principle" help to choose | [extract] a reading tool on the open article, asked twice. The proofs are in a supplement, not read |
+| **Kienker 1989**, Proc. R. Soc. B, doi 10.1098/rspb.1989.0024 | Two schemes give the same steady record if a change of basis that does not mix open and closed states links them. If the rates depend on voltage or a ligand, fewer schemes stay equivalent, **but the model is still not always unique**. Voltage steps can also help to tell | [abstract] |
+| **Siekmann 2025**, doi 10.1007/s11538-025-01558-3 | One open, two closed states, all connected: whole curves of rates give the same record, and only some points on them are in balance. If the closed times are a mix of exponentials with weights above 0, the scheme can be turned into one without a loop; if a weight is negative, no equivalent scheme is in balance | [part] the three-state sections |
+| Bruno, Pearson 2006, doi 10.1089/cmb.2006.13.1574 | all changes of basis that keep a balanced scheme balanced | [abstract] |
+| Wagner, Timmer 2000, doi 10.1016/S0006-3495(00)76529-5 | tests for balance lose power when the stay times are nearly equal | [abstract] |
+| Ehrich 2021, arXiv:2105.08803 | fits all hidden networks to the visible data and takes the smallest heat that fits. This is the general form of our question for records | [part] |
+| Blom and others 2023, arXiv:2310.06833 | joining three or more states into one "hides dissipative cycles" | [part] |
+| Teza and others 2025, arXiv:2512.11974 | joined states can keep the right mean heat. No contradiction: they know the inner rates and book the heat | [part] |
+
+So "no **record** can prove that nothing is driven" must be cited, not claimed. "And no **push** either" was not found as a sentence. It is a short step from joining states that leave alike (textbook "lumpability", Kemeny and Snell [memory]). Control theory has a close idea: parts of a machine that no input and output can reach (Kalman, 1960s [memory]). I would call it a remark, not a finding.
+
+### Two steps beyond the split [own, **not attacked**]
+
+**a) The states need not leave alike.** Let A and B share the switch rates and shares of the push. They may go to C at different rates. If the time spent in {A, B} is a mix of two exponentials with weights above 0, a balanced twin A' - C - B' exists, with no loop, and every record under every push has the same chance. This is Siekmann's case, used inside the hidden part. Taken in the runs: C has k times both switch rates, and the hidden flips do not see the switch.
+Numbers ([hider_wider.py](scripts/hider_wider.py), [out](scripts/hider_wider.txt)): 300 such machines; leaving rates differ by a factor 3.7 (median); rows of 12 stays with a new strong push in each: same chances up to 3e-14. Heat of the ring: median 0.106, largest 4.80; heat of the twin: 0.
+So the split into equal copies is one hider, not the only one.
+
+**b) What cannot hide.** Give each hidden state its label (u, d, a): its up rate, down rate and share of the push. *Claim: if all hidden states have different labels, no engine can hide from all rows of stays under all pushes, however many hidden states there are.*
+- Very short stays and changing pushes give the products of the matrices for flips, up and down, in any order.
+- Changing f separates the exit rates u e^(af), so (u, a) can be read off. An up step followed at once by a down step gives d as well.
+- So the records under all pushes fix the law of the pair (switch, label) in time. If all labels differ, this pair is the whole machine.
+- A balanced twin would make this pair read the same backwards. A driven machine does not. So there is no twin.
+
+In general: **an engine hides from everything exactly if the pair (switch, label) moves as in some balanced machine.** A perfect hider therefore needs at least two hidden states which the switch cannot tell apart.
+This would be the converse of part 2, and it extends part 1 to any number of hidden states. The price: it uses whole rows of stays, pushes that change fast, and unlimited data. Part 1 needs only the mean answer to one small push.
+I did not find this in print, but I searched for the hider, not for this converse. Kienker's and Bruno's work on when schemes are unique is the place to look.
+
+### Advice
+
+- Let the critic attack (b) first: it is the only part here that says more than the old papers. Weak spots: the step from very short stays to single matrices, and hidden states with equal labels in only one of u, d, a.
+- Cite Bruno, Yang, Pearson 2005 and Kienker 1989 in part 2 of proof.md.
+- Before any claim, somebody should read Kienker 1989 in full. I have only its abstract.

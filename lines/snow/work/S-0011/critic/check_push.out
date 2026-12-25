@@ -1,0 +1,19 @@
+1. 1000 balanced machines, shares differ: largest misfit 4e-15 of the first answer; strengths differ too: 3.83 (no drive at all)
+2. blind family, two hidden states. H = symmetric table [[p00-t,t],[t,p10-t]], t = J0/(u0-u1). By hand: some stay law has a negative weight exactly if t > p00 p10/(p00+p10)
+   spread 0.3: stays alone exclude balance in 48.7 % of 4000, hand rule wrong in 0
+   spread 1.0: stays alone exclude balance in 44.5 % of 4000, hand rule wrong in 0
+   spread 2.0: stays alone exclude balance in 44.8 % of 4000, hand rule wrong in 0
+   control: balanced and blind  149 machines, balanced machine with the same record found for 149 (record law differs by at most 6e-14, its heat at most 8e-16)
+   t < 0                        106 machines, balanced machine with the same record found for 106 (record law differs by at most 4e-14, its heat at most 9e-16)
+   0 < t < border               173 machines, balanced machine with the same record found for 173 (record law differs by at most 7e-14, its heat at most 6e-16)
+   example: u [3.993 0.577] d [0.565 3.906] flips [[[0.801, 0.281], [2.129, 0.66]], [[0.908, 1.072], [1.623, 2.181]]] heat 0.220 
+   balanced twin: u [0.413 1.361] d [5.46  1.657] flips [[[0.0, 3.154], [2.052, 0.0]], [[0.0, 0.006], [0.042, 0.0]]] heat 1e-16 | misfit of the engine 0.181 of the variance
+3. strength unknown. Search for a blind engine with R = -L C' at all times, shares 0.02 to 0.98
+   found in 0 of 40 starts
+4. fuel m on the step C to B. A, B: same switch rates and same rate to C. Hidden order A,B,C; flips A-B 3 and 3, to C 1.5 at x=0 and .5 at x=1, from C 1 to A and 1 to B
+   fuel 0: switch up 0.5882 of the time, heat 0.000 | twin with two hidden states: up 0.5882, heat 1e-16 | 100 records with strong pushes: ln chance differs by 6e-14
+   fuel 3: switch up 0.6565 of the time, heat 0.934 | twin with two hidden states: up 0.6565, heat 6e-17 | 100 records with strong pushes: ln chance differs by 6e-14
+
+real	0m29.191s
+user	0m26.414s
+sys	0m0.119s
