@@ -168,3 +168,20 @@ Do not write "first" or "new theory". Allowed: "we did not find it in print; abo
 - Kienker, Rydén and Larget were not read in full. Rydén may hold the claim without push almost word for word, apart from the drive.
 - The statements hold for a machine whose hidden part never jumps at the same moment as the switch. If it may, twins of another kind are possible.
 - [memory] marks what I could not check.
+
+### Last look: Rydén 1996 and Larget 1998 (4 web queries, look-ups in an open register)
+
+**Neither is openly there.** Both are listed as closed, with no free copy. The page of the old Larget report no longer holds the report. So I read what others say about them.
+
+| Question | Answer | Seen where |
+| --- | --- | --- |
+| Do different rates fix the machine? | **Yes, for a neighbour of our machine.** Rydén: a stream of single events whose rate depends on a hidden state is fixed by its record, up to names of the states, exactly if all rates are different | Fixed up to names: Ramírez-Cobo, Lillo, Wiper 2010, J. Appl. Prob., citing Rydén [part, open file at the publisher]. "Exactly if all rates are different": a later paper on such streams [extract; it lies on a site that refused us, not opened] |
+| Is it said for a two-valued record with different products u_h d_h? | **Not found.** Rydén also treats joined states in general. A direct statement about products may be in the full text; I cannot exclude it | [abstract] |
+| Does Larget say it? | He gives one standard form for each class of machines with the same record. Nothing about rates or products is visible | [abstract] |
+| Does anybody draw the step "no arrow, so balance"? | **Not found** for event streams or for a two-valued record. Chen 2011 has it for three hidden states with visible results of another kind | one query for this step |
+
+**What this means for statement 0.** Its first half, "different rates fix the machine", has a known sister by Rydén. For his event streams the arrow step is one line: read backwards, the stream has the same rates and the reversed hidden chain, so no arrow means balance [own]. What I did not find for the switch: that the *product* u_h d_h takes the place of the rate, that it stays the same when the record is read backwards, and the sentence about the arrow.
+
+**Words to add to "Known before":**
+
+> For streams of single events whose rate depends on a hidden state, different rates are known to fix the hidden machine up to names (Rydén 1996, as cited by later papers; not read by us in full). We did not find the same for a switch, nor the step from "no arrow" to "balance".
