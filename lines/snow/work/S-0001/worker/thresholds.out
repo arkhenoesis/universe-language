@@ -1,0 +1,30 @@
+R1 without the word neutral: random probe families : 300
+R3 with S known : 
+    (2, 12, 'all identified for B in', [0, 4, 8, 12])
+    (3, 48, 'all identified for B in', [24, 28, 32, 36, 40, 44, 48, 52])
+    (4, 16, 'all identified for B in', [16, 18])
+    (5, 10, 'all identified for B in', [10])
+C2 : 
+    n=2 a=0 a*=0: S unknown False, S known True
+    n=2 a=1/50 a*=0: S unknown True, S known True
+    n=2 a=3/8 a*=0: S unknown True, S known True
+    n=2 a=1/2 a*=0: S unknown True, S known True
+    n=2 a=4/5 a*=0: S unknown True, S known True
+    n=2 a=1 a*=0: S unknown True, S known True
+    n=3 a=0 a*=1/4: S unknown False, S known False
+    n=3 a=1/8 a*=1/4: S unknown False, S known False
+    n=3 a=1/4 a*=1/4: S unknown False, S known True
+    n=3 a=27/100 a*=1/4: S unknown True, S known True
+    n=3 a=3/8 a*=1/4: S unknown True, S known True
+    n=3 a=1/2 a*=1/4: S unknown True, S known True
+    n=3 a=4/5 a*=1/4: S unknown True, S known True
+    n=3 a=1 a*=1/4: S unknown True, S known True
+    n=4 a=0 a*=1/3: S unknown False, S known False
+    n=4 a=1/6 a*=1/3: S unknown False, S known False
+    n=4 a=1/3 a*=1/3: S unknown False, S known True
+    n=4 a=53/150 a*=1/3: S unknown True, S known True
+    n=4 a=3/8 a*=1/3: S unknown True, S known True
+    n=4 a=1/2 a*=1/3: S unknown True, S known True
+    n=4 a=4/5 a*=1/3: S unknown True, S known True
+    n=4 a=1 a*=1/3: S unknown True, S known True
+C4 also for non-neutral states : 3000

@@ -1,0 +1,17 @@
+A: kinds 3 values checked 624 one name each, (2) holds; (3),(4) hold in Z^2
+A: kinds 4 values checked 624 one name each, (2) holds; (3),(4) hold in Z^2
+A: kinds 5 values checked 624 one name each, (2) holds; (3),(4) hold in Z^2
+A: kinds 7 values checked 624 one name each, (2) holds; (3),(4) hold in Z^2
+A: kinds 17 values checked 624 one name each, (2) holds; (3),(4) hold in Z^2
+B: p 2 sizes 1 .. 1 kinds 3 names are unique and cover all
+B: p 3 sizes 1 .. 2 kinds 4 names are unique and cover all
+B: p 5 sizes 1 .. 4 kinds 6 names are unique and cover all
+B: p 7 sizes 1 .. 6 kinds 8 names are unique and cover all
+C: difference rule kinds 1 | grouping failures 0 | all cancel: False
+C: difference rule kinds 2 | grouping failures 0 | all cancel: True
+C: difference rule kinds 3 | grouping failures 630 | all cancel: True
+C: difference rule kinds 4 | grouping failures 2520 | all cancel: True
+C: swallow kinds 1 | grouping failures 0 | all cancel: False
+C: swallow kinds 2 | grouping failures 0 | all cancel: False
+C: swallow kinds 3 | grouping failures 0 | all cancel: False
+C: swallow kinds 4 | grouping failures 0 | all cancel: False

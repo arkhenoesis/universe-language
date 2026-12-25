@@ -1,0 +1,11 @@
+# Good ideas outside the present question
+
+Each with where it came from. Nothing here is a claim.
+
+| Idea | From | State |
+| --- | --- | --- |
+| Which sets does a count of triples fix, and what is the smallest physical look that breaks a tie of equal pair and triple counts? (Settled for circles by Keleti and Kolountzakis 2006) | S-0001 | rests |
+| Unknown controls as well as unknown state and sensor: this is gate set tomography; compare with our claims on what one known place fixes (clm-582v34db) | S-0001 | rests |
+| Whole items with three signs and SMALL numbers: is "can some order end at zero" fast or hard? | S-0001, worker | open |
+| A chooser between three options: does it keep the crowd or only the rest? (Known for people: strong options are chosen faster. Open data also hold a slime mould) | S-0001, creative | rests |
+| Smallest neutrinoless double beta mass is Q of three masses: a zero in nature that could hide three | S-0001, digger | to look at |

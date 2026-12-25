@@ -1,0 +1,4 @@
+known total, all states: n 2 S 16 identified for budgets [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+known total, all states: n 3 S 16 identified for budgets [16, 18]
+known total, all states: n 4 S 12 identified for budgets [12, 14]
+detector level h: blind iff max v <= (h-a)/(1-a) S; all states found iff a > (n h - 1)/(n - 1): ok

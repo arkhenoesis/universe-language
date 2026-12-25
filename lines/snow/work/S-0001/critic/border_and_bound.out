@@ -1,0 +1,6 @@
+shares (0.5, 0.5) (mean rest, mean of the largest rest so far) after 400, 1600, 6400: [(16.16, 24.8), (32.28, 49.9), (66.23, 101.0)]
+shares (0.4, 0.4, 0.2) (mean rest, mean of the largest rest so far) after 400, 1600, 6400: [(2.26, 9.5), (2.23, 12.8), (2.31, 16.2)]
+shares (0.5, 0.25, 0.25) (mean rest, mean of the largest rest so far) after 400, 1600, 6400: [(14.97, 23.6), (30.63, 48.5), (62.77, 98.1)]
+shares (0.45, 0.45, 0.1) (mean rest, mean of the largest rest so far) after 400, 1600, 6400: [(4.85, 14.0), (4.81, 20.2), (4.71, 26.7)]
+shares (0.55, 0.25, 0.2) (mean rest, mean of the largest rest so far) after 400, 1600, 6400: [(44.19, 48.4), (164.35, 168.8), (644.4, 648.8)]
+bound: states 24958 with a rest above zero 8173 smallest (g - Q) -2.7e-15

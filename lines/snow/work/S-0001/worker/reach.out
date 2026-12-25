@@ -1,0 +1,11 @@
+unit items: trees = folds = claimed set, count vectors : 631
+random unsplit item lists: inside the set : 1500
+  of these, lists with gaps (not every point reached) : 437
+PARTITION reduction agrees (yes, no) : (76, 324)
+fold = count * inductive mean, random lists : 2000
+repeated order, 24 rounds: lists : 3000
+  largest error seen / S : 1/2
+stage 1: failures of grouping, n=2 : (729, 0)
+stage 1: failures of grouping, n=3 : (2197, 324)
+stage 1: failures of grouping, n=4 : (4913, 1296)
+stage 1: failures of grouping, n=5 : (9261, 3240)

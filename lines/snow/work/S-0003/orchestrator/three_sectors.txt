@@ -1,0 +1,2 @@
+three kinds, 625 values, one name each, equal kinds add; grouping is free because this is addition in a plane grid
+opposite of kind 0, size 1: (1, 1, 1)   = kind 1, size 1 + 1*sqrt(2)

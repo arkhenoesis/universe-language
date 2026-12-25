@@ -1,0 +1,5 @@
+statement A: agree 368 differ 0
+statement B: signs 2 mean size after 100, 400, 1600 items [7.99, 16.34, 31.0]
+statement B: signs 3 mean size after 100, 400, 1600 items [1.33, 1.33, 1.38]
+statement B: signs 4 mean size after 100, 400, 1600 items [0.73, 0.74, 0.76]
+statement B: signs 6 mean size after 100, 400, 1600 items [0.42, 0.44, 0.42]

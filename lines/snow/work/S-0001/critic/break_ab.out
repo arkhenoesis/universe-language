@@ -1,0 +1,14 @@
+A unit items (one per renaming, with and without a zero item): agree 350 differ 0
+worker 631 crowds; different up to names and absent kinds 53 ; of these with three or more kinds 33
+orchestrator 368 crowds; different up to names and absent kinds 44 ; of these with three or more kinds 25
+creative 378 crowds; different up to names and absent kinds 41 ; of these with three or more kinds 27
+A cut into halves: agree 5 of 5
+B lists 329 with a partition 80 differ 0
+B with K<=A: reduction fails in 27 cases (so K>A is really used)
+F n 2 S 8 balanced only whole-number states; identified for whole B in [0, 1, 2]
+F n 2 S 8 all states whole-number states; identified for whole B in [0, 1, 2]
+F n 3 S 8 balanced only whole-number states; identified for whole B in [3, 4, 5, 6, 7, 8, 9]
+F n 3 S 8 all states whole-number states; identified for whole B in [7, 8, 9]
+F n 4 S 6 balanced only whole-number states; identified for whole B in [5, 6, 7]
+F n 4 S 6 all states whole-number states; identified for whole B in [5, 6, 7]
+seconds 0.7

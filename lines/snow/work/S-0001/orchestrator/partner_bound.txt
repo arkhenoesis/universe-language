@@ -1,0 +1,6 @@
+levels (2, 2, 2) smallest margin reached 5.19e-07 at v = [0.01  0.5   0.489]
+levels (2, 2, 2, 2) smallest margin reached 1.23e-05 at v = [0.161 0.03  0.036 0.095]
+levels (3, 2, 4) smallest margin reached 1.46e-05 at v = [0.508 0.149 0.359]
+levels (3, 3, 3) smallest margin reached 2.04e-05 at v = [0.539 0.202 0.337]
+levels (4, 2, 2, 3) smallest margin reached 8.92e-05 at v = [0.532 0.121 0.11  0.302]
+levels (5, 3, 2) smallest margin reached 1.79e-05 at v = [0.596 0.383 0.213]
