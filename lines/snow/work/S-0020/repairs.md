@@ -35,6 +35,7 @@
 | clm-ahgnp3jg | **overtaken.** Title: "the bracket between is open". Closed since by another test | "...; another witness closes the bracket (clm-yw27zptm)" | main worker, checker, lead (S-0038) |
 | clm-34se6y4a, clm-jgyxguc6 (not core) | **overtaken.** Both call open what clm-yw27zptm has settled | "Answered: down to 0.7071, clm-yw27zptm" | checker, lead (S-0038) |
 | clm-8mjvjz5n (not core) | P_acc is the mean over six settings; with one setting the sentence is false. "Perfect" at A and C is not needed for the bound | see [the check](../../checks/loss-bound-proved-again.md) | rebuilder, critic, lead (S-0039) |
+| clm-72hrdc45 | nothing wrong; a second proof exists that needs no topology and not the theorem of Alfsen and Shultz | see [the check](../../checks/gentle-filters-second-road.md) | rebuilder, two referees, lead (S-0040) |
 
 To look at together with clm-j74b35b3: clm-5mchabqp and clm-pcztkm8w, which also read Cassini as one distance ([S-0023](../S-0023/record.md); calculated by the main worker, not attacked).
 

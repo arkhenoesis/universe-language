@@ -47,14 +47,15 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 | [S-0037](S-0037/record.md) | Do real dust grains give way when hidden? | closed at the gate; nothing computed on a real film | on films like the real ones every grain and two of five hills "give way"; the path that explains the seen best is not the true one (17 of 18); this weakens S-0036, point 5 |
 | [S-0038](S-0038/record.md) | Do our pages say too little? | done, small; big reading replaced by a program | no page of five holds back against its own record; three pages call open what we settled since; they hang on one unreviewed bound, clm-8mjvjz5n |
 | [S-0039](S-0039/record.md) | Does the bound behind these pages hold (clm-8mjvjz5n)? | proved again blind, not broken, followed by hand; two drafts of checks | holds; the page lacks "mean over six settings" |
+| [S-0040](S-0040/record.md) | Do gentle filters make a world quantum-like (clm-72hrdc45, called open in print in 2019)? | second proof from the statement alone, two referees, lead; two drafts of checks | holds; no gap found; no person has read it |
 
 ## Who does what now
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: S-0040:** the next claim from the list of open checks, in the same way: one proves, one breaks, both blind. The look back over S-0031 to S-0035: [LOOKBACK-7.md](LOOKBACK-7.md); next one after S-0040.
+**Now: S-0041:** a clean text of the new proof of S-0040 for a reader from outside, a draft that is not sent. Then the next claims from the list of open checks (clm-8kajkv8d, clm-n9n2s6rs). The look back over S-0036 to S-0040: [LOOKBACK-8.md](LOOKBACK-8.md); next one after S-0045.
 
-**Waits for the owner:** whether corrected pages get a line "Corrected by ..." from the tool (S-0027; a change in `main`); whether the public website says "a missing perfect copy makes it final" (`site/words.json`, now without "perfect"); whether the trade question (S-0022) may be followed; whether we write corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records become public; whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
+**Waits for the owner:** whether corrected pages get a line "Corrected by ..." from the tool (S-0027; a change in `main`); whether the public website says "a missing perfect copy makes it final" (`site/words.json`, now without "perfect"); whether the trade question (S-0022) may be followed; whether we write corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records become public; whether an outside expert is asked, about which proof first (the lead says: [gentle filters](S-0040/record.md), then the [package on the sheet](S-0015/package/note.md)), and whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
 
 **Closed until a lock:** measured argon-39 values in ice or water of known age (S-0029); the quake lists of New Zealand and Alaska, all years, and of California after March 2022.
 

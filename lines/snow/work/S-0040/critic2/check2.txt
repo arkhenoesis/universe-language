@@ -1,0 +1,13 @@
+== A. regular pentagon cone, u on the axis
+self-dual: min <r_i,r_j> = -0.0
+(b) least defect: -0.0
+(a) rays: -0.0  edges: -0.690983
+angle of an edge face: 51.827
+step 1, p_G-p_F for ray F in edge G: -0.212332
+== B. smooth non-round self-dual cone: section = upper half l3 ball, lower half l1.5 ball
+self-duality r(-v)h(v)-1, largest size: 1e-06
+(b) needs r(v)r(-v)>=1; range: 0.97611 1.0
+== C. step 4 identities, step 7 Ky Fan and equality, complex 4x4
+identity error 5.773159728050814e-15 ; Ky Fan slack 0.205
+== D. step 13 last sentence: PSD 2x2 real, <X,Y>_g=tr(XgYg), u=g^-1
+least <E,Y>_g True ; (b) least eigenvalue -0.0 ; u = [[0.5714, -0.2857], [-0.2857, 1.1429]]

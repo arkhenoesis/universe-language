@@ -1,0 +1,46 @@
+== symmetric cones: constants must be finite, zeros must be zero
+3x3 R dim M = 2
+   step1 max |(1-P_T)(g-f)|/|g-f|^2                           0.707
+   step5 min |grad h|/sqrt(h(1-h))                            1.41
+   step7 max second eigenvalue of P_e' f                      3.74e-16
+   step6 smallest eigenvalue of e+f (0 = common opposite)     7.87e-16
+3x3 C dim M = 4
+   step1 max |(1-P_T)(g-f)|/|g-f|^2                           0.707
+   step5 min |grad h|/sqrt(h(1-h))                            1.41
+   step7 max second eigenvalue of P_e' f                      4.74e-16
+   step6 smallest eigenvalue of e+f (0 = common opposite)     7.39e-16
+3x3 H dim M = 8
+   step1 max |(1-P_T)(g-f)|/|g-f|^2                           0.707
+   step5 min |grad h|/sqrt(h(1-h))                            1.41
+   step7 max second eigenvalue of P_e' f                      4.7e-16
+   step6 smallest eigenvalue of e+f (0 = common opposite)     8.88e-16
+4x4 C dim M = 6
+   step1 max |(1-P_T)(g-f)|/|g-f|^2                           0.707
+   step5 min |grad h|/sqrt(h(1-h))                            1.41
+   step7 max second eigenvalue of P_e' f                      4.56e-16
+   step6 smallest eigenvalue of e+f (0 = common opposite)     7.27e-16
+== mod 2 Betti numbers: M = FP^2, M_e' = FP^1; needed: equal for i < dim M
+   R True dim M' = 1 < dim M = 2
+   C True dim M' = 2 < dim M = 4
+   H True dim M' = 4 < dim M = 8
+   O True dim M' = 8 < dim M = 16
+== ball + ball with weights: c on each piece; then one ball with a tilted unit against (2)
+   c on piece 1: {0.707106781}  piece 2: {1.224744871}  (may differ between pieces)
+   c on piece 1: {0.707106781}  piece 2: {0.316227766}  (may differ between pieces)
+   tilt 0.00: min margin of (2) = 0.0000
+   tilt 0.01: min margin of (2) = -0.0001
+   tilt 0.10: min margin of (2) = -0.0099
+   tilt 0.30: min margin of (2) = -0.0846
+== pentagon (self-dual, not perfect)
+   products >= 0: True  zeros per corner: 2
+   (2) corners -6.63e-19, edges -5.49e-17
+   (1) corners -1.04e-16, edges -0.382 (negative = fails)
+   step 5 at f != e: <e,f> = 0.618, P_f' e in K? margin -0.382  (all points of X are isolated, five 'components', not orthogonal)
+== smooth self-dual cone in dim 3, not round (all proper faces are rays)
+   eps 0.00: self-dual error -1.7e-16 / 1.5e-16, best margin of (2) -0.00000 at (0.0, 0.0), c ranges 0.7071..0.7071
+   eps 0.02: self-dual error -2.1e-16 / 2.0e-16, best margin of (2) -0.00063 at (0.0, 0.0), c ranges 0.7000..0.7141
+   eps 0.10: self-dual error -2.0e-16 / 2.1e-16, best margin of (2) -0.01252 at (0.0, 0.0), c ranges 0.6709..0.7415
+== is the inner product tied to u? 3x3 complex, product tr(A x A y) with a positive matrix A
+   A = diag(1+t,1,1-t), t = 0.0: min margin of (2) = -0.0000
+   A = diag(1+t,1,1-t), t = 0.1: min margin of (2) = -0.0101
+   A = diag(1+t,1,1-t), t = 0.5: min margin of (2) = -0.3311

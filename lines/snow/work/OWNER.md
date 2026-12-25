@@ -2,6 +2,18 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0040: must a gentle world be a quantum world? (done, 25 December 2026)
+
+**Question.** Suppose every question to the world can be asked gently, without adding anything, and states and questions are the same kind of thing. Must the world then follow the mathematics of quantum theory or its few relatives? Experts called this open in 2019. We had a proof. Is it right?
+
+**Answer.** We found no gap. A helper who saw only the question found a second, simpler proof on another road. A fresh referee confirmed it.
+
+**Honest limits.** All helpers are the same kind of AI. No person has read it. Some old books we could not read, so we do not say "new".
+
+**Your decision.** Shall an outside expert read it? This proof is short and answers a question that was asked in print. I would show it before the one about the sheet.
+
+[All of it](S-0040/record.md). [Look back](LOOKBACK-8.md).
+
 ## S-0039: does the ground hold? (done, 25 December 2026)
 
 **Question.** Several of our pages rest on one calculation that nobody had checked. Is it right?

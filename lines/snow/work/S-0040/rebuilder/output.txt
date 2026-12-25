@@ -1,0 +1,22 @@
+{'quad': np.float64(1.7763568394002505e-14), 'mid': np.float64(8.243405957841787e-15), 'tangent': np.float64(0.7071064285078474), 'flow': np.float64(1.5543122344752192e-15), 'pure': np.float64(3.049379020957841e-16)}
+k=3 eps=0.04: size 0.04083 self-dual error 5.3e-13 defect(b) 6.79e-03
+k=3 eps=0.02: size 0.02020 self-dual error 5.4e-13 defect(b) 1.77e-03
+k=3 eps=0.01: size 0.01005 self-dual error 9.9e-13 defect(b) 4.48e-04
+k=3 eps=0.005: size 0.00501 self-dual error 8.9e-13 defect(b) 1.12e-04
+k=5 eps=0.02: size 0.02020 self-dual error 8.7e-13 defect(b) 4.58e-03
+k=5 eps=0.01: size 0.01005 self-dual error 8.5e-13 defect(b) 1.22e-03
+k=5 eps=0.005: size 0.00501 self-dual error 6.9e-13 defect(b) 3.11e-04
+k=7 eps=0.01: size 0.01005 self-dual error 7.1e-13 defect(b) 2.26e-03
+k=7 eps=0.005: size 0.00501 self-dual error 8.2e-13 defect(b) 6.00e-04
+3-gon self-dual True faces, defect a, defect b: (6, np.float64(4.039846974877081e-16), 0.0)
+5-gon self-dual True faces, defect a, defect b: (10, np.float64(0.38196601125010526), 0.0)
+7-gon self-dual True faces, defect a, defect b: (14, np.float64(0.2862082642155816), 0.0)
+9-gon self-dual True faces, defect a, defect b: (18, np.float64(0.32945068965709395), 0.0)
+orthant 3 self-dual True faces, defect a, defect b: (6, 0, 0.0)
+orthant 4 self-dual True faces, defect a, defect b: (14, 0, 0.0)
+orthant 5 self-dual True faces, defect a, defect b: (30, 0, 0.0)
+ray + pentagon self-dual True faces, defect a, defect b: (22, np.float64(0.3819660112501054), 0.0)
+pentagon + pentagon self-dual True faces, defect a, defect b: (142, np.float64(0.3819660112501054), 0.0)
+dim 3: tried 300, closed 246, orthants 167; others 79 least max(defect a, defect b) 0.0772, both<1e-6: 0, a<1e-6: 0
+dim 4: tried 120, closed 93, orthants 30; others 63 least max(defect a, defect b) 0.1895, both<1e-6: 0, a<1e-6: 0
+dim 5: tried 40, closed 18, orthants 1; others 17 least max(defect a, defect b) 0.4155, both<1e-6: 0, a<1e-6: 0
