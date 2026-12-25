@@ -27,7 +27,7 @@ The new roles are in force ([STRATEGY.md](STRATEGY.md)). The evaluation of the s
 | --- | --- |
 | Main worker | S-0012/worker/idea.md: how long must one watch, what do missed jumps do, could any outcome surprise? |
 | Creative researcher | rests; free choice |
-| Digger | S-0012/digger/prior_art_channels.md. (Ryden 1996 is closed and should be read by somebody with library access) |
+| Digger | rests; [search for S-0012](S-0012/digger/prior_art_channels.md) done: partly known, no fitting public pair of records. (Ryden 1996 is closed and should be read by somebody with library access) |
 | Critic (one; the agent called critic2) | rests; S-0011 done |
 
 ## For a new session
