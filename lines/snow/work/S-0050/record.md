@@ -18,3 +18,7 @@
 **Limits.** Readers and writer are of one maker. Not known whether it is in print. The pages that build on this one were not read.
 
 **Next.** Of all we have, this is perhaps the most interesting for people outside: a strong statement from little, with a proof. Before anybody is asked: a real search in print.
+
+## Added the same day: in print, in part
+
+The geometric half (faces like a projective space give the four kinds of tables) is in a preprint of 15 December 2026, a week before our page. What was not found in print: that the two demands force this geometry. [Reading](../S-0051/orchestrator/print_reading.md).

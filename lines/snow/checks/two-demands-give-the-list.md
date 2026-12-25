@@ -4,7 +4,7 @@ kind: "proof"
 outcome: "holds"
 ready: false
 drops: []
-evidence: ["work/S-0050/orchestrator/statement.md", "work/S-0050/critic/referee.md", "work/S-0050/worker/reading.md", "work/S-0050/orchestrator/reading.md", "work/S-0050/critic/test_pillow.py", "work/S-0050/critic/test_pillow.out", "work/S-0050/worker/check.py", "work/S-0050/worker/check.out", "work/S-0050/worker/quartic.py", "work/S-0050/worker/quartic.out"]
+evidence: ["work/S-0050/orchestrator/statement.md", "work/S-0050/critic/referee.md", "work/S-0050/worker/reading.md", "work/S-0050/orchestrator/reading.md", "work/S-0050/critic/test_pillow.py", "work/S-0050/critic/test_pillow.out", "work/S-0050/worker/check.py", "work/S-0050/worker/check.out", "work/S-0050/worker/quartic.py", "work/S-0050/worker/quartic.out", "work/S-0051/digger/print.md", "work/S-0051/orchestrator/print_reading.md"]
 work: [{"part": "all", "model": "anthropic/claude-opus-5-6", "effort": "unknown", "tool": "Claude Code", "hours": "unknown", "cost": "unknown"}]
 ---
 
@@ -22,6 +22,8 @@ Two readers without contact went through the old proof step by step: one the par
 
 **The sharpest test from outside:** arXiv:1110.0400, Remark 2.5, has a body that is readable, does not split and is not on the list. Its answers are not a closed set, so it does not contradict. It shows that "closed" carries much weight; the page rightly says that it cannot be dropped.
 
+**In print, in part.** The step from "the faces form a projective space" to the four kinds of tables is in a preprint by R. R. MacGregor, [hexagon:2612.02236](https://hexagonmath.org/pdf/2612.02236), version 1 of 15 December 2026, a week before this page. The page should name it. The step from the two demands to that geometry was not found in print; see `work/S-0051/orchestrator/print_reading.md`.
+
 ## What I did not check
 
-Whether the result is already in print: a few searches only. The books of Alfsen and Shultz were not opened. The 13 pages that build on this one. All readers here and the writer are of one maker, so an error common to them could remain.
+The books of Alfsen and Shultz were not opened. The 13 pages that build on this one. All readers here and the writer are of one maker, so an error common to them could remain.

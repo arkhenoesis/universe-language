@@ -8,7 +8,7 @@ The newest question stands on top, at most 150 words each. The work goes on with
 
 **Answer.** Yes, as far as we can tell. Two readers went through every step and looked up nearly all quoted theorems. One demand was used but never said; it needs one more sentence.
 
-**Honest limit.** All readers are the same kind of AI as the writer. Whether somebody has published it before is not known.
+**Honest limit.** All readers are the same kind of AI as the writer. **The geometric half was public a week before our page**, in a preprint of 15 December 2026 (R. R. MacGregor), also written by AI. What we did not find elsewhere is the first half: that the two rules force this geometry.
 
 **Look back:** [S-0046 to S-0050](LOOKBACK-10.md). Main point: ten questions in a row were mathematics. The next one goes back to nature.
 
