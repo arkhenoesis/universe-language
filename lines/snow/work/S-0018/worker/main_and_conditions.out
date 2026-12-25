@@ -1,0 +1,19 @@
+0. EXACT CHECK of the hand proof for part S (sympy)
+  the four projectors span all 2x2 tables, rank: 4 (so |<v_q|x>|=1 for all q forces x x^dag = 1, impossible)
+1. MAIN PART, search for a violation: only-if direction
+  blocks (size, copies) [(2, 1)]                   smallest defect^2 with commutator^2 near 1: 0.086
+  blocks (size, copies) [(1, 1), (1, 1), (1, 1)]   smallest defect^2 with commutator^2 near 1: 0.111
+  blocks (size, copies) [(2, 2)]                   smallest defect^2 with commutator^2 near 1: 0.045
+  blocks (size, copies) [(1, 2), (2, 1)]           smallest defect^2 with commutator^2 near 1: 0.061
+  blocks (size, copies) [(1, 1), (2, 1), (1, 1)]   smallest defect^2 with commutator^2 near 1: 0.058
+2. OPERATOR SYSTEMS: does the criterion always fail there?
+  their qutrit case: keeps 1 and Z3: True ; commutator 0.7071
+  span{1,X,Z} on a qubit: of 200000 maps that fix it, valid channels other than identity: 0
+  control, identity itself is valid: least eigenvalue 0.0e+00
+3. ONE INTERVAL: sectors 1+1, V = Hadamard, noise = full dephasing (in the commutant)
+  chance of sector 1 after one step: 0.50 with noise, 0.50 without
+  after two steps:                  0.50 with noise, 1.00 without
+
+real	1m0.154s
+user	1m23.802s
+sys	0m0.135s

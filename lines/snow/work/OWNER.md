@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0018: we tried to break a core claim (done, 25 December 2026)
+
+**Question.** The programme says how an influence from outside can stay invisible to everybody inside. Is that right?
+
+**Answer.** The main sentence is right. One side sentence is wrong. It said: if the world has compartments that nobody can compare, the hidden influence is only a throw of dice between them. That is true for two or three compartments. From four on, some hidden influences cannot be imitated by dice.
+
+**How sure?** Very: three proofs or calculations by different routes.
+
+**New?** No. Specialists have known it since 2005. It is a correction.
+
+**You decide:** shall I write the corrected sentence as a new version of the claim? A plain objection would throw away the whole claim, and that would be wrong.
+
+[All of it](S-0018/record.md).
+
 ## S-0017: a zero in drug trials (stopped at the gate, 25 December 2026)
 
 **Question.** Patients in a trial guess: drug or placebo? If the placebo group guesses half and half, doctors read: "they did not know". But some may have found out, while others like to believe in the drug. Both cancel to zero.

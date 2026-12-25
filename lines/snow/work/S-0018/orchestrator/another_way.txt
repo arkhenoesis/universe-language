@@ -1,0 +1,6 @@
+diagonal [1. 1. 1. 1.]  eigenvalues [-0.        0.        1.292893  2.707107]
+route 1: span of the four projectors 4 of 4 -> extreme, rank 2, so no mixture of phase tables (rank 1)
+route 2: tr(N G) = 4.0000; best phase table on a grid of 2 degrees 3.9303, at most 4.0513 between grid points
+route 2 closed: after 7 rounds and 2250624 cells no phase table can reach 3.98, G has 4
+trace kept True | all blocks inside sectors unchanged True | coherences changed True | equals G times rho True
+three sectors: at most 3 projectors for 4 dimensions -> every extreme table has rank 1

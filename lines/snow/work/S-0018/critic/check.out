@@ -1,0 +1,15 @@
+1. The example against dice, by a route of its own
+  tr(N G) = 8.5e-17; least z*Nz over phase lists (300 starts) = 0.0694
+2. Identity: sum [L,a]*[L,a] = P(a*a) - a*P(a) - P(a*)a + a*a, any channel, any a
+  worst relative error 1.5e-15
+3. Channels that fix a set, found by projections; do they commute with it?
+  algebra [(1, 1), (1, 1), (1, 1), (1, 1)] leaves the set within 2e-02, commutator 1e-01, distance from doing nothing 1.75
+  algebra [(2, 1), (1, 1)]           leaves the set within 4e-03, commutator 7e-02, distance from doing nothing 0.96
+  algebra [(2, 2)]                   leaves the set within 2e-02, commutator 2e-01, distance from doing nothing 1.71
+  algebra [(1, 2), (1, 1)]           leaves the set within 1e-02, commutator 9e-02, distance from doing nothing 1.44
+  algebra [(1, 2), (2, 1)]           leaves the set within 1e-02, commutator 1e-01, distance from doing nothing 1.75
+  system 1,Z3 (qutrit)               leaves the set within 1e-02, commutator 8e-01, distance from doing nothing 1.27
+  system 1,X,Z (qubit)               leaves the set within 1e-14, commutator 1e-14, distance from doing nothing 0.00
+4. Sectors with copies: two sectors, each 2 copies; noise acts on the copies only
+  keeps trace True, invisible True, Kraus in commutant True
+  moves the unit table (size 6) by 1.47; a chance unitary moves it by 0

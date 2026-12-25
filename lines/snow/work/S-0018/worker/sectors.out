@@ -1,0 +1,24 @@
+1. THE EXAMPLE: four sectors, hidden qubit states 0, 1, +, +i
+  sum K^dag K = 1: True
+  invisible to every block observable, sectors 1,2,1,3: worst change 3.3e-16
+  rank G: 2  eigenvalues [-0.      0.      1.2929  2.7071]
+2. HOW FAR from every mixture of chance phases (witness, with a checked upper bound)
+  0,1,+,+i               distance to nearest mixture 0.2063; witness: example 1.9452, mixtures at most 1.7389 + 0.1026 (grid)
+  tetrahedron            distance to nearest mixture 0.2679; witness: example 2.0000, mixtures at most 1.7321 + 0.1020 (grid)
+  control, planted mixture: 1.3e-14
+3. RANDOM NOISE IN THE COMMUTANT: share that is no mixture
+   (counted only if distance minus the remaining gap of the search is above 1e-3)
+  sectors 2, Kraus rank 2:  0 of 10, largest distance 0.0000
+  sectors 2, Kraus rank 3:  0 of 10, largest distance 0.0000
+  sectors 3, Kraus rank 2:  0 of 10, largest distance 0.0000
+  sectors 3, Kraus rank 3:  0 of 10, largest distance 0.0000
+  sectors 4, Kraus rank 2:  9 of 10, largest distance 0.1874
+  sectors 4, Kraus rank 3:  4 of 10, largest distance 0.0800
+  sectors 5, Kraus rank 2: 10 of 10, largest distance 0.3110
+  sectors 5, Kraus rank 3:  8 of 10, largest distance 0.2041
+  sectors 6, Kraus rank 2: 10 of 10, largest distance 0.3737
+  sectors 6, Kraus rank 3:  8 of 10, largest distance 0.1571
+
+real	1m8.942s
+user	1m0.959s
+sys	0m0.192s
