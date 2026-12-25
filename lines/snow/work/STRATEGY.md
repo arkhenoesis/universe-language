@@ -8,7 +8,7 @@ Our version of the way of working that the founding line agreed on 23 and 24 Dec
 
 ## Roles
 
-**From the moment the open work (S-0008, S-0009 and the scouting for S-0010) is concluded**, by order of the owner, 25 December 2026:
+**In force since S-0008 and S-0009 were closed**, by order of the owner, 25 December 2026:
 
 | Role | Does | Does not |
 | --- | --- | --- |
@@ -20,9 +20,9 @@ Our version of the way of working that the founding line agreed on 23 and 24 Dec
 
 There is no standing rebuilder any more. A decisive result is repeated by the orchestrator or the critic, in another way than the worker's.
 
-**The subject is to be weighed, not left.** When the open work is concluded, the orchestrator writes an honest evaluation: what can this subject still teach us, against the more important questions of the programme? Whether to change the subject is talked over with the owner after that.
+**The subject was weighed** in [LOOKBACK-2.md](LOOKBACK-2.md). Whether to change it is for the owner to say. Until then: stay inside it, in its second half (what can a zero hide?).
 
-Until then the older table holds:
+The older table, in force until S-0009, for the record. Where the text below says critic 1, critic 2 or rebuilder, read: the critic, or the orchestrator.
 
 | Role | Does | Does not |
 | --- | --- | --- |
