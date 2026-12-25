@@ -25,10 +25,10 @@ The new roles are in force ([STRATEGY.md](STRATEGY.md)). **The comparison with a
 
 | Role | Task |
 | --- | --- |
-| Main worker | a page for readers: how many signs can there be? (closes the first half of the subject) |
+| Main worker | rests; wrote [PAGE_signs.md](PAGE_signs.md), a page for readers that closes the first half of the subject |
 | Creative researcher | rests; free choice |
 | Digger | rests; [search for S-0012](S-0012/digger/prior_art_channels.md) done: partly known, no fitting public pair of records. (Ryden 1996 is closed and should be read by somebody with library access) |
-| Critic (one; the agent called critic2) | rests; S-0011 done |
+| Critic (one; the agent called critic2) | reads PAGE_signs.md as a stranger: S-0012/critic/critique_page_signs.md |
 
 ## For a new session
 
