@@ -18,6 +18,7 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import harvest as engine  # noqa: E402
+import papers  # noqa: E402
 import report  # noqa: E402
 from store import (  # noqa: E402
     ANY_ID, CHECK_SECTIONS, CHECKS, FINDING_SECTIONS, LINE_ID, LINKS, ROOT, RULINGS, SLUG, VERDICTS, Problem, Store,
@@ -482,6 +483,7 @@ def replies(a):
 def validate(a):
     store = Store()
     store.validate()
+    papers.validate(store)
     old = engine.stale(store)
     need(not old, "generated pages are out of date, run: python3 tools/crowd.py catalogue\n  " + "\n  ".join(old[:8]))
     print(f"ok: {len(store.claims)} claims, {len(store.questions)} questions, {len(store.checks)} checks, {len(store.decisions)} decisions, {len(store.lines)} lines")
@@ -489,9 +491,16 @@ def validate(a):
 
 def catalogue(a):
     store = Store()
+    papers.validate(store)
     engine.refresh(store)
     store.validate()
     print("catalogue written")
+
+
+def unasked(a):
+    """Claims that nobody asked yet whether they could become a paper."""
+    left = papers.unseen(Store())
+    print("\n".join(left) if a.all else f"{len(left)} claims not looked at" + (", for example " + " ".join(left[:8]) if left else ""))
 
 
 def metrics(a):
@@ -519,8 +528,8 @@ def registration(a):
         return
     if not any(p.startswith("record/lines/") for _, p in rows):
         need(not any(p == "programme.json" for _, p in rows), "programme.json steers the whole programme; only stewards change it")
-        need(not any(p.startswith(("knowledge/", "record/", "lines/")) for _, p in rows),
-             "knowledge/ and record/ are written by the harvest only, and lines/ stays in your fork. "
+        need(not any(p.startswith(("knowledge/", "record/", "lines/", "papers/")) for _, p in rows),
+             "knowledge/, record/ and papers/ are written by the harvest and the stewards only, and lines/ stays in your fork. "
              "Leave your work in your fork; the main branch comes to you. See CONTRIBUTING.md.")
         print("no registration in this pull request")
         return
@@ -580,6 +589,7 @@ def main():
     add(replies, "what to write under issues that were read", (["--since"], {"required": True, "help": "a commit"}))
     add(validate, "test every rule on the main branch")
     add(catalogue, "write the generated pages")
+    add(unasked, "claims that nobody asked yet whether they could become a paper", (["--all"], {**flag, "help": "list them all"}))
     add(metrics, "print the facts for profiles", (["--all"], {**flag, "help": "also people who did not ask for a profile; do not publish that"}))
     add(trust, "how well each pair of reader and critic judged so far")
     add(registration, "test a registration pull request", (["--author"], {"required": True}), (["--base"], {"required": True}))

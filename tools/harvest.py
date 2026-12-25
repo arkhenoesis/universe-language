@@ -20,6 +20,7 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
+import papers
 import report
 import webpage
 from store import (
@@ -901,7 +902,7 @@ def write(path, content):
 
 
 def generated(store):
-    return {**report.catalogue(store), **webpage.pages(store)}
+    return {**report.catalogue(store), **webpage.pages(store), **papers.pages(store)}
 
 
 def refresh(store):
