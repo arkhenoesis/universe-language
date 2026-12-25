@@ -1,0 +1,3 @@
+latitude up to 20: largest shift 0.0027 Earth masses of ring (1.8 formal errors), direction (200, 0), planet 1.2 Earth masses at 500 au
+latitude up to 40: largest shift 0.0027 Earth masses of ring (1.8 formal errors), direction (200, 0), planet 1.2 Earth masses at 500 au
+latitude up to 88: largest shift 0.1218 Earth masses of ring (79.4 formal errors), direction (280, -86), planet 100.0 Earth masses at 500 au

@@ -1,0 +1,10 @@
+5 Earth masses at 500 au, whole sky: |shift of ring mass| median 0.0066, 90% 0.0130, max 0.0188 = 12 formal errors | sigma left, ring free: 5% 2.1, median 14.9
+10 Earth masses at 650 au, whole sky: |shift of ring mass| median 0.0060, 90% 0.0118, max 0.0171 = 11 formal errors | sigma left, ring free: 5% 1.9, median 13.6
+5 Earth masses at 700 au, whole sky: |shift of ring mass| median 0.0024, 90% 0.0047, max 0.0069 = 4 formal errors | sigma left, ring free: 5% 0.8, median 5.4
+5 Earth masses at 1000 au, whole sky: |shift of ring mass| median 0.0008, 90% 0.0016, max 0.0024 = 2 formal errors | sigma left, ring free: 5% 0.3, median 1.9
+white noise, planet 0: ring mass 0.0201 +- 0.0016 (true 0.0200, formal error 0.0015); size of the rest 0.99 +- 0.05
+white noise, planet 5: ring mass 0.0231 +- 0.0104 (true 0.0200, formal error 0.0015); size of the rest 2.01 +- 0.50
+plus slow errors as large as the noise, planet 0: ring mass 0.0202 +- 0.0027 (true 0.0200, formal error 0.0015); size of the rest 1.40 +- 0.09
+plus slow errors as large as the noise, planet 5: ring mass 0.0222 +- 0.0107 (true 0.0200, formal error 0.0015); size of the rest 2.30 +- 0.44
+plus slow errors three times the noise, planet 0: ring mass 0.0196 +- 0.0070 (true 0.0200, formal error 0.0015); size of the rest 3.14 +- 0.21
+plus slow errors three times the noise, planet 5: ring mass 0.0217 +- 0.0125 (true 0.0200, formal error 0.0015); size of the rest 3.60 +- 0.38

@@ -23,4 +23,6 @@
 | clm-a9n52t2h | **main sentence.** growth of space can never pause in ordinary gravity. False: it can, if the steps last about as long as the expansion time, or with far more energy | "In a universe with our mean energy density and no negative energy, space growing in steps much shorter than 1/H can only mean ..." | both readers, judge |
 | clm-p3j8eh5y | the neutron measurement rules out a hidden readiness to decay. It only cannot be explained by one | "... has the opposite sign for every size and memory, so such a readiness cannot be the reason for the gap; the gap alone does not show that there is none" | one reader, judge |
 
+To look at together with clm-j74b35b3: clm-5mchabqp and clm-pcztkm8w, which also read Cassini as one distance ([S-0023](../S-0023/record.md); calculated by the main worker, not attacked).
+
 Not judged, from the trial of the form (not core): clm-r7c44gr7 (a middle distance reads like a limit), clm-axnuecvm, clm-x2ms3jw6. Main worker and critic did not agree on how serious the last two are.

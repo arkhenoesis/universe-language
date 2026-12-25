@@ -32,3 +32,4 @@ Each with where it came from. Nothing here is a claim.
 | --- | --- |
 | Trade counted twice: since January 2026 Finland uses the sellers' numbers. Then a small gap between both counts proves nothing, since one is a copy of the other | main worker's [choice](S-0022/worker/choice.md) in S-0022; weak point: that a copy agrees is no surprise |
 | Cassini's public radio data, fitted again by distance from the Sun | S-0022; heavy, work for specialists; first ask whether somebody has done it |
+| Why do the masses of the belt beyond Neptune differ by a factor of two to three between planet tables? The shape of the orbits alone does not seem to explain it | S-0023; needs the ranges and the full fit; for specialists |

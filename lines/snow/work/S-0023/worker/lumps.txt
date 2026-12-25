@@ -1,0 +1,14 @@
+check: second-order ring against the full ring: factor 0.940; formal error 0.0015
+true belt smooth, 0.060 Earth masses. Fitted total with 500 bodies | 5%, median, 95% | sigma left over (median) || true belt = the 500 bodies, 0.026; fitted with the ring 5%, median, 95% | sigma left
+built in 0.00, found in the list 0.038 | +0.025 +0.051 +0.064 | 15 || +0.018 +0.025 +0.032 | 7
+built in 0.05, found in the list 0.059 | +0.015 +0.041 +0.062 | 21 || +0.015 +0.025 +0.035 | 11
+built in 0.10, found in the list 0.105 | +0.005 +0.023 +0.051 | 28 || +0.010 +0.025 +0.041 | 20
+built in 0.20, found in the list 0.203 | -0.000 +0.008 +0.025 | 33 || -0.002 +0.026 +0.053 | 41
+built in 0.30, found in the list 0.301 | -0.002 +0.004 +0.016 | 34 || -0.014 +0.024 +0.064 | 62
+
+The strongest reason against: lists that turn 0.060 into 0.024 to 0.028. How badly do they fit (179 points)?
+built in 0.00: 3.0% of lists | sigma left 5%, median 23, 26 | the scatter of the ranges grows by a factor 2.2
+built in 0.05: 7.4% of lists | sigma left 5%, median 23, 26 | the scatter of the ranges grows by a factor 2.2
+built in 0.10: 8.5% of lists | sigma left 5%, median 22, 26 | the scatter of the ranges grows by a factor 2.2
+built in 0.20: 4.1% of lists | sigma left 5%, median 22, 25 | the scatter of the ranges grows by a factor 2.2
+smooth list, ring of the wrong size: 0.060 at 44 au read as a ring at 33 au: 0.025 | 39 au: 0.043 | 48 au: 0.075 |

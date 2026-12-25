@@ -1,0 +1,24 @@
+
+Saturn alone: error of the ring mass 0.00153 Earth masses
+planet 6 Earth masses at 500 au | shift of the ring mass (min, max over longitude) | sigma seen without ring free | with ring free (min, median, max)
+  latitude  0: -0.0153, +0.0226 at longitude 50 | 13.6, 32.2, 43.5 | 13.4, 30.6, 41.3
+  latitude 20: -0.0146, +0.0196 at longitude 230 | 12.2, 28.4, 39.3 | 11.5, 27.1, 37.4
+  latitude 40: -0.0123, +0.0111 at longitude 230 | 7.5, 18.9, 26.6 | 7.3, 17.9, 25.8
+  best hiding place: longitude 201, latitude 0: ring mass shift +0.0140, 15.61 sigma left; hidden ring mass at two sigma left: +0.0018
+  to make 0.041 Earth masses of ring there: 18 Earth masses at 500 au, 3.8 at 300 au; it would leave 45.7 sigma
+
+Saturn and Jupiter: error of the ring mass 0.00153 Earth masses
+planet 6 Earth masses at 500 au | shift of the ring mass (min, max over longitude) | sigma seen without ring free | with ring free (min, median, max)
+  latitude  0: -0.0153, +0.0226 at longitude 50 | 13.6, 32.2, 43.5 | 13.4, 30.6, 41.3
+  latitude 20: -0.0146, +0.0196 at longitude 230 | 12.2, 28.4, 39.3 | 11.5, 27.1, 37.4
+  latitude 40: -0.0123, +0.0111 at longitude 230 | 7.5, 18.9, 26.6 | 7.3, 17.9, 25.8
+  best hiding place: longitude 21, latitude 0: ring mass shift +0.0140, 15.62 sigma left; hidden ring mass at two sigma left: +0.0018
+  to make 0.041 Earth masses of ring there: 18 Earth masses at 500 au, 3.8 at 300 au; it would leave 45.7 sigma
+
+Saturn without the last three-metre points: error of the ring mass 0.00240 Earth masses
+planet 6 Earth masses at 500 au | shift of the ring mass (min, max over longitude) | sigma seen without ring free | with ring free (min, median, max)
+  latitude  0: -0.0388, +0.0460 at longitude 50 | 8.1, 19.1, 26.8 | 7.9, 14.5, 19.0
+  latitude 20: -0.0356, +0.0410 at longitude 230 | 7.1, 16.8, 24.1 | 6.7, 12.8, 17.3
+  latitude 40: -0.0265, +0.0259 at longitude 230 | 4.6, 11.4, 16.0 | 4.3, 8.6, 11.9
+  best hiding place: longitude 252, latitude 0: ring mass shift +0.0347, 12.70 sigma left; hidden ring mass at two sigma left: +0.0055
+  to make 0.041 Earth masses of ring there: 7 Earth masses at 500 au, 1.5 at 300 au; it would leave 15.0 sigma

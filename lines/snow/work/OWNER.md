@@ -2,6 +2,18 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0023: the weight of the icy belt (stopped at the gate, 25 December 2026)
+
+**Question.** One team gave the belt beyond Neptune two weights. The second is less than half of the first. Is that because their list of bodies is lopsided?
+
+**Answer.** Probably not. Then Saturn's measurements should fit worse with the list. The best ones fit better. This rule was written beforehand, so we stop.
+
+**What stays.** The team says that the stretched orbits explain the change. By our small estimate this alone is not enough. Why the weights differ is open for us. It is a question for specialists.
+
+**Also done:** all 65 core pages are compared. 13 need a word. [The list](S-0020/repairs.md).
+
+[All of it](S-0023/record.md).
+
 ## S-0022: what can Cassini not see? (done, 25 December 2026)
 
 **Question.** Two hidden effects on light could cancel exactly where the signals of the spacecraft Cassini passed the Sun. Our claim says: so Cassini cannot see them. Right?
