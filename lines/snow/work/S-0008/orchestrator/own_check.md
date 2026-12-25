@@ -42,3 +42,15 @@ So this case does not exist at all. The same with B and C exchanged. **So in F1 
 **Poles of order three at one place** (functions a + bt + ct^2 + dt^3): the whole line is one piece and holds t0, so all of it is points. So no kind has odd degree. Then all kinds have degree 2 at most, and 1, A, B, C are dependent. No world.
 
 **Which curves are there at all?** Up to size n there are 3n+1 basis elements, for every n. So the curve has degree 3 and arithmetic genus 0 and spans space: a twisted cubic or a degenerate form of it. So higher genus does not occur (N5.1 with "answers not larger than the total"). Left: a double and a simple pole on a line, and curves with doubled pieces. To be attacked.
+
+# Own check of N11, N12, the plane cubic, and the list of curves (by hand)
+
+**N11 and N12: each step repeated, right.** In N12 step 5 one more case: if no kind has c = 0, all kinds go to plus infinity on the left, which is a point too; the same contradiction.
+
+**The list of curves is not needed.** Let Z be the curve with 3n+1 independent values up to size n, for every n. It has degree 3. The element 1 is no zero divisor in the homogeneous form, so no point sits at infinity alone.
+1. Take the reduced complex curve under Z, each piece with its multiplicity; the degrees add up to 3. Complex conjugation maps it to itself.
+2. If no piece has degree 3, there are only lines and at most one conic. Conic and line: the line is real. Lines only: the multiplicities add up to 3 and conjugate lines have equal ones, so some line is real. N11 excludes all of these, also with double structure.
+3. If one piece has degree 3, it has multiplicity 1 and is real. If it spans space, it is the twisted cubic, a smooth line with functions of degree at most 3 (textbook). It alone gives 3n+1, so nothing is added. Its places at infinity are 1+1+1 (all real, or one real and a pair), 2+1 or 3: N10, N12, and the note on order 3.
+4. If it lies in a plane, it gives 3n for n >= 1. So exactly one more dimension is there: one point apart or embedded, and it is real. Let e be the equation of the plane. Then K e = K(P) e in both cases (apart: both sides agree on the cubic and at P; embedded: e spans a part of dimension one that every K maps into itself). Critic 1's comparison of the squares uses only this. I repeated it: right, for both cases.
+
+**So the theorem holds for all worlds with exactly three kinds under the conditions of proof_odds.md.** Outside facts used: degree and dimension count of curves, and "a curve of degree 3 that is in one piece and spans space is the twisted cubic".

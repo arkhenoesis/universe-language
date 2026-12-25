@@ -1,0 +1,15 @@
+control  job  0: 5 of 30 starts reach the goal, best margin 4.14e-03
+control  job  1: 7 of 30 starts reach the goal, best margin 2.25e-02
+control  job  2: 0 of 30 starts reach the goal, best margin -1.54e-03
+control  job  3: 3 of 30 starts reach the goal, best margin 1.00e-01
+control  job  4: 2 of 30 starts reach the goal, best margin 4.50e-02
+control  job  5: 0 of 30 starts reach the goal, best margin -6.10e-06
+I        job 10: 0 of 50 starts reach the goal, best margin -1.45e-03
+II       job 11: 0 of 50 starts reach the goal, best margin -5.02e-03
+III      job 12: 0 of 50 starts reach the goal, best margin -4.09e-03
+I        job 13: 0 of 50 starts reach the goal, best margin -6.48e-03
+II       job 14: 0 of 50 starts reach the goal, best margin -6.22e-03
+III      job 15: 0 of 50 starts reach the goal, best margin -2.22e-03
+I        job 16: 0 of 50 starts reach the goal, best margin -1.88e-03
+II       job 17: 0 of 50 starts reach the goal, best margin -6.73e-03
+III      job 18: 0 of 50 starts reach the goal, best margin -3.78e-03

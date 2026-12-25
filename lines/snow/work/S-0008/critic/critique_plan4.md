@@ -39,7 +39,7 @@ So "nothing found" with way I alone would say nothing about ways II and III, and
   1. The climb is told the planted numbers (the plan says so).
   2. **For the eight two-kind tables only 7 of 21 weights are asked. And the goals are fat:** a whole region of the box fulfils them. A true table could be a single point or lie on a thin set. Only the four swallowing tables are thin. They were found by 4 to 12 of 100 starts, on the faces where they lie. That is the best guide we have, and it is for one cancelling pair and one kind that never cancels.
 - **My pilots** (`pilot_plan4.py`, `pilot_plan4b.py`): goals from random tables with 4 to 6 negative weights. The planted numbers are not told: weights >= 0 stay ">= 0", the wish is free, a negative weight may be as negative as in the table.
-PILOT
+  Result: all 9 tables of `pilot_plan4.out` (ways I) and all 36 of `pilot_plan4b.out` (ways I, II, III, four families) were reached. Of 30 free starts 1 to 19 arrived, of 30 face starts 2 to 20. Weakest: F2 hyperbola, way III, 1 free and 2 face starts of 30.
   This removes weakness 1, not weakness 2: these goals are fat too, and some negative weights are allowed. So it shows that a goal of the real form does not stop the climb. It gives no rate for a true hit.
 - **F2 with t0 on the hyperbola.** My pilots do well there, the worker's extra test did not (2 of 4). The two do not contradict: 21 weights held within 20 percent is a small target. The rule was fixed before the run, so it stays: no evidence.
 - **From candidate to hit works** (`edge_test.py`): 21 found goals became exact fractions, 21 of 21, without extra steps. (Run cut by my time limit in the last family.)

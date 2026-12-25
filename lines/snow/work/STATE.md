@@ -13,21 +13,21 @@ Read this first, then [STRATEGY.md](STRATEGY.md), then the last record. The owne
 | [S-0005](S-0005/record.md) | Does an animal sort out three equal goals in pairs? | closed at the gate, data not opened | already in print, and no outcome could decide between the rules |
 | [S-0006](S-0006/record.md) | Does the van der Pauw value of an uneven sheet always lie between its worst and its best spot? (The border of balance of three pairings) | done; blind rebuild found no violation | yes, for sheets without holes and point contacts on the rim; finding `the-measured-value-lies-between-worst-and-best-spot` |
 | [S-0007](S-0007/record.md) | Does the bound survive a magnetic field if the leads are swapped? | done | no, in neither direction; uneven Hall resistance can fool a measurement in a field, also after averaging the resistances; finding `uneven-hall-resistance-fools-the-averaged-value` |
-| [S-0008](S-0008/record.md) | How much must a sum leave open so that three kinds can live with free grouping? | sets: done, attacked, finding `three-signs-need-sums-that-are-wide-open`; odds: a hand proof (N10) that no such world exists for three kinds on the main curves; critic 1 attacks it, the search now only tests it ([plan](S-0008/plan_test_of_N10.md)) | openness 0 for two kinds, exactly 1 for every finite number from three on (whole and rational sizes); needs "equal kinds add"; partly an old theorem (ends of groups) |
+| [S-0008](S-0008/record.md) | What must a sum leave open so that three signs can live with free grouping? | done; findings `three-signs-need-sums-that-are-wide-open` and `with-odds-three-signs-cannot-all-cancel` | lists of answers: possible, but some sums must be wide open; with chances: exactly three kinds cannot all cancel if no answer is larger than the total; beside ordinary plus and minus a third sign swallows both and never cancels |
 | [S-0009](S-0009/record.md) | Is there one law for any number of contacts, with S-0006 as the case of four? | done; proof read by two critics; blind rebuild found no break | yes: conductance at least m gives a table exp(pi m d_ij) with exactly one positive eigenvalue, for contacts anywhere on a sheet without holes; finding `many-contacts-on-a-sheet-obey-one-law` |
 | S-0010 | Not chosen yet. The first candidate ("closed rounds": what is known if every place adds a private unknown) is in print since 2009 and dropped ([prior_art_rounds.md](S-0010/digger/prior_art_rounds.md)) | waits for the evaluation; candidates from the creative researcher and the digger go into it | - |
 
 ## Who does what now
 
-The owner asked on 25 December 2026 to conclude the open work first. Then: new roles ([STRATEGY.md](STRATEGY.md)) and an honest evaluation of the subject, in LOOKBACK-2.md. **Open no new question on this subject before that.** Steps left: S-0008 (critic 1 on the hand proof, the test run, commit); LOOKBACK-2.md.
+The owner asked on 25 December 2026 to conclude the open work first. Then: new roles ([STRATEGY.md](STRATEGY.md)) and an honest evaluation of the subject, in LOOKBACK-2.md. **Open no new question on this subject before that.** Step left: LOOKBACK-2.md.
 
 | Role | Task |
 | --- | --- |
-| Main worker | S-0008: the test run of N10, and by hand the last curves (a double pole, doubled lines) |
+| Main worker | rests; done: [proof for three kinds with odds](S-0008/proof_odds.md), test run (2100 starts, no hit, as predicted) |
 | Creative researcher | rests until the open work is closed, then chooses freely. Done for the evaluation: [three questions, a judgement, and the third sign outside physics](S-0010/creative/candidates.md) (genes are read in threes: a clear case, but of clock arithmetic, not of the pleccative rule) |
-| Digger | rests until the open work is closed. Done for the evaluation: [what was known](S-0010/digger/data_candidates.md), [are the next questions already answered?](S-0010/digger/prior_art_candidates.md) (none fully; free bodies can hide their tide exactly, checked by the orchestrator) |
-| Critic 1 | S-0008/critic/critique_N10.md: the hand proof N10 and the closed gap |
-| Critic 2 | rests; proof for contacts anywhere read, repairs worked in |
+| Digger | rests until the new roles start |
+| Critic 1 | rests; the proof with odds stands |
+| Critic 2 | rests; last attack on S-0008 done, repairs worked in |
 | Rebuilder | finished; the role ends here |
 
 ## For a new session

@@ -1,0 +1,3 @@
+grouping, coefficient of A: -g3 + p1*p2 - p1*q3 - p2*r3 | of B: -g2 - p2*q1 + q1*q3 - q3*r2 | of C: g1 + p1*r2 + q1*r3 - r2*r3
+weights check 3.6e-14
+eigenvector relations, largest gap 1.7e-12 | tables whose matrix has a negative weight: 1634 of 1634

@@ -33,7 +33,7 @@ def table(fam,x,n,one=Q(1)):
     if S is None:return None
     names=[0]+[(K,i) for K in range(3) for i in range(1,n+1)];return {q:{m:S[i][j] for i,m in enumerate(names)} for j,q in enumerate(ask)}
 def flat(T):return [T[q][m] for q in sorted(T) for m in T[q]]       # AB, AC, BC; 0, A, A^2, B, B^2, C, C^2
-def exact_check(fam,x,need=2,b=None,N=5):
+def exact_check(fam,x,need=2,b=None,N=5,wish=None):
     "x: fractions. Returns (True, notes) or (False, reason)"
     V=values(fam,x,2,Q(1));same=[(K,L) for K in range(3) for L in range(K+1,3) if all(v[K]==v[L] for v in V)]
     if same:return False,"equal kinds: %s"%["ABC"[K]+"="+"ABC"[L] for K,L in same]
@@ -42,6 +42,7 @@ def exact_check(fam,x,need=2,b=None,N=5):
     w=flat(T2);b=b or [Q(0)]*21;bad=[i for i in range(21) if w[i]<b[i]]
     if bad:return False,"%d weights too small, the least by %.3e"%(len(bad),float(max(b[i]-w[i] for i in bad)))
     if sum(w[i]>0 for i in(0,7,14))<need:return False,"weight of 0 positive in %d pairs, needed %d"%(sum(w[i]>0 for i in(0,7,14)),need)
+    if wish and min(w[i] for i in wish)<=0:return False,"a wished weight is 0"
     if any(v!=0 for v in b):return True,"weights only (a test with raised bounds)"
     P={}
     for n in range(2,N+1):
@@ -65,14 +66,15 @@ def exact_check(fam,x,need=2,b=None,N=5):
             c+=1
             if mix(add(u,v),lambda m:add(m,z))!=mix(add(v,z),lambda m:add(u,m)):return False,"grouping fails at %s"%((u,v,z),)
     return True,"weights, cancelling, difference and grouping hold; %d triples up to total size %d"%(c,N)
-def judge(fam,x,need=2,b=None):
-    """floats in. HIT: exact fractions pass. OPEN, strong: the small weights are exactly 0 to 50 digits on a nearby point, all others above, but no fractions.
+def judge(fam,x,need=2,b=None,wish=None):
+    """wish: places of the two weights that must be > 0 (ways I, II, III to cancel); then need = 0 is the right choice.
+    floats in. HIT: exact fractions pass. OPEN, strong: the small weights are exactly 0 to 50 digits on a nearby point, all others above, but no fractions.
     OPEN, weak: neither; the reason of the first rounding that failed and the least weight after the Newton steps are given. Never a hit."""
     why={}
     for D in(1,2,3,4,6,8,10,12,20,30,60,100,1000,10**4,10**6,10**9):
         y=[Q(float(v)).limit_denominator(D) for v in x]
         if max(abs(float(p)-v)/max(1,abs(v)) for p,v in zip(y,x))>1e-3:continue
-        try:ok,why_=exact_check(fam,y,need,b)
+        try:ok,why_=exact_check(fam,y,need,b,wish=wish)
         except ZeroDivisionError:continue
         if not ok:why.setdefault("first",(D,why_))
         if ok:return "HIT","denominators up to %d, x = %s; %s"%(D,[str(v) for v in y],why_)
@@ -89,7 +91,7 @@ def judge(fam,x,need=2,b=None):
             for c,i in enumerate(free):y[i]-=sum(Vt[k,c]*s[k] for k in range(len(S)))
         rank=sum(1 for k in range(len(S)) if S[k]>1e-12*S[0])
     w=f(y);m=min(a-c for a,c in zip(w,B));move=max(abs(p-mp.mpf(float(v))) for p,v in zip(y,x))
-    if act and m>-mp.mpf(10)**-50 and move<1e-3:
+    if act and m>-mp.mpf(10)**-50 and move<1e-3 and (not wish or min(w[i] for i in wish)>1e-20):
         return "OPEN, strong","%d weights are 0 to 50 digits (rank %d of %d free numbers), all others above; no fractions found. Missing: a proof that this point exists. x = %s"%(len(act),rank,len(free),[mp.nstr(v,50) for v in y])
     r0="first rounding within 1e-3 (denominators up to %d) fails: %s; "%why["first"] if "first" in why else ""
     return "OPEN, weak",r0+"no exact point found nearby: least weight %s after moving by %s"%(mp.nstr(m,5),mp.nstr(move,3))

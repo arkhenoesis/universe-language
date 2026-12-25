@@ -1,0 +1,49 @@
+family        way start  starts failed candidates listed  best min(least weight, wished - 0.001)
+F1 complex    1  face    100     0        0        0   -3.09e-03
+F1 complex    1  free    100     0        0        0   -4.28e-03
+F1 complex    2  face    100     0        0        0   -2.38e-03
+F1 complex    2  free    100     0        0        0   -3.61e-03
+F1 complex    3  face    100     0        0        0   -1.95e-03
+F1 complex    3  free    100     0        0        0   -2.64e-03
+F1 real       1  face    100    10        0        3   -4.74e-04
+F1 real       1  free    100     0        0        1   -4.37e-04
+F1 real       2  face    100     4        0        9   -9.32e-06
+F1 real       2  free    100     0        0        1   -7.07e-04
+F1 real       3  face    100    11        0        4   -8.79e-06
+F1 real       3  free    100     0        0        1   -5.45e-06
+F2 hyperbola  1  face    100     0        0        0   -1.04e-03
+F2 hyperbola  1  free    100     0        0        0   -1.22e-03
+F2 hyperbola  2  face    100     0        0        0   -1.77e-03
+F2 hyperbola  2  free    100     0        0        0   -1.34e-03
+F2 hyperbola  3  face    100     0        0        1   -4.91e-04
+F2 hyperbola  3  free    100     0        0        0   -4.80e-04
+F2 line       1  face     50     0        0        0   -4.26e-04
+F2 line       1  free     50     0        0        1   -9.25e-04
+F2 line       2  face     50     0        0        1   -4.69e-04
+F2 line       2  free     50     0        0        0   -1.14e-03
+F2 line       3  face     50     0        0        0   -5.93e-04
+F2 line       3  free     50     0        0        0   -3.86e-04
+total 2100 failed 25 candidates 0 listed 22
+judge: {'OPEN, weak': 22}
+   F2 hyperbola way 3 no. 23 least -4.9e-04 wished ['9.2e-04', '2.1e-02'] cond 1.9e+06 -> OPEN, weak
+   F1 real way 2 no. 45 least -4.7e-04 wished ['2.3e-01', '1.8e-03'] cond 6.8e+06 -> OPEN, weak
+   F1 real way 2 no. 133 least -2.8e-05 wished ['9.5e-03', '2.3e-03'] cond 4.1e+05 -> OPEN, weak
+   F1 real way 2 no. 9 least -9.3e-06 wished ['2.8e-03', '2.3e-03'] cond 6.7e+05 -> OPEN, weak
+   F1 real way 1 no. 163 least -8.5e-04 wished ['1.5e-03', '1.1e-01'] cond 6.5e+06 -> OPEN, weak
+   F1 real way 2 no. 67 least -5.1e-04 wished ['8.0e-04', '6.3e-02'] cond 1.3e+07 -> OPEN, weak
+   F1 real way 2 no. 175 least -3.1e-04 wished ['3.3e-03', '9.4e-02'] cond 1.7e+06 -> OPEN, weak
+   F1 real way 1 no. 168 least -4.4e-04 wished ['8.7e-04', '1.4e-03'] cond 1.1e+07 -> OPEN, weak
+   F1 real way 2 no. 6 least -7.1e-04 wished ['1.2e-03', '1.4e-02'] cond 2.3e+07 -> OPEN, weak
+   F1 real way 3 no. 81 least -2.0e-05 wished ['1.4e-02', '1.7e-01'] cond 1.3e+05 -> OPEN, weak
+   F1 real way 3 no. 72 least -5.5e-06 wished ['3.2e-03', '4.0e-02'] cond 3.4e+06 -> OPEN, weak
+   F1 real way 3 no. 29 least -9.3e-04 wished ['1.8e-03', '1.4e-03'] cond 3.8e+06 -> OPEN, weak
+   F1 real way 1 no. 137 least -4.7e-04 wished ['9.5e-04', '5.5e-03'] cond 1.5e+06 -> OPEN, weak
+   F1 real way 3 no. 195 least -8.8e-06 wished ['1.2e-03', '9.6e-02'] cond 2.1e+07 -> OPEN, weak
+   F1 real way 2 no. 19 least -7.3e-04 wished ['1.8e-01', '1.0e-02'] cond 8.7e+05 -> OPEN, weak
+   F1 real way 2 no. 97 least -2.1e-04 wished ['1.3e-02', '3.3e-02'] cond 2.1e+05 -> OPEN, weak
+   F1 real way 2 no. 47 least -9.0e-05 wished ['1.5e-01', '1.3e-03'] cond 1.4e+07 -> OPEN, weak
+   F2 line way 2 no. 33 least -6.9e-04 wished ['1.1e-03', '4.9e-02'] cond 2.1e+06 -> OPEN, weak
+   F1 real way 2 no. 53 least -1.5e-04 wished ['2.8e-02', '3.1e-03'] cond 3.6e+07 -> OPEN, weak
+   F1 real way 1 no. 111 least -9.5e-04 wished ['1.9e-01', '1.6e-03'] cond 3.0e+07 -> OPEN, weak
+   F2 line way 1 no. 16 least -9.2e-04 wished ['1.2e-03', '1.3e-03'] cond 8.6e+05 -> OPEN, weak
+   F1 real way 3 no. 67 least -5.7e-04 wished ['6.7e-04', '3.4e-02'] cond 9.7e+07 -> OPEN, weak

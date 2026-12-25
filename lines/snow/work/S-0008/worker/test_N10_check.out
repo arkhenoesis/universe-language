@@ -1,0 +1,6 @@
+place 0 is ((0, 1, 1, 1), 0) True
+place 7 is ((0, 1, 2, 1), 0) True
+place 10 is ((0, 1, 2, 1), (1, 1)) True
+place 11 is ((0, 1, 2, 1), (1, 2)) True
+T2a, F2 line found by 7 of 40 starts
+T1a, F1 real found by 17 of 40 starts

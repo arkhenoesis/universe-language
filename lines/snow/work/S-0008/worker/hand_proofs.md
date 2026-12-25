@@ -289,3 +289,46 @@ So N9 does **not** decide F1.
 - F1 is the smooth cubic. F2 is a conic plus a line.
 - *Not searched:* a chain of three lines, three lines through one point, cubics with a pole of higher order, and doubled lines.
 - The two kinds of line curves fall to Lemma L: all their pieces are lines, so every kind is constant, so the kinds are dependent.
+
+---
+
+# Sixth round, by hand, **not attacked**: the curves that are left for three kinds
+
+The setting of N10: weights >= 0, 1 and all powers are a basis, no answer is larger than the total, every kind cancels at some size.
+
+## N11. No real line lies in the curve
+
+A, B, C are the coordinates of space. So on any line in space they are linear: K = K(X) + l_K s. Let a real line lie in the curve (in the reduced curve, if the curve has double parts). Restricting to it keeps all products, and a real place of it with A, B, C >= 0 is a point. So Lemma L applies, and A, B, C are constant on the line. A line on which all three coordinates are constant is a single point. **So no world has a real line in its curve.**
+
+- **Every curve with a line as a piece has a real one.**
+  - Conic and line, whatever the conic is (hyperbola, ellipse, parabola) and wherever the two meet, also at infinity: the line is the only line, so it is real.
+  - Three lines, in a chain or through one point: complex lines come in pairs, so at least one of the three is real.
+  - A double line and a line, or a triple line: the lines under them are real.
+- **So all these curves fall.** In particular, Lemma L does not need a crossing point at a finite place.
+
+## N12. A line with a double and a simple pole
+
+Put the double place at infinity and the simple one at 0. Then K = a_K + b_K t + c_K t^2 + d_K / t. Turning t into -t if needed, let t0 > 0.
+
+1. The piece (0, infinity) holds t0, so it is all points. Far out it gives c_K >= 0. Near 0 from the right it gives d_K >= 0.
+2. Some d_K > 0: otherwise 1, A, B, C lie in the span of 1, t, t^2. So near 0 from the left some kind goes to minus infinity, and the piece (-infinity, 0) has no point.
+3. Some c_K > 0: otherwise 1, A, B, C lie in the span of 1, t, 1/t.
+4. Let c_K > 0 and c_M = 0. The t^4 part of KM gives w_N = 0 for every N with c_N > 0. Then the t^3 part gives c_K b_M = 0, so b_M = 0. The t^2 part gives c_K a_M = (sum of λ_N c_N) >= 0, so a_M >= 0. So every kind M with c_M = 0 is a_M + d_M / t, with a_M, d_M >= 0.
+5. Far out to the left, kinds with c > 0 go to plus infinity, and the others tend to a_M >= 0. If all these a_M are > 0, there is a point in (-infinity, 0), against step 2. So some kind, call it C, is C = d_C / t, and C(t0) = 1 gives d_C = t0.
+6. Take A with c_A > 0. Then AC = t0 c_A t + t0 b_A + t0 a_A / t + t0 d_A / t^2.
+   - In the right side of AC, A^2 and B^2 are absent wherever c > 0, by step 4.
+   - The t^2 part forces λ_N = 0 for every N with c_N > 0.
+   - What is left, the kinds with c = 0 and their squares, has no t part.
+   - So t0 c_A = 0. No. QED
+
+**No world.**
+
+## What is left for three kinds
+
+- **The list of curves.** The space of values up to size n has dimension 3n+1, for every n. So the curve is a curve of degree 3 and arithmetic genus 0 in space. This list of such curves is from memory: it should be checked against Piene and Schlessinger (1985) on the Hilbert scheme of twisted cubics.
+  - The twisted cubic and its degenerate forms: smooth (places 1+1+1, 2+1 or 3), conic and line, three lines, a double line and a line, a triple line.
+  - A plane cubic with one point apart, or with an embedded point.
+- **The plane cubic with a point:** the proof of critic 1 in critique_plan4.md, part 5. It is not attacked.
+  - For an embedded point of length 1, K e = K(P) e still holds, so the same proof seems to apply. I have not written it out.
+
+**Idea for more kinds (one paragraph, not worked out).** With k kinds, the curve has degree k and genus 0 in k-space. Lemmas S, C and L carry over unchanged. So no real line can lie in it, and a smooth curve with only one real place falls as in N10 (b). With three or more real places, the inner places are the hard part. N10 (c) handled one such place by counting zero entries, and with more kinds there are more ways to place them. I expect the method to carry over, but I have not tried.

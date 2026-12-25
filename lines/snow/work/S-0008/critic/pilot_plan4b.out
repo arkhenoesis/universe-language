@@ -29,3 +29,8 @@
 28 way III F1 complex    negative weights 6 | goal reached by 11 free and  6 face starts of 30 each  (36 s)
 29 way III F1 complex    negative weights 6 | goal reached by  3 free and  4 face starts of 30 each  (52 s)
 30 way III F2 hyperbola  negative weights 4 | goal reached by  1 free and  2 face starts of 30 each  (42 s)
+31 way III F2 hyperbola  negative weights 6 | goal reached by  5 free and  4 face starts of 30 each  (47 s)
+32 way III F2 hyperbola  negative weights 6 | goal reached by  3 free and 10 face starts of 30 each  (52 s)
+33 way III F2 line       negative weights 6 | goal reached by 12 free and  9 face starts of 30 each  (31 s)
+34 way III F2 line       negative weights 6 | goal reached by 10 free and  9 face starts of 30 each  (26 s)
+35 way III F2 line       negative weights 6 | goal reached by 10 free and 10 face starts of 30 each  (22 s)

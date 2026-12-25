@@ -1,0 +1,44 @@
+---
+title: "If equal signs add and the answers of a sum have chances and are never larger than the total, three signs cannot all cancel"
+type: "argument"
+result: "positive"
+ready: false
+assumes: []
+depends: []
+corrects: []
+answers: []
+evidence: ["work/S-0008/proof_odds.md", "work/S-0008/record.md", "work/S-0008/worker/hand_proofs.md", "work/S-0008/orchestrator/own_check.md", "work/S-0008/critic/critique_N10.md", "work/S-0008/critic/critique_odds_conclusion.md", "work/S-0008/critic/check_odds.py", "work/S-0008/critic/check_odds.out", "work/S-0008/critic/critique_plan3.md", "work/S-0008/critic/critique_plan4.md", "work/S-0008/plan_test_of_N10.md", "work/S-0008/worker/test_N10.py", "work/S-0008/worker/test_N10_summary.out", "work/S-0008/digger/prior_art_odds.md"]
+plan: null
+work: [{"part": "proof of most cases, test run", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "question, one closing step, own check, writing", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "second critic, the simple case, a shorter step", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "search of the literature", "model": "anthropic/claude-opus-5-6", "tool": "Claude Code"}, {"part": "critic, one case, frame of the proof", "model": "unknown", "tool": "Claude Code"}]
+---
+
+## Statement
+
+Let a value be 0 or have a kind (a sign) and a whole size, and let there be exactly three kinds. Let a sum x + y have finitely many possible answers, each with a chance (the chances add up to 1). Let 0 change nothing, let equal kinds surely add their sizes, let order and grouping be free (grouping keeps the chances), and let no answer be larger than the total of the sizes. Then some kind can never cancel: whatever is added to a value of this kind, 0 is not among the answers. With two kinds both can cancel: the ordinary signs.
+
+A simpler case needs neither chances nor a limit on the size: keep plus and minus exactly as we know them and add one third kind. Then it must swallow both, and it can never cancel.
+
+## Scope
+
+Pure mathematics about a list of conditions; it does not say that nature has such sums. Exactly three kinds: for four or more we do not know. Whole sizes only. It is open what happens if an answer may be larger than the total, or if a sum has endlessly many answers. The condition that every kind can cancel is needed: if A and B of size 1 give 0, A or B with chance 1/3 each (the larger sums follow by grouping), and C swallows both, all other conditions hold with three kinds. Without chances the statement is false: with plain lists of possible answers three kinds can all cancel, for example by the rule "two different kinds give nothing, or any part of one of them, the whole included" (our finding on wide open sums). Proved by hand, read by two critics inside this line, not by an outside expert.
+
+## Why
+
+**The simple case, in full.** Plus 1 and minus 1 give 0. So plus 1 added to (minus 1 and C1) gives C1. Only values of kind C can become C1 in this way, and the sizes then leave only one way: minus 1 and C1 is C1, and in the same way plus 1 and C1 is C1. So C swallows both. If 0 were an answer of some C + y, adding plus 1 would change nothing in that sum, so plus 1, plus 2, plus 3 and so on would be answers too, without end.
+
+**The general case.**
+
+1. Values can be read as functions on a curve: a sum becomes a product, and the chances become the weights with which a product is written in the values. All chances add up to 1, so there is a place where every kind is 1.
+2. Look at the places where all kinds are 0 or more. If a kind can cancel, its product with something holds a fixed positive share of 1, so it cannot be 0 there. So a stretch of the curve has either all kinds positive everywhere, or no such place at all.
+3. With three kinds, and no answer larger than the total, the curve has degree 3. Either it contains a straight line, or it is one flat curve with a point added, or it is one curve winding through space. On a straight line all kinds are 0 or more far out at one end, and some kind is negative far out at the other. Step 2 forbids this. The flat case fails by comparing the weights of the squares.
+4. The winding curve is a line with three poles, where some may fall together or be complex (a pole is a place where a kind grows without end). The signs of the kinds beside the poles must fit step 2, and the chances must not be negative. Going through the ways to place the poles, none fits.
+
+Wrong if: a table of chances for three kinds obeys all conditions and every kind can cancel. A computer search that finds hidden test tables tried 2100 starts on four of the possible shapes of the curve and found none (25 starts failed; for one shape this says nothing).
+
+## Known before
+
+Sums with chances are studied as hypergroups (Dunkl, Jewett, Spector) and, without the rule of a single opposite, as "semiconvos" (arXiv:1707.09004, read in part) or as positively multiplicative algebras (arXiv:2205.08889, read in part). In a hypergroup each value has exactly one opposite. If equal kinds surely add, the opposites then join the kinds in pairs, so their number is even and three is excluded at once, whatever the size of the answers. Our statement is about the case where a value may have several opposites. For that case we found no such statement in about 24 searches on 25 December 2026 (arXiv abstracts and open web pages). We also found no example with three cancelling kinds when answers may be larger than the total. Older work on hypergroups and algebras with a positive basis is badly covered by such searches.
+
+## Against it
+
+The conditions are invented, and "no answer larger than the total" is a strong one. An expert on curves may find the proof short. The result may be a known fact on algebras with a positive basis under another name.
