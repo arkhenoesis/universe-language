@@ -22,6 +22,13 @@ Each with where it came from. Nothing here is a claim.
 
 | Clue | What became of it |
 | --- | --- |
-| The debt in the teeth: no metal has both M2(PO4)X and M5(PO4)3X as water-free phosphate minerals with F or OH | waits for the main worker |
+| The debt in the teeth: no metal has both M2(PO4)X and M5(PO4)3X as water-free phosphate minerals with F or OH | main worker (S-0022): no. Not refuted; the size of the metal already explains it |
 | The closing chord: the word "so" marks a lost condition | bet lost in S-0021: two of three named pages were clean for both readers |
-| The trembling zero: does the scatter of a zero tell strangers from a choir? | waits for the main worker |
+| The trembling zero: does the scatter of a zero tell strangers from a choir? | main worker (S-0022): no. One muscle alone gives the same growth |
+
+## Waits for the owner: another subject
+
+| Clue | Where |
+| --- | --- |
+| Trade counted twice: since January 2026 Finland uses the sellers' numbers. Then a small gap between both counts proves nothing, since one is a copy of the other | main worker's [choice](S-0022/worker/choice.md) in S-0022; weak point: that a copy agrees is no surprise |
+| Cassini's public radio data, fitted again by distance from the Sun | S-0022; heavy, work for specialists; first ask whether somebody has done it |

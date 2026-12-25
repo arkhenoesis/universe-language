@@ -1,0 +1,10 @@
+one-sigma limit on the strength alpha1 of the tuned pair (0.11 au and 10 au):
+days each side, free drift terms | pair alone | gamma free too | both strengths free, not tuned
+ 15 0                     | 1.6e-04 | 1.8e-04 | 1.8e-04
+ 15 3                     | 4.0e-04 | 4.8e-04 | 4.8e-04
+ 15 8                     | 2.4e-03 | 2.7e-03 | 2.7e-03
+  5 3                     | 1.9e-03 | 2.2e-03 | 2.2e-03
+  1 1                     | 2.3e-03 | 4.1e-03 | 4.1e-03
+ 15 3 middle day left out | 2.8e-04 | 4.1e-04 | 4.1e-04
+ 15 8 middle day left out | 1.4e-03 | 2.4e-03 | 2.4e-03
+what is left of the pair, in units of alpha1, at b = [ 1.6  5.  10.  20.  47. ] : [ 0.    -0.041 -0.129 -0.323 -0.709] | deflection far out, near 1 au: -0.98

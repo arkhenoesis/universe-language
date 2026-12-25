@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0022: what can Cassini not see? (done, 25 December 2026)
+
+**Question.** Two hidden effects on light could cancel exactly where the signals of the spacecraft Cassini passed the Sun. Our claim says: so Cassini cannot see them. Right?
+
+**Answer.** Not for the example on the page. Cassini watched for a month, and the distance changed. The two effects cancel at one place only. A new look at the whole month would show them.
+
+**But** other pairs cancel almost everywhere along the way. These can really hide. So the claim needs a narrower form.
+
+**How sure?** It is a forecast from printed numbers. We opened no data. Specialists proposed such a new look in 2008; we did not find that anybody did it.
+
+**You decide:** may we follow a question about trade between countries? It is another subject.
+
+[All of it](S-0022/record.md).
+
 ## S-0021: the missing notes (done, 25 December 2026)
 
 **Question.** A quantum coin is tossed, and many notes are made of the result. Can it be undone? Our claim gives a rule. Is it right?

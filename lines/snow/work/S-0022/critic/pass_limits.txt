@@ -1,0 +1,43 @@
+closest: 1.60 Rsun, at 15 days 47.0; ends of path -1.00, 7.43 au; peak shift 3.95e-10; points 960
+alpha2/alpha1 = -0.9924; share at 1 au = -0.977 alpha1
+1. finite ends: ratio of Yukawa to plain shift, true path against x K1(x)
+  range  0.11: path  [0.2816 0.4701 0.7477 0.9263 0.9714 0.9863 0.9868 0.972  0.9272 0.7492
+ 0.4716 0.2826] 
+               xK1   [0.2864 0.4738 0.7495 0.9269 0.9717 0.9865 0.9866 0.9718 0.927  0.7494
+ 0.4732 0.2855]
+  range 10.00: path  [0.995  0.9974 0.999  0.9997 0.9998 0.9999 1.0001 1.0001 1.0002 1.0002
+ 0.9996 0.9984] 
+               xK1   [0.999  0.9995 0.9999 1.     1.     1.     1.     1.     1.     0.9999
+ 0.9995 0.999 ]
+
+2. one-sigma limits. noise scaled so that gamma alone gives 2.3e-5 in the SAME model, but for the last column
+last column: white noise held at the size of the state-vector model; bias: shift of the fitted share when alpha1 = 1
+model                                          noise   | pair alone | +gamma  | all three free | bias of share | left over rms (alpha1=1) | noise rms | fixed noise, all free
+A  nothing free                                white   | 7.2e-05    | 8.7e-05 | 1.2e-04        | -0.090        | 1.7e-11                 | 4.6e-14   | 
+B  state vector (6)                            white   | 3.6e-04    | 4.8e-04 | 4.9e-04        | -0.021        | 2.6e-12                 | 3.9e-14   | 4.9e-04 (gamma 2.3e-05)
+C  state, three pushes, sun push               white   | 5.5e-04    | 7.1e-04 | 7.6e-04        | -0.013        | 1.7e-12                 | 3.7e-14   | 8.1e-04 (gamma 2.5e-05)
+D  C, growing pushes                           white   | 5.6e-04    | 7.3e-04 | 7.6e-04        | -0.013        | 1.6e-12                 | 3.7e-14   | 8.1e-04 (gamma 2.5e-05)
+E  D, 4 daily, 2 yearly terms                  white   | 6.4e-04    | 8.4e-04 | 8.4e-04        | -0.012        | 1.3e-12                 | 3.6e-14   | 9.2e-04 (gamma 2.5e-05)
+C                                              flicker | 5.8e-04    | 6.4e-04 | 6.6e-04        | -0.008        | 1.7e-12                 | 1.1e-14   | 
+E                                              flicker | 8.3e-04    | 9.1e-04 | 9.1e-04        | -0.005        | 1.3e-12                 | 1.1e-14   | 
+C                                              walk    | 1.0e-03    | 1.0e-03 | 1.0e-03        | +0.001        | 1.7e-12                 | 2.9e-14   | 
+E                                              walk    | 1.4e-03    | 1.4e-03 | 1.4e-03        | +0.001        | 1.3e-12                 | 2.9e-14   | 
+F  E, free constant in each daily pass         white   | 2.3e-03    | 2.9e-03 | 2.9e-03        | +0.003        | 1.1e-13                 | 1.0e-14   | 1.1e-02 (gamma 8.9e-05)
+F                                              walk    | 2.3e-03    | 2.8e-03 | 2.8e-03        | +0.003        | 1.1e-13                 | 2.6e-14   | 
+G  E, free constant and slope in each pass     white   | 1.4e-03    | 2.6e-03 | 2.6e-03        | +0.007        | 3.2e-15                 | 2.6e-16   | 4.0e-01 (gamma 3.5e-03)
+H  E, constant, slope, curve in each pass      white   | 1.7e-03    | 2.1e-02 | 2.1e-02        | +0.007        | 3.0e-16                 | 2.3e-16   | 3.6e+00 (gamma 4.0e-03)
+E  every second day                            white   | 4.6e-04    | 6.9e-04 | 6.9e-04        | -0.019        | 1.1e-12                 | 1.8e-14   | 1.5e-03 (gamma 5.1e-05)
+E  middle day left out                         white   | 6.1e-04    | 8.6e-04 | 8.6e-04        | -0.013        | 1.3e-12                 | 3.5e-14   | 9.7e-04 (gamma 2.6e-05)
+E  middle five days left out                   white   | 2.1e-04    | 7.4e-04 | 7.4e-04        | -0.052        | 4.3e-13                 | 9.3e-15   | 3.1e-03 (gamma 9.7e-05)
+E  only 5 days each side                       white   | 4.4e-03    | 4.9e-03 | 4.9e-03        | +0.001        | 2.2e-13                 | 2.0e-14   | 9.6e-03 (gamma 4.5e-05)
+E  only 2 days each side                       white   | 2.3e-03    | 5.4e-02 | 5.4e-02        | +0.005        | 2.4e-15                 | 1.6e-15   | 1.3e+00 (gamma 5.6e-04)
+F  every second day                            walk    | 4.4e-03    | 6.3e-03 | 6.3e-03        | +0.002        | 6.5e-14                 | 2.4e-14   | 
+
+free smooth curve instead of an orbit (polynomial with n terms): 'all three free'
+P  n = 3                                       white   | 1.8e-04    | 2.3e-04 | 2.5e-04        | -0.040        | 6.1e-12                 | 4.3e-14   | 2.3e-04 (gamma 2.1e-05)
+P  n = 8                                       white   | 1.0e-03    | 1.3e-03 | 1.3e-03        | -0.007        | 8.3e-13                 | 3.3e-14   | 1.5e-03 (gamma 2.7e-05)
+P  n = 12                                      white   | 2.3e-03    | 2.5e-03 | 2.6e-03        | -0.002        | 3.5e-13                 | 2.8e-14   | 3.6e-03 (gamma 3.3e-05)
+P  n = 16                                      white   | 4.0e-03    | 4.0e-03 | 4.1e-03        | +0.000        | 1.8e-13                 | 2.3e-14   | 7.0e-03 (gamma 4.0e-05)
+P  n = 20                                      white   | 3.9e-03    | 5.1e-03 | 5.2e-03        | +0.002        | 1.2e-13                 | 1.9e-14   | 1.1e-02 (gamma 4.8e-05)
+P  n = 24                                      white   | 3.1e-03    | 5.6e-03 | 5.7e-03        | +0.003        | 8.7e-14                 | 1.5e-14   | 1.5e-02 (gamma 5.9e-05)
+P  n = 28                                      white   | 2.6e-03    | 5.6e-03 | 5.8e-03        | +0.004        | 7.0e-14                 | 1.2e-14   | 1.9e-02 (gamma 7.4e-05)

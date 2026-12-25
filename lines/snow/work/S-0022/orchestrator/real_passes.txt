@@ -1,0 +1,6 @@
+range over 40 ways to spread the passes: gamma | page's pair alone | with gamma free || pair 2.2 and 4.6 au, strength 0.42: how many sigma, alone | with gamma free
+orbit: 6 terms
+   7.2e-06 to 2.4e-05 | 9.2e-05 to 1.3e-04 | 1.0e-04 to 4.1e-04 | 7.8e+00 to 1.1e+01 | 2.6e+00 to 9.1e+00
+plus 6: daily terms that drift, two more slow ones
+   8.7e-06 to 3.6e-05 | 1.7e-04 to 2.9e-04 | 2.0e-04 to 1.0e-03 | 3.5e+00 to 5.9e+00 | 9.1e-01 to 4.4e+00
+share left at 1 au: page's pair -0.977 | pair 2.2 and 4.6 au 0.0419 | the same at 47 Sun radii 0.00434

@@ -29,14 +29,15 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 | [S-0019](S-0019/record.md) | Attack: does every step that no answer shows vanish in a real world when done twice? (clm-kmm94wtp) | done; attacked by the critic; three draft checks, not ready | true only for undoable steps; the word is lost on this page and on that of the core claim clm-s862emys; "twice" on the chips (clm-zheqcecr) is calculated, the conclusion stands |
 | [S-0020](S-0020/record.md) | Do the core pages say more than their founding records? | 20 of 65 compared by two readers and a judge; the other 45 follow | three pages need a word, no main sentence is touched; [list of repairs](S-0020/repairs.md) |
 | [S-0021](S-0021/record.md) | Attack: is what can be undone set by the missing copies? (clm-mkm5h8km); and 15 more core pages | done; attacked by the critic | the main message held, the product rule needs copies made separately; six of the 15 pages need a word, three in a main sentence |
+| [S-0022](S-0022/record.md) | What can Cassini not see? (clm-j74b35b3); and 15 more core pages | done; attacked by the critic; draft check, not ready; no measured data | the page's example would be seen by the whole pass (forecast); pairs with both ranges above about 1 au can hide behind the orbit fit; two of the 15 pages need a word |
 
 ## Who does what now
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: S-0022:** the main worker answers the dreamer's two open clues and chooses the next question. Beside it the last 30 core pages (36 to 65 of the draw with seed 20), 15 for each of the next two questions. The view back over S-0016 to S-0020: [LOOKBACK-4.md](LOOKBACK-4.md); next one after S-0025.
+**Now: S-0023:** the main worker chooses again, within the subject; beside it the last 15 core pages (51 to 65 of the draw with seed 20). The view back over S-0016 to S-0020: [LOOKBACK-4.md](LOOKBACK-4.md); next one after S-0025.
 
-**Waits for the owner:** whether we write corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records become public; whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
+**Waits for the owner:** whether the public website says "a missing perfect copy makes it final" (`site/words.json`, now without "perfect"); whether the trade question (S-0022) may be followed; whether we write corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records become public; whether the [package on the sheet](S-0015/package/note.md) goes to an outside expert, and to whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
 
 **Closed until a lock:** the quake lists of New Zealand and Alaska, all years, and of California after March 2022.
 

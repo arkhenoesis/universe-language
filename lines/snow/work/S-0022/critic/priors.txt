@@ -1,0 +1,6 @@
+known beforehand (one sigma)            | gamma error | alpha1, claim's pair, gamma free | largest share at 1 au within 2 sigma, |a| <= 1: 2.155+4.642 au, 2.155+10 au, 0.216+0.465+1.001 au
+nothing                                 | 2.3e-05     | 7.1e-04                          | 4.4e-02, 4.3e-02, 1.5e-01
+1000 km, 1 m/s, 1e-9 m/s2               | 2.1e-05     | 4.4e-04                          | 3.4e-02, 3.5e-02, 1.4e-01
+100 km, 0.1 m/s, 1e-10 m/s2             | 2.1e-05     | 3.2e-04                          | 2.2e-02, 2.3e-02, 5.6e-02
+10 km, 0.01 m/s, 1e-11 m/s2             | 2.0e-05     | 2.0e-04                          | 1.3e-02, 1.4e-02, 4.6e-02
+all exact                               | 1.8e-05     | 7.0e-05                          | 1.1e-03, 1.0e-03, 2.9e-03

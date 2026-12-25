@@ -18,5 +18,7 @@
 | clm-mzqtmmd9 | growth in short ticks is impossible. False: it has a price | "Where growth keeps up with K on average, as in flat space, a staircase of steps d = KT needs d above 8, so such space cannot ..." | one reader, judge |
 | clm-85az8sar | the chain differs from the square grid by 32 to 82 percent. False, but small: that is its distance from the longer chain | "... while it differs from the plain chain by 32 to 82 percent" | one reader, judge |
 | clm-mkm5h8km | the share left is always the product over the missing copies. False for copies of a copy | add: "This holds if the fact made each copy separately, from its own fresh, fully known state, and the copies never met. Otherwise, what counts is how well all missing copies together tell the alternatives apart (root fidelity)." | S-0021: main worker, critic, lead by hand |
+| clm-j74b35b3 | **main sentence.** Cassini cannot see such pairs. False for the page's own example: the whole pass would show it | see [the draft check](../../checks/cassini-followed-the-whole-pass.md); title, theme page and qst-kh33gnxr too | both readers, judge, lead, critic |
+| clm-zy8s4uvu | the numbers with a disturbance hold for worlds of 3 to 6 sites. The record tested four sites only | "With a disturbance of 1e-5, 38 of 40 worlds with four sites are rebuilt, with 1e-3 one." | both readers, judge |
 
 Not judged, from the trial of the form (not core): clm-r7c44gr7 (a middle distance reads like a limit), clm-axnuecvm, clm-x2ms3jw6. Main worker and critic did not agree on how serious the last two are.
