@@ -1,0 +1,8 @@
+A1, A2, A3 are real, symmetric, with square 1
+setting (1, 2, 3) sign 1 gives sqrt(6)
+setting (1, 3, 2) sign -1 gives sqrt(6)
+setting (2, 1, 3) sign -1 gives sqrt(6)
+setting (2, 3, 1) sign 1 gives sqrt(6)
+setting (3, 1, 2) sign 1 gives sqrt(6)
+setting (3, 2, 1) sign -1 gives sqrt(6)
+F = 6*sqrt(6) = 14.6969384566991

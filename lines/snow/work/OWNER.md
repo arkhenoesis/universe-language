@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0045: the short reason (done, 25 December 2026)
+
+**Question.** Why can a world with ordinary numbers reach only 14.697 in the network test, and not 18?
+
+**Answer.** Because ordinary numbers cannot tell a turn from the turn back. What helps one setting of the test hurts its partner by the same amount. The proof fits on half a page. A fresh referee and I did every line again: no gap. We also have an example that reaches 14.697 exactly; the authors of the test left that open.
+
+**With losses** the short way gives only a weaker number. There we still need the long calculation of S-0044.
+
+**My slip.** I had written one starting sentence wrongly. The helper found it.
+
+**In print?** Not found, but the search has gaps.
+
+[All of it](S-0045/record.md). [Look back](LOOKBACK-9.md).
+
 ## S-0044: an open conjecture of ours is proved (done, 25 December 2026)
 
 **Question.** An experiment shall show that nature needs complex numbers. How well can a world with ordinary numbers cheat, if the middle station loses events? We had a guess, seen only by computer search.
