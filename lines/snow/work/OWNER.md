@@ -2,6 +2,16 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0046: a text on the network test, tested by a cold reader (done, 25 December 2026)
+
+**What.** The half-page proof, the example that reaches the limit, and the case with losses, in one short text for experts.
+
+**The test.** A reader who knew nothing of us did every line. The proof and the example hold. But the text had four real gaps; all are mended. The most important: "70.71 percent" is right only if the outer stations lose nothing. If all stations lose alike, an experiment needs about **92 percent**. And the authors of the test already had the key idea; the text now says so.
+
+**Your decision.** Shall letters be prepared, and for whom? Nothing is sent without your yes.
+
+[The text](S-0046/package/note.md). [All of it](S-0046/record.md).
+
 ## S-0045: the short reason (done, 25 December 2026)
 
 **Question.** Why can a world with ordinary numbers reach only 14.697 in the network test, and not 18?
@@ -76,7 +86,7 @@ The newest question stands on top, at most 150 words each. The work goes on with
 
 **Answer.** It holds. The proof worked again, the attack failed, and I followed the steps by hand.
 
-**What it says.** An experiment can show that quantum theory needs complex numbers, if its middle station catches each particle with a chance above 70.71 percent.
+**What it says.** An experiment can show that quantum theory needs complex numbers, if its middle station catches each particle with a chance above 70.71 percent. (Added in S-0046: only if the two outer stations lose nothing. If all lose alike, it takes about 92 percent.)
 
 **The page needs two small additions.** One of them: it asks for more than is needed.
 
