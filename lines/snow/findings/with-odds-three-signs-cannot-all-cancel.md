@@ -24,7 +24,7 @@ Pure mathematics about a list of conditions; it does not say that nature has suc
 
 ## Why
 
-**The simple case, in full.** Plus 1 and minus 1 give 0. So plus 1 added to (minus 1 and C1) gives C1. Only values of kind C can become C1 in this way, and the sizes then leave only one way: minus 1 and C1 is C1, and in the same way plus 1 and C1 is C1. So C swallows both. If 0 were an answer of some C + y, adding plus 1 would change nothing in that sum, so plus 1, plus 2, plus 3 and so on would be answers too, without end.
+**The simple case, in full.** Plus 1 and minus 1 give 0. So plus 1 added to (minus 1 and C1) gives only C1. Adding plus 1 to 0, a plus or a minus never gives a C, so every answer of minus 1 and C1 has kind C; likewise for plus 1 and C1. Could one answer be C3? Then plus 1 and C3 would be C1. But C3 is C1 and C2, so it is also (plus 1 and C1) and C2, which is a C larger than C2. The same excludes every size above 1, and it works for plus 1 and C1 too. So both give C1, and larger C, being sums of C1, stay as well: C swallows both. If 0 were an answer of some C + y, adding plus 1 would change nothing in that sum, so plus 1, plus 2, plus 3 and so on would be answers too, without end.
 
 **The general case.**
 
@@ -37,7 +37,7 @@ Wrong if: a table of chances for three kinds obeys all conditions and every kind
 
 ## Known before
 
-Sums with chances are studied as hypergroups (Dunkl, Jewett, Spector) and, without the rule of a single opposite, as "semiconvos" (arXiv:1707.09004, read in part) or as positively multiplicative algebras (arXiv:2205.08889, read in part). In a hypergroup each value has exactly one opposite. If equal kinds surely add, the opposites then join the kinds in pairs, so their number is even and three is excluded at once, whatever the size of the answers. Our statement is about the case where a value may have several opposites. For that case we found no such statement in about 24 searches on 25 December 2026 (arXiv abstracts and open web pages). We also found no example with three cancelling kinds when answers may be larger than the total. Older work on hypergroups and algebras with a positive basis is badly covered by such searches.
+Sums with chances are studied as hypergroups (Dunkl, Jewett, Spector) and, without the rule of a single opposite, as "semiconvos" (arXiv:1707.09004, read in part) or as positively multiplicative algebras (arXiv:2205.08889, read in part). In a hypergroup each value has exactly one opposite. If equal kinds surely add, the opposites then join the kinds in pairs, so their number is even and three is excluded at once, whatever the size of the answers. Our statement is about the case where a value may have several opposites. For that case we found no such statement in about 24 searches on 25 December 2026 (arXiv abstracts and open web pages). We also found no example with three cancelling kinds when answers may be larger than the total. Older work on hypergroups and algebras with a positive basis is badly covered by such searches. The simpler case (plus and minus kept, one third kind) was not part of these searches.
 
 ## Against it
 
