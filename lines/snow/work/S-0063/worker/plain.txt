@@ -1,0 +1,5 @@
+comets 23 visits 65
+H 0.3219
+H of the fresh 0.2206, comets 16
+H without one comet: 0.1907 to 0.3858
+misses: last 0.9764, others 0.8766, none 1.0471

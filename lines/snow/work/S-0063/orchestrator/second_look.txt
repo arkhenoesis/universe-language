@@ -1,0 +1,8 @@
+all, days to 180                   comets 19 visits  54  habit +0.24 (-0.17 to +0.54)  chance 0.056  without one +0.15 to +0.40 | middle arrow +0.44, brighter after 16 of 19
+fresh, days to 180                 comets 14 visits  38  habit +0.05 (-0.34 to +0.42)  chance 0.354  without one -0.06 to +0.32 | middle arrow +0.42, brighter after 13 of 14
+all, days to 120                   comets 19 visits  52  habit +0.13 (-0.26 to +0.54)  chance 0.189  without one -0.01 to +0.32 | middle arrow +0.53, brighter after 15 of 19
+fresh, days to 120                 comets 14 visits  36  habit +0.01 (-0.38 to +0.44)  chance 0.456  without one -0.11 to +0.35 | middle arrow +0.51, brighter after 12 of 14
+all, days to 180, no cap           comets 19 visits  54  habit +0.24 (-0.16 to +0.53)  chance 0.055  without one +0.15 to +0.40 | middle arrow +0.44, brighter after 16 of 19
+  two visits only                  comets  9 visits  18  habit +0.48 (-0.01 to +0.65)  chance 0.056  without one +0.28 to +0.56 | middle arrow +0.44, brighter after 7 of 9
+  three or more                    comets 10 visits  36  habit +0.03 (-0.38 to +0.46)  chance 0.403  without one -0.24 to +0.24 | middle arrow +0.42, brighter after 9 of 10
+worker's arrows, my habit number   comets 23 visits  65  habit +0.30 (-0.06 to +0.56)  chance 0.016  without one +0.20 to +0.38 | middle arrow +0.57, brighter after 19 of 23

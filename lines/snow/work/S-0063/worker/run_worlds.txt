@@ -1,0 +1,13 @@
+list: comets 23 visits 64
+arrows planted, 400 worlds each: middle H (5 to 95), coin under 1 in 20, then words in percent: keeps, no strong habit, rests on one comet, may be the season, rests on the comets in print, cannot tell
+  no habit                               0.00 (-0.28 to 0.25)    3  |   1  87   0   0   0  12 | misses last, others, none: 2.10 1.44 1.42
+  H .5                                   0.44 (0.11 to 0.65)   75  |  58   7   0   0   1  34 | misses last, others, none: 1.54 1.49 1.46
+  H .7                                   0.59 (0.32 to 0.76)   94  |  88   1   0   0   1  10 | misses last, others, none: 1.24 1.50 1.47
+  no habit, common lean 2                -0.01 (-0.28 to 0.28)    4  |   0  88   0   0   0  12 | misses last, others, none: 2.11 1.45 2.34
+  season only, 3 x likely, small arrows  0.16 (-0.08 to 0.42)   19  |   5  62   0   2   0  31 | misses last, others, none: 1.17 0.81 0.79
+  one comet carries all                  0.13 (-0.15 to 0.39)   18  |   5  65   0   0   0  30 | misses last, others, none: 2.06 1.58 1.56
+single estimates planted, whole way, 40 worlds each: planted; middle H; middle H of the true arrows of the same worlds; coin under 1 in 20; middle miss of an arrow; correlation with the truth; comets, visits
+  0.0; 0.02; 0.02;   5; 0.21; 0.96; 23, 65
+  0.5; 0.46; 0.51;  88; 0.21; 0.96; 23, 65
+  0.7; 0.63; 0.69; 100; 0.21; 0.96; 23, 65
+  1.0; 0.89; 1.00; 100; 0.20; 0.96; 23, 65

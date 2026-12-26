@@ -1,0 +1,34 @@
+fresh comets with two usable visits: 16 | missing []
+comets 23 visits 65 | visits by comet {4: 4, 8: 2, 21: 5, 24: 5, 26: 2, 37: 4, 41: 4, 49: 3, 62: 4, 63: 2, 66: 2, 68: 2, 71: 4, 116: 2, 118: 3, 123: 2, 126: 2, 144: 2, 154: 2, 155: 2, 185: 2, 217: 3, 240: 2}
+visits by eye 36 by camera 29 | visits with one shell only 36
+  H         0.32
+  lo        -0.06
+  hi        0.59
+  coin      0.0867
+  Hfresh    0.22
+  nfresh    16
+  loo_min   0.19
+  loo_max   0.39
+  season    0.22
+  word      cannot tell
+  season: one thing alone, lowest 0.29; all together, lowest 0.22 | the other sense of the table, all together: 0.34
+numbers for users (magnitudes, range by drawing comets)
+  miss with last visit                 0.98 (0.73 to 1.22)
+  miss with mean of the other comets   0.88 (0.66 to 1.12)
+  miss with none (zero)                1.05 (0.77 to 1.36)
+  last visit minus others +0.10 (-0.17 to 0.36); last visit better in 9 of 23 comets
+  last visit minus none   -0.07 (-0.32 to 0.16); last visit better in 11 of 23 comets
+middle size of an arrow 0.79; share of the squared arrows cut by the cap: visits 1
+CHECKS
+  same method only: H 0.34, comets 21, visits 59
+  shells common to both visits: H 0.35, comets 23
+  no cap: H 0.35
+  days +1: H 0.32, fresh alone 0.20, comets 23, visits 65
+  days -1: H 0.20, fresh alone 0.20, comets 22, visits 64
+  days +3: H 0.27, fresh alone 0.15, comets 22, visits 63
+  days -3: H 0.23, fresh alone 0.31, comets 21, visits 60
+  the comets named apart, alone: H 0.47, comets 7
+LOOKS
+  common lean: middle of the comet means +0.57; comets brighter after 19 of 23; visits brighter after 47 of 65
+  H next visit, all 0.36; comets with three or more visits: next 0.09, later -0.26, comets 10
+  seen from both sides: H 0.08, with the common middle of all 0.08, comets 7

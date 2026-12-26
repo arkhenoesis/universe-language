@@ -2,6 +2,22 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0063: does a comet keep its habit? (done, 26 December 2026)
+
+**Question.** Some comets are brighter before they pass the Sun, others after. Does the same comet do it again at its next visit?
+
+**Answer.** We cannot tell. About a third of the pattern seems to come back, but zero is still possible, and so is a half.
+
+**Something else we saw.** 19 of 23 comets are brighter after the Sun than before. We did not ask this beforehand, so it is only a hint. It can be tested with fresh comets.
+
+**Honest limit.** Too few comets with two well-watched visits.
+
+**Checked.** Plan pushed first; two programs and a second way of measuring agree.
+
+**For you to know.** The comet data may be used with credit, but not for trade, and what is built on them must carry the same licence.
+
+[All of it](S-0063/record.md).
+
 ## S-0062: how does a star fall silent? (done, 26 December 2026)
 
 **Question.** Pulsars tick by radio. Some stop for a few turns. Do they fade slowly and wake with a bang, so that one could hear whether a record runs backward?

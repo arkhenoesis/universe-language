@@ -1,0 +1,12 @@
+days +1: visits lost 0, gained 0; change of an arrow middle 0.03, largest 0.74; same visits: H with days as they are 0.32, shifted 0.32
+days -1: visits lost 2, gained 1; change of an arrow middle 0.03, largest 1.29; same visits: H with days as they are 0.19, shifted 0.18
+   comets lost 1 ; H of the main table without them, common middle kept: 0.19
+days +3: visits lost 2, gained 0; change of an arrow middle 0.12, largest 0.78; same visits: H with days as they are 0.34, shifted 0.27
+days -3: visits lost 6, gained 1; change of an arrow middle 0.13, largest 0.80; same visits: H with days as they are 0.15, shifted 0.21
+error of one arrow by drawing observers: middle 0.29, 90 percent below 0.67, reckoned for 65 of 65 visits; share of the squared arrow that is this noise: 0.19; H if this noise were gone: about 0.40
+H of comets with two visits 0.47 (13 comets), with three or more -0.03 (10 comets), common middle of all
+share of the squared arrows held by the largest comet 0.19, by the largest five 0.56
+worlds with arrows as small as here, planted 0.0: H of 0.32 or lower in 96 of 100, or higher in 4; word cannot tell 11
+worlds with arrows as small as here, planted 0.3: H of 0.32 or lower in 62 of 100, or higher in 38; word cannot tell 46
+worlds with arrows as small as here, planted 0.5: H of 0.32 or lower in 26 of 100, or higher in 74; word cannot tell 37
+worlds with arrows as small as here, planted 0.7: H of 0.32 or lower in 6 of 100, or higher in 94; word cannot tell 12

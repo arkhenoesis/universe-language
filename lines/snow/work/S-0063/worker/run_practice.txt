@@ -1,0 +1,19 @@
+comets 10 visits 46 | visits by comet {2: 5, 6: 5, 10: 5, 19: 5, 22: 4, 45: 3, 67: 6, 81: 4, 88: 5, 103: 4}
+visits by eye 29 by camera 17 | visits with one shell only 15
+  H         0.62
+  lo        0.13
+  hi        0.91
+  coin      0.0004
+  Hfresh    0.62
+  nfresh    10
+  loo_min   0.41
+  loo_max   0.79
+  season    0.40
+  season: one thing alone, lowest 0.40; all together, lowest 0.41 | the other sense of the table, all together: 0.58
+numbers for users (magnitudes, range by drawing comets)
+  miss with last visit                 0.87 (0.45 to 1.40)
+  miss with mean of the other comets   1.20 (0.64 to 1.85)
+  miss with none (zero)                1.35 (0.81 to 2.09)
+  last visit minus others -0.33 (-0.83 to 0.10); last visit better in 6 of 10 comets
+  last visit minus none   -0.48 (-1.13 to 0.09); last visit better in 6 of 10 comets
+middle size of an arrow 1.06; share of the squared arrows cut by the cap: visits 6
