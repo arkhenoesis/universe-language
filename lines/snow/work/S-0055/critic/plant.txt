@@ -1,0 +1,20 @@
+days 1974 by minimum [309 817 848]
+truth | mean, scatter, own error | old rule | proposed rule
++0.00 | 0.00 0.09 0.08 | MIRROR 100, PAST STRONGER 0 | ALIKE 82, COMING SIDE COUNTS 17, PAST STRONGER 0, CANNOT TELL 0
++0.10 | 0.10 0.09 0.09 | MIRROR 99, REMEMBERS 0, PAST STRONGER 0 | ALIKE 60, COMING SIDE COUNTS 38, CANNOT TELL 2, PAST STRONGER 1
++0.20 | 0.20 0.10 0.09 | MIRROR 87, PAST STRONGER 10, REMEMBERS 2, CANNOT TELL 1 | COMING SIDE COUNTS 50, ALIKE 24, PAST STRONGER 16, CANNOT TELL 10, REMEMBERS 0
++0.30 | 0.30 0.10 0.09 | MIRROR 51, PAST STRONGER 27, REMEMBERS 20, CANNOT TELL 2 | PAST STRONGER 56, COMING SIDE COUNTS 32, CANNOT TELL 6, ALIKE 4, REMEMBERS 0
++0.40 | 0.40 0.10 0.10 | REMEMBERS 50, PAST STRONGER 34, MIRROR 15, CANNOT TELL 0 | PAST STRONGER 80, REMEMBERS 8, COMING SIDE COUNTS 8, CANNOT TELL 4
++0.50 | 0.50 0.11 0.10 | REMEMBERS 84, PAST STRONGER 14, MIRROR 2 | PAST STRONGER 66, REMEMBERS 33, CANNOT TELL 1, COMING SIDE COUNTS 0
++0.60 | 0.61 0.12 0.11 | REMEMBERS 95, PAST STRONGER 5 | REMEMBERS 68, PAST STRONGER 32
++0.85 | 0.86 0.14 0.13 | REMEMBERS 100 | REMEMBERS 100
+-0.50 | -0.50 0.11 0.10 | FORETELLS 98, MIRROR 2 | FORETELLS 99, COMING SIDE COUNTS 1
+No noise, truth 0 (or 0.6): what leans the lean?
+ truth 0.0: slow level late by 0 d: 0.000, 30 d: 0.004, 90 d: 0.011, 180 d: 0.037, 365 d: 0.039 | slow part left out of the fit: 0.012 | slow drift of 2 units in 10 years: -0.008 | level against number bent (square root): 0.006
+   30 % of last days of old spots missed: 0.020
+   30 % of last, 10 % of first days missed: 0.013
+   10 % and 30 %: -0.014
+ truth 0.6: slow level late by 0 d: 0.600, 30 d: 0.602, 90 d: 0.605, 180 d: 0.630, 365 d: 0.633 | slow part left out of the fit: 0.413 | slow drift of 2 units in 10 years: 0.596 | level against number bent (square root): 0.605
+   30 % of last days of old spots missed: 0.611
+   30 % of last, 10 % of first days missed: 0.601
+   10 % and 30 %: 0.573

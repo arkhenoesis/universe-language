@@ -1,0 +1,9 @@
+practice spotless days 1218 spells 291 spells >= 3,6,12,20: [143, 69, 24, 5] | sd of p-q 12.2, of p+q 15.7, mean p 7.6 q 7.7, corr p,q 0.25, slow mean 22.0
+   last number before a spell: mean 13.1, first after: 13.7; share of days (all) below 12: 0.029
+   spotless days by year {1950: 3, 1952: 23, 1953: 131, 1954: 241, 1955: 48, 1961: 6, 1962: 10, 1963: 21, 1964: 112, 1965: 70, 1966: 8, 1973: 27, 1974: 20, 1975: 95, 1976: 105, 1977: 25, 1983: 4, 1984: 13, 1985: 83, 1986: 129, 1987: 44}
+   p at 5-day windows wholly spotless: 0.33, q: 0.33, both: 0.13
+test spotless days 1974 spells 317 spells >= 3,6,12,20: [198, 117, 47, 20] | sd of p-q 8.7, of p+q 12.1, mean p 4.7 q 4.7, corr p,q 0.32, slow mean 11.1
+   last number before a spell: mean 11.9, first after: 12.1; share of days (all) below 12: 0.027
+   spotless days by year {1994: 19, 1995: 61, 1996: 165, 1997: 61, 1998: 3, 2004: 3, 2005: 13, 2006: 65, 2007: 163, 2008: 265, 2009: 262, 2010: 44, 2011: 2, 2014: 1, 2016: 27, 2017: 96, 2018: 208, 2019: 274, 2020: 192, 2021: 50}
+   p at 5-day windows wholly spotless: 0.47, q: 0.47, both: 0.24
+practice, even model: sum/2 0.087 slow 0.081 levels [67.9 68.6 67.4 67.5] remainder sd 2.17 its likeness at lags 1,2,3,5,7,10,14,20,27,40,60: [0.8, 0.65, 0.56, 0.47, 0.29, 0.15, 0.22, 0.25, 0.33, 0.16, 0.07]

@@ -73,6 +73,9 @@ Each with where it came from. Nothing here is a claim.
 | Idea | State |
 | --- | --- |
 | What breaks keeps its ceiling (long wait after a big event), what burns keeps its floor (long wait before it). Does this hold across geysers, stars, fires, flares? | candidate for S-0053; nothing on it in our own claims; first ask the main worker what the likeliest answer would teach, and whether burning is not true by book-keeping alone |
+| **After weeks without a spot, does the next sunspot come at the old place?** Old-cycle spots near the equator against new-cycle spots farther out as nature's own control ([dreamer, S-0055](S-0055/dreamer/page.md)) | candidate for S-0056; first read arXiv:1104.5537 and count good pairs; spots turn at different speeds by latitude |
+| Do bursts of northern lights answer to the ratio of new to old supply, like an eye? (dreamer, S-0055) | needs another index than AL; flattening under strong wind can imitate it |
+| Can the shape of a flood tell whether it came from rain or from a lake behind ice? (dreamer, S-0055) | known for rivers; the general rule is the open part |
 | Groups of four Orionids in the Japanese list: 6 seen, 2.4 expected after merging repeats. Does it stand in another network? | small numbers, seen afterwards; first merge repeats there too |
 | Does the bare list of stays between flips of the Earth's magnet have an arrow? | about 180 stays; silence would teach little (S-0012) |
 
