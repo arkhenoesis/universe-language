@@ -1,0 +1,29 @@
+1. Mg II: is the date right, and how noisy is it? Changes from day to day (all days), likeness with changes of the radio flux, Mg II moved by -2..2 days
+  source 1, 1978-1987  [0.24 0.38 0.52 0.49 0.34] | spread of the change from day to day on spotless days 0.33 (n 210)
+  source 1, 1988 on    [0.42 0.53 0.63 0.58 0.51] | spread of the change from day to day on spotless days nan (n 0)
+  source 11            [0.19 0.28 0.37 0.32 0.28] | spread of the change from day to day on spotless days 0.20 (n 210)
+  source 12            [0.13 0.07 0.15 0.13 0.12] | spread of the change from day to day on spotless days 0.28 (n 96)
+  source 15            [0.1  0.14 0.19 0.17 0.11] | spread of the change from day to day on spotless days 0.27 (n 739)
+  source 18            [0.24 0.33 0.43 0.4  0.33] | spread of the change from day to day on spotless days 0.19 (n 508)
+2. The hour: lean when the count is moved by -0.5, 0, +0.5 day. Real radio: practice +0.58 +0.39 +0.21, test +0.73 +0.48 +0.19
+  invented, mirror       [ 0.07 -0.04 -0.16]
+  invented, mix 0.45     [0.53 0.42 0.29]
+  invented, mix 0.30     [0.65 0.55 0.42]
+  invented, memory 10 d  [1.04 1.01 0.85]
+  invented, memory       [1.27 1.24 1.07]
+3. Test years, spells of any length: main fit without the first day after and the last day before a spotted day, and with only the day itself read (20 UT, no line between readings)
+without days next to a spotted day             days 1413 spells 199 blocks  61 | a 0.1002+-0.0176 b -0.0037+-0.0180 c 0.122 | lean +1.08 (+0.54 to +3.04) | t(-1/3) +6.3 t(-.10) +5.8 t(0) +5.4 t(.10) +4.8 t(1/3) +3.3 t(.50) +2.2 | REMEMBERS
+day before spotless too                        days 1654 spells 242 blocks  66 | a 0.1076+-0.0169 b 0.0314+-0.0144 c 0.119 | lean +0.55 (+0.29 to +0.96) | t(-1/3) +5.9 t(-.10) +5.0 t(0) +4.4 t(.10) +3.6 t(1/3) +1.6 t(.50) +0.3 | PAST STRONGER
+reading of the same day, 20 UT                 days 1966 spells 314 blocks  71 | a 0.1008+-0.0131 b 0.0540+-0.0134 c 0.117 | lean +0.30 (+0.09 to +0.57) | t(-1/3) +5.6 t(-.10) +3.9 t(0) +2.9 t(.10) +1.9 t(1/3) -0.3 t(.50) -1.5 | CANNOT TELL
+4. Practice years, Mg II: a+b came out below 0. Sum, its error, and the same with a straight drift taken out
+  sum -0.0125 +- 0.0119 (test years: +0.0256)
+  with drift: a -0.0046 b -0.0068 drift +0.131 a year
+5. Test years, radio: how far may the hour of the count be off before the word changes?
+  count at 06 UT: lean +0.60 t(.10) +4.9 t(1/3) +2.4 t(.50) +0.8 REMEMBERS
+  count at 08 UT: lean +0.55 t(.10) +4.5 t(1/3) +2.0 t(.50) +0.4 PAST STRONGER
+  count at 09 UT: lean +0.55 t(.10) +4.4 t(1/3) +2.0 t(.50) +0.4 PAST STRONGER
+  count at 10 UT: lean +0.53 t(.10) +4.1 t(1/3) +1.8 t(.50) +0.2 PAST STRONGER
+  count at 14 UT: lean +0.44 t(.10) +3.3 t(1/3) +0.9 t(.50) -0.5 PAST STRONGER
+  count at 15 UT: lean +0.42 t(.10) +3.1 t(1/3) +0.7 t(.50) -0.7 PAST STRONGER
+  count at 16 UT: lean +0.39 t(.10) +2.8 t(1/3) +0.5 t(.50) -0.9 PAST STRONGER
+  count at 18 UT: lean +0.35 t(.10) +2.4 t(1/3) +0.2 t(.50) -1.2 PAST STRONGER

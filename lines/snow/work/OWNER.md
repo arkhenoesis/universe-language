@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0055: what does a Sun without spots remember? (done, 26 December 2026)
+
+**Question.** Some days the Sun has no spots but still sends extra radio waves. Do they come from spots that have gone, or as much from those still to come?
+
+**Answer.** The past counts more: about 0.12 against 0.04 per unit of the spot number. "At least twice as much" is not proved. A second, different measurement says the same.
+
+**Honest limit.** It hangs on the hour at which the spots are counted. Half a day off, and the word changes. We do not say "new": a paper of 2006 could not be opened.
+
+**Checked.** Plan pushed before the data. The critic mended the rule first. Two programs agree.
+
+**Also done:** the [look back](LOOKBACK-11.md) over five questions.
+
+[All of it](S-0055/record.md).
+
 ## S-0054: do our best papers survive a hard look? (done, 26 December 2026)
 
 **Question.** For each of the six best paper ideas: is it already in print?

@@ -1,0 +1,75 @@
+== critic's world 'mirror', his two seeds
+critic lean 0.0527 own error 0.1215 days 2416 | mine 0.0527 0.1215 2416 ALIKE
+critic lean -0.1745 own error 0.1013 days 2473 | mine -0.1745 0.1013 2473 COMING SIDE COUNTS
+critic lean 0.1864 own error 0.1021 days 2500 | mine 0.1864 0.1021 2500 COMING SIDE COUNTS
+critic lean 0.2485 own error 0.0744 days 2472 | mine 0.2485 0.0744 2472 COMING SIDE COUNTS
+critic lean -0.2728 own error 0.1413 days 2426 | mine -0.2728 0.1413 2426 COMING SIDE COUNTS
+critic lean 0.0957 own error 0.0765 days 2373 | mine 0.0957 0.0765 2373 ALIKE
+critic lean -0.1262 own error 0.1633 days 2389 | mine -0.1262 0.1633 2389 COMING SIDE COUNTS
+critic lean -0.1189 own error 0.1179 days 2582 | mine -0.1189 0.1179 2582 COMING SIDE COUNTS
+critic lean 0.1224 own error 0.0722 days 2429 | mine 0.1224 0.0722 2429 ALIKE
+critic lean 0.2639 own error 0.0865 days 2555 | mine 0.2639 0.0865 2555 COMING SIDE COUNTS
+critic lean 0.0485 own error 0.1067 days 2492 | mine 0.0485 0.1067 2492 ALIKE
+critic lean 0.1294 own error 0.1125 days 2404 | mine 0.1294 0.1125 2404 COMING SIDE COUNTS
+critic lean 0.2176 own error 0.0960 days 2476 | mine 0.2176 0.0960 2476 COMING SIDE COUNTS
+critic lean 0.0683 own error 0.1453 days 2454 | mine 0.0683 0.1453 2454 COMING SIDE COUNTS
+critic lean 0.0262 own error 0.0899 days 2477 | mine 0.0262 0.0899 2477 ALIKE
+critic lean 0.1546 own error 0.1213 days 2429 | mine 0.1546 0.1213 2429 COMING SIDE COUNTS
+critic lean -0.1626 own error 0.2374 days 2371 | mine -0.1626 0.2374 2371 COMING SIDE COUNTS
+critic lean 0.1805 own error 0.0746 days 2554 | mine 0.1805 0.0746 2554 COMING SIDE COUNTS
+critic lean 0.1439 own error 0.1279 days 2480 | mine 0.1439 0.1279 2480 COMING SIDE COUNTS
+critic lean 0.0410 own error 0.0951 days 2537 | mine 0.0410 0.0951 2537 ALIKE
+critic lean -0.0181 own error 0.0932 days 2416 | mine -0.0181 0.0932 2416 ALIKE
+critic lean 0.0820 own error 0.1016 days 2376 | mine 0.0820 0.1016 2376 ALIKE
+critic lean -0.0806 own error 0.1370 days 2464 | mine -0.0806 0.1370 2464 COMING SIDE COUNTS
+critic lean -0.1429 own error 0.1608 days 2342 | mine -0.1429 0.1608 2342 COMING SIDE COUNTS
+critic lean -0.0037 own error 0.1242 days 2446 | mine -0.0037 0.1242 2446 ALIKE
+critic lean -0.0204 own error 0.0789 days 2496 | mine -0.0204 0.0789 2496 ALIKE
+critic lean 0.0313 own error 0.1294 days 2414 | mine 0.0313 0.1294 2414 ALIKE
+critic lean 0.1930 own error 0.1230 days 2574 | mine 0.1930 0.1230 2574 COMING SIDE COUNTS
+critic lean 0.1981 own error 0.0809 days 2436 | mine 0.1981 0.0809 2436 COMING SIDE COUNTS
+critic lean 0.0307 own error 0.1025 days 2354 | mine 0.0307 0.1025 2354 ALIKE
+largest difference between the two programs: 2.3e-11
+critic lean 0.1778 own error 0.0836 days 2438 | mine 0.1778 0.0836 2438 COMING SIDE COUNTS
+critic lean 0.1266 own error 0.1031 days 2529 | mine 0.1266 0.1031 2529 COMING SIDE COUNTS
+critic lean 0.2777 own error 0.1066 days 2484 | mine 0.2777 0.1066 2484 CANNOT TELL
+critic lean -0.1046 own error 0.1024 days 2457 | mine -0.1046 0.1024 2457 ALIKE
+critic lean -0.0363 own error 0.0861 days 2534 | mine -0.0363 0.0861 2534 ALIKE
+critic lean 0.1176 own error 0.1330 days 2476 | mine 0.1176 0.1330 2476 COMING SIDE COUNTS
+critic lean 0.0661 own error 0.1171 days 2548 | mine 0.0661 0.1171 2548 ALIKE
+critic lean 0.1347 own error 0.1031 days 2347 | mine 0.1347 0.1031 2347 COMING SIDE COUNTS
+critic lean -0.0902 own error 0.1001 days 2432 | mine -0.0902 0.1001 2432 ALIKE
+critic lean -0.0917 own error 0.1075 days 2422 | mine -0.0917 0.1075 2422 ALIKE
+critic lean 0.0568 own error 0.1294 days 2468 | mine 0.0568 0.1294 2468 COMING SIDE COUNTS
+critic lean -0.0227 own error 0.1208 days 2382 | mine -0.0227 0.1208 2382 ALIKE
+critic lean 0.1562 own error 0.1201 days 2495 | mine 0.1562 0.1201 2495 COMING SIDE COUNTS
+critic lean 0.0139 own error 0.1283 days 2444 | mine 0.0139 0.1283 2444 ALIKE
+critic lean -0.0053 own error 0.1507 days 2421 | mine -0.0053 0.1507 2421 COMING SIDE COUNTS
+critic lean 0.0334 own error 0.1228 days 2482 | mine 0.0334 0.1228 2482 ALIKE
+critic lean -0.0121 own error 0.1316 days 2379 | mine -0.0121 0.1316 2379 ALIKE
+critic lean 0.0958 own error 0.1350 days 2497 | mine 0.0958 0.1350 2497 COMING SIDE COUNTS
+critic lean 0.1125 own error 0.0856 days 2481 | mine 0.1125 0.0856 2481 ALIKE
+critic lean 0.0893 own error 0.1159 days 2436 | mine 0.0893 0.1159 2436 COMING SIDE COUNTS
+critic lean 0.1024 own error 0.1017 days 2450 | mine 0.1024 0.1017 2450 COMING SIDE COUNTS
+critic lean 0.0940 own error 0.0788 days 2400 | mine 0.0940 0.0788 2400 ALIKE
+critic lean 0.0680 own error 0.1128 days 2445 | mine 0.0680 0.1128 2445 ALIKE
+critic lean 0.2055 own error 0.1196 days 2459 | mine 0.2055 0.1196 2459 COMING SIDE COUNTS
+critic lean -0.0151 own error 0.1092 days 2452 | mine -0.0151 0.1092 2452 ALIKE
+critic lean 0.0917 own error 0.1008 days 2387 | mine 0.0917 0.1008 2387 ALIKE
+critic lean 0.0613 own error 0.1041 days 2404 | mine 0.0613 0.1041 2404 ALIKE
+critic lean -0.0072 own error 0.1182 days 2418 | mine -0.0072 0.1182 2418 ALIKE
+critic lean -0.0305 own error 0.1079 days 2516 | mine -0.0305 0.1079 2516 ALIKE
+critic lean 0.2722 own error 0.1126 days 2461 | mine 0.2722 0.1126 2461 CANNOT TELL
+largest difference between the two programs: 1.3e-11
+== planted lean, real sunspot column, invented flux
+days 1974 by minimum [309 817 848]
+planted lean -0.50: found -0.522, scatter 0.11, own error 0.10 | {'FORETELLS': 100}
+planted lean +0.00: found -0.016, scatter 0.09, own error 0.08 | {'ALIKE': 85, 'COMING SIDE COUNTS': 15}
+planted lean +0.30: found +0.289, scatter 0.10, own error 0.09 | {'ALIKE': 6, 'CANNOT TELL': 14, 'COMING SIDE COUNTS': 34, 'PAST STRONGER': 46}
+planted lean +0.60: found +0.594, scatter 0.12, own error 0.11 | {'PAST STRONGER': 38, 'REMEMBERS': 62}
+planted lean +0.85: found +0.848, scatter 0.14, own error 0.13 | {'REMEMBERS': 100}
+== invented Suns, whole path; time turned round
+memory    lean +0.93 scatter 0.29 | turned round, weights too: largest |lean + turned lean| 3.9e-13 | weights not turned: mean of turned lean -0.68 {'PAST STRONGER': 1, 'REMEMBERS': 14}
+mirror    lean -0.00 scatter 0.10 | turned round, weights too: largest |lean + turned lean| 8.1e-14 | weights not turned: mean of turned lean +0.14 {'ALIKE': 8, 'COMING SIDE COUNTS': 7}
+foretells lean -0.68 scatter 0.32 | turned round, weights too: largest |lean + turned lean| 5.8e-13 | weights not turned: mean of turned lean +0.98 {'FORETELLS': 15}
+all 60: median lean +0.06 scatter 0.12 own error 0.11 days 2453, words {'ALIKE': 48, 'COMING SIDE COUNTS': 48, 'CANNOT TELL': 3} (critic/table.txt: +0.06, 0.12, 0.11, 2452, ALIKE 48 COMING 48 percent)

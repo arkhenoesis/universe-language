@@ -1,0 +1,28 @@
+spotless days 1974 with both readings 1971 by minimum [309 817 848] first 1994-04-02 last 2021-12-11 | before 1 June 1991: 0
+MAIN                                           days 1965 spells 313 blocks  71 | a 0.1163+-0.0131 b 0.0404+-0.0128 c 0.121 | lean +0.48 (+0.27 to +0.77) | t(-1/3) +7.2 t(-.10) +5.6 t(0) +4.7 t(.10) +3.7 t(1/3) +1.4 t(.50) -0.1 | PAST STRONGER
+time turned round, weights too                 days 1965 spells 313 blocks  71 | a 0.0404+-0.0126 b 0.1163+-0.0126 c 0.121 | lean -0.48 (-0.78 to -0.27) | t(-1/3) -1.3 t(-.10) -3.6 t(0) -4.6 t(.10) -5.5 t(1/3) -7.2 t(.50) -7.9 | FORETELLS
+window 3 days                                  days 1965 spells 313 blocks  71 | a 0.1296+-0.0135 b 0.0500+-0.0124 c 0.135 | lean +0.44 (+0.26 to +0.67) | t(-1/3) +7.9 t(-.10) +6.2 t(0) +5.2 t(.10) +4.0 t(1/3) +1.2 t(.50) -0.6 | PAST STRONGER
+window 7 days                                  days 1965 spells 313 blocks  71 | a 0.1004+-0.0133 b 0.0306+-0.0129 c 0.116 | lean +0.53 (+0.28 to +0.91) | t(-1/3) +6.4 t(-.10) +5.2 t(0) +4.4 t(.10) +3.6 t(1/3) +1.5 t(.50) +0.2 | PAST STRONGER
+no cut at 15 units                             days 1971 spells 318 blocks  75 | a 0.1210+-0.0135 b 0.0405+-0.0131 c 0.131 | lean +0.50 (+0.28 to +0.79) | t(-1/3) +7.1 t(-.10) +5.6 t(0) +4.7 t(.10) +3.7 t(1/3) +1.4 t(.50) -0.0 | PAST STRONGER
+minimum 1996 alone                             days  309 spells  76 blocks  18 | a 0.1193+-0.0230 b 0.0542+-0.0177 c 0.099 | lean +0.38 (+0.08 to +0.73) | t(-1/3) +4.0 t(-.10) +3.0 t(0) +2.5 t(.10) +1.8 t(1/3) +0.3 t(.50) -0.8 | CANNOT TELL
+minimum 2008 alone                             days  811 spells 117 blocks  27 | a 0.1160+-0.0184 b 0.0452+-0.0203 c 0.149 | lean +0.44 (+0.21 to +0.92) | t(-1/3) +6.7 t(-.10) +5.5 t(0) +4.4 t(.10) +3.3 t(1/3) +0.8 t(.50) -0.4 | PAST STRONGER
+minimum 2019 alone                             days  845 spells 120 blocks  26 | a 0.1108+-0.0230 b 0.0214+-0.0231 c 0.109 | lean +0.68 (+0.21 to +1.69) | t(-1/3) +4.1 t(-.10) +3.4 t(0) +3.0 t(.10) +2.5 t(1/3) +1.4 t(.50) +0.7 | PAST STRONGER
+count hour shifted by -0.5 day                 days 1964 spells 313 blocks  71 | a 0.1355+-0.0125 b 0.0214+-0.0123 c 0.127 | lean +0.73 (+0.49 to +1.07) | t(-1/3) +9.5 t(-.10) +8.0 t(0) +7.1 t(.10) +6.1 t(1/3) +3.6 t(.50) +1.9 | REMEMBERS
+count hour shifted by +0.5 day                 days 1966 spells 313 blocks  71 | a 0.0961+-0.0129 b 0.0650+-0.0134 c 0.115 | lean +0.19 (-0.01 to +0.43) | t(-1/3) +4.8 t(-.10) +2.9 t(0) +1.9 t(.10) +0.9 t(1/3) -1.2 t(.50) -2.5 | COMING SIDE COUNTS
+levels [66.9 67.9 68.1] remainder sd 1.79 | days cut 6
+time test: lean + turned lean = -1.7e-14
+windows contradict: []
+LOOK, not a test: flux above level and slow part, spells of 10 days or more: 69 spells, 1164 days; errors by spells
+  day 1    since the last spot +1.50 +- 0.23 (n 69) | until the next +0.34 +- 0.20 (n 69) | difference +1.16 +- 0.25
+  day 2    since the last spot +1.03 +- 0.20 (n 69) | until the next +0.06 +- 0.19 (n 69) | difference +0.98 +- 0.22
+  day 3    since the last spot +0.71 +- 0.19 (n 69) | until the next -0.06 +- 0.18 (n 69) | difference +0.77 +- 0.19
+  day 4    since the last spot +0.57 +- 0.18 (n 69) | until the next -0.08 +- 0.19 (n 69) | difference +0.65 +- 0.19
+  day 5    since the last spot +0.34 +- 0.17 (n 69) | until the next -0.08 +- 0.20 (n 69) | difference +0.42 +- 0.16
+  day 6    since the last spot +0.20 +- 0.18 (n 69) | until the next +0.01 +- 0.19 (n 69) | difference +0.18 +- 0.12
+  day 7    since the last spot +0.15 +- 0.18 (n 69) | until the next -0.09 +- 0.18 (n 69) | difference +0.25 +- 0.12
+  day 8    since the last spot +0.13 +- 0.18 (n 69) | until the next -0.10 +- 0.18 (n 69) | difference +0.22 +- 0.13
+  day 9    since the last spot +0.07 +- 0.18 (n 68) | until the next +0.21 +- 0.20 (n 69) | difference -0.14 +- 0.18
+  day 10   since the last spot +0.10 +- 0.18 (n 68) | until the next +0.57 +- 0.23 (n 69) | difference -0.47 +- 0.22
+  day 1-5  since the last spot +0.83 +- 0.18 (n 345) | until the next +0.04 +- 0.18 (n 345) | difference +0.79 +- 0.18
+  day 6-10 since the last spot +0.13 +- 0.17 (n 343) | until the next +0.12 +- 0.18 (n 345) | difference +0.01 +- 0.12
+  middle, more than 10 days from both: +0.02 +- 0.33 (n 147)
