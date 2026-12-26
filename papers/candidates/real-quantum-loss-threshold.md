@@ -1,5 +1,5 @@
 ---
-title: "Quantum theory without complex numbers can be refuted in a swapping network exactly when the middle station catches more than 71 percent of the photons, if the outer stations lose none"
+title: "Real quantum models with independent sources are excluded in a swapping network exactly when the middle station catches more than 71 percent of the photons, if the outer stations lose none"
 stage: "searched"
 kind: "article"
 theme: "quantum-links"
@@ -9,7 +9,7 @@ potential: 3
 novelty: 3
 soundness: 3
 readiness: 4
-odds: 38
+odds: 28
 weeks: 6
 waits_for: ["outside-reader", "text", "yes"]
 overlaps: ["real-quantum-with-memory", "real-quantum-shared-reference", "network-tests-and-quaternions"]
@@ -18,7 +18,7 @@ links: ["https://arxiv.org/abs/2405.03013", "https://arxiv.org/abs/2101.10873", 
 judged: {"model": "anthropic/claude-opus-5-6", "date": "2026-12-26"}
 ---
 
-# Quantum theory without complex numbers can be refuted in a swapping network exactly when the middle station catches more than 71 percent of the photons, if the outer stations lose none
+# Real quantum models with independent sources are excluded in a swapping network exactly when the middle station catches more than 71 percent of the photons, if the outer stations lose none
 
 ## In short
 
@@ -39,6 +39,8 @@ Groups that build quantum networks, people who work on Bell tests and on foundat
 The strongest objection: *the question itself is disputed.* A paper of October 2026 says again that real quantum theory cannot be refuted without refuting quantum theory, because the rule "independent sources are product states" cannot be tested. Other works change that rule and get complex data from real numbers. Our result holds only under the usual rule. Second objection: the exact value 0.7071 needs perfect outer stations, which nobody has. Third: matter systems announce success before the settings are chosen; for them the loss question does not arise, so the result matters for photons only.
 
 ## Is it in print
+
+**The step that could kill it was done on 26 December 2026** (line snow, S-0054). arXiv:2610.03644 was read in full: no word on loss, but it shows where the meaning ends. Without the rule that independent sources are product states, real numbers reproduce everything, and no test at any efficiency refutes real quantum theory as such. So the paper may only speak of **real models with product sources**; the title says so now.
 
 **Day:** 26 December 2026; searches in the research line and 4 more for this list. **Words:** real quantum theory, entanglement swapping, detection efficiency, loss, threshold, witness, sum of squares, 6√6.
 

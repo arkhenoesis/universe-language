@@ -9,7 +9,7 @@ potential: 3
 novelty: 3
 soundness: 3
 readiness: 3
-odds: 25
+odds: 24
 weeks: 8
 waits_for: ["unread-works", "second-check", "outside-reader", "text", "yes"]
 overlaps: ["alpha-direction-against-better-data", "starlight-moves-the-oxygen-pair"]
@@ -39,6 +39,8 @@ Cosmologists and people who measure constants. Journals: Physical Review D, Jour
 The strongest objection: *who still believes the claim?* Newer data already speak against it, and several authors have limited such fields. A specialist will say that walls, screened fields and several fields are left out, which are the usual ways out. The stretch of the early universe was computed with our own program and read by no outside eye.
 
 ## Is it in print
+
+**The step that could kill it was done on 26 December 2026** (line snow, S-0054). arXiv:2010.01798 was read in full: limits from the laboratory only, no quadrupole. To be named: Barrow 2005 (astro-ph/0503434), the same idea for changes driven by matter, and Uzan's review (arXiv:2410.07281, searched by words only). Works that cite them were looked at only thinly.
 
 **Day:** 26 December 2026, 2 look-ups here, more in the records. **Words:** spatial variation of constants, dipole, light scalar, quadrupole, equivalence principle, MICROSCOPE.
 
