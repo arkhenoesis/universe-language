@@ -3,3 +3,5 @@
 49P gas, light curve and activity of several visits compared; full text parts
 62P brightness of three visits compared; search answer only
 71P dust of two visits compared, shape not judged; full text parts
+240P brightness over several orbits compared; full text, word search
+26P unclear: gas values of two visits may be side by side; search answer only

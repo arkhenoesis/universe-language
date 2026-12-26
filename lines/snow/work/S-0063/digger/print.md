@@ -42,3 +42,20 @@ Digger, 26 December 2026. 35 look-ups, all used.
 ## Note
 
 While reading I saw printed gas values and remarks for some test comets. What was said is in `seen_do_not_open_before_test.md`. Rule writers should not open it.
+
+## Eight more comets
+
+18 look-ups, all used. Names seen on pages.
+
+| Comet | Compared? | Source | How read |
+| --- | --- | --- | --- |
+| 240P/NEAT | **yes** (brightness) | Kelley and others 2019, arXiv 1911.02383 | full text, word search |
+| 26P/Grigg-Skjellerup | **unclear**: gas values of two visits may be side by side | a paper on Springer (10.1007/BF00057990) | search answer only |
+| 66P/du Toit, 116P/Wild 4, 154P/Brewington, 185P/Petriew | not found | | search |
+| 126P/IRAS, 155P/Shoemaker 3 | not found; one visit each in arXiv 2509.05499 | also 2506.09192 (126P) | search, word search |
+
+SWAN (arXiv 1808.10865): none of the eight found by word search.
+
+**Old works:** no open copy of Festou, Rickman, Kamél 1990 or of Kamél's 1991 catalogue seen, so whether they count how often the asymmetry returns is unknown. Kamél's atlas of 1992 (A&AS 92, 85) was not tried.
+
+**Not read:** the Springer paper (its robots page gave error 503, so not used); Osip and others 1992; observers' tables for 116P on an amateur page, which may list several visits.

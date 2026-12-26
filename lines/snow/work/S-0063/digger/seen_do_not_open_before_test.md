@@ -14,3 +14,11 @@
 | 144P | A search answer gave values from one visit only (2024); no comparison. | search answer |
 
 Note: the survey also lists 46P (practice) both as stable and as variable.
+
+## Eight more comets (seen 26 December 2026)
+
+- 240P: arXiv 1911.02383 abstract and search answer: three brightening events of about 2 mag over three consecutive orbits; activity began after the 2007 Jupiter encounter; new activity from one or two spots; each lasted 3 to 6 months or more.
+- 26P: search answer: CN about 1.1e25 mol/s (1977, A'Hearn 1979) against 1.66e24 (1982, Newburn and Spinrad 1989), with a warning that distance and models differ.
+- 66P: 2018 visit only: water about 3.2e27 mol/s near perihelion, little change at 1.29 to 1.30 au, falling from 1.37 au.
+- 126P: 1996 dust 70 to 600 kg/s (two studies); 1983 peak water 5.7e27 mol/s.
+- 155P: search answer: possible outbursts in October 2019; 2003 visit low gas and dust.
