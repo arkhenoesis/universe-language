@@ -1,0 +1,60 @@
+
+both, sides moved later by 0.00 day | seen from R 1.062 | not seen under 1.030 | mean sd 0.0300
+world | week of 6: seen, cannot tell, not seen | week of 8
+1.00, evening written next day (0.25)  | 0.00 0.10 0.89 | 0.04 0.15 0.81
+1.03, evening written next day (0.25)  | 0.07 0.34 0.59 | 0.19 0.30 0.52
+1.06, evening written next day (0.25)  | 0.32 0.47 0.22 | 0.42 0.31 0.28
+1.09, evening written next day (0.25)  | 0.68 0.28 0.04 | 0.70 0.21 0.09
+1.13, evening written next day (0.25)  | 0.95 0.04 0.00 | 0.91 0.07 0.01
+1.18, evening written next day (0.25)  | 1.00 0.00 0.00 | 0.99 0.01 0.00
+1.13, clock as the claim               | 0.99 0.01 0.00 | 0.96 0.04 0.00
+1.13, after noon only (0.77)           | 0.79 0.20 0.02 | 0.76 0.18 0.06
+1.13, a full day later (1.25)          | 0.06 0.32 0.62 | 0.50 0.29 0.21
+1.13, years to 2015 only               | 0.56 0.36 0.08 | 0.60 0.26 0.14
+1.13, years to 1997 only               | 0.17 0.43 0.39 | 0.27 0.36 0.37
+1.13, years from 1995 only             | 0.80 0.18 0.01 | 0.79 0.15 0.05
+
+both, sides moved later by 0.25 day | seen from R 1.058 | not seen under 1.030 | mean sd 0.0279
+world | week of 6: seen, cannot tell, not seen | week of 8
+1.00, evening written next day (0.25)  | 0.00 0.09 0.91 | 0.05 0.16 0.79
+1.03, evening written next day (0.25)  | 0.07 0.32 0.61 | 0.21 0.27 0.53
+1.06, evening written next day (0.25)  | 0.29 0.43 0.28 | 0.44 0.30 0.26
+1.09, evening written next day (0.25)  | 0.65 0.30 0.05 | 0.70 0.20 0.10
+1.13, evening written next day (0.25)  | 0.95 0.05 0.00 | 0.93 0.06 0.01
+1.18, evening written next day (0.25)  | 1.00 0.00 0.00 | 1.00 0.00 0.00
+1.13, clock as the claim               | 0.98 0.02 0.00 | 0.94 0.05 0.01
+1.13, after noon only (0.77)           | 0.74 0.23 0.03 | 0.79 0.15 0.06
+1.13, a full day later (1.25)          | 0.26 0.44 0.30 | 0.70 0.20 0.10
+1.13, years to 2015 only               | 0.51 0.39 0.11 | 0.63 0.24 0.13
+1.13, years to 1997 only               | 0.17 0.41 0.43 | 0.30 0.29 0.41
+1.13, years from 1995 only             | 0.76 0.22 0.03 | 0.81 0.14 0.05
+
+2010-2024, sides moved later by 0.00 day | seen from R 1.083 | not seen under 1.030 | mean sd 0.0385
+world | week of 6: seen, cannot tell, not seen | week of 8
+1.00, evening written next day (0.25)  | 0.00 0.14 0.86 | 0.05 0.23 0.72
+1.03, evening written next day (0.25)  | 0.03 0.40 0.57 | 0.14 0.34 0.52
+1.06, evening written next day (0.25)  | 0.14 0.61 0.25 | 0.28 0.39 0.33
+1.09, evening written next day (0.25)  | 0.41 0.53 0.06 | 0.48 0.37 0.15
+1.13, evening written next day (0.25)  | 0.78 0.21 0.00 | 0.75 0.20 0.05
+1.18, evening written next day (0.25)  | 0.98 0.02 0.00 | 0.92 0.07 0.00
+1.13, clock as the claim               | 0.95 0.05 0.00 | 0.80 0.17 0.03
+1.13, after noon only (0.77)           | 0.51 0.45 0.04 | 0.57 0.31 0.13
+1.13, a full day later (1.25)          | 0.02 0.39 0.60 | 0.35 0.37 0.27
+1.13, years to 2015 only               | 0.10 0.57 0.33 | 0.24 0.40 0.35
+1.13, years to 1997 only               | 0.00 0.14 0.85 | 0.06 0.21 0.73
+1.13, years from 1995 only             | 0.79 0.21 0.00 | 0.74 0.21 0.04
+
+2010-2024, sides moved later by 0.25 day | seen from R 1.078 | not seen under 1.030 | mean sd 0.0355
+world | week of 6: seen, cannot tell, not seen | week of 8
+1.00, evening written next day (0.25)  | 0.00 0.13 0.87 | 0.05 0.22 0.73
+1.03, evening written next day (0.25)  | 0.02 0.36 0.62 | 0.13 0.32 0.54
+1.06, evening written next day (0.25)  | 0.10 0.62 0.28 | 0.28 0.38 0.34
+1.09, evening written next day (0.25)  | 0.35 0.56 0.08 | 0.48 0.35 0.17
+1.13, evening written next day (0.25)  | 0.74 0.25 0.01 | 0.74 0.20 0.06
+1.18, evening written next day (0.25)  | 0.98 0.02 0.00 | 0.93 0.05 0.01
+1.13, clock as the claim               | 0.86 0.14 0.00 | 0.81 0.17 0.03
+1.13, after noon only (0.77)           | 0.45 0.50 0.05 | 0.58 0.31 0.11
+1.13, a full day later (1.25)          | 0.09 0.57 0.34 | 0.47 0.35 0.19
+1.13, years to 2015 only               | 0.07 0.56 0.37 | 0.26 0.38 0.37
+1.13, years to 1997 only               | 0.00 0.14 0.86 | 0.06 0.21 0.73
+1.13, years from 1995 only             | 0.75 0.25 0.01 | 0.75 0.19 0.05

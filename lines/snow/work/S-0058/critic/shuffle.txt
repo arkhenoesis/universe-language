@@ -1,0 +1,9 @@
+whole pieces of 7 days, each from another summer of the same block and moved by 1 to 6 days either way, put into a week of 7: sd of log R, 95 and 97.5 of 100 under
+1990-1997  sd 0.0579 | R 1.101, 1.115
+2010-2024  sd 0.0403 | R 1.066, 1.081
+both       sd 0.0330 | R 1.053, 1.064
+1998-2009  sd 0.0456 | R 1.073, 1.091
+
+real	0m54.345s
+user	0m54.059s
+sys	0m0.047s

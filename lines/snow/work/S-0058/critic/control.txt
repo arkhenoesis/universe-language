@@ -1,0 +1,10 @@
+cold half as control (same watchers, same flag; claim expects no week): false weeks of 6 and 8 days, sd of log R; no true weekday
+January to March     1990-1997  mean share of stations 0.061 | sd 6: 0.156 8: 0.179
+January to March     2010-2024  mean share of stations 0.055 | sd 6: 0.088 8: 0.152
+January to March     both       mean share of stations 0.057 | sd 6: 0.076 8: 0.115
+March to May         1990-1997  mean share of stations 0.159 | sd 6: 0.070 8: 0.075
+March to May         2010-2024  mean share of stations 0.145 | sd 6: 0.060 8: 0.078
+March to May         both       mean share of stations 0.150 | sd 6: 0.046 8: 0.058
+October to December  1990-1997  mean share of stations 0.047 | sd 6: 0.136 8: 0.144
+October to December  2010-2024  mean share of stations 0.042 | sd 6: 0.112 8: 0.126
+October to December  both       mean share of stations 0.044 | sd 6: 0.085 8: 0.097

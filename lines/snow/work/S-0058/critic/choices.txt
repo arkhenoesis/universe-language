@@ -1,0 +1,10 @@
+printed years only: R under other choices (as it is, both sides moved later by .25)
+as it is                   1.131 1.126
+season 15 days             1.132 1.126
+season 41 days             1.132 1.126
+no thunder-day rule        1.132 1.127
+20 thunder days or more    1.133 1.124
+23 hours a day or more     1.131 1.126
+4 July set to 1            1.129 1.124
+without 1998 1.122; without 1999 1.131; without 2000 1.137; without 2001 1.122; without 2002 1.120; without 2003 1.130; without 2004 1.140; without 2005 1.147; without 2006 1.149; without 2007 1.133; without 2008 1.145; without 2009 1.103; 
+test years, false week of 6: change of log R (sd) if 4 July is set to 1: 0.0028; without 2020: 0.0067
