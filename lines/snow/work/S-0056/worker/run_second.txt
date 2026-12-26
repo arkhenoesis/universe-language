@@ -1,0 +1,13 @@
+main number, other draws           pairs  11283  near  1678  share 0.1487 | no link 0.1409 +- 0.0057, 95 % 0.1498, 97.5 % 0.1515 | distance +1.4 errors, chance 0.078
+14 days, 20 degrees, same half     pairs    609  near    74  share 0.1215 | no link 0.1086 +- 0.0165, 95 % 0.1355, 97.5 % 0.1413 | distance +0.8 errors, chance 0.199
+   line fixed before: 0.146
+same half                          pairs   6235  near   903  share 0.1448 | no link 0.1405 +- 0.0077, 95 % 0.1530, 97.5 % 0.1557 | distance +0.6 errors, chance 0.292
+opposite halves                    pairs   5048  near   775  share 0.1535 | no link 0.1413 +- 0.0075, 95 % 0.1530, 97.5 % 0.1547 | distance +1.6 errors, chance 0.044
+new group north                    pairs   6772  near  1066  share 0.1574 | no link 0.1411 +- 0.0067, 95 % 0.1514, 97.5 % 0.1539 | distance +2.4 errors, chance 0.011
+new group south                    pairs   4511  near   612  share 0.1357 | no link 0.1408 +- 0.0087, 95 % 0.1554, 97.5 % 0.1581 | distance -0.6 errors, chance 0.719
+frame 14.43 degrees a day          pairs  11283  near  1684  share 0.1493 | no link 0.1441 +- 0.0058, 95 % 0.1540, 97.5 % 0.1559 | distance +0.9 errors, chance 0.180
+without 1944, 1964, 1976           pairs   3980  near   627  share 0.1575 | no link 0.1425 +- 0.0066, 95 % 0.1534, 97.5 % 0.1552 | distance +2.3 errors, chance 0.017
+border of the families -3          pairs  10629  near  1542  share 0.1451 | no link 0.1408 +- 0.0058, 95 % 0.1498, 97.5 % 0.1520 | distance +0.7 errors, chance 0.232
+   word: NO LINK AS PRINTED
+border of the families +3          pairs  12227  near  1870  share 0.1529 | no link 0.1420 +- 0.0053, 95 % 0.1500, 97.5 % 0.1513 | distance +2.1 errors, chance 0.017
+   word: WEAKER LINK

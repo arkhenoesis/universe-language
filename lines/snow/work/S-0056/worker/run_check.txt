@@ -1,0 +1,6 @@
+groups: mine 41304, critic 41304; families equal: True
+same false draws, my program against the critic's: 3900 scenes, 0 differ
+no link, 1000 false draws, ten minima: 0.1407 +- 0.0055, 95 % 0.1498, 97.5 % 0.1516 (must be 0.141 +- 0.005)
+   words: as printed 0.0  weaker 2.4  no link 97.6 percent
+planted 0.2: 0.1556 +- 0.0062; as printed 5  weaker 69  no link 26 percent
+planted 0.5: 0.1795 +- 0.0091; as printed 93  weaker 7  no link 0 percent

@@ -1,0 +1,9 @@
+ten minima, as in the plan       pairs  11283  share 0.1485   no link 0.1408+-0.0058   chance 0.090
+   each: 1878:3/19=0.158 1890:84/566=0.148 1902:26/171=0.152 1913:59/463=0.127 1923:246/1447=0.170 1933:128/748=0.171 1944:274/2109=0.130 1954:75/566=0.133 1964:459/3002=0.153 1976:322/2192=0.147
+border 3 degrees lower           pairs  10629  share 0.1455   no link 0.1408+-0.0064   chance 0.222
+border 3 degrees higher          pairs  12227  share 0.1522   no link 0.1412+-0.0051   chance 0.018
+14 days, 20 degrees, same half   pairs    609  share 0.1215   no link 0.1062+-0.0143   chance 0.163
+same half                        pairs   6235  share 0.1451   no link 0.1390+-0.0069   chance 0.191
+opposite half                    pairs   5048  share 0.1527   no link 0.1426+-0.0080   chance 0.101
+without 1944, 1964, 1976         pairs   3980  share 0.1560   no link 0.1439+-0.0097   chance 0.105
+without 1944                     pairs   9174  share 0.1528   no link 0.1420+-0.0065   chance 0.048

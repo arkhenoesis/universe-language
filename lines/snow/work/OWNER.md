@@ -2,6 +2,18 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0056: does the new sunspot cycle begin where the old one ends? (done, 26 December 2026)
+
+**Question.** Every eleven years or so a new cycle of spots begins, farther from the Sun's equator. Four papers say it begins at the same longitudes as the old one. Each looked at one or two changes. We looked at ten earlier ones.
+
+**Answer.** Not as strongly as printed. Of 11,283 pairs 14.9 percent stand close together; chance alone gives 14.1.
+
+**Honest limit.** It is close to our border. A weak link is possible. We do not say that the papers are wrong: they looked at other years and partly at other things.
+
+**Checked.** Plan pushed before the comparison. The critic made the test fair to the papers. Two programs give the same pairs.
+
+[All of it](S-0056/record.md).
+
 ## S-0055: what does a Sun without spots remember? (done, 26 December 2026)
 
 **Question.** Some days the Sun has no spots but still sends extra radio waves. Do they come from spots that have gone, or as much from those still to come?

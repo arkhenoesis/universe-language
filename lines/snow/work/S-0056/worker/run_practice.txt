@@ -1,0 +1,6 @@
+main number, 3 minima              pairs   3344  near   463  share 0.1385 | no link 0.1381 +- 0.0107, 95 % 0.1562, 97.5 % 0.1598 | distance +0.0 errors, chance 0.472
+word: NO LINK AS PRINTED (borders were made for ten minima; practice only)
+minimum | old groups | new groups | pairs | near | share | false pairs: middle, spread | chance
+1986 | 126 | 195 | 1656 | 216 | 0.130 | 0.136, 0.018 | 0.60
+1996 | 163 | 153 | 1535 | 227 | 0.148 | 0.132, 0.020 | 0.16
+2008 | 43 | 78 | 153 | 20 | 0.131 | 0.140, 0.024 | 0.65
