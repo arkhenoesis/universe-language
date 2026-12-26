@@ -1,0 +1,23 @@
+stars read 177 | noise under 0.16: 136 | usable 80 | truly silent 37
+quiet part: -0.004 (99 percent: -0.024 to +0.015), 37 stars
+M: -0.005 (99 percent: -0.072 to +0.061), 37 stars
+WORD: NO COMMON ARROW OF 0.1 OR MORE
+stars above 0: 18 of 37; spread of A 0.149; median error of one star 0.090
+cut number C: -0.002 (99 percent: -0.010 to +0.006), 37 stars
+A minus C: -0.003 (99 percent: -0.071 to +0.065), 37 stars
+dips Q: +0.019 (95 percent: -0.013 to +0.051), 29 stars
+A minus Q: -0.039 (95 percent: -0.092 to +0.014), 29 stars
+own arrows, p under 0.01: 2 of 37 (up 0, down 2); chance of so many: 0.053
+
+LOOKS
+next pulse skipped: -0.055 (99 percent: -0.117 to +0.007), 36 stars
+bursts of 4 or more on both sides: -0.016 (99 percent: -0.093 to +0.061), 34 stars
+ranks (signed ranks over stars): p 0.964, median A -0.020
+all usable stars: +0.032 (99 percent: -0.018 to +0.081), 80 stars
+usable, not truly silent: +0.063 (99 percent: -0.009 to +0.135), 43 stars
+silences of 1 pulse: -0.001 (99 percent: -0.090 to +0.089), 35 stars
+silences of 3 pulses or more: +0.036 (99 percent: -0.144 to +0.217), 18 stars
+A against period: rank correlation -0.02, p 0.88
+A against share: rank correlation +0.28, p 0.095
+A against length: rank correlation +0.20, p 0.23
+A against noise: rank correlation -0.01, p 0.95

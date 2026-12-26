@@ -1,0 +1,10 @@
+files 177 usable 55 truly silent 26
+A, truly silent by my window                         stars  26  mean +0.006  (99 %: -0.086 to +0.098)  above 0: 15  spread 0.17
+A, the worker's silent stars, my energies            stars  36  mean +0.005  (99 %: -0.062 to +0.072)  above 0: 20  spread 0.15
+A, all usable stars                                  stars  55  mean +0.049  (99 %: -0.015 to +0.113)  above 0: 37  spread 0.18
+quiet part, truly silent                             stars  26  mean +0.010  (99 %: -0.008 to +0.029)  above 0: 17  spread 0.03
+lean of the steps, all usable (no border)            stars  55  mean +0.027  (99 %: -0.037 to +0.091)  above 0: 33  spread 0.18
+own arrows, swapping before and after: p under 0.01 at 4 of 26 (chance 0.3)
+spread of A over its error: chi2 106 for 26; without the two largest 49 for 24
+J1646-6831 silences 36 noise 0.060 inside 0.000 A -0.347 +- 0.063 p 0.0001; first half minus second half -0.01; lean -0.23
+J1741-0840 silences 61 noise 0.044 inside 0.010 A -0.369 +- 0.072 p 0.0001; first half minus second half -0.15; lean -0.65

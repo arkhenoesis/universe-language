@@ -1,0 +1,7 @@
+spread: chi2 104.6 for 36, p 1.3e-08; true spread between stars about 0.108
+without the two: chi2 59.9 for 34, M +0.014
+without J1741-0840 only: M +0.005, 99 percent -0.058 to +0.067
+J1646-6831 p 1e-05 | first half of the record -0.316 +- 0.084 | second half -0.338 +- 0.099 | quiet -0.006 | next pulse skipped -0.316 | cut number -0.021 | dips -0.035 (20) | window 0.07 of the turn
+   mean energy, 4 before: [1.29 1.38 1.55 1.36]  4 after: [1.19 1.04 1.31 1.33] 21 silences
+J1741-0840 p 6e-06 | first half of the record -0.441 +- 0.101 | second half -0.284 +- 0.103 | quiet -0.006 | next pulse skipped +0.068 | cut number +0.012 | dips -0.008 (24) | window 0.06 of the turn
+   mean energy, 4 before: [1.12 1.12 1.71 1.87]  4 after: [1.18 1.39 1.6  1.76] 17 silences

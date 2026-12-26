@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0062: how does a star fall silent? (done, 26 December 2026)
+
+**Question.** Pulsars tick by radio. Some stop for a few turns. Do they fade slowly and wake with a bang, so that one could hear whether a record runs backward?
+
+**Answer.** Not as a rule. In 37 stars that truly fall silent, the pulses before and after are equally bright on average. The striking cases in print are single stars.
+
+**A hint.** Two stars do the opposite: strong before, weak after. We saw this only afterwards, and there is no second record to test it.
+
+**Honest limit.** Bright, slow pulsars only. A small common arrow can still hide.
+
+**Checked.** Plan pushed first; a known star came back as in print; three programs agree on the mean. A critic still reads the conclusion.
+
+[All of it](S-0062/record.md).
+
 ## S-0061: does the rain gauge know when the thermometer jumps? (done, 26 December 2026)
 
 **Question.** Volunteers read rain and temperature each day, and everybody rounds in their own way. If the last digits of the rain change, did something change at the station that also moved the temperature?

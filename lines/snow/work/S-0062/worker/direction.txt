@@ -1,0 +1,1 @@
+J0820-1350.npz P3 4.76 pulses power toward earlier phase 2.39e+07, later 1.35e+06 at the peak; ratio 17.67 all f>0.05: ratio 2.96
