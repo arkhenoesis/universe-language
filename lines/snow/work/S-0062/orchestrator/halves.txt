@@ -1,0 +1,6 @@
+truly silent, my window                        stars  26  first/second half +0.56 (p 0.0020)  every other silence +0.43 (p 0.0141)  quiet part -0.14 (p 0.7575)
+truly silent, my window, without the two       stars  24  first/second half +0.44 (p 0.0162)  every other silence +0.28 (p 0.0959)  quiet part -0.15 (p 0.7657)
+the worker's silent stars                      stars  36  first/second half +0.41 (p 0.0058)  every other silence +0.10 (p 0.2854)  quiet part -0.14 (p 0.7939)
+the worker's silent stars, without the two     stars  34  first/second half +0.31 (p 0.0404)  every other silence -0.03 (p 0.5668)  quiet part -0.14 (p 0.7845)
+all usable, my window                          stars  55  first/second half +0.34 (p 0.0055)  every other silence +0.18 (p 0.1000)  quiet part -0.11 (p 0.7811)
+all usable, my window, without the two         stars  53  first/second half +0.27 (p 0.0242)  every other silence +0.08 (p 0.2756)  quiet part -0.11 (p 0.7859)

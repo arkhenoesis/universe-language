@@ -1,0 +1,80 @@
+critic/concl_odd.py:30: RuntimeWarning: Mean of empty slice.
+  print('  quarters of the record:',[('%+.2f'%c.mean(),c.size) for c in np.array_split(x,4)],'| quiet part %+.3f +- %.3f'%(d(z['q'],r).mean(),d(z['q'],r).std(ddof=1)/len(r)**.5),'| silences of 1: %s; 2+: %s'%tuple('%+.2f (%d)'%(x[k].mean(),k.sum()) for k in(ln==1,ln>1)))
+_core/_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+80 usable stars
+star, silences, A, error, p t test, p swap, burst start minus end, bursts, p bursts turned, truly silent, light inside; times 80
+J1741-0840 59 -0.361 0.072 | 5.7e-06 1.5e-05 | -0.459 52 5e-06 | True 0.006 | p swap times 80: 0.0012
+J1646-6831 36 -0.327 0.064 | 1.1e-05 2.5e-05 | -0.353 35 0.001 | True 0.001 | p swap times 80: 0.002
+J0758-1528 75 +0.195 0.062 | 0.0023 0.0025 | +0.220 70 0.0013 | False 0.073 | p swap times 80: 0.2
+J1903+0135 10 +0.780 0.262 | 0.016 0.0057 | +0.893 9 0.0042 | False 0.154 | p swap times 80: 0.46
+J1946-2913 42 +0.242 0.094 | 0.014 0.013 | +0.207 55 0.0034 | True 0.002 | p swap times 80: 1
+J1909+0007 16 +0.218 0.078 | 0.013 0.013 | +0.144 16 0.3 | False 0.137 | p swap times 80: 1
+J1001-5559 24 -0.253 0.096 | 0.015 0.014 | -0.274 24 0.0055 | True 0.028 | p swap times 80: 1
+J0942-5552 62 +0.224 0.091 | 0.016 0.017 | +0.276 61 0.0041 | False 0.142 | p swap times 80: 1
+J0536-7543 69 +0.209 0.088 | 0.021 0.02 | +0.234 71 0.0057 | False 0.066 | p swap times 80: 1
+J1744-1610 44 +0.154 0.072 | 0.038 0.039 | +0.242 50 0.00093 | True -0.024 | p swap times 80: 1
+J0837+0610 51 +0.104 0.053 | 0.056 0.052 | +0.086 60 0.087 | True 0.026 | p swap times 80: 1
+J1059-5742 25 -0.177 0.087 | 0.053 0.054 | -0.239 24 0.021 | True 0.015 | p swap times 80: 1
+J1848-1150 54 -0.216 0.111 | 0.058 0.058 | -0.322 47 0.0018 | True -0.021 | p swap times 80: 1
+J2330-2005 61 +0.088 0.052 | 0.097 0.098 | +0.085 62 0.13 | True 0.017 | p swap times 80: 1
+t test p under .05: 10, under .01: 3, under .001: 2 of 80 (chance 4.0, 0.8, 0.08); truly silent under .01: 2 of 37 | chance of so many under .01: 0.047
+swap p under .05: 10, under .01: 4, under .001: 2 of 80 (chance 4.0, 0.8, 0.08); truly silent under .01: 2 of 37 | chance of so many under .01: 0.0087
+bursts p under .05: 15, under .01: 12, under .001: 3 of 80 (chance 4.0, 0.8, 0.08); truly silent under .01: 8 of 37 | chance of so many under .01: 3.2e-11
+usable chi2 of A over error 179 for 79 ; without the two 129
+truly silent chi2 of A over error 104 for 36 ; without the two 56
+
+== J1646-6831 pulses 1031 missing 0 noise 0.040 silences 36 share silent 0.30 burst length middle 8 silence length mean 5.8
+  window e2 36 silences A -0.326 +- 0.064;  window e 36 silences A -0.327 +- 0.064;  window e10 36 silences A -0.342 +- 0.062;  window e20 36 silences A -0.349 +- 0.063;
+  early half -0.215, late half -0.112 | silences brighter after: 9 of 36; middle -0.365; without the 3 largest -0.256
+  quarters of the record: [('-0.26', 9), ('-0.37', 9), ('-0.34', 9), ('-0.33', 9)] | quiet part -0.006 +- 0.012 | silences of 1: -0.28 (8); 2+: -0.34 (28)
+  after, pulse 1..8 (while the burst lasts): [1.22 1.   1.23 1.33 1.33 1.34 1.12 1.42] | before, pulse 8..1: [1.63 1.48 1.43 1.37 1.32 1.47 1.56 1.31]
+  strongest rhythm of energy: 114.6 pulses, 48 times the middle
+  shape in the window, mean : [0.   0.   0.03 0.14 0.21 0.15 0.12 0.14 0.17 0.04 0.   0.  ] 
+                     before: [0.   0.   0.04 0.19 0.32 0.25 0.18 0.23 0.19 0.04 0.   0.  ] 
+                     after : [0.   0.01 0.05 0.14 0.19 0.19 0.17 0.19 0.14 0.03 0.   0.  ]
+  the whole rest of the turn, after minus before: +0.020 +- 0.034
+
+== J1741-0840 pulses 1037 missing 0 noise 0.045 silences 59 share silent 0.29 burst length middle 4 silence length mean 4.0
+  window e2 60 silences A -0.366 +- 0.071;  window e 59 silences A -0.361 +- 0.072;  window e10 59 silences A -0.362 +- 0.072;  window e20 59 silences A -0.367 +- 0.073;
+  early half -0.157, late half -0.203 | silences brighter after: 13 of 59; middle -0.312; without the 3 largest -0.299
+  quarters of the record: [('-0.48', 15), ('-0.40', 15), ('-0.19', 15), ('-0.37', 14)] | quiet part -0.006 +- 0.009 | silences of 1: -0.47 (18); 2+: -0.31 (41)
+  after, pulse 1..8 (while the burst lasts): [1.13 1.43 1.55 1.72 1.48 1.07 1.42 1.64] | before, pulse 8..1: [1.16 1.48 1.65 1.38 1.07 1.15 1.53 1.76]
+  strongest rhythm of energy: 39.9 pulses, 65 times the middle
+  shape in the window, mean : [-0.    0.01  0.07  0.14  0.19  0.21  0.24  0.13  0.01  0.  ] 
+                     before: [0.   0.01 0.11 0.28 0.38 0.37 0.33 0.16 0.01 0.  ] 
+                     after : [ 0.    0.01  0.11  0.24  0.29  0.27  0.23  0.12  0.01 -0.  ]
+  the whole rest of the turn, after minus before: -0.042 +- 0.073
+
+== J1903+0135 pulses 1033 missing 0 noise 0.012 silences 10 share silent 0.01 burst length middle 82 silence length mean 1.0
+  window e2 9 silences A +0.955 +- 0.272;  window e 10 silences A +0.780 +- 0.262;  window e10 12 silences A +0.873 +- 0.227;  window e20 23 silences A +0.714 +- 0.145;
+  early half +0.369, late half +0.411 | silences brighter after: 9 of 10; middle +0.577; without the 3 largest +0.307
+  quarters of the record: [('+0.75', 3), ('+1.04', 3), ('+1.15', 2), ('+0.06', 2)] | quiet part -0.006 +- 0.006 | silences of 1: +0.78 (10); 2+: +nan (0)
+  after, pulse 1..8 (while the burst lasts): [1.81 1.42 0.79 0.74 0.74 1.14 0.81 0.91] | before, pulse 8..1: [0.91 1.24 0.94 0.85 0.97 1.19 0.89 0.77]
+  strongest rhythm of energy: 3.0 pulses, 12 times the middle
+  shape in the window, mean : [0.   0.01 0.08 0.31 0.48 0.1  0.02 0.  ] 
+                     before: [-0.    0.01  0.07  0.2   0.42  0.11  0.01  0.  ] 
+                     after : [0.   0.01 0.08 0.47 0.9  0.13 0.02 0.  ]
+  the whole rest of the turn, after minus before: +0.081 +- 0.049
+
+== J0758-1528 pulses 1044 missing 0 noise 0.032 silences 75 share silent 0.09 burst length middle 8 silence length mean 1.1
+  window e2 72 silences A +0.189 +- 0.064;  window e 75 silences A +0.195 +- 0.062;  window e10 75 silences A +0.207 +- 0.061;  window e20 74 silences A +0.212 +- 0.059;
+  early half +0.086, late half +0.109 | silences brighter after: 49 of 75; middle +0.197; without the 3 largest +0.157
+  quarters of the record: [('+0.21', 19), ('+0.04', 19), ('+0.37', 19), ('+0.16', 18)] | quiet part +0.002 +- 0.005 | silences of 1: +0.15 (66); 2+: +0.54 (9)
+  after, pulse 1..8 (while the burst lasts): [1.07 1.14 1.04 1.1  1.11 1.1  1.2  1.1 ] | before, pulse 8..1: [1.13 1.23 1.17 1.06 1.12 0.95 0.86 0.96]
+  strongest rhythm of energy: 23.2 pulses, 22 times the middle
+  shape in the window, mean : [0.   0.03 0.51 0.44 0.02 0.   0.  ] 
+                     before: [0.   0.03 0.46 0.4  0.02 0.   0.  ] 
+                     after : [0.   0.03 0.56 0.5  0.02 0.   0.  ]
+  the whole rest of the turn, after minus before: -0.024 +- 0.076
+
+== J1001-5559 pulses 1031 missing 0 noise 0.112 silences 24 share silent 0.04 burst length middle 23 silence length mean 1.4
+  window e2 23 silences A -0.260 +- 0.100;  window e 24 silences A -0.253 +- 0.096;  window e10 22 silences A -0.284 +- 0.101;  window e20 21 silences A -0.288 +- 0.103;
+  early half -0.062, late half -0.192 | silences brighter after: 8 of 24; middle -0.188; without the 3 largest -0.133
+  quarters of the record: [('-0.08', 6), ('-0.12', 6), ('-0.57', 6), ('-0.25', 6)] | quiet part +0.009 +- 0.028 | silences of 1: -0.26 (17); 2+: -0.24 (7)
+  after, pulse 1..8 (while the burst lasts): [0.89 0.75 0.97 1.   0.9  0.92 0.9  0.98] | before, pulse 8..1: [0.9  0.87 0.94 0.99 0.95 0.96 1.1  1.05]
+  strongest rhythm of energy: 60.6 pulses, 19 times the middle
+  shape in the window, mean : [0.   0.   0.04 0.1  0.12 0.25 0.47 0.02 0.   0.  ] 
+                     before: [0.01 0.01 0.04 0.12 0.14 0.25 0.5  0.02 0.   0.  ] 
+                     after : [-0.    0.    0.03  0.11  0.13  0.2   0.33  0.01 -0.    0.  ]
+  the whole rest of the turn, after minus before: -0.154 +- 0.191

@@ -1,0 +1,34 @@
+truly silent
+  A at silences                                                37 stars, rank correlation +0.58 (p 0.00017); same sign 29 (p 0.00075)
+  without the two odd stars                                    35 stars, rank correlation +0.51 (p 0.0019); same sign 27 (p 0.0019)
+  window e2, its own silences, without the two                 35 stars, rank correlation +0.60 (p 0.00014); same sign 26 (p 0.006)
+  window e10, its own silences, without the two                35 stars, rank correlation +0.56 (p 0.00049); same sign 25 (p 0.017)
+  window e20, its own silences, without the two                33 stars, rank correlation +0.36 (p 0.042); same sign 20 (p 0.3)
+  odd against even silences, without the two                   35 stars, rank correlation +0.14 (p 0.44); same sign 16 (p 0.74)
+  only silences 2 apart from each other used, without the two  28 stars, rank correlation +0.45 (p 0.017); same sign 17 (p 0.34)
+  CONTROL quiet part                                           37 stars, rank correlation -0.06 (p 0.72); same sign 16 (p 0.51)
+  CONTROL made-up borders inside bursts, 20 rounds, 35 stars: rank correlation mean +0.10, from -0.26 to +0.43
+weak
+  A at silences                                                43 stars, rank correlation +0.39 (p 0.01); same sign 27 (p 0.13)
+  without the two odd stars                                    43 stars, rank correlation +0.39 (p 0.01); same sign 27 (p 0.13)
+  CONTROL quiet part                                           43 stars, rank correlation -0.17 (p 0.26); same sign 19 (p 0.54)
+  CONTROL made-up borders inside bursts, 20 rounds, 43 stars: rank correlation mean -0.07, from -0.36 to +0.21
+all usable
+  A at silences                                                80 stars, rank correlation +0.47 (p 1.4e-05); same sign 56 (p 0.00045)
+  without the two odd stars                                    78 stars, rank correlation +0.42 (p 0.00011); same sign 54 (p 0.0009)
+  window e2, its own silences, without the two                 78 stars, rank correlation +0.39 (p 0.00035); same sign 50 (p 0.017)
+  window e10, its own silences, without the two                76 stars, rank correlation +0.32 (p 0.0042); same sign 50 (p 0.0079)
+  window e20, its own silences, without the two                75 stars, rank correlation +0.28 (p 0.013); same sign 46 (p 0.064)
+  odd against even silences, without the two                   78 stars, rank correlation +0.08 (p 0.49); same sign 39 (p 1)
+  only silences 2 apart from each other used, without the two  57 stars, rank correlation +0.33 (p 0.014); same sign 34 (p 0.18)
+  CONTROL quiet part                                           80 stars, rank correlation -0.13 (p 0.27); same sign 35 (p 0.31)
+  CONTROL made-up borders inside bursts, 20 rounds, 78 stars: rank correlation mean +0.07, from -0.08 to +0.23
+A against cut number, all usable: rank -0.12 p 0.29; cut number from -0.065 to 0.025
+
+odd against even BURSTS of 3 or more (start minus end inside one burst: no pulse is used twice), without the two
+  odd, even: truly silent                                      34 stars, rank correlation +0.50 (p 0.0029); same sign 21 (p 0.23)
+  first half, second half: truly silent                        34 stars, rank correlation +0.45 (p 0.0071); same sign 21 (p 0.23)
+     bursts turned by coins, 300 rounds: mean +0.01, 99 percent of them under +0.46
+  odd, even: all usable                                        75 stars, rank correlation +0.19 (p 0.096); same sign 42 (p 0.36)
+  first half, second half: all usable                          75 stars, rank correlation +0.39 (p 0.00047); same sign 45 (p 0.11)
+     bursts turned by coins, 300 rounds: mean +0.01, 99 percent of them under +0.26

@@ -1,0 +1,80 @@
+1 AGAIN
+noise under .16: 136 usable 80 truly silent 37 | same stars as worker: True | largest difference of A 0.0005
+M                                                          -0.005 (-0.072 to +0.061) 37 stars, 18 above 0, p 0.836
+
+2 PLANTED (borders found anew after planting; word: found = 99 percent interval above 0)
+nothing                                            M -0.005 (-0.072 to +0.061) 37 stars; 0 of the 37 no longer "truly silent"; the 37 alone -0.005 | all usable +0.032 (-0.018 to +0.081) 80 | none
+last 2 lose 0.1                                    M +0.044 (-0.028 to +0.116) 39 stars; 2 of the 37 no longer "truly silent"; the 37 alone +0.055 | all usable +0.077 (+0.024 to +0.130) 77 | cannot tell
+last 2 lose 0.2                                    M +0.112 (+0.039 to +0.185) 36 stars; 4 of the 37 no longer "truly silent"; the 37 alone +0.106 | all usable +0.121 (+0.067 to +0.174) 73 | FOUND
+first 2 gain 0.2                                   M +0.150 (+0.090 to +0.210) 40 stars; 0 of the 37 no longer "truly silent"; the 37 alone +0.148 | all usable +0.191 (+0.143 to +0.238) 83 | FOUND
+last 2 GAIN 0.2 (reverse)                          M -0.160 (-0.224 to -0.096) 39 stars; 0 of the 37 no longer "truly silent"; the 37 alone -0.163 | all usable -0.136 (-0.183 to -0.089) 83 | FOUND
+last 1 loses 0.2                                   M +0.041 (-0.032 to +0.115) 34 stars; 5 of the 37 no longer "truly silent"; the 37 alone +0.046 | all usable +0.066 (+0.016 to +0.116) 78 | cannot tell
+fade over 5: lose .20 .16 .12 .08 .04              M +0.096 (+0.024 to +0.168) 36 stars; 4 of the 37 no longer "truly silent"; the 37 alone +0.081 | all usable +0.101 (+0.049 to +0.153) 75 | FOUND
+fade over 5: keep .2 .36 .52 .68 .84               M +0.653 (+0.493 to +0.812) 22 stars; 18 of the 37 no longer "truly silent"; the 37 alone +0.640 | all usable +0.519 (+0.437 to +0.601) 63 | FOUND
+fade over 5 to nothing: keep 0 .2 .4 .6 .8         M +0.678 (+0.544 to +0.813) 30 stars; 13 of the 37 no longer "truly silent"; the 37 alone +0.714 | all usable +0.553 (+0.459 to +0.647) 59 | FOUND
+print size: last 2 keep 1/2.8, whole pulse         M +0.614 (+0.512 to +0.716) 33 stars; 7 of the 37 no longer "truly silent"; the 37 alone +0.613 | all usable +0.530 (+0.451 to +0.609) 67 | FOUND
+print size: last 2 keep 1/2.8, early half only     M +0.280 (+0.207 to +0.354) 34 stars; 5 of the 37 no longer "truly silent"; the 37 alone +0.290 | all usable +0.290 (+0.239 to +0.342) 73 | FOUND
+print size: last 5 keep 1/2.8, early half only     M +0.220 (+0.151 to +0.289) 34 stars; 5 of the 37 no longer "truly silent"; the 37 alone +0.222 | all usable +0.229 (+0.179 to +0.278) 73 | FOUND
+print size (early half) in 25% of the stars, 40 draws: mean M +0.060, found in 5 percent
+print size (early half) in 50% of the stars, 40 draws: mean M +0.133, found in 95 percent
+print size (early half) in 75% of the stars, 40 draws: mean M +0.202, found in 100 percent
+planted in the RAW records, last 2 lose 0.2                +0.112 (+0.039 to +0.185) 36 stars, 28 above 0, p 0.000177
+a true common arrow of .05 .07 .1 .12 .15 is called "clear" in percent: [27, 56, 91, 98, 100]
+
+3 WINDOW
+border 2 percent, truly silent                             +0.005 (-0.076 to +0.086) 37 stars, 21 above 0, p 0.867
+border 2 percent, all usable                               +0.038 (-0.018 to +0.094) 78 stars, 49 above 0, p 0.0772
+     same stars as the lock: 34
+border 5 percent (lock), truly silent                      -0.005 (-0.072 to +0.061) 37 stars, 18 above 0, p 0.836
+border 5 percent (lock), all usable                        +0.032 (-0.018 to +0.081) 80 stars, 48 above 0, p 0.0939
+     same stars as the lock: 37
+border 10 percent, truly silent                            -0.008 (-0.070 to +0.055) 40 stars, 19 above 0, p 0.745
+border 10 percent, all usable                              +0.032 (-0.015 to +0.079) 87 stars, 52 above 0, p 0.0746
+     same stars as the lock: 36
+border 20 percent, truly silent                            +0.002 (-0.057 to +0.061) 45 stars, 23 above 0, p 0.925
+border 20 percent, all usable                              +0.025 (-0.017 to +0.066) 96 stars, 56 above 0, p 0.127
+     same stars as the lock: 32
+light inside silences within 0.03                          -0.004 (-0.084 to +0.076) 31 stars, 15 above 0, p 0.887
+light inside silences within 0.05                          -0.005 (-0.072 to +0.061) 37 stars, 18 above 0, p 0.836
+light inside silences within 0.08                          +0.004 (-0.048 to +0.056) 54 stars, 28 above 0, p 0.832
+light inside silences within 0.12                          +0.010 (-0.038 to +0.058) 62 stars, 33 above 0, p 0.584
+light inside silences within 0.2                           +0.029 (-0.020 to +0.079) 79 stars, 47 above 0, p 0.119
+light inside silences within 1                             +0.029 (-0.020 to +0.079) 79 stars, 47 above 0, p 0.119
+
+4 WEAK STARS
+usable, not truly silent                                   +0.063 (-0.009 to +0.135) 43 stars, 30 above 0, p 0.0234
+the same, 95                                               +0.063 (+0.009 to +0.117) 43 stars, 30 above 0, p 0.0234
+all usable, 95                                             +0.032 (-0.005 to +0.069) 80 stars, 48 above 0, p 0.0939
+Welch test silent against weak p 0.064
+light inside against A: rank 0.21 p 0.065
+inside silences of 3+: last silent minus first silent, truly silent -0.005 (-0.036 to +0.025) 18 stars, 6 above 0, p 0.61
+quiet part, truly silent                                   -0.004 (-0.024 to +0.015) 37 stars, 18 above 0, p 0.556
+inside silences of 3+: last silent minus first silent, weak +0.029 (-0.356 to +0.415) 4 stars, 3 above 0, p 0.687
+quiet part, weak                                           -0.005 (-0.054 to +0.044) 43 stars, 18 above 0, p 0.781
+
+6 OTHER MEASURES (truly silent; then all usable)
+one pulse, silent                                          +0.033 (-0.076 to +0.143) 37 stars, 21 above 0, p 0.412
+one pulse, usable                                          +0.076 (+0.002 to +0.149) 80 stars, 49 above 0, p 0.00793
+second pulse only, silent                                  -0.044 (-0.116 to +0.028) 37 stars, 17 above 0, p 0.108
+second pulse only, usable                                  -0.013 (-0.064 to +0.039) 80 stars, 41 above 0, p 0.513
+three pulses, silent                                       -0.026 (-0.079 to +0.026) 36 stars, 14 above 0, p 0.175
+three pulses, usable                                       -0.002 (-0.041 to +0.038) 75 stars, 38 above 0, p 0.913
+five pulses, silent                                        -0.022 (-0.067 to +0.022) 32 stars, 14 above 0, p 0.18
+five pulses, usable                                        -0.007 (-0.043 to +0.028) 67 stars, 33 above 0, p 0.59
+pulses 2 and 3, silent                                     -0.055 (-0.117 to +0.007) 36 stars, 11 above 0, p 0.0202
+pulses 2 and 3, usable                                     -0.037 (-0.084 to +0.009) 75 stars, 29 above 0, p 0.037
+pulses 3 to 5, silent                                      -0.013 (-0.073 to +0.047) 32 stars, 12 above 0, p 0.551
+pulses 3 to 5, usable                                      -0.014 (-0.071 to +0.042) 67 stars, 26 above 0, p 0.504
+log of ratio after/before, silent                          -0.011 (-0.064 to +0.042) 37 stars, 18 above 0, p 0.573
+log of ratio after/before, usable                          +0.027 (-0.018 to +0.072) 80 stars, 48 above 0, p 0.119
+early half of the window, silent                           -0.010 (-0.050 to +0.030) 37 stars, 18 above 0, p 0.502
+early half of the window, usable                           +0.019 (-0.009 to +0.048) 80 stars, 49 above 0, p 0.0769
+late half of the window, silent                            +0.005 (-0.041 to +0.051) 37 stars, 22 above 0, p 0.771
+late half of the window, usable                            +0.012 (-0.020 to +0.044) 80 stars, 49 above 0, p 0.318
+middle silence, not mean, silent                           +0.002 (-0.066 to +0.070) 37 stars, 16 above 0, p 0.939
+middle silence, not mean, usable                           +0.038 (-0.013 to +0.089) 80 stars, 44 above 0, p 0.0511
+share of silences with brighter after, minus half, silent  -0.014 (-0.070 to +0.043) 37 stars, 15 above 0, p 0.51
+share of silences with brighter after, minus half, usable  +0.020 (-0.017 to +0.057) 80 stars, 42 above 0, p 0.152
+weighted mean (errors and spread) -0.017 +- 0.024
+stars whose own 99 percent range allows +0.2 or more: 22 of 37; -0.2 or less: 22
+without the two odd stars                                  +0.014 (-0.045 to +0.073) 35 stars, 18 above 0, p 0.513

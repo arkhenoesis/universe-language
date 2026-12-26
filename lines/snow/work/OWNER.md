@@ -8,11 +8,11 @@ The newest question stands on top, at most 150 words each. The work goes on with
 
 **Answer.** Not as a rule. In 37 stars that truly fall silent, the pulses before and after are equally bright on average. The striking cases in print are single stars.
 
-**A hint.** Two stars do the opposite: strong before, weak after. We saw this only afterwards, and there is no second record to test it.
+**A hint.** Each star may have its own direction. Two do the opposite of our guess: strong before, weak after. We saw this only afterwards, and there is no second record to test it.
 
 **Honest limit.** Bright, slow pulsars only. A small common arrow can still hide.
 
-**Checked.** Plan pushed first; a known star came back as in print; three programs agree on the mean. A critic still reads the conclusion.
+**Checked.** Plan pushed first; a known star came back as in print; three programs agree on the mean. The critic planted false arrows in the real records, and we found them.
 
 [All of it](S-0062/record.md).
 

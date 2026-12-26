@@ -87,6 +87,11 @@ Each with where it came from. Nothing here is a claim.
 | **The hole in a protein:** is the piece before a hole blurred otherwise than the piece after it, because people build in one direction? (dreamer, S-0061) | one test file came; the chain itself has a direction and may imitate it |
 | **Life forgets the last step first:** in rows of steps where no step has a second job, does the last one still break first? (dreamer, S-0061) | doors not tried |
 | Eye estimates of variable stars gather at the numbers printed on the map (dreamer, S-0061) | the large list bars AI programs: closed for us |
+| **A comet keeps its own arrow:** brighter before or after the Sun, the same at each visit, also seen from the other side? ([dreamer, S-0062](S-0062/dreamer/page.md)) | favourite; read the data policy of the comet database first; no observers' names kept |
+| **The lake forgets when it froze** after a hard winter (dreamer, S-0062) | door not tried |
+| **The coin that people bend:** lists of crystals prefer the twin named first, also for substances without a hand? (dreamer, S-0062) | life's one hand imitates it; door not tried |
+| Second records of J1646-6831 and J1741-0840: weaker after a silence again? (S-0062) | one record each on the owners' server; other telescopes not looked at |
+| Does the direction of drifting marks decide a pulsar's arrow? (dreamer, S-0062) | 10 percent by the dreamer |
 | What is noticed only because it repeated quickly has a longer next gap ("the third comes late"; dreamer, S-0057) | a known kind of choice effect; ask where it misleads somebody |
 | Do bursts of northern lights answer to the ratio of new to old supply, like an eye? (dreamer, S-0055) | needs another index than AL; flattening under strong wind can imitate it |
 | Can the shape of a flood tell whether it came from rain or from a lake behind ice? (dreamer, S-0055) | known for rivers; the general rule is the open part |
