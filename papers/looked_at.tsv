@@ -1,2 +1,969 @@
 # Every claim gets one line: could this become a paper? Three columns with tabs: what, cards (with commas) or -, reason in a few words.
 # What is not in main yet stands as snow:<finding>, line:<question> or founding:<record number>.
+clm-5pzb3ygw	-	Textbook lensing: outside mass bends light but does not pull inside
+clm-5fzsrsfe	-	Newton's shell rule plus the textbook shear formula
+clm-pw4t5bwb	-	One number of the standard model, better made by any public Boltzmann code
+clm-zau9kc62	-	Follows at once from the known rule that only the past light cone counts
+clm-a7tazzg5	-	Wall counts are textbook since the 1970s; its timing was corrected later
+clm-fwn3he9q	-	Ceiling for waves from vanishing walls is in many papers with better simulations
+clm-eu6qnnv4	-	Nice thought, but one source with a 10 percent chance of a wall decides nothing
+clm-73wwe6h3	-	A general remark about traces after inflation; specialists would say obvious
+clm-v5u7qxug	planar-curvature-from-the-quadrupole	The limit itself: planar curvature below 2.5 to 3 in 100,000
+clm-nqrff3xj	planar-curvature-from-the-quadrupole	What a detection of ordinary curvature would then exclude
+clm-69fsccnc	-	Repairs the date of a chance choice; standard horizon argument
+clm-7r3kva29	smallest-flat-space,plain-questions-with-exact-answers	The volume bound from ball packing is the whole note
+clm-qq447zj3	radio-dipole-leftover	First step of the dipole study; its aberration part was corrected
+clm-zdy4ggeb	radio-dipole-leftover	Shows that ordinary structure is too weak, part of the same study
+clm-k3fer4ks	radio-dipole-leftover	Alignment with our motion decides nothing, a useful side point there
+clm-3a4w2afr	-	A summary of other people's papers without a number of its own
+clm-26vw976x	radio-dipole-leftover	The first fit of seven catalogues; its strength was too high
+clm-8c9gdyh6	radio-dipole-leftover	The repair that aberration does not test faster motion
+clm-ya2enm2v	-	Status report on the excess, overtaken by the later correction
+clm-5ywvt4ne	-	Rests on numbers from talks; waits for the experiment's own error rate
+clm-tyk37up9	-	Known since Cohen, De Rujula and Glashow 1998, only repeated
+clm-22grcasj	-	Puts published limits on antistars side by side, nothing added
+clm-t5ck7ueb	-	A verdict of undecided that hangs on unpublished data of others
+clm-vk7bpj8q	radio-dipole-leftover	How much nearby radio sources add, by catalogue
+clm-mspv64hk	radio-dipole-leftover	Taking away nearby structure changes little, a main result there
+clm-3ukb5c4r	radio-dipole-leftover,false-signals-found-by-invented-worlds	The calibrated strength 2.4 sigma is the sentence of that paper
+clm-vszwtr8u	radio-dipole-leftover	Its discussion: motion and near structure out, two rivals left
+clm-uh65cb7t	growth-in-steps-against-the-sky	The gamma-function formula for the ripple
+clm-9mcw44ah	growth-in-steps-against-the-sky	Which steps the galaxy survey excludes
+clm-4w29cfvf	growth-in-steps-against-the-sky	What hides the ripple; the conclusion was corrected twice
+clm-x2nazvnm	growth-in-steps-against-the-sky	Direction pattern of small steps with cubes
+clm-95fgv6wp	growth-in-steps-against-the-sky	Aligned cubes against the Planck maps
+clm-xb47ckk4	growth-in-steps-against-the-sky	Where this pattern escapes, an honest limit of that paper
+clm-7ne36vce	growth-in-steps-against-the-sky	The spread of sizes needed to hide a common beat
+clm-c3xhxyrk	growth-in-steps-against-the-sky	Corrected later, but holds the link to curvature seeds
+clm-ra64r69k	growth-in-steps-against-the-sky	Formula for uneven steps stands, its limit was corrected
+clm-9xyw2ed4	growth-in-steps-against-the-sky	What survives when only noise comes in steps
+clm-mduxccbx	growth-in-steps-against-the-sky	The shared clock as a way out, part of the history of that result
+clm-wdfqwfpy	growth-in-steps-against-the-sky	Seeds left by a jump, the calculation behind the final limit
+clm-zcnxkxwm	growth-in-steps-against-the-sky	The final limit on uneven doubling with gravity acting
+clm-x7phu6ny	growth-in-steps-against-the-sky	How small steps must be for large cells
+clm-c2g79x88	-	A guess inside a linear model that breaks down exactly there
+clm-3sq9h8sr	-	Many papers test brightness against ruler; ours has larger errors than theirs
+clm-62u9z8sf	supernova-shallow-against-deep	How much of the dark energy hint hangs on near stars; known in substance
+clm-9aws5u66	supernova-shallow-against-deep	New near stars, undecided; background for the same paper
+clm-4fwmacdt	supernova-shallow-against-deep	Why the average of a published column cannot show an offset
+clm-vddxyjp7	supernova-shallow-against-deep	Fewer near stars alone weaken the hint, a control others skip
+clm-ypj7ug58	supernova-shallow-against-deep	The correction against depth, planned before the data
+clm-3faza3f9	supernova-shallow-against-deep	The step of 0.044 magnitudes between shallow and deep
+clm-w2vfngv5	supernova-shallow-against-deep	Near offset with a safe margin, unplanned support
+clm-xyty94mk	supernova-shallow-against-deep	How strongly the dark energy gain moves with this step
+clm-fdsgcb9p	supernova-shallow-against-deep	The cuts do not explain the assumed difference, the core of it
+clm-ny64byq3	supernova-shallow-against-deep	List of what else could make it, the open part
+clm-4e4ru282	supernova-shallow-against-deep	Shows that a constant shift is not the cause
+clm-waj8b93r	-	Parked plan; the needed program rule is not public, so nothing was measured
+founding:U-0001-to-U-0235	-	Every finding of these 235 records stands as a claim in main, checked by a program, so each has its line above; the records were used for the state behind the cards
+founding:L-001-to-L-009	-	Orientation signs in one invented network of three-level parts; no problem outside it
+founding:L-010-to-L-024	-	Price of one reflection or translation shared among laboratories in the same invented network; exact but without a reader
+founding:L-025-to-L-032	-	Which wires meet, told from local channel data; builds on the same network
+founding:L-033-to-L-050	-	Delay between neighbours in that network; a round trip through the whole chain is odd and nice, yet only a model of our own
+founding:L-051-to-L-062	-	Cost to find a hidden relation when hidden values are used once or twice; one lower bound was withdrawn on the way
+founding:L-063-to-L-078	what-forgetting-the-basis-costs	Three sharp copy costs for one joint sign of three states; no claim carried this
+founding:L-079-to-L-093	-	Long ring against short ring with labels; the cost law by the smallest moving family is known covering-number reasoning
+founding:L-094-to-L-098	-	price of an irrational angle in a finite memory, diophantine and private
+founding:L-099-to-L-112	-	Return strengths without phase and small examples of overlap models; seeds of the later comparison results
+founding:L-113-to-L-146	yes-or-no-comparisons-force-a-projective-plane	Only three of these results are claims in main; together they make the strongest unlisted piece of mathematics
+founding:L-147-to-L-162	-	Least quantum memory for one invented contrast task between two partners; three thresholds, no user
+founding:B-P1-to-P99	-	Small bounded results of the first programme; titles all read, each good one was taken up later by a U-record
+founding:B-EMR-144-and-145	-	Two-level example and its error bars, overtaken by the later theorem on the quantum list
+founding:D-P01-to-P43	-	Hidden dynamics and resets of the third programme; the good parts live on in the loop-sign and hidden-size cards
+founding:CLUES	-	Latest state of all 231 leads read; most are closed or answered inside claims, those with work left are named in the missing steps of the cards
+founding:K-list	-	All 623 titles read; ideas without a result, the useful ones are named as next steps on the cards
+founding:C-0152	dimension-from-signal-times	Flights between 97 airports as a cheap test of the method
+founding:C-0205	five-in-a-ring-inside-and-outside-quantum	A public table of circuits that could feed that test
+founding:C-0221	undoing-an-unread-record-needs-complex-numbers	Later choice leaves no trace in 20,403 published events, background only
+founding:C-0229	starlight-moves-the-oxygen-pair	Same galaxies in two surveys: the cheapest check of that card
+founding:U-0103-plan	real-quantum-with-memory	A test plan with 2,106 rounds that no claim describes in full
+founding:RECONCILIATION	research-by-one-person-with-ai	How three programmes were joined and what was corrected then: source for the history part
+founding:MAP	-	A guide through the records, carries no result of its own
+founding:CURRENT_UNDERSTANDING	-	A summary, carries no result of its own beyond the claims
+founding:README	-	Rules and aims, no result
+clm-k34fdxxu	what-all-share-cannot-be-seen	Differences of clock rates never show a shared part; one line of algebra, one of the pieces of the dropped card
+clm-nkr5c6vw	-	Reading a connected graph of differences up to an offset is standard practice in metrology
+clm-shz7kuak	-	Change of variables in a toy constraint; private source, no use named
+clm-a2fynmzx	-	Textbook statement on massless poles in the exchange of a tensor field
+clm-gcxejezz	-	Known freedom of the conformal factor in two dimensions
+clm-pec7rxmq	-	Masses scaling with the metric is the known unit freedom of Dicke
+clm-8d55f8n5	-	Standard equivalence of scalar coupling and rescaled metric
+clm-8rg79b32	-	Light bending rules out pure scalar gravity; in every textbook
+clm-8qc48mju	-	A fitted constant cannot show a profile; plain remark
+clm-vgeqtzns	-	Outer-sky bound for a class of forces that U-0043 later found closed by older data
+clm-kzfp6z92	-	False agreement example inside the same closed class
+clm-x5neq74r	-	Confusion with parallax is known to the astrometry groups
+clm-up7gtpy2	-	Design of a test that existing orbit data make needless
+clm-bmdcq8mb	-	Helper lemma for that needless test
+clm-6rt587wy	-	Counts sources in five sessions; no result about nature
+clm-8twq7d2h	-	Another helper lemma for the VLBI design, no data used
+clm-uauv8w7f	-	Offsets per scan eat the signal; known in VLBI analysis
+clm-6hwkhaw3	-	A rehearsal with geometry only, 5.7 picoseconds nominal
+clm-stc8egrk	-	Linear algebra of fit residuals, standard
+clm-ae2yyk3r	-	Ceiling for a design that was given up
+clm-5z4n37mk	-	Inventory of keys and scatter in an archive
+clm-6n6zey8x	-	That a free orbit shows only the sum is known since Vessot and others; background for the pulsar card at most
+clm-wd9sz52h	-	Idea to use a rocket push for clocks; U-0030 showed the signal is far too small
+clm-b5n64tc7	-	Illustration with two published numbers
+clm-2fu5uae3	-	Norm formula from least squares
+clm-gvdvm823	-	Checks of file dates only
+clm-ubqjgga8	-	Negative estimate for one week of satellite data; nobody proposed the test in print
+clm-nhe3x2km	-	Predicted rate steps of one satellite, done better in the older literature
+clm-ufmkyyb4	-	Archive clock too unsteady; an attempt that failed for want of data
+clm-4xbjver3	-	Target clock missing in the files; nothing measured
+clm-f7g7j8pz	pulsar-clock-directions	The triple pulsar as a second direction, before timing is fitted
+clm-uew7rfsd	pulsar-clock-directions	Why light travel time hides the mixed signal
+clm-25apu3vu	pulsar-clock-directions	How the orbit fit eats the weak direction
+clm-c8jbnqsq	pulsar-clock-directions	A failed forecast that shows which direction is weak
+clm-e63s73k3	pulsar-clock-directions	What a mass anchor would restore
+clm-z5mz3umv	gaia-hides-light-bending	What the new data release holds and what it leaves out
+clm-vbre6y72	gaia-hides-light-bending	The map from bending to spin harmonics, heart of the paper
+clm-ad4vzyh8	gaia-hides-light-bending	How much of the signal the calibration leaves: 2.2 or 0.09 percent
+clm-veukyufh	gaia-hides-light-bending	The consequence for tests of outer-sky bending
+clm-4e487wfn	gaia-hides-light-bending	A bound of 3 percent under a stated monitor budget
+clm-gzt65knd	-	A weak bound on massive gravity that planet orbits beat by a factor of 100
+clm-5nvhp3j2	-	Says itself that the route is far weaker than older tests
+clm-zatqhs3w	-	Puts known Yukawa limits into one number, read by eye from a figure
+clm-xu95c2x5	-	Lesson for our own planning, not for readers
+clm-fn9ndfe6	pulsar-clock-directions	Clocks on Earth and in orbit give both numbers to 0.0001; the starting point there
+clm-jybypyey	-	Internal decision to stop a thread
+clm-5mchabqp	-	Follows from one falling function; nobody holds this photon-only model
+clm-j74b35b3	-	Tuned pairs of terms without any physical reason
+clm-rfkkpv4c	-	Known remark about screened theories
+clm-6azpv78x	pulsar-clock-directions	Strontium without assuming that all clocks behave alike
+clm-3c2e7u4q	pulsar-clock-directions	List of what stays open for other species
+clm-pcztkm8w	-	Again tuned photon profiles; no reader asks for them
+clm-c9vt87b8	-	Assessment of the same tuned class
+clm-da46chmv	-	Its number was corrected in U-0062 and the class has no physical reason
+clm-tawhyg6g	gaia-hides-light-bending	Fixed angle to the Sun makes bending look like parallax, in Hipparcos as in Gaia
+clm-bw79ry4v	pulsar-clock-directions	The double pulsar number for a neutron-star clock, main result
+clm-9csz2hhy	pulsar-clock-directions	The angle rule for all binaries, below 45 degrees
+clm-2c5kr6uw	pulsar-clock-directions	One hoped-for system fails by a factor of eight
+clm-jsu9y2ej	pulsar-clock-directions	Scaling law that says why wide pairs are bad clocks
+clm-jkn8rfjt	pulsar-clock-directions	The white dwarf mass misses the need by 200 times
+clm-v7grhjc7	pulsar-clock-directions	Neutron-star clocks are bounded in one direction only; the honest end
+clm-d6uhe7rn	gaia-hides-light-bending	Hipparcos loses a fifth of the signal; the old error may be too small by a quarter
+clm-y5vuepxh	gaia-hides-light-bending	Outside parallax checks as the way to get the lost part back
+clm-gyhdjjjr	noise-of-time-bounds	Limit on noise of local time from atoms held 8 seconds
+clm-m75ukdmh	noise-of-time-bounds	Finds an error of method in one preprint; belongs beside the limits
+clm-rnautfdr	space-cannot-tick	Energy of uneven steps in linear theory
+clm-rbkddkz9	space-cannot-tick	Random doubling excluded at every size, corrects the older idea
+clm-42sjgywx	space-cannot-tick	Regular ticks pass, random ones do not
+clm-xgfvabzv	space-cannot-tick	Lateness that is only another choice of moments
+clm-mzqtmmd9	space-cannot-tick	The main inequality: after a pause growth returns slowly
+clm-qzvyb4cv	space-cannot-tick	The price in energy, 10 to the 61 for Planck ticks
+clm-tnfxdtw6	space-cannot-tick	What waves would show if gravity were not ordinary
+clm-a9n52t2h	space-cannot-tick	List of ways out, replaced by the newer one
+clm-mvpenera	space-cannot-tick	How long ticks can be with negative quantum energy
+clm-65gsgrzg	space-cannot-tick	The final list of what growth in steps can still mean
+clm-jn2xqnk3	gravity-needs-links-in-threes	The proof that pair turns cannot remove the three-body term
+clm-zy7e8gcs	gravity-needs-links-in-threes	Its strength in the two usual numbers: 2 beta minus 1
+clm-zg5bkxxs	gravity-needs-links-in-threes,plain-questions-with-exact-answers	The measured strength, 1 within 2.3 in 10,000
+clm-mgc2tkh9	gravity-needs-links-in-threes	Counterexample: equal fall alone does not ask for threes
+clm-ga9usqtk	gravity-needs-links-in-threes	The contrast with electric charges
+clm-3kdhm4yq	gravity-needs-links-in-threes	What it means for pictures of worlds made of pairs
+clm-62rcfrjs	gravity-needs-links-in-threes	Three bodies can hide it behind a change of clock
+clm-dzh8f82r	gravity-needs-links-in-threes	Four bodies cannot, in the stated class
+clm-awpyzfc9	gravity-needs-links-in-threes	How to read both results together
+clm-su7weyhh	dwarf-galaxies-outside-pull	The planned test with 36 galaxies: undecided
+clm-8dt8yf7z	dwarf-galaxies-outside-pull	With the usual law the outside effect fits worse
+clm-utex3wvb	dwarf-galaxies-outside-pull	Motion hardly changes with mass; known in kind
+clm-x3takjtf	no-outside-pull-laws	A law that reads only the pull and has no outside effect is Newton's
+clm-9da8sbec	no-outside-pull-laws	Second differences give the wrong power of speed
+clm-zdd8axth	no-outside-pull-laws	Each star would carry its own dark weight, against counts near the Sun
+clm-u5h65mg5	no-outside-pull-laws	The extras cancel among grains
+clm-tyvzcqrx	no-outside-pull-laws	Wide pairs and thin gas as further trouble
+clm-g59pyxpv	-	Einstein's argument for falling clocks told again, known in kind
+clm-rzpytz2y	-	48 white dwarfs are too few; the slope hangs on one star
+clm-3ru33gg9	-	Values picked by hand after the fact; others compare fields better
+clm-c3zuj24g	wide-pairs-of-stars-do-not-decide	36 clean pairs cannot tell Newton from a boost of 1.4
+clm-y9gdqvvb	wide-pairs-of-stars-do-not-decide	Two pairs carry most of the excess
+clm-5nx2m2n3	wide-pairs-of-stars-do-not-decide,false-signals-found-by-invented-worlds	Invented worlds in which the simple method is fooled
+clm-ffav9wqs	wide-pairs-of-stars-do-not-decide	New signs of hidden companions, more among fast pairs
+clm-7sgdvcxu	wide-pairs-of-stars-do-not-decide	The choice of orbit sizes is not the reason
+clm-psvb97km	-	A plan that was never carried out
+clm-2vxyrh44	loop-sign-from-squared-readings	Both signs at half correlation, seed of that card
+clm-ca4fqbwh	-	Two matrix menus that look alike alone, known kind of example
+clm-2atghf6k	-	Accessible part from words, standard construction
+clm-nw6hm5bz	-	Hidden block changes state unseen, trivial by its setup
+clm-dyeqptnv	small-proofs-that-a-model-is-too-small	Certificate size for convex sets, older relative by Helly's theorem
+clm-zqen5pm6	-	Bounds from matrix moments, known theory
+clm-zrgx3cvc	loop-sign-from-squared-readings	Real loads leave the mirror image open, same limit as there
+clm-4z4pdytj	-	A menu separates labels if one test does, plain
+clm-j4wpmzvz	-	Product of bonds in a chain, textbook
+clm-sp4fp3uu	-	Finite tests do not show every hidden target, general remark
+clm-verz8zqu	-	Extremes of mixtures, linear programming
+clm-9fzdzhks	small-proofs-that-a-model-is-too-small	Ranks of residues bound the hidden size, known background
+clm-9tajaxd6	small-proofs-that-a-model-is-too-small	Least model size from exact readings
+clm-9zu6dum4	small-proofs-that-a-model-is-too-small	Exact range of the next prediction
+clm-7c5gxvsc	small-proofs-that-a-model-is-too-small	When null tests exclude each larger model
+clm-spbzbuq7	small-proofs-that-a-model-is-too-small	An example with one blind reading
+clm-29qqztq9	small-proofs-that-a-model-is-too-small	One test for all sensors at once
+clm-e6pk2pdg	small-proofs-that-a-model-is-too-small	Each part fits while the whole fails
+clm-ufa4mfgv	small-proofs-that-a-model-is-too-small	The error at which that example dies
+clm-t8dz6ysj	small-proofs-that-a-model-is-too-small	Sharp number of exact reports that show a contradiction
+clm-862stvh3	small-proofs-that-a-model-is-too-small	The same for partial reports
+clm-bq4nq8ex	small-proofs-that-a-model-is-too-small	With fixed error no number is enough, the surprise
+clm-waz6qpp2	small-proofs-that-a-model-is-too-small	A margin brings a finite number back
+clm-bmp9dvs7	small-proofs-that-a-model-is-too-small	Lemma that turns the plane case into segments
+clm-nu6xka8d	small-proofs-that-a-model-is-too-small	Two reports per segment, upper bound
+clm-78e4x5p2	small-proofs-that-a-model-is-too-small	Growth as one over a square root, sharp in the plane
+clm-sf6qem5k	small-proofs-that-a-model-is-too-small	Envelope lemma for all dimensions
+clm-4vjvxqkm	small-proofs-that-a-model-is-too-small	Upper bound with power (d minus 1)/2
+clm-whr84rzd	small-proofs-that-a-model-is-too-small	Examples that reach it, the title result
+clm-7epxpg85	small-proofs-that-a-model-is-too-small	From a global change to a small one, lemma
+clm-fzg2km6p	small-proofs-that-a-model-is-too-small	At most 2d reports hold the best fit
+clm-d9v8hyfa	small-proofs-that-a-model-is-too-small	Only a logarithm for one sensor
+clm-rpyt9h3d	small-proofs-that-a-model-is-too-small	The matching lower bound
+clm-8x8xwypk	-	Three rate operators with equal pair spectra, one designed example
+clm-26uns9zx	-	Distance 1/12 from shared numbers, a relative of known tests of context
+clm-6m4sxctq	-	Its own way out makes the example weak
+clm-5a5c2ne5	-	When an extra reading fixes a free direction; common sense in fitting
+clm-qd9bwk8k	what-all-share-cannot-be-seen	Which changes stay invisible: known from the multiplicative domain; the exact core of the dropped review
+clm-4psf3hn7	-	Random pushes and what is absorbed, follows from the same theory
+clm-9d4jgck3	noise-of-time-bounds,what-all-share-cannot-be-seen	Noise common to all clocks is out of sight, only differences show
+clm-6f8rmqpu	-	A pattern across five threads, no theorem
+clm-fgapbphr	-	Finite depth from Hilbert's basis theorem, one step for an algebraist
+clm-vgyverqj	-	Rule for designs drawn from it
+clm-hqnuwh9n	-	Lojasiewicz inequality applied, existence only
+clm-xzeanzq7	-	Twelve own cases sorted on a ladder
+clm-c5a79vbr	-	Logic of what a derivation adds; for philosophers too thin
+clm-de9pqsgz	one-known-place-fixes-the-rest	How much one yes-or-no reading narrows the rules
+clm-zy8s4uvu	one-known-place-fixes-the-rest	All places follow from one: main theorem in its first form
+clm-6ycceke9	one-known-place-fixes-the-rest	Full records of one place hold its neighbourhood
+clm-69mprc3h	size-and-shape-from-one-place	A floor under the late signal, tied to size
+clm-raf7f6b5	size-and-shape-from-one-place	Fading shows D over z and never D
+clm-pm9358dx	size-and-shape-from-one-place	Reading that U-0130 corrected
+clm-dvdz5n4t	size-and-shape-from-one-place	Exact numbers of operator growth on four lattices
+clm-85az8sar	size-and-shape-from-one-place	A line with four neighbours looks like a plane, best sentence there
+clm-bzy2r73d	size-and-shape-from-one-place	Reading, its part on size corrected
+clm-en9h4st2	dimension-from-signal-times	One sender without ruler shows only D over z
+clm-hmmwgm7j	dimension-from-signal-times	Sharp fronts break that form, a side result
+clm-rqmn7pcj	dimension-from-signal-times	Withdrawn reading that led to the theorem
+clm-y7bv9urw	-	Three free directions are groups; after-the-fact pattern
+clm-s2s6apxe	size-and-shape-from-one-place	The late value names the size in 35 to 40 percent only
+clm-mjdq7u2u	size-and-shape-from-one-place	The ripples hold the size at an exponential price
+clm-5fcksg89	one-known-place-fixes-the-rest	Neighbours that can be exchanged look like one with a label
+clm-mvkrxega	size-and-shape-from-one-place	Correction: size is not cheap
+clm-a93ck8bq	arrow-in-a-two-state-record	No watching tells a hidden arrow from a mirrored part; a limit for each such test
+clm-etn8esja	-	Count of our own reasons for not knowing
+clm-weqyq426	-	Picture and agenda of that month
+clm-ntxus7rv	perfect-chance-with-a-hidden-cause	Two acts that never expose the hider
+clm-58djsn49	perfect-chance-with-a-hidden-cause	A disturbance tied to a flip exposes most
+clm-ren9edxg	perfect-chance-with-a-hidden-cause	Hiding held by a symmetry, no tuning
+clm-6a8bfeqa	perfect-chance-with-a-hidden-cause	The full condition, can be computed
+clm-a7fa5u7q	perfect-chance-with-a-hidden-cause	A hider needs parts that turn round with time
+clm-csn5xqfa	perfect-chance-with-a-hidden-cause	A bound that lacked a condition; corrected
+clm-j2m62jxm	perfect-chance-with-a-hidden-cause	One spin hides only at a quarter turn
+clm-r3aryjme	perfect-chance-with-a-hidden-cause	Published curves of a nucleus follow the blurring; rule is its authors'
+clm-r7jstrg9	perfect-chance-with-a-hidden-cause	How well that nucleus would hide, computed
+clm-xuk3emug	perfect-chance-with-a-hidden-cause	A steady field opens the hider: a test in the laboratory
+clm-zjy2fws7	perfect-chance-with-a-hidden-cause	Ordered surroundings break the old bound
+clm-g5an6782	perfect-chance-with-a-hidden-cause	Surroundings at rest: weak or rare
+clm-tfam8y93	perfect-chance-with-a-hidden-cause	The mirror limit is always reached
+clm-we45kvva	perfect-chance-with-a-hidden-cause	One bit of memory outside is enough
+clm-fv8w2pav	classical-hider-needs-more-room	Plan plus diary at most ln K plus E, main inequality
+clm-p7dbwbfu	no-hidden-age-in-decay	What must show and what can hide in a decay curve
+clm-zvdqc5vq	ordinary-reality-keeps-a-note	A plain list of events proves nothing
+clm-fe9tgy4f	one-body-more-than-a-force-joins	k plus 1 bodies against an even outside pull
+clm-k5hgsk43	one-body-more-than-a-force-joins	An unseen tide hides more
+clm-ps3gfrj3	one-body-more-than-a-force-joins	The body that waits far off is the zero
+clm-ncauv4up	one-body-more-than-a-force-joins,plain-questions-with-exact-answers	Three bodies give all masses, in kind due to Mach
+clm-5jbfv6hj	a-missing-grain-found-from-the-others	What passes for mass among dust grains
+clm-y6qjvqnw	a-missing-grain-found-from-the-others	Five dust sets seen from inside; unequal push undecided
+clm-rrnb2xzu	a-missing-grain-found-from-the-others	Six odd grains, cause open
+clm-5g8cq3ad	one-body-more-than-a-force-joins	Four bodies for pairs, three on a line, five with turning
+clm-cy2c27x4	one-body-more-than-a-force-joins	The table for forces that join more bodies
+clm-rpmsh4rm	one-body-more-than-a-force-joins	Where one over distance is the border
+clm-mgt686h3	one-body-more-than-a-force-joins	What errors do to it
+clm-kta7bjzu	a-missing-grain-found-from-the-others	Same dust with pull and tide taken out, mild test
+clm-5etcvs9c	a-missing-grain-found-from-the-others	56 of 65 taken-out grains noticed, main result
+clm-bta6wm9k	a-missing-grain-found-from-the-others	48 of 49 places right by a fair yardstick
+clm-quafer8t	a-missing-grain-found-from-the-others	Which grains are missed and why
+clm-7g6ppuk3	a-missing-grain-found-from-the-others	A second program from the text alone
+clm-kqfsq4jc	-	Shadow of a turn in four dimensions, elementary and surely known
+clm-tcuafn4f	a-missing-grain-found-from-the-others	A moving bump fools it, the main objection
+clm-2xkc2g5b	dunes-that-ignore-their-size	138 snow dunes: speed falls only as size to the power 0.23, the main result
+clm-v2yh2nfk	dunes-that-ignore-their-size	A fixed hidden length fits as well as a plain power; must be said there
+clm-42t6n6ra	dunes-that-ignore-their-size	Which silent conditions of the simple law can fail
+clm-2vrpwm48	dunes-that-ignore-their-size	Mars sand dunes point the same way, verdict withheld by plan
+clm-umn6afu6	dunes-that-ignore-their-size	Low forms carry less sand in the same year; found after the look
+clm-p4v654ed	dunes-that-ignore-their-size	Small forms hardly grow in height with length, a possible reason
+clm-x2dmr2n9	dunes-that-ignore-their-size	A public table disagrees with itself at one site; useful to its makers
+clm-pfajq8zr	dunes-that-ignore-their-size	Reading: missing heights are not the reason on Mars
+clm-z4ymhgf5	power-grids-alike-by-the-calendar,false-signals-found-by-invented-worlds	Grids without a cable look alike because of the calendar
+clm-nr72592f	power-grids-alike-by-the-calendar	Real cables stay unseen, and a planted one too: limits of the method
+clm-d3uwxves	power-grids-alike-by-the-calendar	Places on one grid share a jump fully, partly built in by choice of cases
+clm-7kwje64g	power-grids-alike-by-the-calendar	One-second trace that starts and ends like a service over a cable
+clm-4fdnh9cj	worm-wiring-left-and-right	A one-sided wire does not show in 74 pairs, with its limit
+clm-c5s97wvy	worm-wiring-left-and-right	The mirrored pair repeats a clear answer; the best number there
+clm-hdunnrjf	worm-wiring-left-and-right	Wired kinds answer more; not planned and roughly known
+clm-hds66b9j	brain-pushes-and-direction,false-signals-found-by-invented-worlds	A locked rule said yes and was then fooled by a world without direction
+clm-ygc9zgmt	brain-pushes-and-direction	Why a table by areas cannot answer the question
+clm-8hykdjvu	constants-cannot-lean-across-the-sky	Unified variation along the claimed direction excluded in two ways
+clm-4jdcjnd5	constants-cannot-lean-across-the-sky	How far clocks are from testing it, a side number
+clm-hta47af8	alpha-direction-against-better-data	First three newer points; later replaced by 21
+clm-wrpdkyj4	-	Status sentence that was corrected in U-0112
+clm-xruuv3sv	constants-cannot-lean-across-the-sky	The shear a frozen gradient leaves, a formula the paper needs
+clm-733eghw9	constants-cannot-lean-across-the-sky	The exclusion by background light and a satellite together, first version
+clm-7qu4n347	constants-cannot-lean-across-the-sky	Which ways out stay open
+clm-7anrwwjb	constants-cannot-lean-across-the-sky	Why energy alone is not enough
+clm-yjfb8fjv	constants-cannot-lean-across-the-sky	The better statistics: factor 7.4 above the limit
+clm-cd76nzpe	-	A summary replaced by a later one
+clm-9bmcfgw9	alpha-direction-against-better-data	Wall or slope cannot be told apart in such samples
+clm-aj36bcca	-	Known since Foot, Lew and Volkas; the claim says so itself
+clm-q2a64zj5	-	Concerns only the tests of an old programme of ours
+clm-spj652vn	-	A small table of subalgebras any Lie theorist makes in an hour; no use named
+clm-64b9rf4h	-	Branching of the 26 of F4 and self-conjugacy are textbook facts
+clm-dtuvkevr	-	Chance of equal independent choices, one line of probability
+clm-kaa9hh5y	constants-cannot-lean-across-the-sky	Table of caps for four constants, the thing others could cite
+clm-hswp2vqz	constants-cannot-lean-across-the-sky	A claimed mass-ratio slope lies above the cap
+clm-b756n2yz	constants-cannot-lean-across-the-sky	What one free extra coupling changes: caps 20 times weaker
+clm-rzcz32sa	constants-cannot-lean-across-the-sky	Blind directions with two sources, simple but useful remark there
+clm-tfwf5wmz	constants-cannot-lean-across-the-sky	Limits that no cancellation hides
+clm-xqnn4s7b	-	Sorting of our own list of open roots by hand
+clm-47wk68j7	constants-cannot-lean-across-the-sky	Sitting at an extremum hides only the even part
+clm-9hut25r4	alpha-direction-against-better-data	281 old values prefer the odd pattern
+clm-cb4esfbd	constants-cannot-lean-across-the-sky	Price of the extremum as a way out
+clm-qha6rrry	alpha-direction-against-better-data	The same separating number for the real sky
+clm-88xamrae	alpha-direction-against-better-data	One constant error per telescope removes two thirds of the evidence
+clm-93qktk6e	alpha-direction-against-better-data	21 better values favour no variation, the main number
+clm-zgeu9h74	alpha-direction-against-better-data	What this means for the claim, with the milder factor of 50
+clm-n4x85pyx	-	Pure bookkeeping between two of our records
+clm-8ns86mpu	no-hidden-age-in-decay	How alike 10 to the 12 muons are
+clm-kgdf5w7d	no-hidden-age-in-decay	Cold gold gives only a weak limit
+clm-p3j8eh5y	no-hidden-age-in-decay	The sign rule that kills a class of answers to the neutron puzzle
+clm-983pdy2n	no-hidden-age-in-decay	Limit on hidden readiness of neutrons, 0.09
+clm-9n6u88bq	no-hidden-age-in-decay	Age alone is disfavoured by the electron-counting beam
+clm-3jrqvdw4	no-hidden-age-in-decay	What size of error a new measurement needs
+clm-exyhb236	helium-in-space-and-the-clash	The fits come back and the clash stays about four errors
+clm-zmzgna67	helium-in-space-and-the-clash	Errors that hang together: undecided by plan
+clm-3ttq5nay	helium-in-space-and-the-clash	Found pairs of points in the table that share errors
+clm-scsgughb	helium-in-space-and-the-clash	Size of a power error that would matter, 0.01 percent
+clm-cvw3am6s	helium-in-space-and-the-clash	A failed test of the thermometer, to be told there
+clm-vgs3nshd	measured-exponents-against-theory	Four tables pick the right number of directions
+clm-twyc887h	measured-exponents-against-theory	Averages good to one percent, 4 of 15 miss
+clm-hzbbpen7	measured-exponents-against-theory	Stated errors are too small: 82 percent where 95 are due
+clm-7nnsbc7c	measured-exponents-against-theory	One table sits on the number of an older calculation
+clm-j9hfj6gk	forces-of-four-need-a-name	Eight forces bracket the energy of helium-4 without a force of four
+clm-d9r43n37	forces-of-four-need-a-name	How much the choice of lower forces moves it
+clm-abbnvwh6	forces-of-four-need-a-name	One number of threes misses by 0.74 MeV; the known Tjon line
+clm-yrcj8mp7	forces-of-four-need-a-name	Same physics in other writing makes a force of four
+clm-w8urxqbg	forces-of-four-need-a-name	The reading, which specialists already hold
+clm-w3sfjt2w	starlight-moves-the-oxygen-pair	Locked plan: share of starlight undecided
+clm-bm8z7z3f	starlight-moves-the-oxygen-pair	The push is there and repeats in a second survey
+clm-j3a7sr5n	starlight-moves-the-oxygen-pair,false-signals-found-by-invented-worlds	A cut on the measured value makes a false trend; the warning others need
+clm-fxaxkwaj	starlight-moves-the-oxygen-pair	Without the cut the trend goes away in one survey
+clm-skbe4764	-	Choice of what to work on next, no result
+clm-xn5vy4vn	-	Audit of links between our own old files
+clm-c68yshrm	-	Checks our own goals against our own papers
+clm-nwmgghwh	-	Labels in one of our maps had drifted
+clm-gy5p6cy5	-	Projection off unwanted changes is standard statistics, says so itself
+clm-xubm3mrk	-	Sorts our own cases under that standard idea
+clm-qpd8krxr	research-by-one-person-with-ai	Honest count: 66 claims, no rival ruled out by data; material for the history part
+clm-sg8uas7n	-	Ranked plan of December 2026, overtaken
+clm-znppgcjr	-	Interim summary of three threads
+clm-mxwuj9w2	-	A model that reads its context escapes any comparison; philosophers know it, nobody would cite ours
+clm-wuvnbstb	-	Another ranked plan
+clm-uhtrvyvf	-	Interim summary, all parts carried by other cards
+clm-6yeknruy	-	Smallest singular value as measure of a design; known as E-optimal design
+clm-7h28gfsd	-	Agenda of that week
+clm-jh4k7pwg	real-quantum-loss-threshold	The lesson behind the exact threshold: count the failed detections too
+clm-sxem29b2	-	Agenda after the threshold work
+clm-3kekdqsf	-	Word rules for our own texts
+clm-rp3umjej	-	Order of next steps, long done
+clm-deqye6fv	-	Decision on our own vocabulary
+clm-eu9rgq6h	-	Gives credit to a preprint that was missed; needed when that topic is written up
+clm-kedvhha2	real-quantum-loss-threshold	White noise cannot be sorted out by outcomes, loss can
+clm-hpnd4vs6	alpha-direction-against-better-data	Exact cost of telling a wall from a slope
+clm-fyk3tgve	alpha-direction-against-better-data	A free wall place beats a true slope in three of four samples
+clm-8yek5y59	alpha-direction-against-better-data	Best places for new absorbers; three times better than an even spread
+clm-hvyhwg97	-	List of methods we had used, corrected next day
+clm-khyamnwu	-	Wish list of 31 techniques
+clm-hbcuqg62	-	Repair of that list
+clm-7s4q7mek	-	Says that a search score is itself a choice; true and plain
+clm-p7gmka59	-	Match of old open items to techniques
+clm-8jdxyu7m	-	Ranking of trials for old programmes
+clm-5bqwt4th	-	What one old programme used
+clm-deref9zv	-	Its open items beside techniques
+clm-hef89fwz	-	What it adds to our lines
+clm-yhufgj28	-	Trials proposed, none run
+clm-xvhazcxj	law-from-energy-levels-alone	Fits get stuck from six places on, a limit of that search
+clm-3bsauhgj	law-from-energy-levels-alone	The guess on counting was corrected later; needed for the history
+clm-tr4jzs84	-	Where our effort went, by topic
+clm-2pbsuev5	-	Ten closed routes have no common cause; about us only
+clm-kaeq8sm8	-	Plan to return to data
+clm-6wnp44u7	-	Eleven own versions of three premises against data, a private list
+clm-qvb2wxgj	-	Loss of digits in Lanczos numbers from moments is well known in numerics
+clm-h9tu9q6v	research-by-one-person-with-ai	7 of 17 steps touched data; first count of a series
+clm-37vfpgpa	-	A reading of ours that failed its own test, of no use outside
+clm-g895ay8g	-	Summary and agenda in one
+clm-qczk28zj	-	Verdicts on a parallel list of clues
+clm-rwv6frxv	-	Repairs a reason in our own claim on level density
+clm-8bcjw2f3	research-by-one-person-with-ai	Contact with data fell to 3 of 21, the drift to easy proofs
+clm-dxap27tk	research-by-one-person-with-ai	Statements of meaning are corrected three times as often as statements of fact
+clm-za8wfhar	arrow-in-a-two-state-record,false-signals-found-by-invented-worlds	A detector that drops short events fakes the sign: a warning users need
+clm-bkz7rf5x	arrow-in-a-two-state-record	The sign needs a record of states, not of steps
+clm-7bba8rtp	arrow-in-a-two-state-record	Random misreading hides the sign but never makes it
+clm-dsfg75na	research-by-one-person-with-ai	Contact with data back to half, two readers compared
+clm-qwxgtmfq	research-by-one-person-with-ai	A new rule did not lower the rate of corrections
+clm-88zzz7jv	research-by-one-person-with-ai	Three closing sentences that said too much, example of a fault
+clm-c7893rpv	research-by-one-person-with-ai	Count for steps 166 to 184, few objects touched
+clm-7d2hymgk	research-by-one-person-with-ai	Twelve closing sentences too strong, eight would mislead
+clm-548ugfgj	research-by-one-person-with-ai	Eighteen own earlier results that were not named: memory as weak point
+clm-y2fwturz	research-by-one-person-with-ai	Two readers disagree on 12 against 6, how soft the measure is
+clm-wvtyvchs	research-by-one-person-with-ai	Only 4 to 6 of 15 planned verdicts stood; one cause for most failures
+clm-vnsxujwe	research-by-one-person-with-ai	45 sentences repaired after a rule had failed
+clm-k2dbqe8r	-	Names older own results that were missed
+clm-ka2dkp7z	research-by-one-person-with-ai	A trial with invented answers caught a wrong plan before the data
+clm-tj26ncwb	-	Seven repaired sentences, one more of the same kind
+clm-8k2rg3y4	dwarf-galaxies-outside-pull,false-signals-found-by-invented-worlds	The plan used a formula twice too strong; must be told there
+clm-qz8yp9az	-	Softer words for eight sentences, bookkeeping
+clm-xbjpqyws	research-by-one-person-with-ai	Last count: 7 to 14 of 21, nothing new about basic laws
+clm-hkyap4ny	research-by-one-person-with-ai	Invented data stop broken programs, readers find wrong ideas; the key sentence
+clm-27y57zhn	-	Word changes in five places only
+clm-374my7dm	starlight-moves-the-oxygen-pair	Search for the same fault, cutting by the measured value, in our other programs
+clm-vw3usmam	-	Two-qubit criterion in one fixed model; near to known tests of gravity-made links, source private
+clm-6ckx5n63	-	Taking away a calibrated background, conditional on the calibration
+clm-zmdvhb8k	-	Standard: no information to the surroundings means the step factorizes
+clm-6gcgg46y	-	One exchange model compared with a known threshold
+clm-h8kuqd4d	-	Known example that real quantum theory is not locally readable
+clm-aqa4atjp	-	Fault in an old draft
+clm-cn27rkss	-	The correction of three numbers in that draft
+clm-6yx3s939	-	Charge reference with tails; narrow and private
+clm-3jftee8v	-	Interval after sorting by a flag, elementary
+clm-hs3zqkcn	-	Same chances, other disturbance: textbook on instruments
+clm-deuhu4f4	-	Averaging over an unknown phase keeps charge differences only, known in reference-frame work
+clm-2kv8jmwe	-	Catalyst return, special theorem without a reader in sight
+clm-3vdcbhvw	-	Example in one invented qutrit model
+clm-m7egkukg	-	Cost of one reflection in the same invented setting
+clm-y3fdutwe	-	Delay from an audit in a diamond graph, model of our own
+clm-ushd9ag6	-	Short description of a ring by labels, plain
+clm-x4jq5b6m	-	Trace test inside that construction
+clm-tay8kpu3	-	Five inequalities for a special task, private
+clm-w9rrp8ch	-	Same remark as the ring with labels, in an assessment
+clm-9nf2mxkk	loop-sign-from-squared-readings	Hidden dimension needed for both signs, n minus 1 or n
+clm-qcrehaua	loop-sign-from-squared-readings	Exactly n minus 2 loads tell the signs apart, the title result
+clm-7tfdsb33	loop-sign-from-squared-readings	Limit: mirror-image complex rivals stay hidden
+clm-w4xr6jfh	loop-sign-from-squared-readings	A weak shortcut can fool the fixed test
+clm-evyqwa4w	loop-sign-from-squared-readings	Recovery with unknown shortcuts in 2n minus 4 settings
+clm-qd42zpje	loop-sign-from-squared-readings	Error exponent n for weak links
+clm-us2qud8k	a-fact-open-only-to-both-together	Sharp bound on joint overlap after a failed reset
+clm-qpxn3v3p	a-fact-open-only-to-both-together	The least failure, root 2 minus 1, and three levels
+clm-nvxgw7a7	a-fact-open-only-to-both-together	Rivals without links need half
+clm-tm7b99eb	a-fact-open-only-to-both-together	Equal score of messages in both directions
+clm-nm8msz3u	a-fact-open-only-to-both-together	Three message values reach the local ceiling of 93.5 percent
+clm-fq9bqkb7	a-fact-open-only-to-both-together	Control with free encoding
+clm-hazehabp	a-fact-open-only-to-both-together	All encodings at the threshold
+clm-yqz36rsj	a-fact-open-only-to-both-together	Ceiling for a wider class at each dimension
+clm-wvwv69nb	a-fact-open-only-to-both-together	Local error falls with the number of levels: hiding does not last
+clm-ws7k74wn	a-fact-open-only-to-both-together	Bound for each message, a lemma
+clm-nr6qz749	a-fact-open-only-to-both-together	Exact size of the message alphabet for small error
+clm-fyyj5wm8	a-fact-open-only-to-both-together	Talking back and forth does not help much
+clm-jf3butbz	loop-sign-from-squared-readings	One random chain is enough for a fixed network
+clm-2mxug89y	loop-sign-from-squared-readings	A list of settings that serves all networks
+clm-j4zg3fah	loop-sign-from-squared-readings	What feedback buys
+clm-qtk7vqwc	loop-sign-from-squared-readings	Exact rule when shifted loops look alike
+clm-722u6aws	loop-sign-from-squared-readings	Each known chain can be fooled
+clm-hhmwbv8m	loop-sign-from-squared-readings	Lower number of settings, quadratic
+clm-m945anay	loop-sign-from-squared-readings	A whole curve can hide the sign
+clm-bmwd2g93	loop-sign-from-squared-readings	The two small exceptions
+clm-ktg5zstc	loop-sign-from-squared-readings	A visible mode aligns the signs
+clm-defjjfrd	loop-sign-from-squared-readings	Random ratios succeed almost surely
+clm-x6v3aur4	-	Routing of four loops on eight sites; a puzzle of our own making
+clm-jwrvese4	-	Test words for the same puzzle
+clm-ufg37fwd	-	Error 2/25 in that puzzle; exact but nobody asked
+clm-fhjewmha	real-quantum-shared-reference	How far block audits limit a hidden shared phase
+clm-qu5r3cwp	real-quantum-shared-reference	Cheaper audit with pairs
+clm-fztmqbnk	real-quantum-shared-reference	Link from the audit to source dependence
+clm-srwgu9nj	real-quantum-shared-reference	One full test bounds the distance to independent sources
+clm-6gre2bch	real-quantum-shared-reference	Perfect partial tests may still miss it by one half
+clm-mqtpckbc	real-quantum-shared-reference	What published numbers would ask for
+clm-hzpmmr5g	-	Predicted score for a gate built of our old directions
+clm-3et57x44	-	Known: classical messengers cannot make links
+clm-w9r7e7nj	-	Exact direct-path rival; a known loophole in such tests
+clm-wvszrchw	-	Isolation needed per attempt, follows from the fidelity bound
+clm-wvjwvdga	-	One published gate put into that formula
+clm-6wu3euzz	-	A control that can mislead; special to one design that nobody plans
+clm-f3s9g5qm	real-quantum-shared-reference	An ordinary warm magnet can hold the hidden reference
+clm-jh7f3r6j	real-quantum-shared-reference	Exact distance for blocks of a chain
+clm-a3wt5qz3	real-quantum-shared-reference	In two dimensions the reference becomes nearly perfect
+clm-tahta8pr	real-quantum-shared-reference	How size and time tell the two ways apart
+clm-yjqmd3q9	real-quantum-shared-reference	Timing table of one experiment leaves an earlier common past
+clm-6fyhywdd	real-quantum-shared-reference	A joint herald makes the missing reference with chance one half
+clm-ubgbeq7s	real-quantum-shared-reference	A calibrated herald gives a number without a phase model
+clm-afz3uuvd	real-quantum-loss-threshold	Coincidences alone prove nothing; all attempts must count
+clm-6e3ndaj4	real-quantum-shared-reference	A simple benchmark leaves the way out open by 2000 times
+clm-5p7gxunj	real-quantum-shared-reference	Weighted distance that repairs the benchmark
+clm-b7szshk3	real-quantum-shared-reference	First number for the published station, corrected next day
+clm-cxfmku3y	real-quantum-shared-reference	Who had the exact rule first
+clm-8kajkv8d	real-quantum-shared-reference	Independent calibration cannot close the way out below one half
+clm-thgkqs6f	real-quantum-shared-reference	What a shared-laser calibration adds
+clm-zgpmz3ka	real-quantum-shared-reference	After both the way out is closed within one class
+clm-95wex7sh	real-quantum-shared-reference	One laser against two lasers as a test; its claim was corrected
+clm-dzqbh2ye	real-quantum-shared-reference	Exact rule: norm at most one half
+clm-sedj73nd	real-quantum-shared-reference	Calibration error needed to refute the class
+clm-9w5hct4y	real-quantum-shared-reference	Station efficiency above 0.71 per photon does it
+clm-e5mxssf2	real-quantum-loss-threshold	The inequality between score, acceptance and dependence
+clm-uhpjbew9	real-quantum-loss-threshold	The exact trade-off, eta squared at most one half plus D
+clm-ernj8d68	real-quantum-loss-threshold	How much dependence measured scores imply
+clm-9q4efwhr	real-quantum-loss-threshold	Shared lasers as open point for networks of atoms
+clm-7juzxxmr	-	Lemma for a count of labels in a model of an old programme
+clm-kwxptysc	-	Exact least number 4 by solver; the model has no users
+clm-a4599g4e	-	Two steps save nothing, in the same private model
+clm-f7ttkfrq	-	Real phases cost one label more there
+clm-epp5b5py	-	Guess about larger cases of it
+clm-eehfpgrz	-	One extra real bit restores all; expected from known simulations
+clm-ns9e34z3	-	Explains the gap by the known simulation of McKague and others
+clm-bz62s7n6	real-quantum-with-memory	The loading round and its chance one half
+clm-5jakydgh	real-quantum-with-memory	When counting trial by trial is allowed
+clm-2n3ay7yf	real-quantum-with-memory	One half is the best a faker can do
+clm-7ef6zgtd	real-quantum-with-memory	The same for imperfect devices
+clm-txz4zetw	-	A real antisymmetric reading is zero for independent sources, two lines
+clm-r5mcddbq	classical-hider-needs-more-room	A quantum part uses the same room twice
+clm-z4qrmqfw	classical-hider-needs-more-room	What is truly secret obeys one limit
+clm-ajwmnrfj	classical-hider-needs-more-room	A test for not classical and its loophole
+clm-x8vupy3m	ordinary-reality-keeps-a-note	One-rule limit for any size, five directions
+clm-b3jx6ymj	ordinary-reality-keeps-a-note	The 53 million questions to one ion against that limit
+clm-ahruadjp	ordinary-reality-keeps-a-note	What a test with one spin needs
+clm-2bkwaa8n	ordinary-reality-keeps-a-note	Why an arrow of time alone does not help
+clm-8rq5u8mp	ordinary-reality-keeps-a-note	The least note in numbers for each set of axes
+clm-v7nzd2fq	ordinary-reality-keeps-a-note	At least 0.0069 nats behind the ion, the measured result
+clm-gd7ebjvw	ordinary-reality-keeps-a-note	The reading, with a factor that was corrected
+clm-ctwamesp	ordinary-reality-keeps-a-note	The whole memory, 1.209 bits; known from an older preprint
+clm-fax993s8	-	Extra clause for one of our sentences
+clm-q7rbuwcm	what-a-plot-behind-bell-tests-must-know	The formula for the least knowledge of both questions
+clm-8nk5m3wy	ordinary-reality-keeps-a-note	Corrected factor between one note and two
+clm-h4yg8wrb	what-a-plot-behind-bell-tests-must-know	Bits demanded by five published tests: 1.4 to 178
+clm-mkm5h8km	copies-do-not-make-facts-final	Rule for what can be undone; standard theory
+clm-hf789bd9	copies-do-not-make-facts-final	A chip with ten holders: weak test, nothing seen
+clm-td5uzca5	copies-do-not-make-facts-final	At most 0.64 percent loss per copy from a 100-part state
+clm-bfsd2cvf	copies-do-not-make-facts-final	The reading: final is relative to who lacks a copy
+clm-ehbwzue9	quantum-rules-each-with-a-number	Room for a fourth shared property, one pair of circuits
+clm-4zc8zrh9	what-a-plot-behind-bell-tests-must-know	20,403 events: early signal knows nothing of later settings
+clm-m3gdwj56	what-a-plot-behind-bell-tests-must-know	What such a state must know and how little the signal can hold
+clm-ce6wzwez	what-a-plot-behind-bell-tests-must-know	Other stored values show no trace either
+clm-dr3sb8as	what-a-plot-behind-bell-tests-must-know	Why a zero cannot refute it, the honest limit
+clm-gsxabzn3	a-hidden-driver-pays-or-keeps-a-diary	First example of a two-way coupling that nobody sees; seed of that card
+clm-n6v9c3se	a-hidden-driver-pays-or-keeps-a-diary	Older weaker price for the classical case
+clm-nuymqmyq	-	Tests that tell two group actions apart; own puzzle without users
+clm-7x494utz	-	One memory bit makes the first comparison, detail of that puzzle
+clm-ezzxth7u	-	Reset parts may keep history jointly, two-bit example known from secret sharing
+clm-2qpwr93j	-	A clock turns a changing rule into a fixed one, textbook
+clm-gjarggk7	-	Separate summaries need more letters, narrow and private
+clm-vnpjgea9	-	Records in the surroundings give loss of links, standard
+clm-k26z6aa6	-	Two arrows alike with different protection, a remark
+clm-q7kshdxa	-	What returns cannot grow for ever, plain
+clm-qqujc43z	-	Counting argument on what can be kept
+clm-shn2cnw6	-	Small reset error means small links left, standard bound
+clm-pt7vmg5d	arrow-in-a-two-state-record	Early form of the statement that even readings never show an arrow
+clm-wscfvb89	-	Bits to make one chosen pair of words
+clm-vuc566du	-	Keeps an argument alive after a correction, about an old text only
+clm-pg8zczaz	-	Withdrawn bound
+clm-8xrhdtue	-	Repair of that bound for one layer
+clm-4at8vdh9	yes-or-no-comparisons-force-a-projective-plane	Two objects in hand never suffice, three do: the storage part of that paper
+clm-9gjkpwsr	yes-or-no-comparisons-force-a-projective-plane	A finite rival with 27 labels passes every test with four uses, a good example there
+clm-pes69346	yes-or-no-comparisons-force-a-projective-plane	A fourth object or fifth use exposes that rival
+clm-z98pws86	-	Reusing hidden values changes the cost, assessment without a number
+clm-hkuq5ef6	-	Depth d in the same private comparison puzzle
+clm-med396me	-	Its sharp cost with a cap
+clm-9nf53w79	-	Order 2 to the d without the cap; neat, but the pair of groups has no known use
+clm-f2yc89eh	-	Lemma on evidence from adaptive queries for that pair
+clm-f2h8849w	-	A fixed list that certifies one site there
+clm-4v8eetxv	-	Threshold with a square root of d; the best of that group, still nobody asked
+clm-c8vv4dvu	-	22/30 against 20/30 in one small case
+clm-npxc5qps	a-hidden-driver-pays-or-keeps-a-diary	Undoable motion cannot hide a coupling behind a mixed hidden part
+clm-gwcuyjrk	a-hidden-driver-pays-or-keeps-a-diary	Balance forbids hiding in the quantum case
+clm-2apu5a6m	a-hidden-driver-pays-or-keeps-a-diary	First price at every time, later improved
+clm-upcacjnf	a-hidden-driver-pays-or-keeps-a-diary	The arrow itself is out of sight
+clm-sny7mjpa	which-moment-is-now-from-a-record	What energy and state leave open; core due to others
+clm-p67nsjcq	which-moment-is-now-from-a-record	Rank formula; its reading was corrected
+clm-kfaekcyz	which-moment-is-now-from-a-record	An unlinked start is alone nearby
+clm-whe2n8u3	which-moment-is-now-from-a-record	The reading, partly corrected
+clm-zkx7wzn6	-	Sum rule of information for pure states, textbook
+clm-w497ezz2	-	Chains mix slower than all-to-all rules, well known
+clm-tdgkvjdw	-	Review text whose key sentence was corrected
+clm-7r3g5uaz	-	A likeness of two halves that was corrected
+clm-fj774rh2	-	A conserved charge keeps one bit readable; two lines of proof
+clm-gnxfqppk	-	Repair for our own sentence on cheap reading
+clm-jy54jw86	-	Seen in ten draws after the look, slow transport is well studied
+clm-45py4euk	-	Reading of the same small runs
+clm-mn5rtru6	which-moment-is-now-from-a-record	A second unlinked start with history backwards
+clm-g55tkzsa	which-moment-is-now-from-a-record	One place fixes an unlinked now, faintly
+clm-tth92bww	a-hidden-driver-pays-or-keeps-a-diary	No rate for that arrow; bound holds with spins turned
+clm-jr8hsy7u	even-samples-never-rule-out-a-machine	Every positive chain is matched at any finite number of even looks
+clm-y6dptkz8	which-moment-is-now-from-a-record	The rank rule of the record, main result
+clm-ukduj2ab	which-moment-is-now-from-a-record	Orderly records show it at all sizes tried
+clm-cwmbx35k	which-moment-is-now-from-a-record	Correction that half the world is needed only when scrambled
+clm-wtw62skg	a-hidden-driver-pays-or-keeps-a-diary	The price is the visible arrow plus the leaked information
+clm-fdxearcu	a-hidden-driver-pays-or-keeps-a-diary	Rare influence has a rare price
+clm-6ayn5mjd	a-hidden-driver-pays-or-keeps-a-diary	Reading that the diary example corrected
+clm-6nrxydpd	which-moment-is-now-from-a-record	The rule on chains, rings and grids
+clm-y8t9yq4y	which-moment-is-now-from-a-record	Far nows do not close in, up to eight places
+clm-2xn3xgkr	which-moment-is-now-from-a-record	A weak link lets the far half go
+clm-7auny64h	which-moment-is-now-from-a-record	Strong disorder gives the far part its own now
+clm-hfjnvvn9	which-moment-is-now-from-a-record	An exact case with interaction
+clm-cj2snbay	which-moment-is-now-from-a-record	Conserved spin does not do it
+clm-33ncwtrh	which-moment-is-now-from-a-record	A common now needs mixing, final reading
+clm-5gs9xt3v	a-hidden-driver-pays-or-keeps-a-diary	Followed step by step the price adds up
+clm-pfvcqbwy	a-hidden-driver-pays-or-keeps-a-diary	Seen at two ends it stays bounded with noise
+clm-femzu8bn	a-hidden-driver-pays-or-keeps-a-diary	Reading corrected in U-0136
+clm-q2pd2fj3	even-samples-never-rule-out-a-machine	A machine of 96 states for one walk, by computer proof
+clm-gueep54n	even-samples-never-rule-out-a-machine	Without memory no look time works
+clm-xhgzr4yn	even-samples-never-rule-out-a-machine	At least 35 states for each step
+clm-rjc7n67s	a-hidden-driver-pays-or-keeps-a-diary	A finite arrow from the ends levels off
+clm-tja9nu7e	a-hidden-driver-pays-or-keeps-a-diary	One hidden bit may show an arrow of any size
+clm-znkv675y	a-hidden-driver-pays-or-keeps-a-diary	Repair of the reading, itself limited later
+clm-gbtc6a3b	a-hidden-driver-pays-or-keeps-a-diary	A quantum arrow that never levels off
+clm-dxce6c4p	a-hidden-driver-pays-or-keeps-a-diary	Measured step by step it goes away
+clm-wyasw3sv	a-hidden-driver-pays-or-keeps-a-diary	Last word on what the ends can show
+clm-hsbshch3	a-hidden-driver-pays-or-keeps-a-diary	The general inequality without independence, the best form
+clm-hzey82sp	arrow-in-a-two-state-record	In balance an influence shows as memory: basis of the test
+clm-qc7m6esb	a-hidden-driver-pays-or-keeps-a-diary	The way out, a hidden part with a diary
+clm-3mcrjhkz	arrow-in-a-two-state-record	A bracket for hidden information from the visible record alone
+clm-h6k5b3ja	arrow-in-a-two-state-record	The bracket on a real channel molecule: 12 to 59 percent
+clm-ecgzde58	arrow-in-a-two-state-record	What the upper number does and does not cover
+clm-46jt5e64	a-hidden-driver-pays-or-keeps-a-diary	Quantum hidden parts break the classical price
+clm-39dm835e	a-hidden-driver-pays-or-keeps-a-diary	What replaces it, by an inequality of Lieb
+clm-t3afaznf	perfect-chance-with-a-hidden-cause	One spin decides each step behind a perfect coin
+clm-wn7zn7x4	perfect-chance-with-a-hidden-cause	The spin needs no fuel if contacts come at set times
+clm-gkdp6pej	perfect-chance-with-a-hidden-cause	In weak contact who sees every jump sees the influence
+clm-32xryusw	perfect-chance-with-a-hidden-cause	A model that runs alone hides only partly
+clm-2su3tcx9	a-hidden-driver-pays-or-keeps-a-diary	A floor for the quantum price
+clm-3k6ja6uc	perfect-chance-with-a-hidden-cause	The warm gas: every flip fixed, record purely random, main result
+clm-szxuu2eq	perfect-chance-with-a-hidden-cause	Hiding for long costs size, heading corrected
+clm-3r59u4yk	perfect-chance-with-a-hidden-cause	Smallest hiders: three classical states or one spin
+clm-g5qf5d7v	perfect-chance-with-a-hidden-cause	What must be endless and what not
+clm-b6na67jf	arrow-in-a-two-state-record	A fuelled motor shows the sign, 15 spreads
+clm-rm9j4wmr	arrow-in-a-two-state-record	31 channel records do not
+clm-akbngqpr	arrow-in-a-two-state-record	Two slow records agree with a one-way ring
+clm-w2aa8zw8	perfect-chance-with-a-hidden-cause	A gas can follow each mirror-balanced classical law
+clm-eavghqcv	perfect-chance-with-a-hidden-cause	One spin and a gas
+clm-6zayumyj	perfect-chance-with-a-hidden-cause	The classical hider keeps a secret, the spin does not
+clm-8yu74345	perfect-chance-with-a-hidden-cause	How exact the model must be
+clm-ymvqdxzj	arrow-in-a-two-state-record	A push can decide where watching cannot: hair bundle of the ear
+clm-a8mcdktf	arrow-in-a-two-state-record	What misreading means for the motor and the channels
+clm-k2adj2bf	the-least-heat-of-a-gentle-hidden-driver	A price per event that does not vanish
+clm-wf7ubru3	the-least-heat-of-a-gentle-hidden-driver	Exact price for one bit and a machine that pays it
+clm-a93fjsrv	the-least-heat-of-a-gentle-hidden-driver	A turning influence gets dearer
+clm-9pvxypg4	the-least-heat-of-a-gentle-hidden-driver	Heat equals the hidden arrow; stopping the drive shows the hider
+clm-a7d58w3a	the-least-heat-of-a-gentle-hidden-driver	Whoever steers pays at least the information, any strength
+clm-nm4yv2rd	the-least-heat-of-a-gentle-hidden-driver	More hidden states are cheaper than a bit
+clm-g35h7jkk	the-least-heat-of-a-gentle-hidden-driver	Cost like one over the strength
+clm-sj66zvay	the-least-heat-of-a-gentle-hidden-driver	No published machine is tight enough
+clm-f4c76gb9	the-least-heat-of-a-gentle-hidden-driver	Gentle hiders of the turning kind are rare
+clm-8n689hc3	arrow-in-a-circuit-record	Rest and balance: a record reads the same backwards
+clm-yfse3upd	arrow-in-a-circuit-record	A known rule fails for single records of this circuit
+clm-pnyw5yrw	arrow-in-a-circuit-record	A small arrow stays, at stays of one look
+clm-ue63838s	arrow-in-a-circuit-record	A guess on heat that was corrected
+clm-b2yhy5r9	arrow-in-a-two-state-record	Beside two hidden states the arrow is one number
+clm-7s9sqd2y	arrow-in-a-circuit-record	The sign does not show where the heat goes
+clm-bgghce3k	arrow-in-a-two-state-record	Perfect blind spot: heat flows and no record shows it
+clm-b7e9gz7p	arrow-in-a-circuit-record	One shape; its memory time was corrected
+clm-5c6wm4td	arrow-in-a-circuit-record	Rare spells of dense jumps
+clm-4ewxhj4u	arrow-in-a-circuit-record	The spells are not the reason
+clm-r7c44gr7	arrow-in-a-circuit-record	Portrait of the strongest spells
+clm-a9fyfrg9	arrow-in-a-circuit-record	A quarter comes from the reading rule, the lesson for others
+clm-d5pb96wu	arrow-in-a-circuit-record	A rare third place in the raw signal
+clm-prddwtea	arrow-in-a-circuit-record	Much of the arrow sits near it
+clm-vfgqq3y5	copies-do-not-make-facts-final	Half of what was known must leave; standard method
+clm-r2thzhvt	copies-do-not-make-facts-final	One of four ions gone and 0.80 comes back
+clm-merkceba	copies-do-not-make-facts-final	Why facts around us are final, a reading
+clm-akacyajf	arrow-in-a-circuit-record	Planned test: the arrow needs the visits, main result
+clm-d8wex9m6	arrow-in-a-circuit-record	Very likely the third level
+clm-mnrkrjz9	arrow-in-a-circuit-record	Before and after a visit differ for 0.2 milliseconds
+clm-hq74q2yu	arrow-in-a-circuit-record	Correction: the memory time is not measured
+clm-98p8ccgy	asked-twice-is-a-pair-in-a-mirror	Rows of gentle looks read alike both ways
+clm-hkyz68vy	gentle-looks-are-free-in-round-worlds	Disturbance goes as s or as s squared, nothing between
+clm-yasqshsn	gentle-looks-are-free-in-round-worlds	Watching without a break needs free looks
+clm-tdpn2dv2	gentle-looks-are-free-in-round-worlds	No loss above 0.01 of the strength in one device
+clm-84q9j6zj	gentle-looks-are-free-in-round-worlds	When a record that was read can be undone
+clm-65mk339g	-	Reads one preprint again with one formula; the authors claim no more
+clm-db5bjcn5	-	What an idea about stretched particles would need, no result
+clm-wtztfznu	-	Poincare's return in other words, says so itself
+clm-bvt5h8bc	-	Corollary of it
+clm-vtmz5pgp	-	Simple counting for undoable rules; a nice exercise, known in kind
+clm-gyzcmshd	-	Reading of the three
+clm-jud2h4kn	gentle-looks-are-free-in-round-worlds	How a decay gives the price of a look
+clm-n37vmy89	gentle-looks-are-free-in-round-worlds	One nucleus in diamond: at most 0.25
+clm-ayfgedm3	gentle-looks-are-free-in-round-worlds	A second experiment gives no limit, to be told
+snow:the-measured-value-lies-between-worst-and-best-spot	a-sheet-between-its-worst-and-best-spot	Heart of that card: four rim contacts on an uneven sheet
+snow:many-contacts-on-a-sheet-obey-one-law	many-contacts-on-a-sheet-obey-one-law	The sign law for n contacts, its own card for mathematicians
+snow:uneven-hall-resistance-fools-the-averaged-value	a-sheet-between-its-worst-and-best-spot	The limit of the first result when a magnetic field is on; belongs in the same text
+snow:no-arrow-needs-balance-or-equal-products	arrow-in-a-two-state-record	Says exactly when a hidden switch leaves no arrow; closes the gap in that card
+snow:one-meteor-listed-several-times	one-meteor-listed-several-times,false-signals-found-by-invented-worlds	A clear fault in a public meteor list, with consequences for a published search
+snow:sizes-with-differences-allow-two-signs	signs-that-add-to-nothing-need-wide-sums,plain-questions-with-exact-answers	First part of the small sign theorem
+snow:three-signs-need-sums-that-are-wide-open	signs-that-add-to-nothing-need-wide-sums	The sharp middle part
+snow:with-odds-three-signs-cannot-all-cancel	signs-that-add-to-nothing-need-wide-sums	The version with odds in place of yes and no
+snow:two-state-parts-always-allow-a-purest-whole	-	Short corollary of the known polygon inequalities and of majorization; too small to stand alone
+line:S-0001	-	Which old results rest on a hidden premise: a sorting job for ourselves
+line:S-0002	-	The purest whole of given parts: only the two-state corollary came out, see that finding
+line:S-0003	signs-that-add-to-nothing-need-wide-sums	First record of the sign question
+line:S-0004	signs-that-add-to-nothing-need-wide-sums	Search in print and the hypergroup neighbours
+line:S-0005	-	Stopped at the gate, print already had it
+line:S-0006	a-sheet-between-its-worst-and-best-spot	Proof of the bound for four contacts
+line:S-0007	-	No result that would hold a text
+line:S-0008	signs-that-add-to-nothing-need-wide-sums	The case with odds
+line:S-0009	many-contacts-on-a-sheet-obey-one-law	Proof of the law for n contacts
+line:S-0010	research-by-one-person-with-ai	Stopped at the gate; counts only as an example of a gate that works
+line:S-0011	arrow-in-a-two-state-record	Which hidden switches leave no arrow
+line:S-0012	arrow-in-a-two-state-record	The arrow can be as small as one likes though energy flows
+line:S-0013	research-by-one-person-with-ai	Stopped before any work; material for the count of stopped questions
+line:S-0014	research-by-one-person-with-ai	Stopped before any work; material for the count of stopped questions there too
+line:S-0015	a-sheet-between-its-worst-and-best-spot	Package with a written text and programs, the text exists
+line:S-0016	a-sheet-between-its-worst-and-best-spot	Search in print for the sheet, and what stayed closed
+line:S-0017	-	Guessing index for blinded trials: an exact zero line, but about eight trials to use it on
+line:S-0018	-	Four sectors of an old model: in print since 2005
+line:S-0019	a-silent-step-leaves-complex-numbers	Weakens two of its sentences about steps that can be undone
+line:S-0020	research-by-one-person-with-ai	Audit of 65 core pages by two readers and a judge: the best numbers of that paper
+line:S-0021	copies-do-not-make-facts-final	The product rule needs copies made apart from each other
+line:S-0022	gaia-hides-light-bending	Radio pass at the Sun once more: ranges above one astronomical unit can hide too
+line:S-0023	research-by-one-person-with-ai	Another question stopped at the gate, with its reason
+line:S-0024	pulsar-clock-directions	Speed against which frame: a caution for every bound of this sort
+line:S-0025	radio-dipole-leftover	Four surveys share sources, so the leftover shrinks to about two spreads
+line:S-0026	constants-cannot-lean-across-the-sky	The caps hold only if the field couples equally strongly everywhere
+line:S-0027	research-by-one-person-with-ai	46 corrected pages were not marked: an honest number about upkeep
+line:S-0028	real-quantum-loss-threshold,real-quantum-with-memory	What the threshold asks of trapped ions
+line:S-0029	research-by-one-person-with-ai	Stopped question, one more line in the table of stops
+line:S-0030	supernova-shallow-against-deep	Ageing of the stars against the ruler: does not explain the split
+line:S-0031	research-by-one-person-with-ai	A reading test that was stopped early; must be told in the paper
+line:S-0032	research-by-one-person-with-ai,arrow-in-a-two-state-record	Own eight findings read again: four needed a word
+line:S-0033	arrow-in-a-two-state-record	A folding protein as a possible case; the arrow can hide in a jump with two ways
+line:S-0034	-	Factor of two in the map lengths of one published table: worth a letter to the journal, no paper
+line:S-0035	research-by-one-person-with-ai	Planted faults: seven of eight found by both readers
+line:S-0036	a-missing-grain-found-from-the-others	Giving way as a sign of a body, an objection to that card
+line:S-0037	a-missing-grain-found-from-the-others	No film of the nine alone proves a tenth body
+line:S-0038	research-by-one-person-with-ai	Second round of reading, numbers for the same paper
+line:S-0039	real-quantum-loss-threshold	The bound proved again without looking at the first proof
+line:S-0040	self-dual-cones-with-gentle-filters-are-symmetric	Second proof on another road
+line:S-0041	self-dual-cones-with-gentle-filters-are-symmetric	The note is written, a referee inside found no gap
+line:S-0042	real-quantum-loss-threshold	Search for a better real model
+line:S-0043	pulsar-clock-directions	The mass factor on the pulsar pages checked, it stands
+line:S-0044	real-quantum-loss-threshold	The exact line proved with a certificate and two checkers
+line:S-0045	real-quantum-loss-threshold	Half a page by hand, and a real model that reaches the published bound
+line:S-0046	real-quantum-loss-threshold	Draft note tested on a cold reader
+line:S-0047	real-quantum-loss-threshold,real-quantum-with-memory	A station that tells only some of the four results
+line:S-0048	arrow-in-a-two-state-record	The sign of the arrow gives the direction of heat only for one hidden part
+line:S-0049	real-quantum-loss-threshold	The same station, second half
+line:S-0050	two-demands-give-the-quantum-list	One demand more has to be said aloud; half of the geometry is in a print of December 2026
+line:S-0051	one-meteor-listed-several-times	Whether pebbles break up in the last days before the Earth: stopped before any data, but it led to the look at doubled entries
+line:S-0052	one-meteor-listed-several-times	The locked plan, the count of doubled entries and the verdict "cannot tell"
+line:S-0053	-	Still running on the day of this list, not judged; ask again when its record is closed
+clm-syayvzsu	light-and-matter-from-one-lattice	Limits on worlds with a favoured frame, mostly gathered from others; background
+clm-x2ms3jw6	-	Collects known limits on causal sets
+clm-7vzk58zy	-	Says only that such models are weakly limited, from abstracts
+clm-c7gryw4d	what-all-share-cannot-be-seen	A tick common to all is invisible, known from time without a clock; piece of the same dropped review
+clm-ctjk7sgy	light-and-matter-from-one-lattice	A rule with finite reach always carries a favoured frame, short clean proof
+clm-kdh835ns	light-and-matter-from-one-lattice	Counts of allowed terms on two kinds of lattice
+clm-tw5zhaub	light-and-matter-from-one-lattice	What a rescue by supersymmetry would cost
+clm-sege26ed	-	A theorem of Kato, Sakamoto and So used once, plus a marked guess
+clm-6gpbwxz6	light-and-matter-from-one-lattice	Table of ways out, fit for a discussion section
+clm-x67hxsyh	law-from-energy-levels-alone	Exact rank count: when a rule with pairs only is rare
+clm-ujku4tb5	law-from-energy-levels-alone	Levels fix the net only if exactly equal; its reading was corrected
+clm-5gpg73em	-	Dimension from one wave, done by its authors; only a range remark is ours
+clm-qx6gt9kw	-	Map of opinions about a world without space, credit repaired later
+clm-7bx3fagq	-	Reading of three records
+clm-ynk5rw6z	law-from-energy-levels-alone	Random levels are matched by pair rules up to ten places
+clm-j3z4tnf2	law-from-energy-levels-alone	The errors come from the search, not from nature
+clm-97taffqz	law-from-energy-levels-alone	Very different nets match levels to 0.008 spacings: the title result
+clm-exe9vg2q	law-from-energy-levels-alone	What this means for why things are local, one point corrected
+clm-mkch4zbw	law-from-energy-levels-alone	Where the answer is unique it is worst to compute
+clm-x7a8nyfj	law-from-energy-levels-alone	The method cannot tell random from orderly levels
+clm-28vq7ef8	-	Comment on one paper of 2014 whose authors already concede the main point
+clm-tqe3ctee	-	Two inputs that say the same as their result
+clm-ap8c9hms	-	Finds a gap in an example of that paper, too small alone
+clm-mfqmg5ae	-	Status of our list of roots after that comment
+clm-yy4vyvay	light-and-matter-from-one-lattice	Light made by one kind of matter gets its speed only up to one over a logarithm
+clm-s5ce7tdu	light-and-matter-from-one-lattice	The mismatch is 20 orders too large, the title result
+clm-cg2snm83	light-and-matter-from-one-lattice	The sum that must vanish for a rescue
+clm-nkkmtjyw	light-and-matter-from-one-lattice	With paired partners the leftover is a closed integral, not zero
+clm-jxqwzgv3	light-and-matter-from-one-lattice	Pairing works only at a tuned value
+clm-xr2arz78	law-from-energy-levels-alone	Exact condition for a false stop of the search
+clm-7mbvuzmq	law-from-energy-levels-alone	The old count does not decide, a correction
+clm-ux8vufru	law-from-energy-levels-alone	Two numbers that foretell success, a guess from 28 families
+clm-ackj7p7e	law-from-energy-levels-alone	Success of the search says nothing about being local
+clm-54b94a5h	law-from-energy-levels-alone	One more search without verdict
+clm-ewgq8wbx	one-known-place-fixes-the-rest	Local is a statement about a whole seen from a part, the thought behind it
+clm-hqn7mkuy	dimension-from-signal-times	With a ruler the dimension is easy, a contrast there
+clm-bphjj664	dimension-from-signal-times,plain-questions-with-exact-answers	D plus 2 places fix dimension, power and shape: the theorem
+clm-52cefsnq	dimension-from-signal-times	D plus 1 are not enough
+clm-d89cwuct	dimension-from-signal-times	Errors of three percent are bearable, by computer
+clm-shp925dj	dimension-from-signal-times	Corrects older sentences: no second process needed
+clm-582v34db	one-known-place-fixes-the-rest	No second shape with rich links, the completed proof
+clm-pdk5jxdy	one-known-place-fixes-the-rest	The turn that hides a link when places have one property
+clm-4dumyunb	one-known-place-fixes-the-rest	How common second shapes are at four places
+clm-mmbk8kpp	one-known-place-fixes-the-rest	Equal links hide the shape, a line looks like a ring
+clm-bebpyxbs	one-known-place-fixes-the-rest	What this says about who touches whom
+clm-vue72d89	one-known-place-fixes-the-rest	All hidden shapes come from one kind of turn
+clm-96dspp9k	one-known-place-fixes-the-rest	How many places must be known; close to known work on infection rules
+clm-r43aa5e6	one-known-place-fixes-the-rest	The rest of the world shifted in time costs only at the border
+clm-8ezkjz9s	one-known-place-fixes-the-rest	One far place shifted in time
+clm-c8kxpduy	-	A guess on the softest error that failed
+clm-zrgasm7w	-	A reading: no reason found why three dimensions fix a now
+clm-f46rdabf	-	Likeness as shared ancestry is standard in kinship theory
+clm-evwnyd9t	-	Meeting of random walks decides, a known fact in new clothes
+clm-b4xxwnud	-	Counterexamples by others
+clm-nwdrfxv5	-	Result of Hong, Park and Choi, only retold
+clm-ghmaxsgb	-	First half is nearly a definition, second is one commutator
+clm-j6x2czkx	one-known-place-fixes-the-rest	Allowing one place more per link blurs everything
+clm-a84r2avx	one-known-place-fixes-the-rest	For links in threes two known places do it
+clm-sfcebw9r	one-known-place-fixes-the-rest	Weak threes are partly a way of writing: one in n
+clm-vcwddhmh	one-known-place-fixes-the-rest	One eye at the end of a line of threes is not enough
+clm-9wdsknnh	-	Reading of these small models, no new fact
+clm-vs39456e	one-known-place-fixes-the-rest	What twins hide, with a count
+clm-axnuecvm	one-known-place-fixes-the-rest	Nets of pairs hide nothing small
+clm-g7gashff	one-known-place-fixes-the-rest	Threes around the known place
+clm-7tnuqg7q	one-known-place-fixes-the-rest	From six places on the twin rule breaks
+clm-k9jfmn7t	one-known-place-fixes-the-rest	All nets of four and five places, checked twice
+clm-zxtxfadq	-	Known behaviour of shared real flags; forerunner of the network work
+clm-g3bnbg8f	-	A likeness of three formulas, no result that can be tested
+clm-98kzrykc	-	Bound for nearly pure balls, private and without a user
+clm-n9n2s6rs	real-quantum-loss-threshold	The faking model for a star of N sources
+clm-gm7mcakq	real-quantum-loss-threshold	Efficiency each star needs, falling to one half
+clm-t3rdcx53	real-quantum-shared-reference	A model that reads which device it meets passes both calibrations
+clm-4np4v7yf	real-quantum-shared-reference	So efficiency and not calibration is the test that counts
+clm-ddqnr7k6	real-quantum-loss-threshold	No published station was found above the bar
+clm-hasjk98x	real-quantum-loss-threshold	What detectors of today could reach
+clm-ahgnp3jg	real-quantum-loss-threshold	First bar 0.95, later replaced by the exact one
+clm-y8kt55rj	real-quantum-loss-threshold	Simple optics cannot do the test with one witness, numerical
+clm-eymznxxk	real-quantum-loss-threshold	Bar 0.904 from a better witness
+clm-jgyxguc6	real-quantum-loss-threshold	Interim window between two bars
+clm-shg9we23	real-quantum-shared-reference	Calibration precision needed with N sources
+clm-m5afc9vx	real-quantum-shared-reference	Two or three sources are the practical range
+clm-e38eahx4	real-quantum-loss-threshold	Simple optics reaches 12 where 14.7 is needed
+clm-quvmfnwu	real-quantum-loss-threshold	So a complete joint measurement is needed
+clm-up3w52xf	real-quantum-loss-threshold	Fits by real models stop at the exact bar, support for the proof
+clm-b27v4wn2	-	A guess that was restated two records later
+clm-wcxd5ffa	real-quantum-loss-threshold	A failed search for a witness, useful warning in the methods
+clm-34se6y4a	real-quantum-loss-threshold	Why failing to fit gives no linear witness
+clm-bjrrxt29	real-quantum-loss-threshold	Numerical sign of the two-term witness
+clm-hhdag5qn	real-quantum-loss-threshold	The guess of the exact line, by now proved in the research line
+clm-8mjvjz5n	real-quantum-loss-threshold	The proved inequality 7F at most 90P plus 18, the core
+clm-yw27zptm	real-quantum-loss-threshold	The exact bar 0.7071, the title result
+clm-gjb77af6	network-tests-and-quaternions	Quaternion networks are real networks with independent sources
+clm-vjprmwny	network-tests-and-quaternions	Quaternions reach the real bound and no more
+clm-rk25rmyr	real-quantum-loss-threshold	Loss at the end stations, best complex score
+clm-guxjh8wd	real-quantum-loss-threshold	Bars for both kinds of loss from proved bounds
+clm-vg5amuka	-	Summary of eight records, all of them on cards already
+clm-9sbpm8vx	real-quantum-loss-threshold	How far real models can fake end loss: to about 0.5
+clm-u8u2ucwt	real-quantum-loss-threshold	The open window for end stations
+clm-c6e978yk	network-tests-and-quaternions	A mixed theory of three number kinds is refuted too
+clm-2f8fjad8	network-tests-and-quaternions	Its extra bit is the faking model, same bar 0.7071
+clm-dyct5rkd	network-tests-and-quaternions	When such tests decide whether parts tell all
+clm-nswsnthw	network-tests-and-quaternions	Another reading of independence saves the theory; the honest limit
+clm-ffwwtkmb	network-tests-and-quaternions	Scope repaired after an error of ours
+clm-fjt5m9r6	real-quantum-loss-threshold	End stations from 0.82 with lost clicks counted, numerical
+clm-kz85uj2f	real-quantum-loss-threshold	General computer bounds miss the gap, a useful negative
+clm-5nepgvkp	real-quantum-loss-threshold	Window narrowed for end stations
+clm-kkm6mzs7	real-quantum-loss-threshold	Check list for an experiment, good last section
+clm-fwctautq	real-quantum-loss-threshold	Joint loss: one common bar of 0.885
+clm-37sqsqyw	real-quantum-loss-threshold	Rule for the design of a test
+clm-2bb69sah	real-quantum-loss-threshold	Bars for noise with the same witness
+clm-akgjbcsx	real-quantum-loss-threshold	Three published platforms against the bars
+clm-ragwh7gw	real-quantum-loss-threshold	The finer method gives nothing for plain noise
+clm-qb3fn26t	-	Clifford algebra bookkeeping; the claim cites it as known algebra
+clm-drsvqahr	subset-laws-and-pell-numbers	Dimensions 7, 26, 97 from the Pell equation, a pretty fact
+clm-kfpkvrzt	subset-laws-and-pell-numbers	No other rival in two families, by computer
+clm-r7ype8a3	subset-laws-and-pell-numbers	Link to a known class of algebras
+clm-kvur8yuq	-	Our own table of what physics leaves unexplained; choice of rows decides
+clm-r5ajyghc	real-quantum-with-memory	Number of trials a fixed rule needs
+clm-cpyapw2z	real-quantum-with-memory	Number of fresh blocks needed
+clm-p483dxcy	-	Extra cost of independence in a private model, exact but without users
+clm-md9pzwgr	-	Same model: dearer, never impossible
+clm-z3psn85t	-	A picture of the imaginary unit as shared reference, already held by others
+clm-xzvgks66	subset-laws-and-pell-numbers	Which algebras of triple systems were tried
+clm-p4mff84w	subset-laws-and-pell-numbers	No rival in them, thousands of tests
+clm-p9zmfkq4	subset-laws-and-pell-numbers	What stays open, among it 79 more systems
+clm-nkchz8ph	-	Frobenius and Schur's sign from 1906, says so itself
+clm-fdcy8cqj	subset-laws-and-pell-numbers	Planes hold only harmonics of degree three, six, nine
+clm-yju4mk5q	five-in-a-ring-inside-and-outside-quantum	The limit 0.5236 in all Jordan worlds
+clm-peb7ub52	five-in-a-ring-inside-and-outside-quantum	The pentagon world reaches 0.5528
+clm-sbmt3zsc	five-in-a-ring-inside-and-outside-quantum	Which property fixes the value
+clm-ea39dqu9	five-in-a-ring-inside-and-outside-quantum	An engine in the pentagon world; conflict known for polygons
+clm-8u2bzkrt	five-in-a-ring-inside-and-outside-quantum	Free sorting leaves only the disc among smooth plane worlds
+clm-3rvz5xuz	five-in-a-ring-inside-and-outside-quantum	Second law as reason, if sorting is free
+clm-8rrb5nm6	five-in-a-ring-inside-and-outside-quantum	The quantum value is no extreme
+clm-xb3qvvgp	five-in-a-ring-inside-and-outside-quantum	Which bends raise it, by computer only
+clm-snjbgm4e	five-in-a-ring-inside-and-outside-quantum	Sure tests without jumps give the ball
+clm-wmnrndsa	five-in-a-ring-inside-and-outside-quantum	The same with errors, a generous bound
+clm-2zhxy7vh	five-in-a-ring-inside-and-outside-quantum	What each property does in two levels
+clm-72hrdc45	self-dual-cones-with-gentle-filters-are-symmetric,two-demands-give-the-quantum-list	The theorem itself: gentle sure filters force the known list; strong enough to stand alone
+clm-4qkgm2sy	two-demands-give-the-quantum-list	Examples that both properties are needed
+clm-c35zxcy2	two-demands-give-the-quantum-list	What is explained and what is put in
+clm-bpbmnw5k	two-demands-give-the-quantum-list	Smooth faces make sureness needless from three levels on
+clm-kgwugnsx	two-demands-give-the-quantum-list	Small things are round because they belong to larger ones, a line to remember
+clm-kyufky3j	two-demands-give-the-quantum-list	Shorter end of the first proof
+clm-qrdzhz8m	two-demands-give-the-quantum-list	Two pure states never span more than two levels, other route
+clm-p7n4wr73	two-demands-give-the-quantum-list	What follows and need not be put in
+clm-7gz9qqd5	-	Restates the open question and adds an unrelated remark on ticks
+clm-8cwjt8we	two-demands-give-the-quantum-list	One common sum, the simplest wording
+clm-sqe2h8dg	a-silent-step-leaves-complex-numbers	One sure part leaves a copy: only real or complex
+clm-qwkqagac	a-silent-step-leaves-complex-numbers	Four sentences for quantum theory
+clm-kmm94wtp	a-silent-step-leaves-complex-numbers	Real worlds have no silent step
+clm-jx7gb7zv	a-silent-step-leaves-complex-numbers	One clock makes its partners complex
+clm-k4p7uq2v	a-silent-step-leaves-complex-numbers	What a real pair hides; standard algebra
+clm-24ewwq7j	a-silent-step-leaves-complex-numbers	A fourth sentence that one thing can show
+clm-yz4q22ph	a-silent-step-leaves-complex-numbers	Which kinds can be joined at all
+clm-cfrqfpc5	a-silent-step-leaves-complex-numbers	Neither condition can go, by examples
+clm-kbnqrq8x	a-silent-step-leaves-complex-numbers	Two clocks that join are both complex
+clm-vc8rudpj	two-demands-give-the-quantum-list	Three conditions are one; mostly known from Wilce
+clm-grtsfeu7	two-demands-give-the-quantum-list	Three conditions leave the list, second route
+clm-yryhnhfy	quantum-rules-each-with-a-number	Two orders in B mesons, weak
+clm-3qyumqbk	quantum-rules-each-with-a-number	Two orders on one circuit qubit, to 0.007
+clm-3q8z8usq	two-demands-give-the-quantum-list	A perfect twin and reading are enough
+clm-u5k3cwxf	how-good-a-twin-shows-the-shape	The exact formula with the distance from an ellipsoid
+clm-c9audx6d	how-good-a-twin-shows-the-shape	Any number of answers, weaker statement
+clm-48f4h6us	how-good-a-twin-shows-the-shape	Nearly perfect twins only near the list, no rate
+clm-usdry2bw	how-good-a-twin-shows-the-shape	How good real pairs of ions are, 0.0096 wrong
+clm-r28kwj94	the-measured-shape-of-a-three-path-photon	How a table was read out of a picture
+clm-4w6y54zq	the-measured-shape-of-a-three-path-photon	Both orders, undecided by plan
+clm-ps4b49wr	the-measured-shape-of-a-three-path-photon	Faulty plates give the same leftover
+clm-rg3ge7rj	the-measured-shape-of-a-three-path-photon	Two-level photon round within 0.11 percent
+clm-7w2wa6kf	the-measured-shape-of-a-three-path-photon	Both orders for two levels, decides nothing below 0.01
+clm-wug7rwb5	quantum-theory-does-not-bend	Four answers do not bend, three have one family
+clm-khsdz49k	quantum-theory-does-not-bend	Certainty forbids the last family
+clm-4gvdbpjj	quantum-theory-does-not-bend	The same to every order, without a radius
+clm-buweduzf	two-demands-give-the-quantum-list	Smooth version of the theorem
+clm-afg3t2eg	two-demands-give-the-quantum-list	What appears without one piece: eggs
+clm-pc9thp59	the-measured-shape-of-a-three-path-photon	States lie on the quantum surface within 0.7 percent, main result
+clm-jqmqm5uz	the-measured-shape-of-a-three-path-photon	No bend of 64 kinds; ties the data to the theorem
+clm-anwnyyfu	the-measured-shape-of-a-three-path-photon	The leftover goes away with the settings as found
+clm-6v35xrfv	two-demands-give-the-quantum-list	The complete list from two demands, the strongest form
+clm-9u6spukj	two-demands-give-the-quantum-list	Equal order gives exactly the Jordan worlds, new proof
+clm-pcq6jumr	two-demands-give-the-quantum-list	Nearly fulfilled demands, without a number
+clm-s862emys	a-silent-step-leaves-complex-numbers	Four sentences leave only complex quantum theory, main theorem
+clm-y2rt84xs	a-silent-step-leaves-complex-numbers	A quiet step for each question makes a ball
+clm-37wkxwug	a-silent-step-leaves-complex-numbers	A motion for each quantity; near to known work on energy
+clm-bx828p57	two-demands-give-the-quantum-list	Example that certain once does not give readable
+clm-2az3h9ey	two-demands-give-the-quantum-list	Largest prize decides, version with noise
+clm-yzntwwju	two-demands-give-the-quantum-list	Search in a stricter setting, nothing found
+clm-a2xn9nzt	a-silent-step-leaves-complex-numbers	Why reading of the pair is needed
+clm-gcrjmvxs	the-measured-shape-of-a-three-path-photon	Equal heights of all answers to 0.01, planned
+clm-zheqcecr	quantum-rules-each-with-a-number	Circuits: each sentence with its number, the core table
+clm-c335gkag	quantum-rules-each-with-a-number	Repeated steps drift, memory not excluded
+clm-86h5fwf5	quantum-rules-each-with-a-number	One name in several questions, settings off by 3 degrees
+clm-zt5f6tqk	one-twin-answer-limits-the-numbers	At most n squared numbers
+clm-qjmyp5km	one-twin-answer-limits-the-numbers	The inequality that shuts out round sums
+clm-kgrzv78r	one-twin-answer-limits-the-numbers	Nothing new with five numbers
+clm-k3ersygf	-	A planned test that was void because of the settings
+clm-jx8ujgzu	the-measured-shape-of-a-three-path-photon	Test for a tenth number undecided
+clm-gzhzqfvt	the-measured-shape-of-a-three-path-photon	A tenth pattern is at most 4 percent of the ninth
+clm-uv4w9qd3	the-measured-shape-of-a-three-path-photon	A pattern that repeats, and a plain fault that makes it
+clm-mp94n7ag	one-twin-answer-limits-the-numbers	Two exclusive twins leave only the complex case
+clm-fawtckws	one-twin-answer-limits-the-numbers	What that demand puts in
+clm-eguencdm	one-twin-answer-limits-the-numbers	Tables of signs hide the difference at four answers
+clm-vyb8xpe5	one-twin-answer-limits-the-numbers	Partial list for five and six numbers
+clm-xvyfy43n	two-demands-give-the-quantum-list	Leaving excluded answers alone gives the same list
+clm-ka5vegav	two-demands-give-the-quantum-list	Same as a known postulate of Pfister and Wehner under equal order
+clm-x5v7x9fs	quantum-rules-each-with-a-number	Circuit: one link wiped out, the other left
+clm-pmvpcsfx	quantum-rules-each-with-a-number	Ion: excluded answers do not move, to 0.002
+clm-wvd525af	two-demands-give-the-quantum-list	Asking for the lowest state, another equal sentence
+clm-dj6ktwey	undoing-an-unread-record-needs-complex-numbers	Undoing makes eggs round
+clm-exavkdwc	undoing-an-unread-record-needs-complex-numbers	Three results over complex numbers, four over the others: the title
+clm-vccv6fd8	undoing-an-unread-record-needs-complex-numbers	A world of twelve states as warning
+clm-5h7wfxnj	quantum-rules-each-with-a-number	Ion at four strengths, undecided
+clm-ynwsafr2	two-demands-give-the-quantum-list	A first bound with errors, safe and weak
+clm-dxcwmzty	two-demands-give-the-quantum-list	Known limits for exclusive answers follow, a corollary
+clm-mr2wurd3	asked-twice-is-a-pair-in-a-mirror	Space table and time table are one through a mirror
+clm-re69bhbw	asked-twice-is-a-pair-in-a-mirror	At most 2 over D plus 1 in the complex case
+clm-puq6vucb	asked-twice-is-a-pair-in-a-mirror	One data check in a plane, ordinary quantum theory
