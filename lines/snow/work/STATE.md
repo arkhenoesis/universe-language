@@ -71,12 +71,13 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 | [S-0061](S-0061/record.md) | Do the last digits of a rain record know when the temperature record jumps? | critic set the hour of reading apart; plan locked; 2,431 stations once; repeated by the lead another way; the critic mended the words; [finding](../findings/rain-digits-and-temperature-jumps.md) | knows: jumps over 1 °C twice as likely in the marked year; missing days make a part; no gain over comparing neighbours |
 | [S-0062](S-0062/record.md) | Do pulsars fall silent slowly and wake suddenly? | critic set stars apart that only grow weak; plan locked; 177 stars once; repeated by the lead another way; the critic planted arrows and mended the words; [finding](../findings/pulsar-silences-have-no-common-arrow.md) | no common arrow of 0.1 or more in 37 stars; single stars may have their own (a hint) |
 | [S-0063](S-0063/record.md) | Is a comet that is brighter before (or after) the Sun so again at its next visit? | critic showed the first power was too rosy; wider list; plan locked; 23 comets once; repeated by the lead another way | cannot tell: 0.32 (-0.06 to 0.59) of the arrow comes back; a look: 19 of 23 are brighter after |
+| S-0064 | Are the trees that lose least in dry years the same in later droughts, and do they gain less in wet years? | **passed the [gate](S-0064/orchestrator/gate.md) with eight conditions; not begun** | no test file opened; the ring archive is open to us |
 
 ## Who does what now
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: paused by the owner on 26 December 2026, at a clean point, to go on in a new session.** When the owner writes "go on with research" or gives it as a goal there, the pause is over. S-0063 is done. The main worker was choosing S-0064 when the pause came; that choice is finished and kept ([choice](S-0064/worker/choice.md)), **not judged at the gate**: are the trees that lose least in dry years the same in later droughts, and do they pay for it in wet years? To settle first: (1) the door: the archive's robots page bars `/data*`, the rings lie under `/pub/data/paleo`; read it again before any more loading; (2) power is weak for middle values; (3) half of it is near to print. The 572 test files were not looked at. First step after the pause: read the choice, look at the share of the week, decide at the gate. S-0059 waits for data. Last look back: [LOOKBACK-12.md](LOOKBACK-12.md); next one after S-0065.
+**Now: the pause is over, but the brake of 80 percent holds.** The owner let the research go on in a new session on 26 December 2026. The week stood at 89 percent then, so only the gate of S-0064 was decided; no helper was started. **First step after the reset:** a digger on point 1 of the [gate](S-0064/orchestrator/gate.md) (is it in print?), then the critic on points 2 to 5, then the lock. The worker's [choice](S-0064/worker/choice.md) holds the design. The 572 test files were not looked at. S-0059 waits for data. Last look back: [LOOKBACK-12.md](LOOKBACK-12.md); next one after S-0065.
 
 **Waits for the owner** (nothing of this without a clear yes)
 
@@ -96,7 +97,7 @@ The way of working since S-0012 is the default for every line, in `main`. This l
 | --- | --- |
 | Zenodo | does not answer this network |
 | gcmrc.gov; www., waterdata., pubs. and api.waterdata.usgs.gov | robots pages, or answers that change with the name of the program; **open:** waterservices.usgs.gov |
-| ncei.noaa.gov/data | robots page; **open:** NOAA's own open data buckets (`noaa-ghcn-pds`, `noaa-gsod-pds`, `noaa-isd-pds`) |
+| ncei.noaa.gov/data | robots page; it bars paths that begin with `/data`; **open:** `/pub/data/paleo` on www.ncei.noaa.gov (read again on 26 December 2026) and NOAA's own open data buckets (`noaa-ghcn-pds`, `noaa-gsod-pds`, `noaa-isd-pds`) |
 | Volcano list of the Smithsonian, AAVSO, CSIRO's data portal, NASA Exoplanet Archive, Kepler archives (Villanova, STScI), OGLE, ASAS-SN | bar AI programs or robots |
 | Minor Planet Center; orbit service of JPL | bars us; wants contact details |
 | CAMS meteor site | gone |
@@ -108,11 +109,11 @@ OpenAlex sends a note asking AI programs to register with the owner's address: n
 
 **Nobody opens station records of the eclipses of 2023 and 2024, or the sealed file in S-0005, before a plan is locked.**
 
-Usage: 80 percent of the week at the pause, so the brake holds until the reset (reset 27 December 2026, 18:00 UTC). One whole question costs about 2 percent.
+Usage: 89 percent of the week on 26 December 2026, 17:40 UTC, so the brake holds until the reset (27 December 2026, 18:00 UTC). One whole question costs about 2 percent.
 
 ## For a new session
 
-**Begin like this:** `python3 tools/crowd.py way`, this page, [LOOKBACK-12.md](LOOKBACK-12.md), the records of S-0061 to S-0063, then the choice of S-0064. Then the share of the week, then the gate.
+**Begin like this:** `python3 tools/crowd.py way`, this page, [LOOKBACK-12.md](LOOKBACK-12.md), the records of S-0061 to S-0063, then the choice and the gate of S-0064. Look at the share of the week **first**.
 
 **How one question runs:** choice (main worker, data door first) → gate (lead, with a bet) → digger and critic → locked plan, pushed before the data are opened → worker, once → second look by the lead with a program of its own → record, push → critic on the conclusion → finding, if there is one → push. The dreamer writes one free page for each question. Every brief names what must not be opened, the closed doors, the limits, and the length of the answer.
 

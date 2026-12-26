@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0064: is the hardy tree only a quiet tree? (passed the gate, not begun, 26 December 2026)
+
+**Question.** Some trees lose little in dry years. Are they the same trees in later droughts? And do they pay for it by gaining less in wet years?
+
+**What would prove us wrong.** We lean to "they pay". We are wrong if the hardy trees gain as much in wet years as the others.
+
+**First step.** Search in print. If somebody has counted it over many stands, we stop. Then an attack on the plan. The 572 test files stay closed until the plan is locked.
+
+**Cost.** About 2 percent of a week; light computing.
+
+**Now.** It waits: 80 percent of the week is used up.
+
+[The gate](S-0064/orchestrator/gate.md).
+
 ## S-0063: does a comet keep its habit? (done, 26 December 2026)
 
 **Question.** Some comets are brighter before they pass the Sun, others after. Does the same comet do it again at its next visit?
