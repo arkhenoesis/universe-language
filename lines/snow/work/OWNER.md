@@ -2,6 +2,18 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0053: do northern lights burst at a fixed level, or stop at one? (done, 26 December 2026)
+
+**Question.** The solar wind fills the Earth's magnetic field like a bucket. Does the bucket always tip at the same level, or always empty to the same level?
+
+**Answer.** We cannot tell, from 21 years and about 32,000 bursts. Our test would have missed a fixed stop too often, so we do not say "neither".
+
+**Odd.** The more energy came in before, the smaller the burst. A bucket would do the opposite. Perhaps many "bursts" are only a slow answer to a change of the wind. That is a guess.
+
+**Checked.** Plan pushed before the data, changed once and openly after the practice years. Two programs agree. No critic read the conclusion.
+
+[All of it](S-0053/record.md).
+
 ## S-0052: broken pebbles, or one shooting star written down several times? (done, 26 December 2026)
 
 **Question.** A published list has 16 groups of shooting stars that may be pebbles broken in space. Are some of them one shooting star, listed more than once?

@@ -2,11 +2,12 @@
 python3 run.py prove              two invented worlds: this program against the critic's second.py
 python3 run.py practice           1997, 2002, 2009: counts of events and gaps ONLY
 python3 run.py test OUT.npz       1998 to 2020 without 2002 and 2009
-OMNI_DIR = folder of the data (outside the repository). STEP = nT for both finders: 100 in the first plan (practice.txt), 80 proposed after practice."""
+OMNI_DIR = folder of the data (outside the repository). STEP = nT for both finders: 100 in the first plan (practice.txt), 80 by plan_change.md.
+BRIDGE=1 (default): single missing steps of the supply are bridged; BRIDGE=0: not."""
 import os,sys; HERE=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[HERE,os.path.join(HERE,'..','critic')]
 import numpy as np, worlds as W, second as Z, omni as O
 from multiprocessing import Pool
-w=W.w; R=Z.R; STEP=float(os.environ.get('STEP',80));  PRACTICE=(1997,2002,2009); TEST=tuple(y for y in range(1998,2021) if y not in (2002,2009))
+w=W.w; R=Z.R; BRIDGE=os.environ.get('BRIDGE','1')=='1'; STEP=float(os.environ.get('STEP',80));  PRACTICE=(1997,2002,2009); TEST=tuple(y for y in range(1998,2021) if y not in (2002,2009))
 FIND={'A':lambda b:W.ruleA(b,STEP),'B':lambda b:W.ruleB(b,STEP)}
 def triples(bad,ev,W2):
     """neighbours a, m, z of the first forecast: (all, those with waits of allowed length, those without a gap)"""
@@ -65,7 +66,7 @@ def verdict(a,b):
     if max(f)>.24 and min(f)<-.24: return 'worthless: opposite names'
     return f'between: no steadier end seen (BACK {"passed" if bk else "not passed"}, AHEAD {"passed" if ah else "not passed"})'
 if __name__=='__main__':
-    mode=sys.argv[1]
+    mode=sys.argv[1]; print('step',STEP,'nT; single missing steps of the supply bridged:',BRIDGE) if mode!='prove' else None
     if mode=='prove':
         A0,B0=W.ruleA,W.ruleB; W.ruleA=lambda b,step=STEP:A0(b,step); W.ruleB=lambda b,depth=STEP:B0(b,depth)
         for k,seed in (('ceiling, printed model',4242),('floor, luck',4243)):
@@ -73,10 +74,10 @@ if __name__=='__main__':
             for F in 'AB': ev=FIND[F](d['b']); r=job((k,F,d['Q'],d['bad'],d['b'])); mine+=[len(ev)/5,*r[6]]
             print(f'{k}: {len(theirs)} numbers of second.py, largest difference {np.abs(theirs-np.array(mine)).max():.1e}')
     if mode=='practice':
-        Q,b,bad,gq,gb,yr=O.span(1997,2009,PRACTICE); gaps(gq,gb,yr,PRACTICE)
+        Q,b,bad,gq,gb,yr=O.span(1997,2009,PRACTICE,BRIDGE); gaps(gq,gb,yr,PRACTICE)
         for F in 'AB': ev=FIND[F](b); table(counts(bad,ev,yr,PRACTICE),PRACTICE,F)
     if mode=='test':
-        Q,b,bad,gq,gb,yr=O.span(1998,2020,TEST); gaps(gq,gb,yr,TEST); ys=np.array(TEST)
+        Q,b,bad,gq,gb,yr=O.span(1998,2020,TEST,BRIDGE); gaps(gq,gb,yr,TEST); ys=np.array(TEST)
         level=np.array([b[(yr==y)&~gb].mean() for y in TEST]); o=np.argsort(level); quiet,active=ys[o[:10]],ys[o[-10:]]
         print('years by mean depth of AL, quiet to active:',*ys[o]); sets={'all':ys,'odd':ys[ys%2==1],'even':ys[ys%2==0],'quiet':quiet,'active':active}
         for F in 'AB': table(counts(bad,FIND[F](b),yr,TEST),TEST,F)

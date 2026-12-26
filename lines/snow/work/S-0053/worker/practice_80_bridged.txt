@@ -1,0 +1,14 @@
+step 80.0 nT; single missing steps of the supply bridged: True
+  1997: 5-minute steps 105120, supply missing 6.3 %, AL missing 0.00 %
+  2002: 5-minute steps 105120, supply missing 5.1 %, AL missing 0.00 %
+  2009: 5-minute steps 105120, supply missing 7.1 %, AL missing 0.00 %
+finder A: year | events | cut 1 h: waits of allowed length, lost to gaps, used | cut 2 h: the same
+  1997 |  1349 |   391   134   257 |   230    80   150
+  2002 |  1666 |   463   101   362 |   243    64   179
+  2009 |   549 |   108    33    75 |    63    23    40
+  sum  |  3564 |   962   268   694 |   536   167   369 ; events a year 1188
+finder B: year | events | cut 1 h: waits of allowed length, lost to gaps, used | cut 2 h: the same
+  1997 |  1260 |   661   225   436 |   397   156   241
+  2002 |  1496 |   870   210   660 |   468   138   330
+  2009 |   610 |   213    77   136 |   127    54    73
+  sum  |  3366 |  1744   512  1232 |   992   348   644 ; events a year 1122

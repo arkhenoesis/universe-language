@@ -1,0 +1,35 @@
+1. number | measured | invented 80 nT: lowest, middle, highest, place of the measured (share below) | matched: the same
+A cut 1 h before             -0.133 | -0.177 +0.060 +0.526 0.00 | -0.152 +0.021 +0.392 0.01
+A cut 1 h after              -0.056 | -0.177 +0.083 +0.506 0.02 | -0.134 +0.022 +0.573 0.18
+A cut 2 h before             -0.159 | -0.169 +0.063 +0.522 0.00 | -0.146 +0.014 +0.345 0.00
+A cut 2 h after              -0.129 | -0.175 +0.032 +0.402 0.01 | -0.153 +0.006 +0.515 0.01
+A BACK after the last event  +0.005 | -0.016 +0.021 +0.246 0.28 | -0.008 +0.006 +0.169 0.44
+A BACK before it             +0.005 | -0.056 -0.002 +0.076 0.74 | -0.017 +0.001 +0.067 0.72
+A AHEAD inside               -0.039 | -0.023 +0.013 +0.240 0.00 | -0.012 +0.006 +0.165 0.00
+A AHEAD beyond               +0.004 | -0.008 +0.039 +0.140 0.03 | -0.009 +0.010 +0.076 0.29
+A link with power            -0.124 | -0.100 +0.019 +0.337 0.00 | -0.092 +0.007 +0.445 0.00
+A link with wait             -0.095 | -0.111 +0.015 +0.360 0.01 | -0.108 -0.013 +0.398 0.01
+   80 nT: invented cases with both "before" numbers as low: ['memory 4 h, index only, no events'] 1
+   matched: invented cases with both "before" numbers as low: ['ceiling, size by luck'] 1
+B cut 1 h before             -0.124 | -0.150 +0.084 +0.486 0.01 | -0.158 +0.040 +0.372 0.01
+B cut 1 h after              +0.029 | -0.074 +0.135 +0.430 0.11 | -0.113 +0.072 +0.518 0.36
+B cut 2 h before             -0.191 | -0.178 +0.070 +0.488 0.00 | -0.177 +0.009 +0.310 0.00
+B cut 2 h after              -0.082 | -0.172 +0.080 +0.367 0.01 | -0.129 +0.051 +0.460 0.03
+B BACK after the last event  -0.008 | -0.022 +0.018 +0.183 0.08 | -0.012 +0.005 +0.158 0.01
+B BACK before it             -0.001 | -0.047 -0.003 +0.064 0.55 | -0.016 +0.002 +0.058 0.31
+B AHEAD inside               -0.039 | -0.020 +0.009 +0.147 0.00 | -0.010 +0.007 +0.124 0.00
+B AHEAD beyond               -0.020 | -0.041 -0.003 +0.019 0.07 | -0.039 +0.000 +0.053 0.01
+B link with power            -0.059 | -0.048 +0.055 +0.259 0.00 | -0.034 +0.068 +0.394 0.00
+B link with wait             -0.078 | -0.130 +0.034 +0.327 0.02 | -0.123 -0.012 +0.341 0.05
+   80 nT: invented cases with both "before" numbers as low: ['memory 4 h, index only, no events'] 1
+   matched: invented cases with both "before" numbers as low: ['ceiling, size by luck'] 1
+2. other code, finder A: 32064 events; 4712 pairs before -0.133 after -0.056 2211 pairs before -0.159 after -0.129 ; sum +0.107
+3. rank link of the supply with the depth of AL so many minutes later: 0: +0.52 15: +0.58 30: +0.61 45: +0.61 60: +0.61 90: +0.57 120: +0.51 180: +0.40 300: +0.32
+4. finder A:
+     cut 1 h: plain links of size with supply before -0.02, last hour +0.22, first hours after +0.41, supply after +0.11, depth at onset +0.11; with depth held: before -0.133 after -0.056
+     cut 2 h: plain links of size with supply before -0.04, last hour +0.24, first hours after +0.40, supply after +0.03, depth at onset +0.14; with depth held: before -0.158 after -0.127
+     sum +0.107, with depth at onset held +0.108
+4. finder B:
+     cut 1 h: plain links of size with supply before +0.09, last hour +0.35, first hours after +0.49, supply after +0.28, depth at onset +0.35; with depth held: before -0.123 after +0.036
+     cut 2 h: plain links of size with supply before +0.01, last hour +0.37, first hours after +0.51, supply after +0.15, depth at onset +0.42; with depth held: before -0.197 after -0.065
+     sum +0.263, with depth at onset held +0.291

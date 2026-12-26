@@ -13,3 +13,8 @@ L=[line(2030,1,0,0,5,0,-5,400,-120),   # straight south: 400*25*1 = 10000
 d=O.read(L); q=O.supply(d); print('words a line',[len(x.split()) for x in L]); print('supply',q,'AL',d['AL'],'slot',O.slot(d))
 assert np.allclose(q[:3],[10000,0,500]) and np.isnan(q[3:]).all() and d['AL'][3]==-1 and np.isnan(d['AL'][4]) and list(O.slot(d))==[0,1,2,303,304]
 print('invented lines: right')
+x=np.nan; q=O.bridge(np.array([x,1,x,3,x,x,5,x,9,7,x])); print('bridge',q)
+assert np.array_equal(q,np.array([x,1,2,3,x,x,5,7,9,7,x]),equal_nan=True)
+L=[line(2030,1,0,5*i,5,0,-5,400,-100-i) for i in range(6)]; L[2]=line(2030,1,0,10,5,0,-5,99999.9,-50); L[1]=line(2030,1,0,5,5,0,-5,200,-101); L[3]=line(2030,1,0,15,5,0,-5,600,-103)
+q=O.bridge(O.supply(O.read(L))); print('supply, step 2 was missing between 5000 and 15000:',q); assert np.allclose(q,[10000,5000,10000,15000,10000,10000])
+print('bridge on invented lines: right')

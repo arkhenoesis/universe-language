@@ -1,0 +1,124 @@
+step 80.0 nT; single missing steps of the supply bridged: True
+  1998: 5-minute steps 105120, supply missing 4.1 %, AL missing 0.00 %
+  1999: 5-minute steps 105120, supply missing 4.2 %, AL missing 0.00 %
+  2000: 5-minute steps 105408, supply missing 4.6 %, AL missing 0.00 %
+  2001: 5-minute steps 105120, supply missing 6.5 %, AL missing 0.00 %
+  2003: 5-minute steps 105120, supply missing 2.7 %, AL missing 0.00 %
+  2004: 5-minute steps 105408, supply missing 4.2 %, AL missing 0.00 %
+  2005: 5-minute steps 105120, supply missing 3.7 %, AL missing 0.00 %
+  2006: 5-minute steps 105120, supply missing 4.7 %, AL missing 0.00 %
+  2007: 5-minute steps 105120, supply missing 4.7 %, AL missing 0.00 %
+  2008: 5-minute steps 105408, supply missing 4.5 %, AL missing 0.00 %
+  2010: 5-minute steps 105120, supply missing 5.8 %, AL missing 0.00 %
+  2011: 5-minute steps 105120, supply missing 5.3 %, AL missing 0.00 %
+  2012: 5-minute steps 105408, supply missing 4.8 %, AL missing 0.00 %
+  2013: 5-minute steps 105120, supply missing 5.2 %, AL missing 0.00 %
+  2014: 5-minute steps 105120, supply missing 9.2 %, AL missing 0.00 %
+  2015: 5-minute steps 105120, supply missing 7.3 %, AL missing 0.00 %
+  2016: 5-minute steps 105408, supply missing 6.3 %, AL missing 0.00 %
+  2017: 5-minute steps 105120, supply missing 5.9 %, AL missing 0.00 %
+  2018: 5-minute steps 105120, supply missing 5.3 %, AL missing 0.00 %
+  2019: 5-minute steps 105120, supply missing 7.3 %, AL missing 0.00 %
+  2020: 5-minute steps 105408, supply missing 5.3 %, AL missing 0.00 %
+years by mean depth of AL, quiet to active: 2010 2020 2019 2008 2007 2018 2011 2014 2013 2006 2012 2001 2017 1998 2016 1999 2015 2000 2004 2005 2003
+finder A: year | events | cut 1 h: waits of allowed length, lost to gaps, used | cut 2 h: the same
+  1998 |  1636 |   405   128   277 |   219    86   133
+  1999 |  1714 |   387    86   301 |   207    59   148
+  2000 |  1812 |   410   109   301 |   223    64   159
+  2001 |  1523 |   429   106   323 |   237    69   168
+  2003 |  2845 |   461    57   404 |   188    27   161
+  2004 |  1928 |   499    90   409 |   257    55   202
+  2005 |  1932 |   449    93   356 |   208    45   163
+  2006 |  1375 |   319    85   234 |   165    53   112
+  2007 |  1264 |   294    60   234 |   127    31    96
+  2008 |  1211 |   284    53   231 |   142    32   110
+  2010 |  1019 |   234   100   134 |   128    61    67
+  2011 |  1128 |   338   171   167 |   174   103    71
+  2012 |  1370 |   358   196   162 |   210   128    82
+  2013 |  1188 |   287   175   112 |   148   104    44
+  2014 |  1228 |   347   235   112 |   206   142    64
+  2015 |  1804 |   431   253   178 |   218   149    69
+  2016 |  1824 |   427   252   175 |   228   155    73
+  2017 |  1828 |   405   200   205 |   176   102    74
+  2018 |  1274 |   315   161   154 |   180   106    74
+  2019 |  1157 |   309   177   132 |   186   110    76
+  2020 |  1004 |   213   102   111 |   135    70    65
+  sum  | 32064 |  7601  2889  4712 |  3962  1751  2211 ; events a year 1527
+finder B: year | events | cut 1 h: waits of allowed length, lost to gaps, used | cut 2 h: the same
+  1998 |  1426 |   784   229   555 |   446   149   297
+  1999 |  1520 |   814   193   621 |   463   130   333
+  2000 |  1565 |   847   223   624 |   445   135   310
+  2001 |  1374 |   779   195   584 |   433   122   311
+  2003 |  2212 |  1057   150   907 |   469    74   395
+  2004 |  1633 |   927   188   739 |   492   116   376
+  2005 |  1657 |   855   201   654 |   445   124   321
+  2006 |  1253 |   639   155   484 |   331    96   235
+  2007 |  1169 |   646   135   511 |   329    82   247
+  2008 |  1138 |   554   108   446 |   308    75   233
+  2010 |  1000 |   479   213   266 |   287   136   151
+  2011 |  1110 |   566   284   282 |   314   182   132
+  2012 |  1286 |   711   369   342 |   413   221   192
+  2013 |  1147 |   566   328   238 |   309   197   112
+  2014 |  1177 |   617   414   203 |   358   250   108
+  2015 |  1554 |   853   508   345 |   437   290   147
+  2016 |  1584 |   849   495   354 |   461   298   163
+  2017 |  1558 |   822   447   375 |   417   250   167
+  2018 |  1196 |   654   331   323 |   369   206   163
+  2019 |  1121 |   587   344   243 |   338   208   130
+  2020 |  1027 |   472   244   228 |   292   154   138
+  sum  | 28707 | 15078  5754  9324 |  8156  3495  4661 ; events a year 1367
+all, finder A: pairs 4712 (cut 1 h), 2211 (cut 2 h)
+   cut 1 h before -0.133 (0.016) after -0.056 (0.014); cut 2 h before -0.159 (0.020) after -0.129 (0.021)
+   SUM +0.107, error 0.044 (10 days), 0.041 (30 days) -> between
+   BACK after the last event +0.0050 (0.0071), before it +0.0050 (0.0036); difference +0.0 errors, ratio +0.99 -> not passed
+   AHEAD inside the wait -0.0385 (0.0087), beyond +0.0038 (0.0036); difference -4.6 errors, ratio -0.10; link with power -0.124, with the wait -0.095 -> not passed
+all, finder B: pairs 9324 (cut 1 h), 4661 (cut 2 h)
+   cut 1 h before -0.124 (0.010) after +0.029 (0.010); cut 2 h before -0.191 (0.014) after -0.082 (0.015)
+   SUM +0.263, error 0.029 (10 days), 0.031 (30 days) -> ceiling
+   BACK after the last event -0.0084 (0.0056), before it -0.0010 (0.0039); difference -1.1 errors, ratio +0.11 -> not passed
+   AHEAD inside the wait -0.0390 (0.0078), beyond -0.0197 (0.0068); difference -1.9 errors, ratio +0.50; link with power -0.059, with the wait -0.078 -> not passed
+odd, finder A: pairs 2410 (cut 1 h), 1068 (cut 2 h)
+   cut 1 h before -0.156 (0.020) after -0.036 (0.019); cut 2 h before -0.172 (0.028) after -0.094 (0.031)
+   SUM +0.198, error 0.062 (10 days), 0.054 (30 days) -> between
+   BACK after the last event -0.0109 (0.0103), before it +0.0080 (0.0051); difference -1.7 errors, ratio -0.73 -> not passed
+   AHEAD inside the wait -0.0340 (0.0123), beyond +0.0028 (0.0049); difference -2.9 errors, ratio -0.08; link with power -0.109, with the wait -0.093 -> not passed
+odd, finder B: pairs 4758 (cut 1 h), 2293 (cut 2 h)
+   cut 1 h before -0.148 (0.014) after +0.034 (0.016); cut 2 h before -0.214 (0.021) after -0.079 (0.023)
+   SUM +0.317, error 0.046 (10 days), 0.042 (30 days) -> ceiling
+   BACK after the last event -0.0062 (0.0087), before it +0.0045 (0.0060); difference -1.0 errors, ratio -0.74 -> not passed
+   AHEAD inside the wait -0.0255 (0.0108), beyond -0.0270 (0.0093); difference +0.1 errors, ratio +1.06; link with power -0.038, with the wait -0.077 -> not passed
+even, finder A: pairs 2298 (cut 1 h), 1140 (cut 2 h)
+   cut 1 h before -0.109 (0.022) after -0.073 (0.020); cut 2 h before -0.148 (0.026) after -0.158 (0.028)
+   SUM +0.026, error 0.060 (10 days), 0.060 (30 days) -> between
+   BACK after the last event +0.0198 (0.0106), before it +0.0012 (0.0056); difference +1.6 errors, ratio +0.06 -> not passed
+   AHEAD inside the wait -0.0399 (0.0108), beyond +0.0072 (0.0055); difference -4.0 errors, ratio -0.18; link with power -0.136, with the wait -0.095 -> not passed
+even, finder B: pairs 4560 (cut 1 h), 2363 (cut 2 h)
+   cut 1 h before -0.097 (0.014) after +0.024 (0.015); cut 2 h before -0.167 (0.018) after -0.085 (0.023)
+   SUM +0.204, error 0.044 (10 days), 0.040 (30 days) -> between
+   BACK after the last event -0.0135 (0.0072), before it -0.0067 (0.0046); difference -0.9 errors, ratio +0.49 -> not passed
+   AHEAD inside the wait -0.0484 (0.0100), beyond -0.0177 (0.0094); difference -2.4 errors, ratio +0.37; link with power -0.081, with the wait -0.080 -> not passed
+quiet, finder A: pairs 1620 (cut 1 h), 779 (cut 2 h)
+   cut 1 h before -0.121 (0.024) after -0.066 (0.024); cut 2 h before -0.155 (0.032) after -0.179 (0.034)
+   SUM +0.030, error 0.069 (10 days), 0.067 (30 days) -> between
+   BACK after the last event +0.0047 (0.0086), before it +0.0092 (0.0048); difference -0.5 errors, ratio +1.96 -> not passed
+   AHEAD inside the wait -0.0309 (0.0093), beyond +0.0093 (0.0057); difference -3.8 errors, ratio -0.30; link with power -0.116, with the wait -0.107 -> not passed
+quiet, finder B: pairs 3222 (cut 1 h), 1648 (cut 2 h)
+   cut 1 h before -0.098 (0.018) after +0.034 (0.017); cut 2 h before -0.151 (0.023) after -0.072 (0.027)
+   SUM +0.210, error 0.053 (10 days), 0.047 (30 days) -> between
+   BACK after the last event +0.0049 (0.0063), before it -0.0031 (0.0053); difference +1.0 errors, ratio -0.63 -> not passed
+   AHEAD inside the wait -0.0383 (0.0088), beyond -0.0260 (0.0068); difference -1.2 errors, ratio +0.68; link with power -0.077, with the wait -0.088 -> not passed
+active, finder A: pairs 2929 (cut 1 h), 1350 (cut 2 h)
+   cut 1 h before -0.146 (0.019) after -0.041 (0.017); cut 2 h before -0.164 (0.026) after -0.102 (0.026)
+   SUM +0.166, error 0.053 (10 days), 0.057 (30 days) -> between
+   BACK after the last event -0.0024 (0.0095), before it +0.0036 (0.0049); difference -0.6 errors, ratio -1.54 -> not passed
+   AHEAD inside the wait -0.0362 (0.0123), beyond +0.0092 (0.0046); difference -3.5 errors, ratio -0.25; link with power -0.131, with the wait -0.094 -> not passed
+active, finder B: pairs 5758 (cut 1 h), 2820 (cut 2 h)
+   cut 1 h before -0.138 (0.013) after +0.025 (0.014); cut 2 h before -0.212 (0.018) after -0.082 (0.019)
+   SUM +0.294, error 0.038 (10 days), 0.036 (30 days) -> ceiling
+   BACK after the last event -0.0197 (0.0082), before it +0.0019 (0.0057); difference -2.3 errors, ratio -0.09 -> not passed
+   AHEAD inside the wait -0.0274 (0.0103), beyond -0.0187 (0.0083); difference -0.7 errors, ratio +0.68; link with power -0.053, with the wait -0.079 -> not passed
+by the letter, all : between: no steadier end seen (BACK not passed, AHEAD not passed)
+by the letter, odd : between: no steadier end seen (BACK not passed, AHEAD not passed)
+by the letter, even : between: no steadier end seen (BACK not passed, AHEAD not passed)
+by the letter, quiet : between: no steadier end seen (BACK not passed, AHEAD not passed)
+by the letter, active : between: no steadier end seen (BACK not passed, AHEAD not passed)

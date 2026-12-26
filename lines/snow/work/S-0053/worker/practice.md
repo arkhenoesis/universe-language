@@ -67,3 +67,35 @@ Ceiling and floor were never confused; the finders never gave opposite names.
 ## To go on
 
 The lead agrees to the step, writes it down and pushes. Then: fetch the 21 years, `python3 run.py test OUT.npz`, once.
+
+---
+
+# Part 2: with bridging, after the [change of the plan](../orchestrator/plan_change.md), before any test year
+
+Written before the new run was started, so that the stop rules leave no choice afterwards:
+
+- Bridge: one missing step of the supply with a value on both sides gets the mean of the two (`bridge` in `omni.py`; invented lines: right).
+- Cases: clock 60, floor 60 (4 kinds), ceiling 60 (4 kinds), memory 60 (12 kinds, 5 each); no memory 12, share 12, both ends loose 12. Each case is named twice: at 80 nT, and with as many events as on the Earth.
+- "Memory" in the stop rule means all 60 memory cases together. One kind, "tired after an event", is known to be worse (3 of 12 before); it is told apart.
+- The share seen counts, not the end of its range. If a rule fires in either of the two columns: stop.
+
+## Numbers with bridging (`worlds_bridged.txt`)
+
+Pairs of the 2-hour cut a year in the practice years: A 123 (74 without), B 215 (128 without). Of the pairs, 31 and 35 percent are still lost (`practice_80_bridged.txt`).
+
+Of 100 cases, both finders, with 95 percent range:
+
+| Truth | Cases | 80 nT: first forecast | second passed too | As many events as on the Earth: first forecast | second passed too |
+| --- | --- | --- | --- | --- | --- |
+| Floor | 60 | floor 87 (75 to 94) | 85 (73 to 93) | **floor 65 (52 to 77)** | 27 (16 to 40) |
+| Ceiling | 60 | ceiling 78 (66 to 88) | 65 (52 to 77) | ceiling 97 (88 to 100) | 72 (59 to 83) |
+| Memory | 60 | floor 17 (8 to 29) | **2 (0 to 9)** | floor 22 (12 to 34) | **2 (0 to 9)** |
+| Clock | 60 | ceiling 82 (70 to 90) | **10 (4 to 21)** | ceiling 95 (86 to 99) | **22 (12 to 34)** |
+| No memory, no store | 12 | 0 | 0 | 0 | 0 |
+| Share released | 12 | floor 33 (10 to 65) | 33 (10 to 65) | 0 | 0 |
+| Both ends loose | 12 | floor 17 (2 to 48) | 8 (0 to 38) | 0 | 0 |
+
+- **No stop rule fires:** memory 2 (border 10), clock 10 and 22 (border 25). For clock the range reaches 34, so 22 is not safely under 25.
+- "Tired after an event": 1 of 5 passes both, in both columns.
+- **What this fixes for the test:** in the matched worlds a floor is named in 65 of 100, under the 80 of the changed plan. So a number between the borders may only be called **"cannot tell"**, whatever else is seen.
+- The weak spot is the floor with a start by luck (53) or a bad measure of the supply (13); a floor started by a northward turn is always named.

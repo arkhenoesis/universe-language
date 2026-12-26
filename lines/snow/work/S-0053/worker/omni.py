@@ -19,14 +19,18 @@ def year(y):
     n=(366 if calendar.isleap(y) else 365)*288; s=slot(d)
     assert len(s)==n and (d['year']==y).all() and (s==np.arange(n)).all(), f'{y}: a time is missing or out of order'
     return supply(d),-d['AL']
-def span(first,last,take):
+def bridge(Q):
+    """plan_change.md, point 2: ONE missing step with a value on both sides gets the mean of the two neighbours; longer gaps stay"""
+    g=np.isnan(Q); one=np.zeros(len(Q),bool); one[1:-1]=g[1:-1]&~g[:-2]&~g[2:]; i=np.where(one)[0]; Q=Q.copy(); Q[i]=(Q[i-1]+Q[i+1])/2
+    return Q
+def span(first,last,take,bridged=True):
     """one time axis from first to last year. A year not in `take` is one long gap and its file is not opened."""
     Q=[];b=[];yr=[]
     for y in range(first,last+1):
         n=(366 if calendar.isleap(y) else 365)*288
         q,x=year(y) if y in take else (np.full(n,np.nan),)*2
         Q.append(q);b.append(x);yr.append(np.full(n,y))
-    return series(np.concatenate(Q),np.concatenate(b))+(np.concatenate(yr),)
+    Q=np.concatenate(Q); return series(bridge(Q) if bridged else Q,np.concatenate(b))+(np.concatenate(yr),)
 def series(Q,b):
     """gaps: supply set to 0, dip filled by a straight line, both marked in bad; whatever touches a marked step is dropped later"""
     gq,gb=np.isnan(Q),np.isnan(b); Q=np.where(gq,0,Q); Q=Q/Q[~gq].mean(); t=np.arange(len(b)); b=np.interp(t,t[~gb],b[~gb])

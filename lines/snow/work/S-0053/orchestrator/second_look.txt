@@ -1,0 +1,12 @@
+finder A: 1527 events a year; pairs 4708, 2208; before/after cut 1h -0.133 -0.055; cut 2h -0.160 -0.128; SUM +0.110 +- 0.042
+  looks, cut 2 h: size and supply before, nothing held -0.044; the last hour held -0.145; last hour and hours after held -0.169
+  as in the plan -0.160; and the depth at the start held -0.158; and the size of the last event held -0.158
+  size and WAIT before, plan's things held -0.127; size and mean supply per hour before -0.091; before given the wait -0.100
+  by quarter of the day (before): -0.17 -0.13 -0.22 -0.15
+  deepest value instead of size: before -0.162
+finder B: 1460 events a year; pairs 7763, 4555; before/after cut 1h -0.108 +0.115; cut 2h -0.135 -0.053; SUM +0.306 +- 0.032
+  looks, cut 2 h: size and supply before, nothing held +0.056; the last hour held -0.086; last hour and hours after held -0.139
+  as in the plan -0.135; and the depth at the start held -0.155; and the size of the last event held -0.146
+  size and WAIT before, plan's things held -0.005; size and mean supply per hour before -0.176; before given the wait -0.175
+  by quarter of the day (before): -0.15 -0.10 -0.14 -0.16
+  deepest value instead of size: before -0.083
