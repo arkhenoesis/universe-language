@@ -1,0 +1,20 @@
+25 truly silent stars, 100 trials; columns as in worlds40.txt
+no arrow | 0.003 | 0.001 | 0.002 | -0.002 | 0.002 | lost 5% | no common arrow of 0.1 96; cannot tell 3; no common arrow of 0.1 +own 1
+arrow .1, spread .1 | 0.111 | 0.068 | 0.131 | 0.001 | 0.002 | lost 5% | ARROW AT SILENCE 70; arrow, silence against dips open 16; cannot tell +own 7; cannot tell 3; arrow at every dip 3; arrow, cut pulse not excluded 1
+arrow .1, spread .2 | 0.102 | 0.063 | 0.119 | 0.005 | 0.002 | lost 4% | cannot tell +own 65; ARROW AT SILENCE 27; arrow, silence against dips open 5; arrow at every dip 2; cannot tell 1
+arrow .2, spread .2 | 0.205 | 0.126 | 0.240 | 0.000 | 0.002 | lost 5% | ARROW AT SILENCE 87; arrow at every dip 6; cannot tell +own 4; arrow, silence against dips open 3
+arrow .2, spread .4 | 0.224 | 0.140 | 0.263 | 0.000 | 0.002 | lost 5% | cannot tell +own 58; ARROW AT SILENCE 38; arrow, silence against dips open 3; arrow, cut pulse not excluded 1
+arrow .2 only in the next pulse, spread .2 | 0.232 | -0.010 | 0.258 | 0.001 | 0.002 | lost 5% | ARROW AT SILENCE 92; arrow at every dip 3; cannot tell +own 3; arrow, silence against dips open 2
+each its own, .4 | 0.004 | 0.004 | 0.005 | 0.004 | 0.002 | lost 6% | cannot tell +own 100
+cut, even shape | -0.003 | -0.001 | -0.005 | 0.001 | 0.002 | lost 8% | no common arrow of 0.1 99; REVERSE arrow, silence against dips open 1
+cut, all peaks at .4 | -0.012 | 0.000 | -0.013 | 0.001 | -0.007 | lost 8% | no common arrow of 0.1 95; REVERSE arrow, cut pulse not excluded 3; REVERSE ARROW AT SILENCE 1; cannot tell 1
+cut, all peaks at .25 | -0.019 | 0.009 | -0.020 | -0.004 | -0.016 | lost 9% | no common arrow of 0.1 88; cannot tell 9; REVERSE arrow, cut pulse not excluded 2; REVERSE ARROW AT SILENCE 1
+cut, peaks .3 to .7 | -0.000 | 0.000 | 0.000 | 0.000 | 0.002 | lost 8% | no common arrow of 0.1 94; cannot tell 5; arrow, cut pulse not excluded 1
+arrow at every dip | 0.293 | 0.108 | 0.312 | 0.178 | 0.001 | lost 0% | arrow at every dip 100
+slow brightness | 0.002 | 0.005 | 0.003 | 0.002 | 0.002 | lost 14% | no common arrow of 0.1 92; cannot tell 4; REVERSE arrow, silence against dips open 3; ARROW AT SILENCE 1
+weak pulses, no silence | nan | nan | nan | nan | nan | lost 100% | too few 100
+wandering, silence anywhere | -0.031 | -0.014 | -0.037 | -0.437 | 0.002 | lost 5% | no common arrow of 0.1 55; cannot tell 43; REVERSE arrow at every dip 2
+wandering starts anew | -0.012 | -0.024 | -0.016 | 0.003 | 0.001 | lost 5% | cannot tell +own 99; ARROW AT SILENCE 1
+radio noise | -0.002 | -0.000 | -0.001 | -0.004 | 0.002 | lost 45% | no common arrow of 0.1 100
+cut, all: weak early, strong late part | 0.133 | -0.012 | 0.149 | 0.002 | 0.135 | lost 9% | arrow, cut pulse not excluded 99; ARROW AT SILENCE 1
+interference, sudden start slow end | 0.108 | 0.107 | 0.132 | 0.067 | 0.002 | lost 2% | arrow at every dip 55; arrow, silence against dips open 36; ARROW AT SILENCE 8; cannot tell 1

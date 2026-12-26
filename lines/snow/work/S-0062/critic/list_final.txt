@@ -1,0 +1,14 @@
+printed stars in the owners list: 20 ; without a period in the list: 0
+signal>=12 period>=0: 263 stars, at most 4.45 GB, by practice about 3.47 GB; fewer than 500 pulses: 15
+signal>=10 period>=0.5: 205 stars, at most 3.18 GB, by practice about 2.48 GB; fewer than 500 pulses: 15
+signal>=12 period>=0.5: 177 stars, at most 2.75 GB, by practice about 2.15 GB; fewer than 500 pulses: 13
+signal>=15 period>=0.5: 138 stars, at most 2.19 GB, by practice about 1.71 GB; fewer than 500 pulses: 10
+signal>=20 period>=0.5: 100 stars, at most 1.65 GB, by practice about 1.29 GB; fewer than 500 pulses: 2
+signal>=12 period>=0.7: 131 stars, at most 2.02 GB, by practice about 1.57 GB; fewer than 500 pulses: 9
+J0820-4114 [(44.3, 1048, 0.545446, '')]
+J1502-5653 [(28.5, 374, 0.535504, 'practice')]
+J1946+1805 [(13.9, 1042, 0.440618, '')]
+J1709-1640 [(96.5, 1033, 0.653054, '')]
+J1701-3726 []
+J1819+1305 [(15.3, 1034, 1.060364, '')]
+J1738-2330 []

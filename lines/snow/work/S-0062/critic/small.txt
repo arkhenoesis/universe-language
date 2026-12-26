@@ -1,0 +1,33 @@
+burst length 2 A 0.000 (planted .2) pulses shared by start and end: 2
+burst length 3 A 0.065 (planted .2) pulses shared by start and end: 1
+burst length 4 A 0.112 (planted .2) pulses shared by start and end: 0
+burst length 5 A 0.165 (planted .2) pulses shared by start and end: 0
+burst length 6 A 0.200 (planted .2) pulses shared by start and end: 0
+burst length 10 A 0.200 (planted .2) pulses shared by start and end: 0
+burst length 20 A 0.200 (planted .2) pulses shared by start and end: 0
+cut pulse: one hump, peak at 0.5 A 0.000 if every switch falls inside the pulse; 0.000 if switches fall anywhere in the turn (window 0.06)
+cut pulse: one hump, peak at 0.4 A -0.003 if every switch falls inside the pulse; -0.000 if switches fall anywhere in the turn (window 0.06)
+cut pulse: one hump, peak at 0.3 A -0.004 if every switch falls inside the pulse; -0.000 if switches fall anywhere in the turn (window 0.06)
+cut pulse: one hump, peak at 0.2 A -0.003 if every switch falls inside the pulse; -0.000 if switches fall anywhere in the turn (window 0.06)
+cut pulse: one hump, peak at 0.1 A -0.003 if every switch falls inside the pulse; -0.000 if switches fall anywhere in the turn (window 0.06)
+cut pulse: sudden rise, slow fall A -0.006 if every switch falls inside the pulse; -0.000 if switches fall anywhere in the turn (window 0.06)
+cut pulse: early part 0.10 of the light, gap A -0.026 if every switch falls inside the pulse; -0.002 if switches fall anywhere in the turn (window 0.06)
+cut pulse: early part 0.19 of the light, gap A -0.040 if every switch falls inside the pulse; -0.002 if switches fall anywhere in the turn (window 0.06)
+cut pulse: early part 0.25 of the light, gap A 0.135 if every switch falls inside the pulse; 0.008 if switches fall anywhere in the turn (window 0.06)
+cut pulse: early part 0.35 of the light, gap A 0.086 if every switch falls inside the pulse; 0.005 if switches fall anywhere in the turn (window 0.06)
+cut pulse: early part 0.50 of the light, gap A 0.000 if every switch falls inside the pulse; 0.000 if switches fall anywhere in the turn (window 0.06)
+weak pulses only, noise 0.01 width 0.6 : stars with 8 silences 27 of 40; energy inside 0.166; within .05: 0, within .1: 0
+weak pulses only, noise 0.01 width 0.9 : stars with 8 silences 40 of 40; energy inside 0.139; within .05: 0, within .1: 0
+weak pulses only, noise 0.01 width 1.2 : stars with 8 silences 40 of 40; energy inside 0.113; within .05: 0, within .1: 0
+weak pulses only, noise 0.05 width 0.6 : stars with 8 silences 39 of 40; energy inside 0.156; within .05: 0, within .1: 0
+weak pulses only, noise 0.05 width 0.9 : stars with 8 silences 40 of 40; energy inside 0.129; within .05: 0, within .1: 0
+weak pulses only, noise 0.05 width 1.2 : stars with 8 silences 40 of 40; energy inside 0.108; within .05: 0, within .1: 4
+weak pulses only, noise 0.1 width 0.6 : stars with 8 silences 40 of 40; energy inside 0.133; within .05: 0, within .1: 0
+weak pulses only, noise 0.1 width 0.9 : stars with 8 silences 40 of 40; energy inside 0.107; within .05: 0, within .1: 8
+weak pulses only, noise 0.1 width 1.2 : stars with 8 silences 40 of 40; energy inside 0.085; within .05: 0, within .1: 40
+weak pulses only, noise 0.16 width 0.6 : stars with 8 silences 40 of 40; energy inside 0.102; within .05: 0, within .1: 17
+weak pulses only, noise 0.16 width 0.9 : stars with 8 silences 40 of 40; energy inside 0.071; within .05: 2, within .1: 40
+weak pulses only, noise 0.16 width 1.2 : stars with 8 silences 40 of 40; energy inside 0.048; within .05: 25, within .1: 40
+weak pulses only, noise 0.2 width 0.6 : stars with 8 silences 40 of 40; energy inside 0.079; within .05: 2, within .1: 37
+weak pulses only, noise 0.2 width 0.9 : stars with 8 silences 40 of 40; energy inside 0.049; within .05: 21, within .1: 40
+weak pulses only, noise 0.2 width 1.2 : stars with 8 silences 40 of 40; energy inside 0.021; within .05: 40, within .1: 40

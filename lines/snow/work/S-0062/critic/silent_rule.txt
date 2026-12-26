@@ -1,0 +1,31 @@
+noise 0.05 width 0.6 | stars 93 | passes within 0.05: 0 | mean z 0.156
+noise 0.05 width 0.9 | stars 100 | passes within 0.05: 0 | mean z 0.130
+noise 0.05 width 1.2 | stars 100 | passes within 0.05: 0 | mean z 0.105
+noise 0.05  true | stars 100 | passes within 0.05: 100 | mean z 0.000
+noise 0.1 width 0.6 | stars 100 | passes within 0.05: 0 | mean z 0.137
+noise 0.1 width 0.9 | stars 100 | passes within 0.05: 0 | mean z 0.112
+noise 0.1 width 1.2 | stars 100 | passes within 0.05: 0 | mean z 0.091
+noise 0.1  true | stars 100 | passes within 0.05: 100 | mean z 0.001
+noise 0.13 width 0.6 | stars 100 | passes within 0.05: 0 | mean z 0.134
+noise 0.13 width 0.9 | stars 100 | passes within 0.05: 0 | mean z 0.107
+noise 0.13 width 1.2 | stars 100 | passes within 0.05: 0 | mean z 0.084
+noise 0.13  true | stars 100 | passes within 0.05: 100 | mean z 0.002
+noise 0.16 width 0.6 | stars 100 | passes within 0.05: 0 | mean z 0.134
+noise 0.16 width 0.9 | stars 100 | passes within 0.05: 0 | mean z 0.105
+noise 0.16 width 1.2 | stars 100 | passes within 0.05: 0 | mean z 0.081
+noise 0.16  true | stars 100 | passes within 0.05: 100 | mean z -0.001
+noise 0.2 width 0.6 | stars 100 | passes within 0.05: 0 | mean z 0.139
+noise 0.2 width 0.9 | stars 100 | passes within 0.05: 0 | mean z 0.107
+noise 0.2 width 1.2 | stars 100 | passes within 0.05: 0 | mean z 0.084
+noise 0.2  true | stars 100 | passes within 0.05: 100 | mean z 0.002
+J0302+2252 0.154 101 0.002
+J0448-2749 0.066 79 0.100
+J0517+2212 0.061 53 0.093
+J0855-3331 0.073 57 -0.005
+J0904-7459 0.108 11 0.118
+J0953+0755 0.004 68 0.131
+J1016-5345 0.067 25 0.109
+J1110-5637 0.094 9 0.038
+J1137-6700 0.146 11 0.146
+J1239+2453 0.010 32 0.033
+usable at noise<0.16: 10  truly silent: 4

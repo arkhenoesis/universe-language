@@ -1,0 +1,42 @@
+# J name (- if no page read gave it), B name or -, what print says (short)
+J0034-0721, B0031-07, stops suddenly; some slow onsets; no brightening after
+J0814+7429, B0809+74, weak before a null and bright after; drift changes after
+J0820-1350, B0818-13, stops suddenly; drift and shape differ around nulls
+J0820-4114, B0818-41, slow fade, bright return (ratio 2.8 inner profile); known case
+J1946+1805, B1944+17, slow decay before, abrupt bright return
+J1819+1305, -, gradual fall before, sharp bright return
+J1502-5653, -, abrupt return, bright first pulses then decline; some slow ends
+J0941-39, -, returns gradually
+J1701-3726, B1658-37, sudden drop, gradual rise (reverse)
+J1727-2739, -, quick rise; end gradual or abrupt; first and last profiles differ
+J1738-2330, -, sudden onset, exponential decline; slow rise and decay
+J1752+2359, -, slower onset, exponential decline; first and last pulses differ
+J0826+2637, B0823+26, decline in intensity before null onset
+J1709-1640, B1706-16, fades before null; also first two weak vs second (subintegrations)
+J0754+3231, B0751+32, stable start, gradual decline before null
+J0304+1932, B0301+19, edges of emission weaker than average (I2/I1 1.16; I-1/I-2 0.74)
+J1136+1551, B1133+16, edges: I2/I1 1.52; I-1/I-2 1.17
+J1239+2453, B1237+25, edges: I2/I1 0.96; I-1/I-2 0.90
+J1509+5531, B1508+55, edges: I2/I1 1.64; I-1/I-2 0.67; leading component first
+J1932+1059, B1929+10, edges: I2/I1 1.36; I-1/I-2 0.78
+J2022+5154, B2021+51, edges: I2/I1 1.18; I-1/I-2 0.78
+J2048-1616, B2045-16, edges: I2/I1 1.18; I-1/I-2 0.96
+J2313+4253, B2310+42, abrupt rise and quick fall (I2/I1 1.03; I-1/I-2 0.94)
+J2321+6024, B2319+60, edges: I2/I1 1.28; I-1/I-2 0.86; mode steps before nulls
+J2305+3100, B2303+30, nulls at start or end of one mode; gradual mode change
+J2037+1942, B2034+19, one mode before nulls or after (cited list)
+J0630-2834, B0628-28, weak burst pulses around nulls
+J0944-1354, B0942-13, slow decrease until switched off
+J1559-4438, B1556-44, drop over 5-10 pulses at end of data
+J1453-6413, B1449-64, gradual decrease before nulling
+J0026-1955, -, first active pulse wider and weaker than last (search answer)
+J1831-1223, -, last active profile stronger than first (search answer)
+J1926-0652, -, last pulse before null weak in leading component (search answer)
+J2129+4119, -, onset abrupt; end abrupt or gradual (search answer)
+J1945+1211, -, abrupt both ways; last stronger than first
+J2323+1214, -, abrupt both ways; first stronger than last
+J1900-0134, -, both gradual and abrupt
+J1909+0122, -, named as showing first/last differences in width
+J1916+1023, -, no clear drift change just before or after nulls
+-, B0818-14, "similar behaviour" (gradual end); perhaps a slip for B0818-41
+J1840-0840, -, drift phase related before and after nulls, cited in arXiv 2607.03047 (added by the lead)

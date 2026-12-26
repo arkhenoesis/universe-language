@@ -1,0 +1,6 @@
+cut worlds again with the better cut number (cut2): 40 stars, 100 trials
+cut, even shape | 0.001 | -0.001 | -0.000 | 0.002 | 0.002 | lost 8% | no common arrow of 0.1 100
+cut, all peaks at .4 | -0.012 | 0.000 | -0.013 | -0.001 | -0.007 | lost 8% | no common arrow of 0.1 99; REVERSE arrow, cut pulse not excluded 1
+cut, all peaks at .25 | -0.027 | 0.004 | -0.031 | 0.005 | -0.016 | lost 8% | no common arrow of 0.1 83; REVERSE arrow, cut pulse not excluded 15; REVERSE arrow, silence against dips open 2
+cut, peaks .3 to .7 | -0.000 | 0.001 | -0.000 | 0.004 | 0.002 | lost 8% | no common arrow of 0.1 100
+cut, all: weak early, strong late part | 0.133 | -0.018 | 0.149 | 0.001 | 0.135 | lost 8% | arrow, cut pulse not excluded 99; ARROW AT SILENCE 1
