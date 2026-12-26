@@ -9,7 +9,7 @@ potential: 3
 novelty: 3
 soundness: 3
 readiness: 4
-odds: 40
+odds: 25
 weeks: 6
 waits_for: ["unread-works", "outside-reader", "text", "yes"]
 overlaps: ["two-demands-give-the-quantum-list", "a-silent-step-leaves-complex-numbers", "gentle-looks-are-free-in-round-worlds", "five-in-a-ring-inside-and-outside-quantum"]
@@ -39,6 +39,8 @@ People who work on the foundations of quantum theory, on convex cones, on Jordan
 The strongest objection: *this was known around 1980 to those who worked on self-dual cones.* The words "perfect cone" (Barker, 1970s) name exactly the self-dual cones whose face projections are positive. The step from there to Jordan algebras with a unit condition could stand in the book of Iochum (1984), in Araki's paper of 1980 or in the book of Alfsen and Shultz. None of these could be read. Second objection: the demand "states and questions coincide" is strong and is not explained. Third: writer, prover and referee are models of one maker.
 
 ## Is it in print
+
+**The step that could kill it was done on 26 December 2026** (line snow, S-0054). For us: Araki's talk of 1980 (read) had neither proof nor counterexample. Against us: G. Dähn, "Symmetry of the physical probability function implies modularity of the lattice of decision effects", Commun. Math. Phys. 28, 123 (1972), has our middle step in its title. If its assumptions cover ours, our theorem only joins known ones. **Read Dähn before a word is written**; it was closed to us.
 
 **Day:** 26 December 2026, after about 45 look-ups in the research line and 5 more for this list. **Words:** self-dual cone, face projection, positive, filter, compression, Jordan algebra, perfect cone, facially homogeneous.
 

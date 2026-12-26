@@ -9,7 +9,7 @@ potential: 3
 novelty: 3
 soundness: 3
 readiness: 3
-odds: 28
+odds: 26
 weeks: 8
 waits_for: ["unread-works", "outside-reader", "text", "yes"]
 overlaps: ["arrow-in-a-circuit-record", "a-hidden-driver-pays-or-keeps-a-diary", "perfect-chance-with-a-hidden-cause", "false-signals-found-by-invented-worlds"]
@@ -39,6 +39,8 @@ Physicists of small machines and of living matter, people who analyse single-cha
 The strongest objection: *most pieces are known to those who work on hidden Markov models.* That two-valued records can hide a drive is well known; so are doubled machines with mirrored states. The exact condition with the products may stand in older work on ion channels. Second: the demand "one way for each jump" is often broken in nature. Third: the data part is small: one motor record, and channels with a silent answer.
 
 ## Is it in print
+
+**The step that could kill it was done on 26 December 2026** (line snow, S-0054). arXiv:2609.14623 was read in full: the product condition is not there. Two things must shrink. The blind spot holds for the *direction of time* only: the shape of the stay times can still show that something is driven. And the condition "switch and hidden part never change at the same moment" belongs in the headline. **Not read:** Rydén 1996.
 
 **Day:** 26 December 2026, 4 look-ups here and those of the records. **Words:** two-state trajectory, hidden Markov, time reversal, dwell times, entropy production, detailed balance, conjugate states.
 
