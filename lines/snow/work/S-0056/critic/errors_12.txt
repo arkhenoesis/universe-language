@@ -1,0 +1,6 @@
+no link, nests .45 | W | 24 | real_false_line=0 false=1 shift=1 turn=1 naive_pairs=1 new_groups=1 new_nests=1 minima=0
+no link, nests .45 | M | 24 | real_false_line=1 false=1 shift=2 turn=2 naive_pairs=2 new_groups=1 new_nests=1 minima=2
+no link, nests .7 for a year | W | 24 | real_false_line=0 false=1 shift=1 turn=0 naive_pairs=1 new_groups=1 new_nests=0 minima=2
+no link, nests .7 for a year | M | 24 | real_false_line=0 false=1 shift=6 turn=2 naive_pairs=3 new_groups=2 new_nests=0 minima=1
+months .15 | W | 10 | real_false_line=1 false=1 shift=3 turn=3 naive_pairs=3 new_groups=2 new_nests=2 minima=2
+months .15 | M | 10 | real_false_line=7 false=9 shift=10 turn=9 naive_pairs=9 new_groups=9 new_nests=7 minima=8

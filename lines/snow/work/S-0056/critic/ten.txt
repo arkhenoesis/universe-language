@@ -1,0 +1,18 @@
+true pairs per minimum (counts only, no longitude), main: [19, 566, 171, 463, 1447, 748, 2109, 566, 3002, 2192, 1656, 1535, 153] sum of ten 11283
+   14 days: [0, 41, 6, 25, 79, 35, 134, 25, 148, 116, 77, 92, 5] sum of ten 609
+W no link 0.1089 +- 0.0165, 95 % 0.1379, 97.5 % 0.1436
+M no link 0.1411 +- 0.0054, 95 % 0.1499, 97.5 % 0.1512
+   pairs in a false minimum 20-300: near share 0.131 +- 0.032 (n 1143)
+   pairs in a false minimum 300-1000: near share 0.143 +- 0.022 (n 1917)
+   pairs in a false minimum 1000-2500: near share 0.139 +- 0.014 (n 1526)
+   pairs in a false minimum 2500-99999: near share 0.146 +- 0.010 (n 383)
+A 0.1512, B(0.3) 0.1520, B(0.5) 0.1672
+none    0.00  0.1395+-0.0039  LINK   0  WEAK   0  NO 100  between   0
+months  0.10  0.1463+-0.0045  LINK  11  WEAK   5  NO  84  between   0
+months  0.15  0.1495+-0.0046  LINK  32  WEAK   4  NO  64  between   0
+months  0.20  0.1545+-0.0041  LINK  75  WEAK   4  NO  21  between   0
+months  0.30  0.1615+-0.0037  LINK 100  WEAK   0  NO   0  between   0
+months  0.50  0.1763+-0.0045  LINK 100  WEAK   0  NO   0  between   0
+sides   0.50  0.1613+-0.0053  LINK  98  WEAK   1  NO   1  between   0
+sides   0.75  0.1829+-0.0058  LINK 100  WEAK   0  NO   0  between   0
+drift   0.50  0.1587+-0.0049  LINK  96  WEAK   1  NO   2  between   0

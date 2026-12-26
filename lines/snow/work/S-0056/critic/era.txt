@@ -1,0 +1,12 @@
+1874 1900 n  4952  middle -0.4  2.5-97.5 %: -2.8 to 1.4  share off by more than 10: 0.002; whole-day time stamps 0.00
+1901 1950 n 15255  middle 0.2  2.5-97.5 %: -2.3 to 1.9  share off by more than 10: 0.003; whole-day time stamps 0.00
+1951 1976 n  9650  middle 0.6  2.5-97.5 %: -1.8 to 2.2  share off by more than 10: 0.002; whole-day time stamps 0.00
+1977 1981 n  2633  middle 1.0  2.5-97.5 %: -1.5 to 2.4  share off by more than 10: 0.000; whole-day time stamps 1.00
+1982 1985 n  1065  middle 0.6  2.5-97.5 %: -1.5 to 2.4  share off by more than 10: 0.000; whole-day time stamps 1.00
+1986 1988 n   566  middle 1.4  2.5-97.5 %: -1.4 to 2.4  share off by more than 10: 0.000; whole-day time stamps 1.00
+1989 1994 n  2415  middle 1.8  2.5-97.5 %: -1.4 to 8.9  share off by more than 10: 0.000; whole-day time stamps 1.00
+1995 1998 n   602  middle 8.0  2.5-97.5 %: 5.0 to 10.2  share off by more than 10: 0.002; whole-day time stamps 1.00
+1999 2006 n  2504  middle 7.9  2.5-97.5 %: 5.2 to 10.2  share off by more than 10: 0.000; whole-day time stamps 1.00
+2007 2010 n   206  middle 7.8  2.5-97.5 %: 5.2 to 10.4  share off by more than 10: 0.005; whole-day time stamps 1.00
+2011 2013 n   801  middle 8.4  2.5-97.5 %: 5.4 to 11.1  share off by more than 10: 0.002; whole-day time stamps 1.00
+2014 2016 n   655  middle 7.8  2.5-97.5 %: 5.3 to 10.5  share off by more than 10: 0.005; whole-day time stamps 1.00

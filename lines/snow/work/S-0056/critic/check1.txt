@@ -1,0 +1,14 @@
+groups 41304
+own frame against the printed Carrington longitude: 95 % within 7.5 deg, more than 5 deg off: 4606 groups
+   by era 1874-1976, 1977-1981, 1982-2016: [120, 0, 4486] of [29857, 2633, 8814]
+true pairs (counts only), 14 days same half: [0, 41, 6, 25, 79, 35, 134, 25, 148, 116, 77, 92, 5]
+14 d, 20 deg, same half      ten      pairs    514 | pairs 0.110+-0.0167  group 0.111+-0.0186  minimum 0.108+-0.0231  capped 0.110+-0.0173
+14 d, 20 deg, same half      thirteen pairs    645 | pairs 0.107+-0.0146  group 0.109+-0.0156  minimum 0.107+-0.0188  capped 0.109+-0.0147
+27 d, 20 deg, same half      ten      pairs    958 | pairs 0.111+-0.0142  group 0.113+-0.0157  minimum 0.110+-0.0185  capped 0.112+-0.0147
+27 d, 20 deg, same half      thirteen pairs   1270 | pairs 0.111+-0.0110  group 0.111+-0.0126  minimum 0.108+-0.0148  capped 0.111+-0.0114
+60 d, 20, same half          ten      pairs   2119 | pairs 0.119+-0.0101  group 0.120+-0.0115  minimum 0.117+-0.0134  capped 0.120+-0.0101
+60 d, 20, same half          thirteen pairs   2807 | pairs 0.121+-0.0085  group 0.121+-0.0098  minimum 0.118+-0.0109  capped 0.121+-0.0085
+136 d, 25 deg, both halves   ten      pairs  10017 | pairs 0.140+-0.0055  group 0.139+-0.0082  minimum 0.139+-0.0070  capped 0.140+-0.0062
+136 d, 25 deg, both halves   thirteen pairs  12713 | pairs 0.140+-0.0047  group 0.139+-0.0069  minimum 0.138+-0.0060  capped 0.140+-0.0052
+273 d, 25 deg, both halves   ten      pairs  21299 | pairs 0.141+-0.0038  group 0.139+-0.0059  minimum 0.138+-0.0045  capped 0.140+-0.0042
+273 d, 25 deg, both halves   thirteen pairs  27339 | pairs 0.140+-0.0036  group 0.139+-0.0051  minimum 0.138+-0.0046  capped 0.140+-0.0038

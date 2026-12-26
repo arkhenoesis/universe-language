@@ -36,12 +36,12 @@
 | --- | --- | --- |
 | Benevolenskaya and others 1999, astro-ph/9903404 | 2 | new flux in the same zones |
 | Bumba and others 2000 (only search summary; page gave an error) | 2 | same longitudes |
-| Jiang and Wang 2007, arXiv:0706.3180 | 2 | "most" at the same longitudes |
+| Song and Feng 2007, arXiv:0706.3180 | 2 | "most" at the same longitudes |
 | Li 2011, arXiv:1104.5537 | 1 | clusters outlive the change of cycle |
 
 Theory: two belts of field can share one wave (Dikpati and others 2024). Critics: century-long "active longitudes" can come from the method (Pelt and others 2005, 2006).
 
-**Why doubt it.** Jiang and Wang call 25° "similar". Their few old regions then cover 50 and 66 % of the circle. By chance 4.5 of 9 and 5.3 of 8 new ones fit; they have 7 and 8 (chance 10 % and 4 %, [program](printed_claim.py)).
+**Why doubt it.** Song and Feng call 25° "similar". Their few old regions then cover 50 and 66 % of the circle. By chance 4.5 of 9 and 5.3 of 8 new ones fit; they have 7 and 8 (chance 10 % and 4 %, [program](printed_claim.py)).
 
 **Both sides in numbers.** p = share of new groups placed by an old one. Linked: "most", so 0.3 at the very least. Not linked: 0. Measured: the share of pairs (same half, first seen within 14 days, 10° or more of latitude apart) that lie within 20° of longitude. No link gives 0.109; p = 0.3 about 0.18.
 

@@ -1,0 +1,11 @@
+lines {'W': (np.float64(0.1384), np.float64(0.1498)), 'M': (np.float64(0.1493), np.float64(0.1533))}
+big     0.10 really moved 0.00 | W 0.117+-0.0119 LINK 0 WEAK 5 NO 95 ? 0 | M 0.140+-0.0033 LINK 0 WEAK 0 NO 100 ? 0
+big     0.15 really moved 0.01 | W 0.116+-0.0106 LINK 0 WEAK 2 NO 98 ? 0 | M 0.140+-0.0034 LINK 0 WEAK 0 NO 100 ? 0
+big     0.20 really moved 0.01 | W 0.119+-0.0117 LINK 0 WEAK 2 NO 98 ? 0 | M 0.140+-0.0033 LINK 0 WEAK 2 NO 98 ? 0
+big     0.30 really moved 0.01 | W 0.126+-0.0120 LINK 0 WEAK 18 NO 82 ? 0 | M 0.141+-0.0036 LINK 0 WEAK 0 NO 100 ? 0
+big     0.50 really moved 0.02 | W 0.140+-0.0129 LINK 18 WEAK 42 NO 40 ? 0 | M 0.142+-0.0032 LINK 0 WEAK 2 NO 98 ? 0
+some    0.10 really moved 0.02 | W 0.110+-0.0121 LINK 0 WEAK 0 NO 100 ? 0 | M 0.141+-0.0035 LINK 0 WEAK 0 NO 100 ? 0
+some    0.15 really moved 0.03 | W 0.111+-0.0110 LINK 0 WEAK 0 NO 100 ? 0 | M 0.142+-0.0033 LINK 0 WEAK 0 NO 100 ? 0
+some    0.20 really moved 0.05 | W 0.110+-0.0110 LINK 0 WEAK 0 NO 100 ? 0 | M 0.144+-0.0041 LINK 2 WEAK 5 NO 93 ? 0
+some    0.30 really moved 0.07 | W 0.112+-0.0133 LINK 0 WEAK 2 NO 98 ? 0 | M 0.146+-0.0034 LINK 2 WEAK 18 NO 80 ? 0
+some    0.50 really moved 0.12 | W 0.117+-0.0116 LINK 0 WEAK 3 NO 97 ? 0 | M 0.149+-0.0048 LINK 13 WEAK 32 NO 55 ? 0

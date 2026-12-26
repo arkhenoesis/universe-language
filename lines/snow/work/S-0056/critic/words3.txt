@@ -1,0 +1,17 @@
+real false pairs (1000)       as printed   0  weaker   2  no link as printed  98 | 95 % 0.1503 97.5 % 0.1519
+without 1944, 1964, 1976: no link 0.1427 +- 0.0069
+real false pairs, planted 0.10 as printed   0  weaker  23  no link as printed  77 | mean 0.1480 +- 0.0060
+real false pairs, planted 0.15 as printed   1  weaker  54  no link as printed  45 | mean 0.1529 +- 0.0049
+real false pairs, planted 0.20 as printed   6  weaker  71  no link as printed  23 | mean 0.1564 +- 0.0061
+real false pairs, planted 0.30 as printed  31  weaker  67  no link as printed   2 | mean 0.1641 +- 0.0062
+real false pairs, planted 0.50 as printed  95  weaker   5  no link as printed   0 | mean 0.1786 +- 0.0084
+invented sides   0.30         as printed   0  weaker  15  no link as printed  85 | mean 0.1471
+invented sides   0.50         as printed  10  weaker  85  no link as printed   5 | mean 0.1599
+invented sides   0.75         as printed  98  weaker   2  no link as printed   0 | mean 0.1818
+invented drift   0.30         as printed   0  weaker  50  no link as printed  50 | mean 0.1518
+invented drift   0.50         as printed   2  weaker  88  no link as printed  10 | mean 0.1575
+invented offset  0.50         as printed   0  weaker   0  no link as printed 100 | mean 0.1282
+invented big     0.50         as printed   0  weaker   2  no link as printed  98 | mean 0.1419
+invented some    0.50         as printed   3  weaker  50  no link as printed  47 | mean 0.1520
+invented days    0.30         as printed   0  weaker   3  no link as printed  97 | mean 0.1446
+invented days    0.50         as printed   0  weaker  15  no link as printed  85 | mean 0.1477

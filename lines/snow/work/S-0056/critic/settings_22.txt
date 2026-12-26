@@ -1,0 +1,18 @@
+base | 0.1497 0.1552 | none 0.00 0 0 12 0 0 | months 0.15 4 2 6 0 0 | months 0.30 12 0 0 0 0 | months 0.50 12 0 0 0 0 | sides 0.50 11 1 0 0 0 | sides 0.75 12 0 0 0 0 | drift 0.50 10 2 0 0 0
+border +3 | 0.1503 0.1537 | none 0.00 0 0 12 0 0 | months 0.15 5 0 7 0 2 | months 0.30 12 0 0 0 0 | months 0.50 12 0 0 0 0 | sides 0.50 12 0 0 0 1 | sides 0.75 12 0 0 0 0 | drift 0.50 11 1 0 0 1
+border -3 | 0.1484 0.1545 | none 0.00 0 0 12 0 0 | months 0.15 1 5 6 0 5 | months 0.30 12 0 0 0 0 | months 0.50 12 0 0 0 0 | sides 0.50 10 2 0 0 1 | sides 0.75 12 0 0 0 0 | drift 0.50 11 1 0 0 1
+minima 0.4 y later | 0.1507 0.1526 | none 0.00 0 0 12 0 0 | months 0.15 4 0 8 0 2 | months 0.30 9 2 1 0 3 | months 0.50 12 0 0 0 0 | sides 0.50 12 0 0 0 1 | sides 0.75 12 0 0 0 0 | drift 0.50 3 3 6 0 9
+H 10 | 0.0621 0.0644 | none 0.00 0 0 12 0 0 | months 0.15 5 2 5 0 3 | months 0.30 12 0 0 0 0 | months 0.50 12 0 0 0 0 | sides 0.50 6 4 2 0 6 | sides 0.75 12 0 0 0 0 | drift 0.50 7 5 0 0 3
+H 20 | 0.1213 0.1248 | none 0.00 0 0 12 0 0 | months 0.15 4 1 7 0 1 | months 0.30 12 0 0 0 0 | months 0.50 12 0 0 0 0 | sides 0.50 10 1 1 0 2 | sides 0.75 12 0 0 0 0 | drift 0.50 11 1 0 0 1
+H 30 | 0.1778 0.1828 | none 0.00 0 0 12 0 0 | months 0.15 4 2 6 0 2 | months 0.30 12 0 0 0 0 | months 0.50 12 0 0 0 0 | sides 0.50 11 1 0 0 0 | sides 0.75 12 0 0 0 0 | drift 0.50 12 0 0 0 2
+H 40 | 0.2378 0.2362 | none 0.00 0 0 12 0 0 | months 0.15 4 0 8 0 2 | months 0.30 11 0 0 1 1 | months 0.50 12 0 0 0 0 | sides 0.50 12 0 0 0 1 | sides 0.75 12 0 0 0 0 | drift 0.50 11 0 0 1 2
+14 d | 0.1549 0.1357 | none 0.00 0 0 9 3 3 | months 0.15 2 0 0 10 10 | months 0.30 4 0 0 8 8 | months 0.50 12 0 0 0 0 | sides 0.50 8 0 0 4 4 | sides 0.75 12 0 0 0 0 | drift 0.50 12 0 0 0 2
+27 d | 0.1574 0.1445 | none 0.00 0 0 10 2 2 | months 0.15 3 0 2 7 8 | months 0.30 7 0 0 5 5 | months 0.50 12 0 0 0 0 | sides 0.50 12 0 0 0 1 | sides 0.75 12 0 0 0 0 | drift 0.50 12 0 0 0 2
+60 d | 0.1631 0.1628 | none 0.00 0 0 12 0 0 | months 0.15 4 0 7 1 3 | months 0.30 11 0 1 0 1 | months 0.50 12 0 0 0 0 | sides 0.50 12 0 0 0 1 | sides 0.75 12 0 0 0 0 | drift 0.50 12 0 0 0 2
+273 d | 0.1462 0.1454 | none 0.00 0 0 12 0 0 | months 0.15 3 0 9 0 3 | months 0.30 10 0 1 1 2 | months 0.50 12 0 0 0 0 | sides 0.50 3 0 6 3 9 | sides 0.75 12 0 0 0 0 | drift 0.50 11 0 1 0 3
+same half | 0.1534 0.1496 | none 0.00 0 0 12 0 0 | months 0.15 5 0 6 1 3 | months 0.30 11 0 0 1 1 | months 0.50 12 0 0 0 0 | sides 0.50 11 0 0 1 1 | sides 0.75 12 0 0 0 0 | drift 0.50 12 0 0 0 2
+lat apart 5 | 0.1509 0.1527 | none 0.00 0 0 12 0 0 | months 0.15 4 1 7 0 1 | months 0.30 12 0 0 0 0 | months 0.50 12 0 0 0 0 | sides 0.50 11 0 1 0 1 | sides 0.75 12 0 0 0 0 | drift 0.50 12 0 0 0 2
+lat apart 15 | 0.1483 0.1503 | none 0.00 0 0 12 0 0 | months 0.15 5 4 3 0 4 | months 0.30 12 0 0 0 0 | months 0.50 12 0 0 0 0 | sides 0.50 12 0 0 0 1 | sides 0.75 12 0 0 0 0 | drift 0.50 11 0 1 0 2
+frame 14.43 | 0.1544 0.1525 | none 0.00 0 0 12 0 0 | months 0.15 2 0 9 1 5 | months 0.30 8 0 0 4 4 | months 0.50 12 0 0 0 0 | sides 0.50 12 0 0 0 1 | sides 0.75 12 0 0 0 0 | drift 0.50 2 0 8 2 10
+frame -0.2 | 0.1475 0.1465 | none 0.00 0 0 12 0 0 | months 0.15 3 0 7 2 3 | months 0.30 10 0 0 2 2 | months 0.50 12 0 0 0 0 | sides 0.50 4 0 6 2 8 | sides 0.75 12 0 0 0 0 | drift 0.50 12 0 0 0 2
+1 year | 0.1521 0.1499 | none 0.00 0 0 12 0 0 | months 0.15 4 0 7 1 2 | months 0.30 10 0 1 1 2 | months 0.50 12 0 0 0 0 | sides 0.50 12 0 0 0 1 | sides 0.75 12 0 0 0 0 | drift 0.50 6 0 5 1 6

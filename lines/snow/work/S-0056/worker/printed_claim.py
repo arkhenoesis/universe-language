@@ -1,4 +1,4 @@
-"""Printed table (Jiang and Wang, arXiv:0706.3180, Table 1): how many new regions would stand within 25 degrees
+"""Printed table (Song and Feng, arXiv:0706.3180, Table 1): how many new regions would stand within 25 degrees
 of some old one by chance alone?"""
 import numpy as np
 rng=np.random.default_rng(1)

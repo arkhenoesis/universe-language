@@ -1,0 +1,11 @@
+lines {'W': (np.float64(0.1344), np.float64(0.1512)), 'M': (np.float64(0.1498), np.float64(0.1549))}
+months  0.10 really moved 0.08 | W 0.113+-0.0101 LINK 0 WEAK 2 NO 98 ? 0 | M 0.147+-0.0034 LINK 3 WEAK 18 NO 78 ? 0
+months  0.15 really moved 0.12 | W 0.117+-0.0106 LINK 2 WEAK 2 NO 97 ? 0 | M 0.151+-0.0033 LINK 7 WEAK 63 NO 30 ? 0
+months  0.20 really moved 0.15 | W 0.122+-0.0103 LINK 0 WEAK 7 NO 93 ? 0 | M 0.154+-0.0032 LINK 28 WEAK 62 NO 10 ? 0
+months  0.30 really moved 0.23 | W 0.129+-0.0114 LINK 2 WEAK 28 NO 70 ? 0 | M 0.161+-0.0035 LINK 100 WEAK 0 NO 0 ? 0
+months  0.50 really moved 0.39 | W 0.143+-0.0137 LINK 27 WEAK 45 NO 28 ? 0 | M 0.175+-0.0046 LINK 100 WEAK 0 NO 0 ? 0
+sides   0.10 really moved 0.00 | W 0.109+-0.0113 LINK 0 WEAK 2 NO 98 ? 0 | M 0.141+-0.0034 LINK 0 WEAK 2 NO 98 ? 0
+sides   0.15 really moved 0.00 | W 0.110+-0.0127 LINK 0 WEAK 7 NO 93 ? 0 | M 0.141+-0.0035 LINK 0 WEAK 0 NO 100 ? 0
+sides   0.20 really moved 0.00 | W 0.109+-0.0121 LINK 0 WEAK 3 NO 97 ? 0 | M 0.142+-0.0040 LINK 0 WEAK 3 NO 97 ? 0
+sides   0.30 really moved 0.00 | W 0.118+-0.0128 LINK 0 WEAK 10 NO 90 ? 0 | M 0.147+-0.0043 LINK 2 WEAK 32 NO 67 ? 0
+sides   0.50 really moved 0.00 | W 0.130+-0.0117 LINK 2 WEAK 35 NO 63 ? 0 | M 0.161+-0.0050 LINK 88 WEAK 12 NO 0 ? 0

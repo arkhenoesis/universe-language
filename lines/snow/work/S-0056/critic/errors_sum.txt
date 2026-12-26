@@ -1,0 +1,4 @@
+no link W worlds 192 real_false_line 1.6% false 2.6% shift 7.3% turn 2.1% naive_pairs 3.1% new_groups 2.6% new_nests 0.5% minima 1.6%
+no link M worlds 192 real_false_line 2.6% false 5.7% shift 13.0% turn 6.8% naive_pairs 11.5% new_groups 7.3% new_nests 2.6% minima 4.2%
+months  W worlds 40 real_false_line 20.0% false 17.5% shift 35.0% turn 12.5% naive_pairs 37.5% new_groups 27.5% new_nests 15.0% minima 25.0%
+months  M worlds 40 real_false_line 77.5% false 85.0% shift 97.5% turn 92.5% naive_pairs 92.5% new_groups 92.5% new_nests 80.0% minima 85.0%
