@@ -1,0 +1,46 @@
+{'used': 52, 'too few cores': 1, 'tree names unreadable': 2, 'under 100 years with ten trees': 4, 'too few trees': 1}
+trees per stand, quarter/middle/three quarters [13.  18.5 30. ]
+years per stand [205.  280.5 401. ]
+median growth ratio in bad, ordinary, good years [0.48 1.   1.55] share of missing rings in bad years 0.076
+shuffled names: mean of bad-bad, good-good, bad-good, ordinary-ordinary [-0.0007  0.0006  0.0001  0.    ]
+spread of one stand [0.0157 0.017  0.0108 0.0078]
+stands expected in the test after drought check and doubles (65 of 100 of the usable): 322
+each test below: fresh stands drawn from the practice stands, their REAL shuffled noise, plus a planted habit
+PAYS: 95 percent range of p above 0.5. FREE: below 0.5. Also needed: habit above ordinary years in bad and in good years (lower end
+over 0.005), both halves of the stands and a second, noisier version on the same side of 0.5. Shares of 300 tests in percent.
+h own habit, k always better trees, p price: PAYS FREE NO-HABIT CANNOT-TELL | middle p found, width of range
+h 0.01 k 0.03 p 0.00:    0   66   26    8 |  0.01  0.56
+h 0.01 k 0.03 p 0.20:    0   42   27   31 |  0.19  0.61
+h 0.01 k 0.03 p 0.35:    0   17   30   53 |  0.32  0.65
+h 0.01 k 0.03 p 0.50:    1    3   24   72 |  0.49  0.70
+h 0.01 k 0.03 p 0.65:    5    1   30   64 |  0.64  0.78
+h 0.01 k 0.03 p 0.80:   14    0   28   58 |  0.75  0.82
+h 0.01 k 0.03 p 1.00:   33    0   28   39 |  0.87  0.86
+h 0.02 k 0.03 p 0.00:    0  100    0    0 |  0.00  0.31
+h 0.02 k 0.03 p 0.20:    0   85    0   15 |  0.20  0.34
+h 0.02 k 0.03 p 0.35:    0   34    0   66 |  0.35  0.36
+h 0.02 k 0.03 p 0.50:    2    3    0   95 |  0.49  0.39
+h 0.02 k 0.03 p 0.65:   26    0    0   74 |  0.63  0.42
+h 0.02 k 0.03 p 0.80:   76    0    0   24 |  0.75  0.44
+second run of the same program, larger habits (stopped by the clock before its last line, k 0.10 p 1.00):
+h own habit, k always better trees, p price: PAYS FREE NO-HABIT CANNOT-TELL | middle p found, width of range
+h 0.05 k 0.03 p 0.00:    0  100    0    0 |  0.00  0.18
+h 0.05 k 0.03 p 0.20:    0  100    0    0 |  0.21  0.20
+h 0.05 k 0.03 p 0.35:    0   68    0   32 |  0.36  0.21
+h 0.05 k 0.03 p 0.50:    4    3    0   94 |  0.50  0.21
+h 0.05 k 0.03 p 0.65:   71    0    0   29 |  0.64  0.22
+h 0.05 k 0.03 p 0.80:  100    0    0    0 |  0.76  0.22
+h 0.05 k 0.03 p 1.00:  100    0    0    0 |  0.89  0.22
+h 0.15 k 0.03 p 0.00:    0  100    0    0 | -0.00  0.13
+h 0.15 k 0.03 p 0.20:    0  100    0    0 |  0.20  0.13
+h 0.15 k 0.03 p 0.35:    0   99    0    1 |  0.35  0.13
+h 0.15 k 0.03 p 0.50:    4    3    0   94 |  0.50  0.13
+h 0.15 k 0.03 p 0.65:   96    0    0    4 |  0.64  0.13
+h 0.15 k 0.03 p 0.80:  100    0    0    0 |  0.76  0.13
+h 0.15 k 0.03 p 1.00:  100    0    0    0 |  0.88  0.12
+h 0.05 k 0.10 p 0.00:    0  100    0    0 |  0.01  0.23
+h 0.05 k 0.10 p 0.20:    0   97    0    3 |  0.20  0.25
+h 0.05 k 0.10 p 0.35:    0   55    0   45 |  0.35  0.26
+h 0.05 k 0.10 p 0.50:    2    3    0   96 |  0.50  0.27
+h 0.05 k 0.10 p 0.65:   55    0    0   45 |  0.64  0.28
+h 0.05 k 0.10 p 0.80:   97    0    0    3 |  0.77  0.29

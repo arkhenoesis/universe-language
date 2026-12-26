@@ -1,0 +1,7 @@
+Rule for practice and test, written before any ring was opened.
+1. List: folder treering/measurements/northamerica/usa of the public ring archive. Only names of two letters, three digits and .rwl
+   (whole ring widths; no early wood, late wood, density).
+2. States: Arizona, New Mexico, Colorado, Utah (az, nm, co, ut): there a narrow ring mostly means a dry year (known from print).
+3. Order: by SHA-256 of "S-0064 " + code. The first 60 are PRACTICE. All others are TEST and are not opened before a lock.
+4. In practice the tree names are shuffled inside each stand, anew for each year, before any number that compares trees is made.
+   The coin is not stored.

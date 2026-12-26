@@ -1,0 +1,4 @@
+misdated 0.00: bad-bad 0.0002 good-good -0.0008 bad-good -0.0020 ordinary -0.0000  price nan
+misdated 0.02: bad-bad 0.0245 good-good 0.0119 bad-good -0.0169 ordinary 0.0001  price 1.00
+misdated 0.05: bad-bad 0.0618 good-good 0.0294 bad-good -0.0428 ordinary 0.0006  price 1.04
+misdated 0.10: bad-bad 0.1056 good-good 0.0553 bad-good -0.0741 ordinary 0.0003  price 0.98

@@ -93,10 +93,10 @@ Each with where it came from. Nothing here is a claim.
 | Second records of J1646-6831 and J1741-0840: weaker after a silence again? (S-0062) | one record each on the owners' server; other telescopes not looked at |
 | Does the direction of drifting marks decide a pulsar's arrow? (dreamer, S-0062) | 10 percent by the dreamer |
 | **Comets lean:** are most comets brighter after the Sun than before, at the same distance? Seen in 19 of 23 (S-0063, a look); test on fresh comets with one visit each | may be known; other observers and another sky after the passage imitate it |
-| **The faithful shoulder:** pairs of stars that keep their brighter side for years mostly share one side; pairs that change sides split evenly ([dreamer, S-0063](S-0063/dreamer/page.md)) | favourite; Kepler's archives and NASA's exoplanet list bar programs; OGLE bars one named robot that is not ours: open for us if its terms allow, terms still to be read |
+| **The faithful shoulder:** pairs of stars that keep their brighter side for years mostly share one side; pairs that change sides split evenly ([dreamer, S-0063](S-0063/dreamer/page.md)) | favourite; Kepler's archives and NASA's exoplanet list bar programs; OGLE asks other robots on its site to go away: closed for us too |
 | **The star that leaves food on its plate:** flashes of neutron stars take turns, big and small (dreamer, S-0063) | list MINBAR; door not tried |
 | **The hand in the thermometer:** last digits of the temperature show a new reader (dreamer, S-0063) | near to S-0061; written station histories could be the judge |
-| **The tree that knows drought:** the same trees suffer least in every drought, but lose in cold years (dreamer, S-0063) | public ring archives; door and print not tried |
+| **The tree that knows drought:** the same trees suffer least in every drought, but lose in cold years (dreamer, S-0063) | chosen by the worker as S-0064, waits at the gate |
 | What is noticed only because it repeated quickly has a longer next gap ("the third comes late"; dreamer, S-0057) | a known kind of choice effect; ask where it misleads somebody |
 | Do bursts of northern lights answer to the ratio of new to old supply, like an eye? (dreamer, S-0055) | needs another index than AL; flattening under strong wind can imitate it |
 | Can the shape of a flood tell whether it came from rain or from a lake behind ice? (dreamer, S-0055) | known for rivers; the general rule is the open part |
