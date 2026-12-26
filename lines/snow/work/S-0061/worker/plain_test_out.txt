@@ -1,0 +1,1 @@
+test: stations 2431, marked 958, usable 826, K 1.3384 (1.276 to 1.395, squares of 5 degrees); over 1 C, marked minus other years, per 100: 6.757 (4.78 to 8.58, squares of 5 degrees)

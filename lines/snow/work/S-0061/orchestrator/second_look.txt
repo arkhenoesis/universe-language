@@ -1,0 +1,17 @@
+packs equal to the original text: 12 of 12
+marked 958
+mean of neighbours; both temperatures needed; over 1 C = average of the two: usable 804
+   K                                          1.340 (1.281 to 1.398)
+   rank of the marked jump (0.5 = no link)    0.614 (0.590 to 0.637)
+   over 1 C, marked minus other, per 100      3.019 (1.831 to 4.411)
+   years shuffled between stations: K 1.003 +- 0.026, highest of 200: 1.074
+mean of neighbours; one temperature is enough; over 1 C = maximum OR minimum: usable 826
+   K                                          1.338 (1.279 to 1.400)
+   rank of the marked jump (0.5 = no link)    0.609 (0.587 to 0.630)
+   over 1 C, marked minus other, per 100      6.757 (4.683 to 8.876)
+   years shuffled between stations: K 1.003 +- 0.027, highest of 200: 1.084
+middle neighbour; as the line before: usable 826
+   K                                          1.343 (1.278 to 1.401)
+   rank of the marked jump (0.5 = no link)    0.616 (0.593 to 0.636)
+   over 1 C, marked minus other, per 100      7.643 (5.243 to 10.383)
+   years shuffled between stations: K 1.003 +- 0.029, highest of 200: 1.096

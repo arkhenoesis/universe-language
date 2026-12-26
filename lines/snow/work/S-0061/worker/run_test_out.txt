@@ -1,0 +1,8 @@
+test | stations 2431 | files missing 0 = 0.00 percent | marked 958 | usable 826 | middle distance of the 6 neighbours, km 56
+years shuffled between marked stations, 1,000 times: mean 1.004, spread 0.028, highest 1.109
+neighbour check: 2314 neighbours, K 1.043 (1.006 to 1.086; squares of 10 degrees; the other size 1.005 to 1.083)
+worthless by the rule: no 
+K: marked 958, usable 826, K 1.338 (1.275 to 1.394; squares of 5 degrees, 51 of them; the other size 1.286 to 1.381)
+the rest: marked 530, usable 516, K 1.230 (1.164 to 1.307; squares of 5 degrees, 50 of them; the other size 1.181 to 1.276)
+word: knows
+jump over 1 C, per 100: marked 13.8 (114 of 826), other years 7.0, more by 6.76 (4.71 to 8.69; squares of 5 degrees; the other size 4.87 to 8.52)

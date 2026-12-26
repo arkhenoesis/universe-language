@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0061: does the rain gauge know when the thermometer jumps? (done, 26 December 2026)
+
+**Question.** Volunteers read rain and temperature each day, and everybody rounds in their own way. If the last digits of the rain change, did something change at the station that also moved the temperature?
+
+**Answer.** Yes. In that year the temperature jump is 1.34 times as large as in other years. Jumps over 1 °C come in 14 of 100 such years, against 7.
+
+**What for.** People who repair climate records get a hint from the station's own rain column.
+
+**Honest limit.** A hint, not a detector: 86 of 100 marked years hold no large jump. We do not know what changed.
+
+**Checked.** Plan pushed first; 2,431 fresh stations; three programs agree. A critic still reads the conclusion.
+
+[All of it](S-0061/record.md).
+
 ## S-0060: do river sensors fall silent in floods? (done, 26 December 2026)
 
 **Question.** Sensors in US rivers measure how muddy the water is. Is the value missing more often on flood days?

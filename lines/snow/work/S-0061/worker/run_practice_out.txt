@@ -1,0 +1,37 @@
+== check
+practice | stations 811 | files missing 0 = 0.00 percent | marked 334 | usable 263 | middle distance of the 6 neighbours, km 98
+years shuffled between marked stations, 1,000 times: mean 0.998, spread 0.047, highest 1.166
+neighbour check: 809 neighbours, K 1.016 (0.945 to 1.080; squares of 5 degrees; the other size 0.957 to 1.066)
+worthless by the rule: ['usable stations'] (500 stations are asked of the test only)
+== K
+K: marked 334, usable 263, K 1.387 (1.272 to 1.561; squares of 10 degrees, 17 of them; the other size 1.292 to 1.501)
+the rest: marked 190, usable 180, K 1.249 (1.145 to 1.386; squares of 10 degrees, 16 of them; the other size 1.152 to 1.371)
+word: knows
+jump over 1 C, per 100: marked 15.6 (41 of 263), other years 6.0, more by 9.60 (6.01 to 15.30; squares of 10 degrees; the other size 5.95 to 13.70)
+== looks
+cut 40: marked 205, usable 164, K 1.510 (1.357 to 1.740; squares of 10 degrees, 16 of them; the other size 1.380 to 1.655)
+1950 to 1983: marked 153, usable 124, K 1.254 (1.097 to 1.391; squares of 10 degrees, 14 of them; the other size 1.132 to 1.386)
+1984 to 1989: marked 33, usable 27, K 2.053 (1.406 to 2.840; squares of 5 degrees, 19 of them; the other size 1.442 to 2.701)
+1990 to 2010: marked 148, usable 112, K 1.371 (1.199 to 1.558; squares of 10 degrees, 14 of them; the other size 1.199 to 1.531)
+hour moved (over 30 percent of days, rain or maximum): marked 53, usable 41, K 1.884 (1.416 to 2.649; squares of 10 degrees, 10 of them; the other size 1.363 to 2.504)
+hour the same (under 10 percent, both): marked 260, usable 209, K 1.291 (1.190 to 1.390; squares of 5 degrees, 42 of them; the other size 1.199 to 1.399)
+hour not known: marked 14, usable 10, too few
+the rest, if the hour of the rain must be the same too: marked 206, usable 179, K 1.258 (1.156 to 1.387; squares of 10 degrees, 16 of them; the other size 1.159 to 1.385)
+tenths (digit 0 on over half the days before or after): marked 52, usable 39, K 1.397 (1.116 to 1.917; squares of 10 degrees, 11 of them; the other size 1.123 to 1.735)
+not tenths: marked 282, usable 224, K 1.385 (1.277 to 1.526; squares of 10 degrees, 17 of them; the other size 1.291 to 1.495)
+jump over 0.5 C, per 100: marked 51.3 (135 of 263), other years 33.0, more by 18.31 (11.93 to 26.23; squares of 10 degrees; the other size 12.71 to 24.06)
+large jumps (over 1 C, largest within 4 years): 972; with a mark within a year 5.2 percent; by chance 2.4
+beside the mark, by years from it:
+ -6: marked 334, usable 229, K 1.030 (0.916 to 1.187; squares of 10 degrees, 17 of them; the other size 0.915 to 1.153)
+ -5: marked 334, usable 235, K 1.059 (0.939 to 1.181; squares of 10 degrees, 17 of them; the other size 0.954 to 1.159)
+ -4: marked 334, usable 246, K 1.066 (0.967 to 1.168; squares of 5 degrees, 42 of them; the other size 0.968 to 1.158)
+ -3: marked 334, usable 240, K 1.129 (1.038 to 1.220; squares of 5 degrees, 41 of them; the other size 1.046 to 1.204)
+ -2: marked 334, usable 241, K 1.254 (1.131 to 1.416; squares of 10 degrees, 17 of them; the other size 1.151 to 1.370)
+ -1: marked 334, usable 250, K 1.344 (1.212 to 1.544; squares of 10 degrees, 17 of them; the other size 1.231 to 1.486)
+ +0: marked 334, usable 263, K 1.387 (1.272 to 1.561; squares of 10 degrees, 17 of them; the other size 1.292 to 1.501)
+ +1: marked 334, usable 255, K 1.371 (1.246 to 1.527; squares of 10 degrees, 17 of them; the other size 1.259 to 1.492)
+ +2: marked 334, usable 243, K 1.264 (1.150 to 1.380; squares of 10 degrees, 17 of them; the other size 1.158 to 1.384)
+ +3: marked 334, usable 234, K 1.137 (1.037 to 1.236; squares of 10 degrees, 17 of them; the other size 1.046 to 1.240)
+ +4: marked 334, usable 234, K 0.985 (0.907 to 1.078; squares of 10 degrees, 17 of them; the other size 0.905 to 1.063)
+ +5: marked 334, usable 230, K 0.991 (0.908 to 1.081; squares of 10 degrees, 16 of them; the other size 0.917 to 1.069)
+ +6: marked 334, usable 219, K 1.012 (0.944 to 1.096; squares of 10 degrees, 16 of them; the other size 0.950 to 1.085)

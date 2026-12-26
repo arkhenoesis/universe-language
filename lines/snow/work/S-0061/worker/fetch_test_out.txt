@@ -1,0 +1,15 @@
+200
+400
+600
+800
+1000
+1200
+1400
+1600
+1800
+2000
+2200
+2400
+test stations by the rule 2431 | packs 2431 | {'ok': 2431} | MB passed through 1691 | MB kept 117
+rows used 139551447 | a day given twice 0 | values too large to keep 1
+failed: none
