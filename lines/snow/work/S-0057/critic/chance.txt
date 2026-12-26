@@ -1,0 +1,24 @@
+6 years; season divided out: False; 330 worlds x 3 | middle ratio, true sd: ['0.976, true sd of log 0.226', '0.953, true sd of log 0.210', '0.959, true sd of log 0.223']
+   days shuffled one by one (paper)   T>A 0.090  A>T 0.225  either 0.239  own sd 0.138
+   field moved along the calendar     T>A 0.015  A>T 0.046  either 0.025  own sd 0.242
+   27-day turns shuffled              T>A 0.049  A>T 0.176  either 0.154  own sd 0.160
+   blocks of 27 days drawn again      T>A 0.059  A>T 0.184  either 0.163  own sd 0.163
+44 years; season divided out: False; 330 worlds x 3 | middle ratio, true sd: ['0.956, true sd of log 0.057', '0.943, true sd of log 0.056', '0.956, true sd of log 0.056']
+   days shuffled one by one (paper)   T>A 0.009  A>T 0.288  either 0.211  own sd 0.050
+   field moved along the calendar     T>A 0.001  A>T 0.117  either 0.059  own sd 0.073
+   27-day turns shuffled              T>A 0.003  A>T 0.187  either 0.125  own sd 0.061
+   fields of other years, same day    T>A 0.056  A>T 0.037  either 0.048  own sd 0.056
+   blocks of 27 days drawn again      T>A 0.004  A>T 0.200  either 0.115  own sd 0.061
+   blocks of 365 days drawn again     T>A 0.002  A>T 0.170  either 0.083  own sd 0.066
+6 years; season divided out: True; 330 worlds x 3 | middle ratio, true sd: ['0.986, true sd of log 0.138', '0.985, true sd of log 0.150', '0.983, true sd of log 0.149']
+   days shuffled one by one (paper)   T>A 0.061  A>T 0.085  either 0.084  own sd 0.131
+   field moved along the calendar     T>A 0.047  A>T 0.063  either 0.052  own sd 0.143
+   27-day turns shuffled              T>A 0.031  A>T 0.046  either 0.035  own sd 0.145
+   blocks of 27 days drawn again      T>A 0.044  A>T 0.056  either 0.049  own sd 0.149
+44 years; season divided out: True; 330 worlds x 3 | middle ratio, true sd: ['0.988, true sd of log 0.054', '0.994, true sd of log 0.057', '0.994, true sd of log 0.056']
+   days shuffled one by one (paper)   T>A 0.063  A>T 0.095  either 0.103  own sd 0.048
+   field moved along the calendar     T>A 0.044  A>T 0.077  either 0.066  own sd 0.054
+   27-day turns shuffled              T>A 0.030  A>T 0.062  either 0.047  own sd 0.056
+   fields of other years, same day    T>A 0.062  A>T 0.053  either 0.058  own sd 0.053
+   blocks of 27 days drawn again      T>A 0.036  A>T 0.068  either 0.055  own sd 0.056
+   blocks of 365 days drawn again     T>A 0.049  A>T 0.083  either 0.070  own sd 0.053

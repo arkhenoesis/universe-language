@@ -1,0 +1,30 @@
+again: ratio 1.289  T 0.0203 A 0.0158 mean 0.0182  days T/A/neither 917 998 276
+link number with T=-1, A=+1: -0.0432 (paper -0.0724)
+moved along the calendar: sd 0.156 one side 0.0450 two sides 0.1014
+least thunder days a year for a station: stations by year, mean rate, ratio
+  need 1 cover 0.0: [89, 80, 84, 85, 82, 83] 0.0182 1.289
+  need 1 cover 0.9: [83, 75, 78, 78, 78, 80] 0.0186 1.285
+  need 2 cover 0.0: [76, 69, 76, 76, 69, 77] 0.0201 1.279
+  need 2 cover 0.9: [73, 66, 71, 74, 68, 74] 0.0203 1.273
+  need 3 cover 0.0: [63, 59, 65, 68, 60, 72] 0.0220 1.268
+  need 3 cover 0.9: [63, 58, 64, 66, 60, 70] 0.0220 1.271
+  need 5 cover 0.0: [50, 42, 47, 55, 44, 52] 0.0259 1.288
+  need 5 cover 0.9: [50, 42, 47, 54, 44, 51] 0.0259 1.289
+  need 8 cover 0.0: [30, 20, 18, 39, 26, 39] 0.0323 1.231
+  need 8 cover 0.9: [30, 20, 18, 39, 26, 39] 0.0323 1.231
+rule for the direction:
+  paper    ratio 1.289  T/A/neither 917 998 276
+  loose    ratio 1.263  T/A/neither 1060 1114 17
+  strict   ratio 1.371  T/A/neither 699 782 710
+  daily    ratio 1.321  T/A/neither 949 999 243
+  daily45  ratio 1.324  T/A/neither 1057 1133 1
+  dailyBy  ratio 1.323  T/A/neither 1054 1120 17
+  dailyBx  ratio 1.261  T/A/neither 1070 1108 13
+thunder moved by days against the field (+ = thunder later): [(-3, 1.17), (-2, 1.09), (-1, 1.19), (0, 1.29), (1, 1.35), (2, 1.32), (3, 1.33)]
+two random halves of the stations: sd of the log of ratio A / ratio B 0.068; so one copy with half the stations is off by 0.034
+fullest 110 days: T 54 A 40 neither 16; ratio without them 1.123
+ratio without the fullest 22 days 1.276
+  DJF ratio 0.64, share of thunder 0.06
+  MAM ratio 1.42, share of thunder 0.21
+  JJA ratio 1.35, share of thunder 0.54
+  SON ratio 0.93, share of thunder 0.19
