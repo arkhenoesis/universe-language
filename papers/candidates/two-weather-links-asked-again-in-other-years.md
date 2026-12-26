@@ -9,7 +9,7 @@ potential: 3
 novelty: 3
 soundness: 3
 readiness: 3
-odds: 30
+odds: 25
 weeks: 8
 waits_for: ["unread-works", "outside-reader", "text", "yes"]
 overlaps: ["false-signals-found-by-invented-worlds"]

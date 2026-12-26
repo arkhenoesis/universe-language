@@ -9,7 +9,7 @@ potential: 3
 novelty: 3
 soundness: 3
 readiness: 3
-odds: 38
+odds: 30
 weeks: 6
 waits_for: ["unread-works", "data", "outside-reader", "text", "yes"]
 overlaps: ["rain-digits-know-when-the-temperature-jumps"]

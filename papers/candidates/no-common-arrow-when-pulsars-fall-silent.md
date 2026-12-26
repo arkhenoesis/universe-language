@@ -9,7 +9,7 @@ potential: 2
 novelty: 3
 soundness: 3
 readiness: 3
-odds: 35
+odds: 30
 weeks: 7
 waits_for: ["unread-works", "data", "outside-reader", "text", "yes"]
 overlaps: []

@@ -9,7 +9,7 @@ potential: 2
 novelty: 3
 soundness: 3
 readiness: 3
-odds: 30
+odds: 25
 weeks: 6
 waits_for: ["unread-works", "data", "outside-reader", "text", "yes"]
 overlaps: ["river-mud-records-miss-high-flow-days"]
