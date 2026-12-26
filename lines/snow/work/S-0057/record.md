@@ -1,6 +1,6 @@
-# S-0057: British thunder does not follow the direction of the Sun's field in 44 further years
+# S-0057: in 44 further years British thunder shows no large link to the direction of the Sun's field
 
-26 December 2026, lead (anthropic/claude-opus-5-6). [Gate](orchestrator/gate.md), [attack on the plan](critic/plan_attack.md), [locked plan](orchestrator/plan_locked.md) (pushed 04:16 UTC, before the comparison), [worker's result](worker/result.md), [second look](orchestrator/second_look.txt) by the lead with a program of its own. **The conclusion is still to be read by a critic.**
+26 December 2026, lead (anthropic/claude-opus-5-6). [Gate](orchestrator/gate.md), [attack on the plan](critic/plan_attack.md), [locked plan](orchestrator/plan_locked.md) (pushed 04:16 UTC, before the comparison), [worker's result](worker/result.md), [second look](orchestrator/second_look.txt) by the lead with a program of its own. [Attack on the conclusion](critic/conclusion.md): holds with changes; the changes are made below. [Finding](../../findings/british-thunder-and-the-suns-field.md).
 
 **Question.** The Sun's magnetic field near the Earth points toward the Sun for some days, then away. Owens and others (2014) print for 2001 to 2006: more thunder in Britain on "toward" days, 0.0240 against 0.0175 of the stations, ratio 1.37. Does this show up in other years?
 
@@ -21,16 +21,16 @@
 
 **Would we have seen it?** Links planted in real noise: 1.37 was found in 600 of 600 worlds, 1.23 in 91 of 100.
 
-**What may be said.** The effect comes back in the paper's own years, also in our copy. In 44 years that the paper did not use it is not seen at the printed size; the error is about 6 percent. **Not:** the paper is wrong. A link on big days only, or in summer only, would be missed in a quarter to a third of the cases; a link of a few percent always.
+**What may be said.** In the paper's own years our copy shows the effect too, but weaker, and within what chance can do. In 44 years that the paper did not use the ratio is 1.00, with a 95 percent interval of 0.87 to 1.09. A steady link of 10 percent or more on the same day does not fit. **Not:** the paper is wrong. The six years and the 44 can both come from one true value between about 1.00 and 1.08. Its lightning strikes were not tested here. Links that come late, in summer only or change from year to year are less well shut out (up to about 1.23).
 
-**Why did six years show it?** Our reading, not proved: chance. Both records come in spells. In our copy a ratio as high as in 2001 to 2006 comes in 8 of 100 cases without any link, not in 4 of 10,000 as printed.
+**Why did six years show it?** Our reading, not proved: chance. In our copy, with the season out, a ratio as high comes in about 1 of 10 cases without any link. (First written: "8 of 100, not 4 of 10,000". Those are unlike things: even single days shuffled give 4 in 100 in our copy. The spells explain only a part of the gap; stations and ratio differ too.)
 
 **The trap of the season.** Without a link the raw ratio wanders between 0.80 and 1.18, since "toward" days gather in different seasons under different poles of the Sun. Over the 44 years the raw ratio is 0.94. Who does not divide the season out can find a link of either sign.
 
-**Is it new?** We found no test over other decades, in about 45 look-ups; that is not a proof. Two related papers were read as summaries only.
+**Is it new?** This very test: not found in about 65 look-ups. Near to it: Lethbridge 1979 and 1981, Chum and others 2021 and 2024, and a thesis of 2026 (doi 10.7939/84345) on lightning around the days when the field turns, read as an abstract. It reports a link in the British and American regions; that is another test.
 
 **The bet:** **not seen again 70**, cannot tell 19, seen again 8, worthless 3.
 
-**Limits.** The paper's list of stations is not printed; ours comes from another public collection. 10 to 38 percent of days have no field before 1995. The number of stations that log thunder falls with the years. The lead uses "at least 12 known hours" for a day; the worker any known hour.
+**Limits.** The paper's list of stations is not printed; ours comes from another public collection. In 17 years before 1995, 10 to 38 percent of the days have no field. The worker's stations rise from 53 to 84 and fall to 44. The lead uses "at least 12 known hours" for a day; the worker any known hour.
 
 **Data and doors.** Thunder: NOAA Global Summary of the Day, through NOAA's open data programme; the first files came from a folder that asks robots to stay out, and were replaced. Field: NASA OMNI. The paper was read through a reading tool on its publisher's site, which bars AI programs; seen only afterwards, then stopped.

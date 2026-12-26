@@ -10,9 +10,9 @@ The newest question stands on top, at most 150 words each. The work goes on with
 
 **Would we have seen it?** Yes. An effect of the printed size was found in 600 of 600 trials.
 
-**Honest limit.** We do not say the paper is wrong. A small link, or one on big thunder days only, may hide.
+**Honest limit.** We do not say the paper is wrong. A small link may hide, or one that comes a day late. The paper also used lightning strikes; we did not test those.
 
-**Checked.** Plan pushed before the data. Two programs, different stations, same answer. A critic still reads the conclusion.
+**Checked.** Plan pushed before the data. Two programs, different stations, same answer. A critic made our words more careful.
 
 [All of it](S-0057/record.md).
 
