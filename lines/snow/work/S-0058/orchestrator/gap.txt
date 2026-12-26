@@ -1,0 +1,2 @@
+log gap 0.142; as large with 12 random summers 0.0021, either way 0.0061
+best 12 in a row as large: 0.0295

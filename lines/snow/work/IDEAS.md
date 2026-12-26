@@ -78,6 +78,7 @@ Each with where it came from. Nothing here is a claim.
 | **Is there more thunder around the days when the Sun's field turns over?** A thesis of 2026 says so for Britain (2000-2007) and the USA (2010-2023); station thunder of other years is public (S-0057) | fell at the gate of S-0058: no printed size for the USA known to us; second best, testable (8 percent would be seen) |
 | **Sunday passes twice:** below a dam the weekend dip runs down the river as a wave, and Sunday's water comes later; the gap grows with distance ([dreamer, S-0058](S-0058/dreamer/page.md)) | candidate for S-0059; that waves outrun water is textbook |
 | One hump a Moon month in old eruption lists would mean watchers, two humps tides (dreamer, S-0058) | needs an eruption list whose owner lets us in |
+| **How much of a printed effect is left outside its years?** Draw claims by a written rule from a list, retest each, count all, also those that hold (S-0057, S-0058) | needs a fair list and many weeks; first ask whether others did it for nature data |
 | What is noticed only because it repeated quickly has a longer next gap ("the third comes late"; dreamer, S-0057) | a known kind of choice effect; ask where it misleads somebody |
 | Do bursts of northern lights answer to the ratio of new to old supply, like an eye? (dreamer, S-0055) | needs another index than AL; flattening under strong wind can imitate it |
 | Can the shape of a flood tell whether it came from rain or from a lake behind ice? (dreamer, S-0055) | known for rivers; the general rule is the open part |

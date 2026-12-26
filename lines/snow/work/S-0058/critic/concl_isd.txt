@@ -1,0 +1,9 @@
+thunder day in the daily file, by the best thing in the hourly records of that Greenwich day: days (share with the digit)
+1992 stations 10 | reports 23544 with TSNO 0.000 marked AUTO 0.00 | none: 640 (0.00); over the station, hourly report: 245 (1.00); over the station, extra report: 35 (1.00)
+2004 stations 10 | reports 28692 with TSNO 0.017 marked AUTO 0.18 | none: 612 (0.00); over the station, extra report: 15 (1.00); over the station, hourly report: 237 (0.99); far lightning only: 33 (0.00)
+2007 stations 10 | reports 30116 with TSNO 0.011 marked AUTO 0.00 | none: 609 (0.00); over the station, hourly report: 211 (1.00); over the station, extra report: 53 (1.00); far lightning only: 29 (0.03); near only (VCTS): 18 (0.00)
+2020 stations 10 | reports 31460 with TSNO 0.010 marked AUTO 0.00 | none: 455 (0.00); far lightning only: 131 (0.00); near only (VCTS): 88 (0.00); over the station, hourly report: 189 (1.00); over the station, extra report: 57 (1.00)
+
+if rain covers more of the box, how many more thunder days? blocks of 3 days; sorted by rain hours at one half of the stations, measured at the other half
+wetter half over drier half: rain hours 1.59, thunder days 1.18 | gain passed on: 0.36 of the log | so 1.16 in rain hours goes with 1.055 in thunder days
+95 of 100 draws of blocks: 1.015 to 1.103

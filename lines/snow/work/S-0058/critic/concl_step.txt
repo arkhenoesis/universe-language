@@ -1,0 +1,3 @@
+printed years only, rain in the same files (no look at rain by weekday in the test years)
+R of days with 0.01 inch or more 1.044 | of the rain digit 1.093 | of the thunder digit 1.130
+R of the mean amount 1.099 | of days with 0.25 inch or more 1.081, 1 inch 1.114

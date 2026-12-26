@@ -10,9 +10,9 @@ The newest question stands on top, at most 150 words each. The work goes on with
 
 **Would we have seen it?** Yes: 13 percent would be found in 94 to 97 of 100 cases.
 
-**Honest limit.** We counted days with thunder, not how strong the storms were. The authors say dirt changes the strength. So their idea is not refuted.
+**Honest limit.** We counted days with thunder, not how strong the storms were. The authors say dirt changes the strength. So their idea is not refuted. And we do not know why the printed years were different: luck, or a real change.
 
-**Checked.** Plan pushed before the weekdays were opened. Three programs agree. A critic still reads the conclusion.
+**Checked.** Plan pushed before the weekdays were opened. Four programs agree. A critic made our words more careful.
 
 [All of it](S-0058/record.md).
 

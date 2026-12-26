@@ -1,0 +1,16 @@
+one season for all 35: printed 1.130, others 0.977, all 1.027, gap in log 0.146
+all 35: sd 0.0261, R 0.974 to 1.083 | trimmed: middle summer 1.042, mean of logs 1.027
+12 summers drawn at random: gap as large one way 0.0015, either way 0.0042
+best run of 12 summers in a row, order shuffled: gap as large 0.0239
+without 2021 and 2023: gap 0.112, as large one way 0.0039
+false weeks: gap as large one way: 6 days 0.0010, 8 days 0.0123 | sd 0.0463 0.0668
+if the true R is x: chance that the printed years give 1.13 or more | that the 23 give 0.975 or less (false weeks of 6; 8)
+1.00 | 0.0007; 0.0150 | 0.1747; 0.2502
+1.02 | 0.0052; 0.0355 | 0.0367; 0.1163
+1.04 | 0.0177; 0.0772 | 0.0037; 0.0412
+1.05 | 0.0317; 0.1062 | 0.0005; 0.0208
+1.06 | 0.0538; 0.1362 | 0.0002; 0.0098
+1.08 | 0.1355; 0.2203 | 0.0000; 0.0017
+1.10 | 0.2580; 0.3233 | 0.0000; 0.0003
+1.13 | 0.5033; 0.4973 | 0.0000; 0.0000
+one summer: sd of log R 0.152, false weeks 0.162: no room for a true size that changes by summer if about equal
