@@ -1,0 +1,13 @@
+N 7 (a+b)/2 0.002 turns      lean 1.13, scatter 3.82, own error 15.33, spotless days 1675 | {'REMEMBERS': 0, 'PAST STRONGER, BOTH': 0, 'MIRROR': 0, 'FORETELLS': 0, 'cannot tell': 100}
+N 7 (a+b)/2 0.112 both       lean 0.03, scatter 0.08, own error 0.11, spotless days 3827 | {'REMEMBERS': 0, 'PAST STRONGER, BOTH': 0, 'MIRROR': 100, 'FORETELLS': 0, 'cannot tell': 0}
+N 7 (a+b)/2 0.101 half       lean 0.12, scatter 0.09, own error 0.09, spotless days 4190 | {'REMEMBERS': 0, 'PAST STRONGER, BOTH': 0, 'MIRROR': 100, 'FORETELLS': 0, 'cannot tell': 0}
+N 7 (a+b)/2 0.070 remembers  lean 0.61, scatter 0.13, own error 0.12, spotless days 4425 | {'REMEMBERS': 92, 'PAST STRONGER, BOTH': 2, 'MIRROR': 0, 'FORETELLS': 0, 'cannot tell': 5}
+N 7 (a+b)/2 0.069 foretells  lean -0.53, scatter 0.14, own error 0.13, spotless days 4421 | {'REMEMBERS': 0, 'PAST STRONGER, BOTH': 0, 'MIRROR': 10, 'FORETELLS': 90, 'cannot tell': 0}
+N 7 (a+b)/2 -0.000 turns      lean -0.18, scatter 9.95, own error 44.10, spotless days 1129 | {'REMEMBERS': 0, 'PAST STRONGER, BOTH': 0, 'MIRROR': 0, 'FORETELLS': 2, 'cannot tell': 98}
+N 7 (a+b)/2 0.083 both       lean 0.00, scatter 0.14, own error 0.16, spotless days 1778 | {'REMEMBERS': 0, 'PAST STRONGER, BOTH': 0, 'MIRROR': 98, 'FORETELLS': 0, 'cannot tell': 2}
+N 7 (a+b)/2 0.099 half       lean 0.10, scatter 0.10, own error 0.11, spotless days 2130 | {'REMEMBERS': 0, 'PAST STRONGER, BOTH': 2, 'MIRROR': 98, 'FORETELLS': 0, 'cannot tell': 0}
+N 7 (a+b)/2 0.073 remembers  lean 0.64, scatter 0.15, own error 0.16, spotless days 2267 | {'REMEMBERS': 95, 'PAST STRONGER, BOTH': 0, 'MIRROR': 0, 'FORETELLS': 0, 'cannot tell': 5}
+N 7 (a+b)/2 0.070 foretells  lean -0.52, scatter 0.15, own error 0.16, spotless days 2287 | {'REMEMBERS': 0, 'PAST STRONGER, BOTH': 0, 'MIRROR': 18, 'FORETELLS': 82, 'cannot tell': 0}
+N 5 (a+b)/2 0.095 both       lean 0.07, scatter 0.11, own error 0.13, spotless days 1758 | {'REMEMBERS': 0, 'PAST STRONGER, BOTH': 0, 'MIRROR': 95, 'FORETELLS': 0, 'cannot tell': 5}
+N 5 (a+b)/2 0.109 half       lean 0.10, scatter 0.08, own error 0.09, spotless days 2128 | {'REMEMBERS': 0, 'PAST STRONGER, BOTH': 0, 'MIRROR': 100, 'FORETELLS': 0, 'cannot tell': 0}
+N 5 (a+b)/2 0.086 remembers  lean 0.56, scatter 0.11, own error 0.12, spotless days 2283 | {'REMEMBERS': 95, 'PAST STRONGER, BOTH': 5, 'MIRROR': 0, 'FORETELLS': 0, 'cannot tell': 0}

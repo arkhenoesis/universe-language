@@ -1,0 +1,9 @@
+memory  13 d, symmetric first lobe                 practice N3 lean -0.00 | practice N5 lean -0.06 | practice N7 lean -0.11 | test N3 lean +0.01 | test N5 lean -0.00 | test N7 lean -0.02 |
+memory  13 d, one-sided                            practice N3 lean -0.21 | practice N5 lean -0.27 | practice N7 lean -0.33 | test N3 lean -0.19 | test N5 lean -0.22 | test N7 lean -0.24 |
+memory  13 d, one-sided, nothing before the spot   practice N3 lean +0.90 | practice N5 lean +0.81 | practice N7 lean +0.75 | test N3 lean +0.87 | test N5 lean +0.85 | test N7 lean +0.81 |
+memory  30 d, symmetric first lobe                 practice N3 lean -0.05 | practice N5 lean -0.14 | practice N7 lean -0.25 | test N3 lean +0.03 | test N5 lean +0.01 | test N7 lean -0.01 |
+memory  30 d, one-sided                            practice N3 lean -0.14 | practice N5 lean -0.23 | practice N7 lean -0.34 | test N3 lean -0.05 | test N5 lean -0.08 | test N7 lean -0.11 |
+memory  30 d, one-sided, nothing before the spot   practice N3 lean +0.75 | practice N5 lean +0.66 | practice N7 lean +0.61 | test N3 lean +0.74 | test N5 lean +0.72 | test N7 lean +0.70 |
+memory  60 d, symmetric first lobe                 practice N3 lean -0.16 | practice N5 lean -0.40 | practice N7 lean -0.80 | test N3 lean +0.05 | test N5 lean +0.00 | test N7 lean -0.03 |
+memory  60 d, one-sided                            practice N3 lean -0.21 | practice N5 lean -0.44 | practice N7 lean -0.82 | test N3 lean +0.01 | test N5 lean -0.04 | test N7 lean -0.08 |
+memory  60 d, one-sided, nothing before the spot   practice N3 lean +0.69 | practice N5 lean +0.61 | practice N7 lean +1.28 | test N3 lean +0.65 | test N5 lean +0.64 | test N7 lean +0.64 |

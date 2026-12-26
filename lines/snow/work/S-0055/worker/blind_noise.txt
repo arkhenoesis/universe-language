@@ -1,0 +1,7 @@
+practice 1947 1987 spotless days 1218 runs 291 | runs of at least 3,4,6,8,12,20 days: [np.int64(143), np.int64(106), np.int64(69), np.int64(44), np.int64(24), np.int64(5)]
+test, counts only 1988 2026 spotless days 1974 runs 317 | runs of at least 3,4,6,8,12,20 days: [np.int64(198), np.int64(161), np.int64(117), np.int64(87), np.int64(47), np.int64(20)]
+practice runs with a missing flux 41
+runs >= 6, edge 2 days: n 42 | edge above middle (both edges alike) 0.29 +- 0.10 | spread of one difference 1.88 | noise of the mean difference, coin 0.29 sfu
+runs >= 6, edge 3 days: n 42 | edge above middle (both edges alike) 0.19 +- 0.07 | spread of one difference 1.58 | noise of the mean difference, coin 0.25 sfu
+runs >= 8, edge 3 days: n 23 | edge above middle (both edges alike) 0.30 +- 0.12 | spread of one difference 1.84 | noise of the mean difference, coin 0.38 sfu
+runs >= 12, edge 4 days: n 13 | edge above middle (both edges alike) 0.27 +- 0.10 | spread of one difference 1.48 | noise of the mean difference, coin 0.41 sfu
