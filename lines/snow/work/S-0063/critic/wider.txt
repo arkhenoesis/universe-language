@@ -1,0 +1,17 @@
+worker: 2 shells of 20 days, 2 estimates a side 
+   without print, 8P not counted (it adds 1): any method 10 {11: 2, 118: 3, 123: 2, 144: 2, 217: 3, 24: 5, 37: 2, 4: 3, 63: 2, 68: 2} visits 26 
+   two visits of the same method 8 {11: 2, 118: 2, 123: 2, 144: 2, 217: 3, 24: 5, 4: 3, 63: 2}
+1 shell of 20 days that begins at day 20 or later 
+   without print, 8P not counted (it adds 1): any method 12 {11: 2, 118: 3, 123: 2, 144: 2, 217: 3, 24: 5, 26: 2, 37: 3, 4: 3, 63: 2, 66: 2, 68: 2} visits 31 
+   two visits of the same method 11 {11: 2, 118: 2, 123: 2, 144: 2, 217: 3, 24: 5, 26: 2, 37: 2, 4: 3, 63: 2, 66: 2}
+1 shell of 40 days, days 20 to 180 
+   without print, 8P not counted (it adds 1): any method 18 {11: 2, 116: 2, 118: 3, 123: 2, 126: 2, 144: 2, 154: 2, 155: 2, 185: 2, 217: 3, 24: 5, 240: 2, 26: 2, 37: 4, 4: 4, 63: 2, 66: 2, 68: 2} visits 45 
+   two visits of the same method 16 {11: 2, 116: 2, 118: 3, 123: 2, 144: 2, 154: 2, 155: 2, 185: 2, 217: 3, 24: 5, 240: 2, 26: 2, 37: 4, 4: 3, 63: 2, 66: 2}
+1 shell of 40 days, from day 20, 3 estimates by 2 observers a side 
+   without print, 8P not counted (it adds 1): any method 10 {11: 2, 118: 3, 123: 2, 144: 2, 154: 2, 217: 3, 24: 5, 4: 3, 63: 2, 68: 2} visits 26 
+   two visits of the same method 9 {11: 2, 118: 2, 123: 2, 144: 2, 154: 2, 217: 3, 24: 5, 4: 3, 63: 2}
+fields ['id', 'type', 'name', 'fullname', 'mpc_name', 'icq_name', 'component', 'current_mag', 'perihelion_date', 'perihelion_mag', 'peak_mag', 'peak_mag_date', 'is_observed', 'is_active']
+listed brightness 15 or better, period under 20 years, nearest point under 3.5: 60
+listed brightness 16 or better, period under 20 years, nearest point under 3.5: 89
+listed brightness 17 or better, period under 20 years, nearest point under 3.5: 122
+listed brightness 18 or better, period under 20 years, nearest point under 3.5: 172

@@ -1,0 +1,58 @@
+11 (a) | worker: keeps, no strong, cannot tell | critic: keeps, no strong, one comet, season, known only, cannot tell
+   no habit                                   1  82  18  |    3  62   0   0   0  35
+   H .3                                       6  37  58  |   19  22   0   1   0  58
+   H .5                                      17  13  69  |   41   7   1   1   0  50
+   H .7                                      38   4  58  |   64   3   0   2   0  31
+   H .85                                     68   1  32  |   88   0   0   1   0  10
+   no habit, common lean 2                    0  79  20  |    1  62   0   1   0  36
+   season only, 3 x likely, small arrows      0  63  37  |    2  51   0   1   0  46
+   one comet carries all                      8   6  86  |   16   6   1   1   0  76
+   H .5, small arrows                        17  19  64  |   29  15   1   7   0  48
+   H .7, small arrows                        36   5  59  |   58   3   0  11   0  28
+16 and 11 alone (b) | worker: keeps, no strong, cannot tell | critic: keeps, no strong, one comet, season, known only, cannot tell
+   no habit                                   0  91   9  |    1  80   0   0   0  19
+   H .3                                      13  43  44  |   23  24   0   1   0  52
+   H .5                                      40  13  47  |   54   7   0   1   2  37
+   H .7                                      72   2  26  |   83   1   0   3   0  13
+   H .85                                     91   0   9  |   96   0   0   1   1   2
+   no habit, common lean 2                    1  92   7  |    2  85   0   0   0  13
+   season only, 3 x likely, small arrows      1  77  22  |    1  69   0   1   0  29
+   one comet carries all                      6  32  62  |    8  31   0   0   1  60
+   H .5, small arrows                        32  18  50  |   39  13   1   6   1  40
+   H .7, small arrows                        61   7  32  |   67   5   1   7   0  19
+19 wider (c) | worker: keeps, no strong, cannot tell | critic: keeps, no strong, one comet, season, known only, cannot tell
+   no habit                                   0  90  10  |    1  77   0   0   0  22
+   H .3                                      14  40  46  |   28  21   0   1   0  50
+   H .5                                      32  11  57  |   49   7   0   1   0  44
+   H .7                                      65   3  33  |   81   1   0   0   0  18
+   H .85                                     88   0  12  |   97   0   0   0   0   2
+   no habit, common lean 2                    0  88  12  |    2  74   0   0   0  24
+   season only, 3 x likely, small arrows      3  62  35  |    6  49   0   2   0  43
+   one comet carries all                      3  46  51  |    7  42   0   0   0  51
+   H .5, small arrows                        26  17  57  |   40  11   0   2   0  46
+   H .7, small arrows                        45   8  47  |   64   6   0   4   0  25
+24 and 19 alone | worker: keeps, no strong, cannot tell | critic: keeps, no strong, one comet, season, known only, cannot tell
+   no habit                                   0  96   4  |    1  90   0   0   0   9
+   H .3                                      14  46  40  |   23  27   0   1   0  50
+   H .5                                      50  13  36  |   59   8   0   0   0  33
+   H .7                                      83   0  16  |   88   1   0   1   0  11
+   H .85                                     97   0   3  |   99   0   0   0   0   1
+   no habit, common lean 2                    0  96   4  |    1  89   0   0   0  11
+   season only, 3 x likely, small arrows      1  79  20  |    1  70   0   1   0  28
+   one comet carries all                      2  71  27  |    3  67   0   0   0  30
+   H .5, small arrows                        34  23  43  |   42  16   0   2   0  40
+   H .7, small arrows                        73   3  24  |   78   2   0   4   0  16
+19 wider, some comets taken out by chance: false alarms, H .5, H .7 (critic word keeps)
+    17 comets ['  3', ' 55', ' 78']
+    15 comets ['  2', ' 48', ' 76']
+    13 comets ['  2', ' 46', ' 67']
+    12 comets ['  1', ' 39', ' 63']
+    10 comets ['  2', ' 37', ' 56']
+forecast of the next arrow, mean miss in magnitudes (last, mean of the others, none), and how often last beats none
+    H 0.00 [2.11 1.43 1.41]   1
+    H 0.30 [1.77 1.51 1.48]  17
+    H 0.50 [1.53 1.53 1.49]  46
+    H 0.70 [1.22 1.49 1.45]  76
+    H 0.85 [0.95 1.5  1.45]  96
+arrow grows with the day, planted H 0.0, real shells of the 16: plain mean of shells -0.03, arrow at day 50 -0.03
+arrow grows with the day, planted H 0.7, real shells of the 16: plain mean of shells 0.58, arrow at day 50 0.66

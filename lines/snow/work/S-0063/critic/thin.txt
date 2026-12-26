@@ -1,0 +1,14 @@
+visits 46 comets 10 | arrow at day 50: middle size 1.06, root mean square 1.93, 90 percent below 3.36
+  middle day 40 n 45 root mean square 1.80, middle 1.02, per 50 days 1.28
+  middle day 80 n 30 root mean square 2.81, middle 1.84, per 50 days 1.15
+  middle day 120 n 16 root mean square 2.25, middle 2.17, per 50 days 0.90
+  middle day 160 n 8 root mean square 3.63, middle 3.01, per 50 days 0.94
+  thinned to 2 estimates a side: scatter of the arrow, middle 0.28, 90 percent below 0.93; days 20 to 60 only: 0.71, 1.16
+  thinned to 3 estimates a side: scatter of the arrow, middle 0.23, 90 percent below 0.74; days 20 to 60 only: 0.58, 1.06
+  thinned to 5 estimates a side: scatter of the arrow, middle 0.15, 90 percent below 0.46; days 20 to 60 only: 0.43, 0.89
+  thinned to 10 estimates a side: scatter of the arrow, middle 0.08, 90 percent below 0.30; days 20 to 60 only: 0.29, 0.62
+   no slope taken out inside shells : change of the arrow, middle size 0.08, 90 percent below 0.27, mean +0.04
+   +3 days : change of the arrow, middle size 0.10, 90 percent below 0.54, mean +0.12
+   -3 days : change of the arrow, middle size 0.08, 90 percent below 0.68, mean -0.14
+   +1 day : change of the arrow, middle size 0.02, 90 percent below 0.12, mean +0.04
+   -1 day : change of the arrow, middle size 0.03, 90 percent below 0.21, mean -0.04

@@ -1,0 +1,4 @@
+test visits by method 61 {'eye': 31, 'cam': 20, '?': 10}
+comets 16 visits 46
+comets with a pair of visits sharing 1 or more shells: 16 ; of the 11 without print 11
+comets with a pair of visits sharing 2 or more shells: 14 ; of the 11 without print 9

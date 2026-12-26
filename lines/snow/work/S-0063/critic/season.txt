@@ -1,0 +1,28 @@
+16, worker rule
+   angle at the comet, per 30 degrees         size of the thing 0.40; H of the thing alone 0.05 | arrows x1.0: strength for a middle H of .40: None | arrows x0.5: strength for a middle H of .40: None
+   Earth distance rule, share of 5 log10      size of the thing 0.69; H of the thing alone -0.09 | arrows x1.0: strength for a middle H of .40: None | arrows x0.5: strength for a middle H of .40: None
+   low in the sky, 10 against 40 degrees      size of the thing 0.25; H of the thing alone 0.48 | arrows x1.0: strength for a middle H of .40: None | arrows x0.5: strength for a middle H of .40: None
+   close to the Sun, 30 against 60 degrees    size of the thing 0.14; H of the thing alone -0.01 | arrows x1.0: strength for a middle H of .40: None | arrows x0.5: strength for a middle H of .40: None
+   south against north observers              size of the thing 0.39; H of the thing alone 0.78 | arrows x1.0: strength for a middle H of .40: 8 | arrows x0.5: strength for a middle H of .40: 3
+   all five at 1 times a likely strength, arrows x1.0, no habit: middle H 0.02, passes (.40 and 1 in 100)   1; after cleaning 0.07, passes   2
+   all five at 1 times a likely strength, arrows x0.5, no habit: middle H 0.01, passes (.40 and 1 in 100)   0; after cleaning 0.05, passes   1
+   all five at 2 times a likely strength, arrows x1.0, no habit: middle H 0.02, passes (.40 and 1 in 100)   0; after cleaning 0.08, passes   1
+   all five at 2 times a likely strength, arrows x0.5, no habit: middle H 0.04, passes (.40 and 1 in 100)   0; after cleaning 0.07, passes   2
+   all five at 3 times a likely strength, arrows x1.0, no habit: middle H 0.03, passes (.40 and 1 in 100)   0; after cleaning 0.08, passes   1
+   all five at 3 times a likely strength, arrows x0.5, no habit: middle H 0.07, passes (.40 and 1 in 100)   1; after cleaning 0.15, passes   4
+   true habit 0.5, no season: middle H 0.43, after cleaning 0.47
+   true habit 0.7, no season: middle H 0.61, after cleaning 0.65
+19, wider rule
+   angle at the comet, per 30 degrees         size of the thing 0.30; H of the thing alone 0.19 | arrows x1.0: strength for a middle H of .40: None | arrows x0.5: strength for a middle H of .40: None
+   Earth distance rule, share of 5 log10      size of the thing 0.74; H of the thing alone -0.29 | arrows x1.0: strength for a middle H of .40: None | arrows x0.5: strength for a middle H of .40: None
+   low in the sky, 10 against 40 degrees      size of the thing 0.19; H of the thing alone 0.22 | arrows x1.0: strength for a middle H of .40: None | arrows x0.5: strength for a middle H of .40: None
+   close to the Sun, 30 against 60 degrees    size of the thing 0.22; H of the thing alone -0.00 | arrows x1.0: strength for a middle H of .40: None | arrows x0.5: strength for a middle H of .40: None
+   south against north observers              size of the thing 0.41; H of the thing alone 0.62 | arrows x1.0: strength for a middle H of .40: None | arrows x0.5: strength for a middle H of .40: 4
+   all five at 1 times a likely strength, arrows x1.0, no habit: middle H -0.01, passes (.40 and 1 in 100)   0; after cleaning 0.06, passes   2
+   all five at 1 times a likely strength, arrows x0.5, no habit: middle H -0.01, passes (.40 and 1 in 100)   0; after cleaning 0.07, passes   1
+   all five at 2 times a likely strength, arrows x1.0, no habit: middle H 0.00, passes (.40 and 1 in 100)   0; after cleaning 0.09, passes   2
+   all five at 2 times a likely strength, arrows x0.5, no habit: middle H 0.04, passes (.40 and 1 in 100)   1; after cleaning 0.11, passes   2
+   all five at 3 times a likely strength, arrows x1.0, no habit: middle H -0.01, passes (.40 and 1 in 100)   0; after cleaning 0.06, passes   2
+   all five at 3 times a likely strength, arrows x0.5, no habit: middle H 0.02, passes (.40 and 1 in 100)   1; after cleaning 0.16, passes   3
+   true habit 0.5, no season: middle H 0.42, after cleaning 0.48
+   true habit 0.7, no season: middle H 0.59, after cleaning 0.62
