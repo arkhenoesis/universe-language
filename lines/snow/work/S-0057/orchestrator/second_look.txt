@@ -1,0 +1,8 @@
+stations that count in 1975, 2003, 2024: [119, 108, 50] ; counting in all six years 2001-2006: 78
+2001-2006, the paper's years, all UK stations R 1.252  raw 1.306  thunder   4164
+2001-2006, stations of all six years         R 1.244  raw 1.299  thunder   3464
+44 new years, all UK stations                R 0.975  raw 0.929  thunder  32038  swaps 0.91 to 1.15, as high 0.79
+44 new years, stations of all six years      R 1.016  raw 0.960  thunder  16878  swaps 0.91 to 1.16, as high 0.55
+the same poles as the paper's years          R 0.920  raw 0.926  thunder  12906  swaps 0.85 to 1.21, as high 0.84
+the other poles                              R 1.029  raw 0.892  thunder  15266  swaps 0.86 to 1.20, as high 0.44
+June to August only (a look)                 R 0.920  raw 0.907  thunder  15248  swaps 0.87 to 1.26, as high 0.91

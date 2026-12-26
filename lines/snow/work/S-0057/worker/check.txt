@@ -1,0 +1,10 @@
+A. The paper's own years, 2001-2006, files from the open door
+   R 1.2280, raw 1.2846, days T 917 A 998
+   asked: 1.23 within 0.03: HOLDS
+B. 44 test years, thunder beside the field of OTHER years only; the true pairs are wiped out
+   middle of R 1.020, sd of log 0.0564, 95 of 100 between 0.913 and 1.141
+   planted 1.00: middle R 1.019; above 95 % of swaps 0.058; words: seen 0.020, not seen 0.825, cannot tell 0.155 (600 worlds)
+   planted 1.10: middle R 1.120; above 95 % of swaps 0.473; words: seen 0.328, not seen 0.297, cannot tell 0.375 (600 worlds)
+   planted 1.23: middle R 1.247; above 95 % of swaps 0.958; words: seen 0.912, not seen 0.012, cannot tell 0.077 (600 worlds)
+   planted 1.37: middle R 1.391; above 95 % of swaps 1.000; words: seen 1.000, not seen 0.000, cannot tell 0.000 (600 worlds)
+   planted 1.37 found: HOLDS

@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0057: does the Sun steer thunder over Britain? (done, 26 December 2026)
+
+**Question.** A paper of 2014 says: on days when the Sun's magnetic field near us points toward the Sun, Britain has about a third more thunder. It used six years. We looked at 44 others.
+
+**Answer.** Not seen again. In the paper's own years we find it too (ratio 1.23). In the 44 other years the ratio is 0.996: no difference.
+
+**Would we have seen it?** Yes. An effect of the printed size was found in 600 of 600 trials.
+
+**Honest limit.** We do not say the paper is wrong. A small link, or one on big thunder days only, may hide.
+
+**Checked.** Plan pushed before the data. Two programs, different stations, same answer. A critic still reads the conclusion.
+
+[All of it](S-0057/record.md).
+
 ## S-0056: does the new sunspot cycle begin where the old one ends? (done, 26 December 2026)
 
 **Question.** Every eleven years or so a new cycle of spots begins, farther from the Sun's equator. Four papers say it begins at the same longitudes as the old one. Each looked at one or two changes. We looked at ten earlier ones.

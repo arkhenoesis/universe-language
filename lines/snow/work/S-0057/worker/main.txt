@@ -1,0 +1,5 @@
+MAIN NUMBER                        R 0.996 | swaps: middle 1.023, 95 of 100 between 0.916 and 1.142, one-side 95 % border 1.122, sd of log 0.0569 | chance: as high 0.6775, as far either way 0.6364 | years 44
+paper's poles                      R 0.984 | swaps: middle 0.999, 95 of 100 between 0.843 and 1.185, one-side 95 % border 1.156, sd of log 0.0878 | chance: as high 0.5633, as far either way 0.8744 | years 15
+other poles                        R 0.992 | swaps: middle 1.011, 95 of 100 between 0.864 and 1.193, one-side 95 % border 1.161, sd of log 0.0827 | chance: as high 0.5897, as far either way 0.8216 | years 23
+difference of the poles in log R -0.008, sd 0.120: -0.06 sd
+WORD: not seen again

@@ -1,0 +1,4 @@
+1975-2000                          R 0.985 | swaps: middle 1.022, 95 of 100 between 0.896 and 1.174, one-side 95 % border 1.147, sd of log 0.0687 | chance: as high 0.7073, as far either way 0.5959 | years 26
+2007-2024                          R 1.022 | swaps: middle 1.011, 95 of 100 between 0.851 and 1.209, one-side 95 % border 1.175, sd of log 0.0898 | chance: as high 0.4548, as far either way 0.9051 | years 18
+March to August                    R 0.950 | swaps: middle 1.020, 95 of 100 between 0.885 and 1.177, one-side 95 % border 1.150, sd of log 0.0722 | chance: as high 0.8385, as far either way 0.3277 | years 44
+daily-mean direction               R 0.998 | swaps: middle 1.020, 95 of 100 between 0.915 and 1.138, one-side 95 % border 1.119, sd of log 0.0560 | chance: as high 0.6528, as far either way 0.6907 | years 44
