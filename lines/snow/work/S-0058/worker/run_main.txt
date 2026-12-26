@@ -1,0 +1,36 @@
+both                   R 0.975 | sd of log R: 6 days 0.0247, 8 days 0.0363 | log R over sd -1.03, -0.70 | share of false weeks as high 0.851, 0.752; as low 0.149, 0.248
+1990-1997              R 1.011 | sd of log R: 6 days 0.0461, 8 days 0.0514 | log R over sd 0.23, 0.21 | share of false weeks as high 0.418, 0.422; as low 0.582, 0.578
+2010-2024              R 0.956 | sd of log R: 6 days 0.0281, 8 days 0.0487 | log R over sd -1.59, -0.92 | share of false weeks as high 0.941, 0.823; as low 0.059, 0.177
+WORD BY THE FIXED BORDERS: not seen again
+
+thunder over expected, Monday to Sunday
+both       1.030 0.964 0.974 1.011 1.026 0.981 1.014
+1990-1997  1.031 0.975 1.012 1.009 1.041 0.957 0.975
+2010-2024  1.034 0.959 0.955 1.011 1.016 0.988 1.037
+
+R of each summer (season of both blocks together), stations
+1990 0.94 80
+1991 1.00 81
+1992 1.21 83
+1993 1.07 82
+1994 1.07 80
+1995 0.86 81
+1996 0.94 79
+1997 1.03 78
+2010 1.05 100
+2011 0.91 95
+2012 0.97 96
+2013 1.03 99
+2014 0.96 97
+2015 1.17 99
+2016 1.00 98
+2017 0.84 96
+2018 1.00 97
+2019 1.06 100
+2020 1.04 98
+2021 0.71 93
+2022 1.07 98
+2023 0.65 97
+2024 1.02 95
+summers over 1: 13 of 23 | sd of log R between summers 0.143, over root of 23: 0.0298
+without 2020: 0.972 | with 4 July set to 1: 0.970

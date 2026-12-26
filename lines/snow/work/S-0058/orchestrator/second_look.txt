@@ -1,0 +1,10 @@
+stations that count: least 78 most 100
+1998-2009, the printed years               R 1.130   95 of 100 draws of summers 1.05 to 1.22
+23 other summers                           R 0.980   95 of 100 draws of summers 0.92 to 1.03
+1990-1997                                  R 1.014   95 of 100 draws of summers 0.95 to 1.08
+2010-2024                                  R 0.963   95 of 100 draws of summers 0.88 to 1.04
+looks
+23 summers without 2021 and 2023           R 1.016   95 of 100 draws of summers 0.98 to 1.05
+2010-2024 without 2021 and 2023            R 1.018   95 of 100 draws of summers 0.98 to 1.06
+all 35 summers                             R 1.025   95 of 100 draws of summers 0.97 to 1.08
+23 summers, days one later                 R 1.001   95 of 100 draws of summers 0.95 to 1.06

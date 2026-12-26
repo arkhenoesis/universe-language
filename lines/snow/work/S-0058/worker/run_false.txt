@@ -1,0 +1,3 @@
+both       sd of log R: false week of 6 days 0.0247, of 8 days 0.0363 | 95 of 100 under R 1.042, 1.061
+1990-1997  sd of log R: false week of 6 days 0.0461, of 8 days 0.0514 | 95 of 100 under R 1.080, 1.088
+2010-2024  sd of log R: false week of 6 days 0.0281, of 8 days 0.0487 | 95 of 100 under R 1.047, 1.083

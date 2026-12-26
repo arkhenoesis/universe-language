@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0058: do storms know the day of the week? (done, 26 December 2026)
+
+**Question.** Nature has no week. Some papers say: in the south-eastern USA there are more summer storms in midweek, because dirt from people feeds them. They used mostly 1998 to 2009. We counted thunder in 23 other summers.
+
+**Answer.** Not seen again. In the printed years we find 13 percent more thunder in midweek. In the other summers it is 2 percent less, which is nothing.
+
+**Would we have seen it?** Yes: 13 percent would be found in 94 to 97 of 100 cases.
+
+**Honest limit.** We counted days with thunder, not how strong the storms were. The authors say dirt changes the strength. So their idea is not refuted.
+
+**Checked.** Plan pushed before the weekdays were opened. Three programs agree. A critic still reads the conclusion.
+
+[All of it](S-0058/record.md).
+
 ## S-0057: does the Sun steer thunder over Britain? (done, 26 December 2026)
 
 **Question.** A paper of 2014 says: on days when the Sun's magnetic field near us points toward the Sun, Britain has about a third more thunder. It used six years. We looked at 44 others.

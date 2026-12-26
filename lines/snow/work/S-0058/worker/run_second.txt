@@ -1,0 +1,7 @@
+March to May, stations each spring: 80 79 83 82 80 81 79 78 100 94 96 99 97 99 98 96 97 100 97 93 98 97 95
+spring both            R 1.042 | sd of log R: 6 days 0.0505, 8 days 0.0653 | log R over sd 0.81, 0.63 | share of false weeks as high 0.215, 0.267; as low 0.785, 0.733
+spring 1990-1997       R 0.917 | sd of log R: 6 days 0.0698, 8 days 0.0837 | log R over sd -1.24, -1.04 | share of false weeks as high 0.888, 0.846; as low 0.112, 0.154
+spring 2010-2024       R 1.119 | sd of log R: 6 days 0.0682, 8 days 0.0899 | log R over sd 1.64, 1.25 | share of false weeks as high 0.052, 0.107; as low 0.948, 0.893
+
+summer, a day later    R 1.001 | sd of log R: 6 days 0.0247, 8 days 0.0363 | log R over sd 0.03, 0.02 | share of false weeks as high 0.487, 0.484; as low 0.513, 0.516
+western USA: not done, no files on disk

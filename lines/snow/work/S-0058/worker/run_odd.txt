@@ -1,0 +1,3 @@
+2021 R by the plain program 0.71 | files 102 with all 92 days 99 | false weeks of 6 and 8 days, every start, R from 0.75 to 1.33 | lowest and highest daily share 0.00 0.62, mean 0.22
+2023 R by the plain program 0.65 | files 102 with all 92 days 96 | false weeks of 6 and 8 days, every start, R from 0.87 to 1.15 | lowest and highest daily share 0.00 0.58, mean 0.27
+one summer, false weeks: sd of log R 0.153; of 322 values, as far out as 0.71: 6, as 0.65: 0
