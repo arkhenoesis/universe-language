@@ -1,0 +1,13 @@
+  1997: 5-minute steps 105120, supply missing 7.1 %, AL missing 0.00 %
+  2002: 5-minute steps 105120, supply missing 5.8 %, AL missing 0.00 %
+  2009: 5-minute steps 105120, supply missing 8.7 %, AL missing 0.00 %
+finder A: year | events | cut 1 h: waits of allowed length, lost to gaps, used | cut 2 h: the same
+  1997 |  1349 |   391   245   146 |   230   138    92
+  2002 |  1666 |   463   203   260 |   243   130   113
+  2009 |   549 |   108    73    35 |    63    45    18
+  sum  |  3564 |   962   521   441 |   536   313   223 ; events a year 1188
+finder B: year | events | cut 1 h: waits of allowed length, lost to gaps, used | cut 2 h: the same
+  1997 |  1260 |   661   382   279 |   397   253   144
+  2002 |  1496 |   870   402   468 |   468   258   210
+  2009 |   610 |   213   148    65 |   127    96    31
+  sum  |  3366 |  1744   932   812 |   992   607   385 ; events a year 1122

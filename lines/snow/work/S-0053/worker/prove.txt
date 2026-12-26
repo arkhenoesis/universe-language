@@ -1,0 +1,2 @@
+ceiling, printed model: 40 numbers of second.py, largest difference 0.0e+00
+floor, luck: 40 numbers of second.py, largest difference 0.0e+00
