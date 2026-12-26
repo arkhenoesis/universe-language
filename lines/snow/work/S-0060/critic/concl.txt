@@ -1,0 +1,42 @@
+stations 253 basins 56
+
+1. R under doubts
+R 1.291 (1.15 to 1.37)
+one series only 169 stations 1.347 (1.15 to 1.49)
+several series 84 stations 1.207 (0.96 to 1.44)
+only daily means 127 stations 1.186 (1.06 to 1.30)
+only daily medians 110 stations 1.388 (1.11 to 1.58)
+both kinds 16 stations 1.272 (0.82 to 1.87)
+the longest series alone 1.287 (1.14 to 1.37)
+days where the numbers differ between two series of a station, share with both: 0.14
+lost days with a word (Dis, Ice, Eqp) taken out 1.291 (1.15 to 1.37)
+1990 to 2012 1.157 (1.08 to 1.25)
+2013 to 2025 1.358 (1.15 to 1.48)
+months under 40 days taken out 1.291 (1.15 to 1.37)
+stations with all 12 months 236 1.291 (1.14 to 1.37) | others 1.291 (0.81 to 1.97)
+gaps of 1 to 1 days: 6212 lost days, R 1.747 (1.40 to 2.03)
+gaps of 2 to 3 days: 23026 lost days, R 1.567 (1.42 to 1.64)
+gaps of 4 to 7 days: 28390 lost days, R 1.290 (1.16 to 1.38)
+gaps of 8 to 14 days: 19278 lost days, R 1.165 (0.97 to 1.31)
+gaps of 15 to 30 days: 15913 lost days, R 1.046 (0.87 to 1.21)
+inside station and month (Mantel-Haenszel) 1.291 (1.15 to 1.37)
+inside station, month and year 1.247 (1.15 to 1.30)
+
+2. B
+raw: B 1.797 (1.50 to 1.91) | flow moved: mean 1.088 sd 0.035 | B over moved 1.652 (1.44 to 1.76)
+inside station: B 1.667 (1.44 to 1.77) | flow moved: mean 0.991 sd 0.033 | B over moved 1.682 (1.45 to 1.79)
+inside station, month: B 1.658 (1.43 to 1.76) | flow moved: mean 0.990 sd 0.034 | B over moved 1.676 (1.44 to 1.79)
+inside station, month, year: B 1.705 (1.47 to 1.82) | flow moved: mean 0.996 sd 0.029 | B over moved 1.712 (1.48 to 1.83)
+R over moved 1.297 (1.15 to 1.38)
+share of days near a flood, stations 5, 50, 95 %: [0.073 0.106 0.159] | gaps begun per 100 days, low and high third of that share: [1.87, 3.59]
+
+3. Lost days, and gaps, by days since the last flood day (inside running stretches)
+day 0..10, later: lost % [11.7, 14.0, 13.0, 12.5, 11.8, 11.2, 10.9, 10.9, 10.5, 10.3, 10.4, 8.4]
+                  begins % [5.3, 4.3, 3.3, 3.2, 3.1, 2.9, 2.9, 2.9, 2.8, 2.7, 2.8, 2.4]
+mean length of a gap begun near a flood, elsewhere: [3.79, 3.97] median [2.0, 3.0]
+gaps over 30 days: last day before them near a flood, over elsewhere 1.220 (0.94 to 1.57) count 571
+days in gaps of 1-30: 94198; over 30: 133846; of all days between first and last value 19.6 % are empty; mean of stations 18.6 %
+
+4. Arrow: first lost day against last lost day, gaps of 2 to 30 days (and 4 to 30)
+gaps 18006: flood on first day 10.4 %, on last 4.5 %; ratio 2.307 (1.74 to 2.65), moved 1.00 sd 0.06 | flow first over last 1.291 (1.16 to 1.36), moved 1.002 sd 0.010 | first higher in 0.709 (0.67 to 0.73), moved 0.619 sd 0.004
+gaps 8318: flood on first day 10.8 %, on last 3.8 %; ratio 2.845 (2.12 to 3.31), moved 1.01 sd 0.09 | flow first over last 1.389 (1.24 to 1.48), moved 1.002 sd 0.018 | first higher in 0.703 (0.68 to 0.72), moved 0.578 sd 0.008

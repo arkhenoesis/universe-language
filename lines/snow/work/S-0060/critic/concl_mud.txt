@@ -1,0 +1,65 @@
+stations 250
+
+real: stations 250, days 9.1 %, water factor 1.10, R of flow 1.30 
+   A straight: M 1.305 (1.16 to 1.41) mean share 11.9 %
+   B classes: M 1.243 (1.12 to 1.33) mean share 11.3 %
+   C nearest flow: M 1.212 (1.09 to 1.29) mean share 11.0 %
+   A2 straight, own mud kept: M 1.301 (1.14 to 1.42) mean share 11.9 %
+   A straight: share of mud 5,25,50,75,95 % of stations [1.2, 3.9, 8.6, 16.4, 36.5]; days [1.7, 4.9, 8.0, 13.0, 19.0]; above days at 138 of 250; middle 80 % of stations by mud-days: M 1.177; without the ten farthest 1.189; over twice the days' share 39, under half 42
+      total after scaling by days: short by mean 3.2 %, median 0.5, 5 to 95 % [-7.6, 23.0]; after leaving out: mean 11.9
+   B classes: share of mud 5,25,50,75,95 % of stations [0.9, 4.0, 8.3, 16.2, 31.9]; days [1.7, 4.9, 8.0, 13.0, 19.0]; above days at 136 of 250; middle 80 % of stations by mud-days: M 1.158; without the ten farthest 1.161; over twice the days' share 36, under half 35
+      total after scaling by days: short by mean 2.6 %, median 0.4, 5 to 95 % [-6.9, 20.5]; after leaving out: mean 11.3
+   C nearest flow: share of mud 5,25,50,75,95 % of stations [1.0, 3.9, 8.2, 16.1, 31.2]; days [1.7, 4.9, 8.0, 13.0, 19.0]; above days at 130 of 250; middle 80 % of stations by mud-days: M 1.134; without the ten farthest 1.125; over twice the days' share 30, under half 42
+      total after scaling by days: short by mean 2.2 %, median 0.5, 5 to 95 % [-7.4, 17.5]; after leaving out: mean 11.0
+   A2 straight, own mud kept: share of mud 5,25,50,75,95 % of stations [0.8, 3.4, 8.5, 16.2, 33.1]; days [1.7, 4.9, 8.0, 13.0, 19.0]; above days at 128 of 250; middle 80 % of stations by mud-days: M 1.136; without the ten farthest 1.151; over twice the days' share 38, under half 47
+      total after scaling by days: short by mean 3.1 %, median 0.1, 5 to 95 % [-7.2, 22.3]; after leaving out: mean 11.9
+
+moved -3: stations 240, days 5.9 %, water factor 0.97, R of flow 0.96 | true M 0.929
+   A straight: M 0.941 (0.85 to 1.02)  over true 1.013 (0.92 to 1.07) mean share 5.6 %
+   B classes: M 0.985 (0.90 to 1.07)  over true 1.060 (0.99 to 1.11) mean share 5.8 %
+   C nearest flow: M 0.907 (0.83 to 1.00)  over true 0.976 (0.92 to 1.02) mean share 5.4 %
+   A2 straight, own mud kept: M 0.965 (0.84 to 1.11)  over true 1.038 (0.92 to 1.15) mean share 5.7 %
+
+moved 2: stations 247, days 6.4 %, water factor 0.99, R of flow 1.03 | true M 1.071
+   A straight: M 0.990 (0.92 to 1.07)  over true 0.924 (0.87 to 0.97) mean share 6.4 %
+   B classes: M 1.022 (0.97 to 1.09)  over true 0.954 (0.90 to 1.00) mean share 6.6 %
+   C nearest flow: M 0.964 (0.91 to 1.04)  over true 0.900 (0.85 to 0.95) mean share 6.2 %
+   A2 straight, own mud kept: M 0.999 (0.90 to 1.15)  over true 0.933 (0.85 to 1.05) mean share 6.4 %
+
+moved 5: stations 213, days 4.3 %, water factor 1.04, R of flow 1.10 | true M 1.136
+   A straight: M 1.027 (0.92 to 1.19)  over true 0.904 (0.83 to 1.00) mean share 4.4 %
+   B classes: M 1.053 (0.97 to 1.19)  over true 0.927 (0.85 to 1.01) mean share 4.5 %
+   C nearest flow: M 1.006 (0.92 to 1.14)  over true 0.886 (0.82 to 0.96) mean share 4.3 %
+   A2 straight, own mud kept: M 1.056 (0.92 to 1.27)  over true 0.929 (0.84 to 1.06) mean share 4.5 %
+
+flow twins: stations 250, days 10.4 %, water factor 1.07, R of flow 1.46 | true M 1.221
+   A straight: M 1.135 (0.99 to 1.24)  over true 0.930 (0.88 to 0.97) mean share 11.8 %
+   B classes: M 1.200 (1.05 to 1.30)  over true 0.983 (0.93 to 1.03) mean share 12.5 %
+   C nearest flow: M 1.093 (0.97 to 1.18)  over true 0.896 (0.87 to 0.92) mean share 11.4 %
+   A2 straight, own mud kept: M 1.110 (0.99 to 1.20)  over true 0.910 (0.85 to 0.97) mean share 11.6 %
+
+by flow: stations 250, days 9.0 %, water factor 1.10, R of flow 1.27 | true M 1.229
+   A straight: M 1.252 (1.17 to 1.33)  over true 1.018 (0.99 to 1.04) mean share 11.3 %
+   B classes: M 1.178 (1.13 to 1.22)  over true 0.958 (0.93 to 0.99) mean share 10.6 %
+   C nearest flow: M 1.108 (1.06 to 1.15)  over true 0.902 (0.88 to 0.93) mean share 10.0 %
+   A2 straight, own mud kept: M 1.257 (1.15 to 1.36)  over true 1.022 (0.96 to 1.10) mean share 11.3 %
+
+by turbidity: stations 250, days 8.9 %, water factor 1.06, R of flow 1.14 | true M 1.200
+   A straight: M 1.121 (1.06 to 1.17)  over true 0.934 (0.90 to 0.97) mean share 10.0 %
+   B classes: M 1.128 (1.09 to 1.16)  over true 0.940 (0.91 to 0.98) mean share 10.1 %
+   C nearest flow: M 1.046 (1.01 to 1.08)  over true 0.871 (0.85 to 0.90) mean share 9.3 %
+   A2 straight, own mud kept: M 1.107 (1.02 to 1.20)  over true 0.922 (0.86 to 1.00) mean share 9.9 %
+
+by turbidity, 2 times: stations 250, days 9.3 %, water factor 1.14, R of flow 1.37 | true M 1.441
+   A straight: M 1.333 (1.23 to 1.42)  over true 0.925 (0.89 to 0.96) mean share 12.4 %
+   B classes: M 1.273 (1.21 to 1.32)  over true 0.883 (0.85 to 0.92) mean share 11.8 %
+   C nearest flow: M 1.217 (1.14 to 1.27)  over true 0.845 (0.81 to 0.87) mean share 11.3 %
+   A2 straight, own mud kept: M 1.327 (1.19 to 1.46)  over true 0.921 (0.85 to 1.01) mean share 12.3 %
+
+by mud: stations 250, days 9.0 %, water factor 1.08, R of flow 1.23 | true M 1.239
+   A straight: M 1.185 (1.11 to 1.25)  over true 0.957 (0.92 to 0.98) mean share 10.6 %
+   B classes: M 1.171 (1.12 to 1.21)  over true 0.945 (0.92 to 0.98) mean share 10.5 %
+   C nearest flow: M 1.091 (1.04 to 1.14)  over true 0.881 (0.85 to 0.91) mean share 9.8 %
+   A2 straight, own mud kept: M 1.190 (1.08 to 1.29)  over true 0.961 (0.90 to 1.03) mean share 10.7 %
+
+turbidity against the line, in its own spread: last day before a gap 0.232 (0.19 to 0.26) first day after -0.010 (-0.04 to 0.04) | near floods only: last day before 0.302 (0.23 to 0.47) all days near floods 0.239 (0.17 to 0.29)
