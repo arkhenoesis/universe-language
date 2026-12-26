@@ -1,0 +1,11 @@
+stations with both: 27
+63680 days in window 121341 lost share all 0.1005 by station min/median/max [0.0019 0.087  0.2309] gaps 1-30 d: 3160 median length 2.0 longer gaps 34
+00010 days in window 142195 lost share all 0.0177 by station min/median/max [0.0031 0.0115 0.1476] gaps 1-30 d: 878 median length 2.0 longer gaps 21
+63680 moved share 0 R mean 1.02 middle 95% [0.87 1.2 ] interval above 1: 0.05 above 1.25: 0.0 below 1.25: 0.73 below 1: 0.02
+63680 moved share 0.06 R mean 1.63 middle 95% [1.44 1.86] interval above 1: 1.0 above 1.25: 0.98 below 1.25: 0.0 below 1: 0.0
+63680 moved share 0.12 R mean 2.17 middle 95% [1.89 2.58] interval above 1: 1.0 above 1.25: 1.0 below 1.25: 0.0 below 1: 0.0
+63680 moved share 0.25 R mean 3.23 middle 95% [2.91 3.66] interval above 1: 1.0 above 1.25: 1.0 below 1.25: 0.0 below 1: 0.0
+00010 moved share 0 R mean 1.01 middle 95% [0.67 1.33] interval above 1: 0.01 above 1.25: 0.0 below 1.25: 0.31 below 1: 0.07
+00010 moved share 0.06 R mean 1.88 middle 95% [1.39 2.85] interval above 1: 0.98 above 1.25: 0.62 below 1.25: 0.0 below 1: 0.0
+00010 moved share 0.12 R mean 2.73 middle 95% [2.02 3.47] interval above 1: 1.0 above 1.25: 1.0 below 1.25: 0.0 below 1: 0.0
+00010 moved share 0.25 R mean 4.66 middle 95% [3.91 5.9 ] interval above 1: 1.0 above 1.25: 1.0 below 1.25: 0.0 below 1: 0.0

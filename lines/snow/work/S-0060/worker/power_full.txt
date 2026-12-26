@@ -1,0 +1,4 @@
+planted 0.0 stations 243 worlds 40 R 1.01 sd 0.026 | more (>1.25): 0.0 a little more: 0.05 alike (0.8-1.25): 0.95 less (<1): 0.0
+planted 0.02 stations 243 worlds 40 R 1.21 sd 0.032 | more (>1.25): 0.0 a little more: 1.0 alike (0.8-1.25): 0.0 less (<1): 0.0
+planted 0.04 stations 243 worlds 40 R 1.42 sd 0.022 | more (>1.25): 1.0 a little more: 0.0 alike (0.8-1.25): 0.0 less (<1): 0.0
+planted -0.4 stations 243 worlds 40 R 0.66 sd 0.025 | more (>1.25): 0.0 a little more: 0.0 alike (0.8-1.25): 0.0 less (<1): 1.0
