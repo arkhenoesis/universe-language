@@ -76,7 +76,7 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: PAUSED by the owner, 26 December 2026.** Nothing new starts until the owner says so. S-0063 is done. The main worker was choosing S-0064 when the pause came; that choice is finished and kept ([choice](S-0064/worker/choice.md)), **not judged at the gate**: are the trees that lose least in dry years the same in later droughts, and do they pay for it in wet years? To settle first: (1) the door: the archive's robots page bars `/data*`, the rings lie under `/pub/data/paleo`; read it again before any more loading; (2) power is weak for middle values; (3) half of it is near to print. The 572 test files were not looked at. First step after the pause: read the choice, look at the share of the week, decide at the gate. S-0059 waits for data. Last look back: [LOOKBACK-12.md](LOOKBACK-12.md); next one after S-0065.
+**Now: paused by the owner on 26 December 2026, at a clean point, to go on in a new session.** When the owner writes "go on with research" or gives it as a goal there, the pause is over. S-0063 is done. The main worker was choosing S-0064 when the pause came; that choice is finished and kept ([choice](S-0064/worker/choice.md)), **not judged at the gate**: are the trees that lose least in dry years the same in later droughts, and do they pay for it in wet years? To settle first: (1) the door: the archive's robots page bars `/data*`, the rings lie under `/pub/data/paleo`; read it again before any more loading; (2) power is weak for middle values; (3) half of it is near to print. The 572 test files were not looked at. First step after the pause: read the choice, look at the share of the week, decide at the gate. S-0059 waits for data. Last look back: [LOOKBACK-12.md](LOOKBACK-12.md); next one after S-0065.
 
 **Waits for the owner** (nothing of this without a clear yes)
 
@@ -108,7 +108,7 @@ OpenAlex sends a note asking AI programs to register with the owner's address: n
 
 **Nobody opens station records of the eclipses of 2023 and 2024, or the sealed file in S-0005, before a plan is locked.**
 
-Usage: 79 percent of the week at the pause (reset 27 December 2026, 18:00 UTC). One whole question costs about 2 percent.
+Usage: 80 percent of the week at the pause, so the brake holds until the reset (reset 27 December 2026, 18:00 UTC). One whole question costs about 2 percent.
 
 ## For a new session
 
@@ -125,6 +125,10 @@ Usage: 79 percent of the week at the pause (reset 27 December 2026, 18:00 UTC). 
 - Turn practice records round by a coin nobody writes down: noise can be measured and nobody sees the answer.
 - What print says about test bodies goes into a sealed file; those who write the rule do not read it.
 - A mean of zero says nothing about single bodies. Habits of single bodies need many records of each.
+
+**Main and this line:** on 26 December 2026 `main` was moved forward to this branch (all of S-0001 to S-0063, as drafts). Work goes on in `line/snow`; `main` gets it again only when the owner asks. The direct push was allowed for that one time only.
+
+**Before any merge on GitHub:** the merge button writes the owner's own mail address into the history of `main` (it did so six times). First make the same merge on a temporary branch through GitHub, look at the address of its author without printing it, and delete the branch. If the address is not the neutral one (it ends with noreply.github.com), do not merge; tell the owner. Before the repository becomes public the six old entries must be cleaned and `lines/` must leave `main`; both need a yes.
 
 **Paper catalogue:** 76 cards in main, S-0001 to S-0063 looked at. New cards and changes go to main by pull request with a green check; the owner asked for this.
 
