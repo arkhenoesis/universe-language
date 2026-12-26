@@ -1,0 +1,13 @@
+q=0.05: heat 2.845946, (1-q)log(1/q) = 2.845946; arrow 1.0e-15; weights/rate [ 2.6349 -1.6349]
+q=0.3: heat 0.842781, (1-q)log(1/q) = 0.842781; arrow 8.9e-16; weights/rate [ 1.2654 -0.2654]
+q=0.7: heat 0.107002, (1-q)log(1/q) = 0.107002; arrow 1.1e-15; weights/rate [ 1.0238 -0.0238]
+
+In our class: states (A,0),(B,0),(A,1),(B,1); share of A among the off-states = m; swap speed k; q=0.3
+ m=0.5 products 0.600 0.600  k=    1  heat 0.4515  arrow 6.7e-16
+ m=0.5 products 0.600 0.600  k=   10  heat 0.7756  arrow 1.2e-15
+ m=0.5 products 0.600 0.600  k=  100  heat 0.8355  arrow 7.8e-16
+ m=0.5 products 0.600 0.600  k= 1000  heat 0.8421  arrow 1.4e-14
+ m=0.3 products 1.000 0.429  k=    1  heat 0.3739  arrow 2.8e-01
+ m=0.3 products 1.000 0.429  k=   10  heat 0.7489  arrow 3.4e-01
+ m=0.3 products 1.000 0.429  k=  100  heat 0.8323  arrow 2.0e-01
+ m=0.3 products 1.000 0.429  k= 1000  heat 0.8417  arrow 6.1e-04

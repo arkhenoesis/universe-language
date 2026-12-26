@@ -1,0 +1,7 @@
+cases 300
+(I) largest error of the two identities      2.0e-12
+(S) smallest product of slopes / largest     -3.9e-13  (0 up to rounding, far from the contacts the slopes die out)
+(D) largest change of Ra-Rb                  1.9e-12
+T>=1: both resistances lower in 100 of 100;  T<=1: both higher in 100 of 100
+grid value of v for the even strip           0.9985 to 1.0167 (exact: 1)
+(B) cases with v outside [min sigma, max sigma]: 0

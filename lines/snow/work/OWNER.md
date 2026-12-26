@@ -2,6 +2,20 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0054: do our best papers survive a hard look? (done, 26 December 2026)
+
+**Question.** For each of the six best paper ideas: is it already in print?
+
+**Answer.** None is dead. Two became smaller, two stand, two we cannot decide, because the works that decide them are closed to us.
+
+**The biggest change.** The cones fell from 40 to 25 percent: a paper of 1972 has our middle step in its title.
+
+**First choice:** the electrical sheets, 52 percent.
+
+**For you.** Could you get four works from a library? The first two decide the cones and the sheets. [The list](S-0054/record.md).
+
+**And:** shall the draft on the sheets be written? Nothing is sent without you.
+
 ## S-0053: do northern lights burst at a fixed level, or stop at one? (done, 26 December 2026)
 
 **Question.** The solar wind fills the Earth's magnetic field like a bucket. Does the bucket always tip at the same level, or always empty to the same level?
