@@ -1,0 +1,16 @@
+days: SOHO 98  OMNI 184  the same day in both 71 ; OMNI day within 1 day of SOHO day 73
+mean quakes per day: 1.01
+  2011-03-11  quakes 105, without followers 15, SOHO density before/on 18.2/9.5 (23/24 hours), OMNI 10.3/8.9
+  2005-10-08  quakes 12, without followers 1, SOHO density before/on 21.2/5.4 (24/23 hours), OMNI 23.8/9.4
+  1997-05-27  quakes 4, without followers 1, SOHO density before/on 16.5/10.0 (24/23 hours), OMNI 16.8/10.2
+  2002-04-18  quakes 4, without followers 3, SOHO density before/on 15.6/1.8 (24/24 hours), OMNI 16.0/2.1
+  2003-07-27  quakes 3, without followers 3, SOHO density before/on 21.9/2.8 (24/24 hours), OMNI 22.0/3.8
+  2004-10-09  quakes 3, without followers 2, SOHO density before/on 16.2/6.9 (24/23 hours), OMNI 17.0/6.2
+  1997-12-18  quakes 3, without followers 1, SOHO density before/on 16.9/13.4 (24/24 hours), OMNI 16.5/13.1
+  1997-05-12  quakes 3, without followers 1, SOHO density before/on 16.8/11.4 (24/24 hours), OMNI 15.6/12.4
+R all: 2.094
+without the 1 fullest day(s): 1.027
+without the 2 fullest day(s): 0.912
+without the 3 fullest day(s): 0.879
+gaps shuffled (the paper's way): sd 0.115, 0 of 20000 reach R
+list moved along the calendar: sd 0.184, 43 of 7611 reach R

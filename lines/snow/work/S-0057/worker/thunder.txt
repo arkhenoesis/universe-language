@@ -1,0 +1,22 @@
+stations that log thunder, by year: [89, 80, 84, 85, 82, 83]
+mean thunder-day rate 0.0182 (paper 0.0210); days T 917, A 998, neither 276
+T 0.0203 (paper 0.0240)  A 0.0158 (paper 0.0175)  ratio 1.289 (paper 1.37)
+ratio by year: [np.float64(1.0), np.float64(1.28), np.float64(1.86), np.float64(1.31), np.float64(0.71), np.float64(2.01)]
+share of all thunder on the fullest 1 % / 5 % of days: 0.19 / 0.55
+chance, days shuffled one by one (paper's way): sd 0.125, share as large 0.0180
+chance, field moved along the calendar        : sd 0.156, share as large 0.0450, either way 0.1014
+2007-2025, days T, A, neither: 3038 2811 1091
+2007-2025, 19 years
+  true 1.00: middle 0.95 sd 0.080; 'not as printed' (<1.15) 0.99, cannot tell 0.01, 'as printed' (>1.22) 0.00
+  true 1.10: middle 1.05 sd 0.091; 'not as printed' (<1.15) 0.84, cannot tell 0.12, 'as printed' (>1.22) 0.04
+  true 1.20: middle 1.15 sd 0.099; 'not as printed' (<1.15) 0.50, cannot tell 0.26, 'as printed' (>1.22) 0.24
+  true 1.30: middle 1.24 sd 0.110; 'not as printed' (<1.15) 0.21, cannot tell 0.23, 'as printed' (>1.22) 0.56
+  true 1.37: middle 1.31 sd 0.117; 'not as printed' (<1.15) 0.07, cannot tell 0.15, 'as printed' (>1.22) 0.79
+  true 1.50: middle 1.42 sd 0.137; 'not as printed' (<1.15) 0.01, cannot tell 0.04, 'as printed' (>1.22) 0.95
+38 years (2007-2025 twice, stands for 1981-2000 too)
+  true 1.00: middle 0.95 sd 0.057; 'not as printed' (<1.15) 1.00, cannot tell 0.00, 'as printed' (>1.22) 0.00
+  true 1.10: middle 1.05 sd 0.064; 'not as printed' (<1.15) 0.94, cannot tell 0.06, 'as printed' (>1.22) 0.00
+  true 1.20: middle 1.14 sd 0.072; 'not as printed' (<1.15) 0.55, cannot tell 0.31, 'as printed' (>1.22) 0.14
+  true 1.30: middle 1.24 sd 0.078; 'not as printed' (<1.15) 0.12, cannot tell 0.30, 'as printed' (>1.22) 0.59
+  true 1.37: middle 1.30 sd 0.083; 'not as printed' (<1.15) 0.02, cannot tell 0.13, 'as printed' (>1.22) 0.86
+  true 1.50: middle 1.43 sd 0.092; 'not as printed' (<1.15) 0.00, cannot tell 0.01, 'as printed' (>1.22) 0.99

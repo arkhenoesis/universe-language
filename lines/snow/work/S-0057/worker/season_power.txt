@@ -1,0 +1,18 @@
+north of 20 N  n=1383 winter/summer rate 1.100; by era (to 1899, to 1949, to 1974, to 1999): 0.91 1.27 1.12 1.19
+tropics        n=2014 winter/summer rate 1.120; by era (to 1899, to 1949, to 1974, to 1999): 1.04 1.16 1.07 1.29
+south of 20 S  n=580 winter/summer rate 1.548; by era (to 1899, to 1949, to 1974, to 1999): 2.86 1.22 1.20 1.25
+all            n=3977 winter/summer rate 1.167; by era (to 1899, to 1949, to 1974, to 1999): 1.13 1.21 1.10 1.25
+starts since 2000: 754 of 209 volcanoes
+noise of the rate without a season: middle 1.009 sd 0.091
+words: 'gone' below 1.05, 'holds' above 1.13
+   true 1.00: gone 0.69  cannot tell 0.21  holds 0.10
+   true 1.05: gone 0.50  cannot tell 0.27  holds 0.23
+   true 1.10: gone 0.34  cannot tell 0.31  holds 0.35
+   true 1.18: gone 0.12  cannot tell 0.22  holds 0.66
+   true 1.25: gone 0.04  cannot tell 0.14  holds 0.82
+words: 'gone' below 1.02, 'holds' above 1.16
+   true 1.00: gone 0.55  cannot tell 0.40  holds 0.05
+   true 1.05: gone 0.36  cannot tell 0.49  holds 0.15
+   true 1.10: gone 0.21  cannot tell 0.53  holds 0.26
+   true 1.18: gone 0.06  cannot tell 0.40  holds 0.54
+   true 1.25: gone 0.02  cannot tell 0.25  holds 0.73
