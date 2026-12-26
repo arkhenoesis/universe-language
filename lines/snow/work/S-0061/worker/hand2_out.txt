@@ -1,0 +1,12 @@
+stations by rule 3242 practice 811 test 2431
+rain border G over 10 : stations 95 | other record in its top tenth (+-1 year) 0.31 | at other stations 0.21
+rain border G over 20 : stations 53 | other record in its top tenth (+-1 year) 0.36 | at other stations 0.21
+rain border G over 30 : stations 36 | other record in its top tenth (+-1 year) 0.33 | at other stations 0.2
+rain border G over 50 : stations 15 | other record in its top tenth (+-1 year) 0.4 | at other stations 0.21
+temperature border G over 20 : stations 85 | other record in its top tenth (+-1 year) 0.39 | at other stations 0.24
+temperature border G over 40 : stations 37 | other record in its top tenth (+-1 year) 0.49 | at other stations 0.25
+temperature border G over 80 : stations 17 | other record in its top tenth (+-1 year) 0.65 | at other stations 0.25
+temperature border G over 150 : stations 6 | other record in its top tenth (+-1 year) 0.33 | at other stations 0.25
+change of the share of 0 and 5: correlation same station 0.123
+spread of the change: rain 0.084 temperature 0.02 | level: middle share rain 0.296 temperature 0.219
+rain change over 0.12: borders 549 stations 84 same sign in temperature 0.62

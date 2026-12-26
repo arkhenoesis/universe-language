@@ -1,0 +1,8 @@
+within 100 km: silent 51 in storms 15 kept on 244
+last word minus closest pass, h: quartiles [-6.  -2.8  0.5] | peak wind of the others [-5.8 -1.8  0.2]
+chance that a last word comes before a peak of another station, and middle lead in h [0.5 1. ]
+95 of 100, storms drawn [[0.37, -1.25], [0.67, 3.25]]
+others cut at the times of the silent: peak hidden in 0.46 of cases; seen maximum over true, quartiles [0.75 1.   1.  ]
+last word by UTC hour, 4 blocks of 6 h [13 10 17 11] exactly hour 23 or 0: 3
+naive path (due north, 20 km/h, through the middle of the window), miss km: RITA 48; IRENE 37; HARVEY 72; IRMA 29; NATE 69; DORIAN 151; IDA 79; 
+test storms (count only): 34 practice 21

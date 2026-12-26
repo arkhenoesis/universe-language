@@ -1,0 +1,18 @@
+Part 1: distance from track (right +), stations, silent >=12h, median hours from closest pass, middle half
+-400 -200 294 6 0.02 [-1.8 -1.4  3.5]
+-200 -100 182 28 0.154 [-8.  -5.  -2.2]
+-100 -50 118 14 0.119 [-9.1 -4.1 -2. ]
+-50 0 91 17 0.187 [-3.8 -1.2  1.2]
+0 50 73 11 0.151 [-5.2 -1.   0.6]
+50 100 63 9 0.143 [-4.5 -2.  -1. ]
+100 200 140 12 0.086 [-10.3  -5.6  -1.7]
+200 400 134 3 0.022 [ 3.1  4.5 13.5]
+all practice: lag, spread, width, share [-2.75, 4.82, 100.0, 0.2]
+Part 2: name, silent, true heading/speed, found heading/speed, mean miss of path km (24 h around landfall), gain in log likelihood
+RITA 2005 6 351 21 | 30 20 | 178 | 17.5
+IRENE 2011 23 20 20 | 0 37 | 146 | 80.8
+HARVEY 2017 11 333 9 | 90 25 | 198 | 28.9
+IRMA 2017 8 354 22 | 0 25 | 49 | 19.4
+NATE 2017 9 19 30 | 60 8 | 176 | 19.2
+DORIAN 2019 8 58 40 | 30 16 | 115 | 21.1
+IDA 2021 13 338 14 | 350 12 | 56 | 28.3

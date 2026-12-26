@@ -1,0 +1,6 @@
+stations by rule 3242 practice 811 test 2431
+files 120 share of temperatures that are not whole F (middle station) 0.0
+G-9 quartiles and 90th: rain [-1.9  1.4  6.1 12.8] temperature [-0.6  3.5  9.7 19.9] (no change: about -3, -1, 2, 6)
+rank correlation of the two profiles: same station 0.063 +- 0.021 n 103 | different stations 0.001
+rain profile at the strongest temperature border: in its top tenth, same station 0.189 of 106 | other stations 0.095
+strongest borders of both within one year: same station 10 of 113 = 0.088 | different stations 0.0554

@@ -80,7 +80,7 @@ Each with where it came from. Nothing here is a claim.
 | One hump a Moon month in old eruption lists would mean watchers, two humps tides (dreamer, S-0058) | needs an eruption list whose owner lets us in |
 | **How much of a printed effect is left outside its years?** Draw claims by a written rule from a list, retest each, count all, also those that hold (S-0057, S-0058) | needs a fair list and many weeks; first ask whether others did it for nature data |
 | German weather by weekday, printed for 1991 to 2005, in later years (S-0059) | second best; clean control; probably a third "not seen" |
-| **The silence travels:** the times of the last words of weather stations alone give a hurricane's speed and side ([dreamer, S-0060](S-0060/dreamer/page.md)) | hourly station records are open; try the door first; needs dead stations, not weather |
+| **The silence travels:** the times of the last words of weather stations alone give a hurricane's speed and side ([dreamer, S-0060](S-0060/dreamer/page.md)) | fell at the gate of S-0061: the path from silences misses by 146 km, a blind guess by 69 |
 | **The bank of a hole:** the strip without one spin direction beside gaps in the asteroid belt, by size: sunlight or collisions? (dreamer, S-0060) | favourite of the dreamer; asteroid families imitate it |
 | Blanks of old radio sounders by day as a list of flares before satellites; the full-Moon dent in moth catches under city light (dreamer, S-0060) | doors not tried |
 | What is noticed only because it repeated quickly has a longer next gap ("the third comes late"; dreamer, S-0057) | a known kind of choice effect; ask where it misleads somebody |
