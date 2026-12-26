@@ -1,0 +1,10 @@
+median station: 1.195 [1.065, 1.322]
+without the ten largest: 1.263 [1.134, 1.379] stations 243
+without the largest basin 0307 (25 stations): 1.248 [1.120, 1.337] stations 228
+without the basin with most lost days 0307 (25 stations): 1.248 [1.120, 1.337] stations 228
+days with estimated flow left out: 1.273 [1.142, 1.373] stations 253
+without December to February: 1.238 [1.100, 1.320] stations 253
+gaps to 7 days: 1.442 [1.303, 1.514] stations 253
+gaps to 90 days: 1.284 [1.137, 1.374] stations 253
+without the 73 stations in a small basin of practice: 1.247 [1.118, 1.369] stations 180
+CROSS 1: none

@@ -1,0 +1,14 @@
+flow moved by -6 years: R 1.003 B 1.088
+flow moved by -5 years: R 0.973 B 1.057
+flow moved by -4 years: R 0.990 B 1.141
+flow moved by -3 years: R 0.968 B 1.096
+flow moved by -2 years: R 0.986 B 1.048
+flow moved by -1 years: R 0.962 B 1.065
+flow moved by 1 years: R 1.001 B 1.032
+flow moved by 2 years: R 1.007 B 1.086
+flow moved by 3 years: R 1.002 B 1.097
+flow moved by 4 years: R 1.019 B 1.162
+flow moved by 5 years: R 1.031 B 1.084
+flow moved by 6 years: R 1.008 B 1.103
+mean [0.996 1.088] sd [0.02  0.035]
+gap begins, per 100 days at risk, by days since the last flood day 0..8: [5.33, 4.33, 3.32, 3.17, 3.11, 2.88, 2.91, 2.94, 2.78] later: 2.37

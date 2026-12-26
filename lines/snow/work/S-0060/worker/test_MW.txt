@@ -1,0 +1,4 @@
+stations 251 left out (no line possible) ['02205000', '14202980']
+mean share over stations: days lost 9.13 %, water 10.03 %, mud by rule 11.85 %
+M: 1.298 [1.159, 1.415] by basins (sd 0.065); with the rule's 0.05 added: sd 0.082, 1.14 to 1.46
+W: 1.099 [1.025, 1.155] by basins (sd 0.033)

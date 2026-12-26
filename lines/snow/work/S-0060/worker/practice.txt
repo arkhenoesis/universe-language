@@ -1,0 +1,43 @@
+== count
+on the list 28 | no data [] | under 1000 days [('01634000', 786)]
+STATIONS 27 BASINS 14 largest [('0307', 4), ('0313', 4), ('1709', 4)]
+window days 114679 lost 11606 = 10.12 %; gaps 1-30 days 3070, longer 30 with 9006 days; stations without a lost day 0
+FLOW MISSING on lost days 153 = 1.32 %; on days there 1136 = 1.10 %
+most missing flow on lost days: [('02344630', 151, 952), ('03612600', 1, 666), ('05524500', 1, 212), ('02204037', 0, 313), ('02207335', 0, 244), ('02217274', 0, 647), ('02335350', 0, 1545), ('01632900', 0, 235)]
+flow marked estimated: lost 8.88 %, there 3.92 %
+no number, by text: [(('63680', 'Dis'), 259), (('63680', 'Eqp'), 20), (('00060', 'Eqp'), 1), (('63680', 'Dry'), 1)]
+share of lost days in the ten largest 0.739
+WORTHLESS by the rule (150 stations, 30 basins, 5 %)
+== R
+R: 1.066 [0.870, 1.416] stations 27
+WORD: cannot tell
+flood days lost, flood days, other days lost, other days: [594, 5534, 10859, 107856] | lost on flood days 10.73 %, on other days 10.07 %
+== B
+B: 1.759 [1.313, 2.029] stations 27
+B wholly above 1 | begin near a flood, days at risk near, begin elsewhere, days at risk elsewhere: [566, 11822, 2451, 90049]
+== MW
+stations 27 left out (no line possible) []
+mean share over stations: days lost 9.28 %, water 10.18 %, mud by rule 12.04 %
+M: 1.298 [0.895, 1.942] by basins (sd 0.267); with the rule's 0.05 added: sd 0.272, 0.77 to 1.83
+W: 1.098 [0.883, 1.450] by basins (sd 0.145)
+== checks
+median station: 1.022 [0.843, 1.411]
+without the ten largest: 1.282 [0.865, 1.958] stations 17
+without the largest basin 0307 (4 stations): 0.987 [0.825, 1.320] stations 23
+without the basin with most lost days 0313 (4 stations): 1.136 [0.839, 1.509] stations 23
+days with estimated flow left out: 1.074 [0.864, 1.441] stations 27
+without December to February: 1.025 [0.816, 1.374] stations 27
+gaps to 7 days: 1.264 [0.998, 1.679] stations 27
+gaps to 90 days: 1.052 [0.857, 1.367] stations 27
+without the 27 stations in a small basin of practice: none left
+CROSS 1: ['median', 'without the ten largest', 'without the largest basin 0307 (4 stations)', 'without the basin with most lost days 0313 (4 stations)', 'days with estimated flow left out', 'without December to February', 'gaps to 7 days', 'gaps to 90 days']
+== look
+stations with R above 1: 11, below 1: 16, no lost day with flow: 0; no flood day lost: 1; quarter points of R [0.29, 0.57, 0.94, 1.36, 3.16]
+class lowest half: days 56636, lost 10.07 %, over the lowest half 1.00 [1.00, 1.00]
+class 50 to 80: days 34077, lost 9.77 %, over the lowest half 0.97 [0.80, 1.08]
+class 80 to 95: days 16974, lost 10.63 %, over the lowest half 1.06 [0.93, 1.24]
+class 95 to 99: days 4573, lost 10.30 %, over the lowest half 1.02 [0.82, 1.33]
+class top 1 %: days 1130, lost 12.74 %, over the lowest half 1.27 [0.92, 1.95]
+temperature there: on lost flood days 80.8 %, on lost other days 83.3 %, all lost 83.2 %, on days with turbidity 98.0 %
+R, turbidity lost and temperature there: 1.034 [0.782, 1.458] stations 27
+R, both lost: 1.228 [0.966, 1.574] stations 27

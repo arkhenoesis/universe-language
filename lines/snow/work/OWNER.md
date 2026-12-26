@@ -2,6 +2,22 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0060: do river sensors fall silent in floods? (done, 26 December 2026)
+
+**Question.** Sensors in US rivers measure how muddy the water is. Is the value missing more often on flood days?
+
+**Answer.** Yes, but only a little: on 11.7 percent of flood days against 9.1 percent of other days. Gaps begin almost twice as often in a flood. The average station loses 9 percent of its days, but 11 to 12 percent of its mud.
+
+**What for.** Who adds up the mud of a year should not trust "9 percent missing".
+
+**Honest limit.** We do not know why the values are missing. Mud is reckoned from flow, not weighed.
+
+**Checked.** Plan pushed first. Three programs agree on the main number, two on the mud. A critic still reads the conclusion.
+
+**Also done:** the [look back](LOOKBACK-12.md) over five questions.
+
+[All of it](S-0060/record.md).
+
 ## S-0059: a ruler for a river (set aside, 26 December 2026)
 
 **Question.** Below a dam the water runs lower at weekends. This dip runs down the river faster than the water. Where salt springs join, low water is saltier. Does the gap between "low" and "salty" show how far away the springs are?

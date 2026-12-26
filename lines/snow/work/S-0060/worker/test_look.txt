@@ -1,0 +1,9 @@
+stations with R above 1: 149, below 1: 102, no lost day with flow: 2; no flood day lost: 11; quarter points of R [0.14, 0.68, 1.17, 1.74, 3.14]
+class lowest half: days 503765, lost 8.87 %, over the lowest half 1.00 [1.00, 1.00]
+class 50 to 80: days 303093, lost 9.09 %, over the lowest half 1.02 [0.95, 1.07]
+class 80 to 95: days 151135, lost 9.67 %, over the lowest half 1.09 [0.97, 1.17]
+class 95 to 99: days 40562, lost 11.18 %, over the lowest half 1.26 [1.10, 1.37]
+class top 1 %: days 10070, lost 13.77 %, over the lowest half 1.55 [1.30, 1.71]
+temperature there: on lost flood days 75.3 %, on lost other days 78.8 %, all lost 78.5 %, on days with turbidity 95.1 %
+R, turbidity lost and temperature there: 1.234 [1.076, 1.318] stations 253
+R, both lost: 1.502 [1.282, 1.713] stations 253

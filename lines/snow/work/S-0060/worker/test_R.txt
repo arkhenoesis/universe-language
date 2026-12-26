@@ -1,0 +1,3 @@
+R: 1.291 [1.155, 1.373] stations 253
+WORD: a little more
+flood days lost, flood days, other days lost, other days: [5760, 49183, 87059, 959816] | lost on flood days 11.71 %, on other days 9.07 %
