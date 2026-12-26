@@ -1,0 +1,4 @@
+truth 1 M mean 1.04 sd 0.087; interval by basins: mean width/3.92 0.068, above 1 in 0.05, below 1 in 0.04
+truth 1.5 M mean 1.21 sd 0.077; interval by basins: mean width/3.92 0.063, above 1 in 0.96, below 1 in 0.00
+truth 2 M mean 1.39 sd 0.097; interval by basins: mean width/3.92 0.073, above 1 in 1.00, below 1 in 0.00
+truth 3 M mean 1.73 sd 0.090; interval by basins: mean width/3.92 0.084, above 1 in 1.00, below 1 in 0.00

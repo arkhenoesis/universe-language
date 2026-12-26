@@ -1,0 +1,8 @@
+practice stations 27 moves per station (min) 1 6 s
+27 practice stations, one common move, flood = month moves 15 mean 1.02 sd 0.079
+27 practice stations, one common move, flood = year moves 15 mean 0.959 sd 0.044
+27 practice stations, one common move, flood = rise moves 15 mean 0.997 sd 0.048
+27 practice stations, one common move, flood = month1 moves 15 mean 1.056 sd 0.101
+277 stations, storms shared in a basin: False {'month': ((1.033), (0.022)), 'year': ((0.96), (0.021)), 'rise': ((1.012), (0.011))} median station 1.015 0.033 without 10 largest 0.025 | true 1 inside the interval, drawing stations / basins: {'st': (0.63), 'b4': (0.59)} sd told by it {'st': (0.021), 'b4': (0.021)}
+277 stations, storms shared in a basin: True {'month': ((1.011), (0.069)), 'year': ((0.95), (0.076)), 'rise': ((1.007), (0.038))} median station 1.0 0.097 without 10 largest 0.08 | true 1 inside the interval, drawing stations / basins: {'st': (0.51), 'b4': (0.91)} sd told by it {'st': (0.026), 'b4': (0.066)}
+43 s

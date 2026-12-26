@@ -1,0 +1,1 @@
+month's 95th percentile over its median, median of 12 months: stations 28 min/median/max [ 1.6  5.2 19.8] below 2: 1 below 3: 7 more than 5 % of days without flow or negative: 0

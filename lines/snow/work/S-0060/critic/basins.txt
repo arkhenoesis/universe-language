@@ -1,0 +1,4 @@
+all 305 {'HUC2': 13, 'HUC4': 60, 'HUC6': 75, 'HUC8': 136} largest HUC4 [('0307', 30), ('1709', 25), ('0313', 24), ('0207', 16), ('0204', 13)] types Counter({'ST': 293, 'ST-CA': 6, 'ST-TS': 5, 'ST-DCH': 1}) agency Counter({'USGS': 305}) states 23
+practice 28 {'HUC2': 9, 'HUC4': 14, 'HUC6': 15, 'HUC8': 21} largest HUC4 [('0307', 4), ('0313', 4), ('1709', 4), ('0207', 2), ('0512', 2)] types Counter({'ST': 28}) agency Counter({'USGS': 28}) states 10
+test 277 {'HUC2': 13, 'HUC4': 58, 'HUC6': 73, 'HUC8': 130} largest HUC4 [('0307', 26), ('1709', 21), ('0313', 20), ('0207', 14), ('0204', 13)] types Counter({'ST': 265, 'ST-CA': 6, 'ST-TS': 5, 'ST-DCH': 1}) agency Counter({'USGS': 277}) states 23
+test stations in a HUC4 of a practice station: 115 in the same HUC8: 77 below-dam or canal words in the name: 9

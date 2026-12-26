@@ -1,0 +1,20 @@
+stations 28
+falls out (<1000 days): 01634000 786
+gaps 3194 1-30: 3160
+length 1-1: gaps 779 days 779
+length 2-3: gaps 1288 days 3050
+length 4-7: gaps 729 days 3656
+length 8-14: gaps 266 days 2691
+length 15-30: gaps 98 days 2019
+length 31-90: gaps 25 days 1103
+length 91-200: gaps 6 days 707
+length 201-99999: gaps 3 days 7436
+flow on lost days 12195 {'plain': '10925 = 89.59%', 'e': '1100 = 9.02%', 'no flow value': '170 = 1.39%'}
+flow on there days 109146 {'plain': '103734 = 95.04%', 'e': '4253 = 3.90%', 'no flow value': '1159 = 1.06%'}
+text in place of turbidity [(('lost', 'Eqp'), 45)]
+turbidity codes [('A', 101220), ('P', 3248), ('A:<', 2118), ('A:[4]', 1932), ('A:R', 403), ('P:[4]', 82), ('A:e', 74), ('A:>', 65)]
+lost turbidity days: Counter({'temperature there': 10143, 'temperature lost too': 2052})
+start by weekday Mon..Sun [493, 459, 477, 462, 417, 405, 447] one-day gaps [115, 136, 134, 135, 98, 73, 88]
+commonest start dates [('06-19', 16), ('03-31', 16), ('11-16', 16), ('09-21', 16), ('01-26', 16), ('05-17', 16)]
+lost % by month [12.1, 9.1, 9.5, 8.9, 9.4, 9.9, 10.4, 10.1, 10.0, 11.4, 10.7, 9.2]
+share of lost days in the 5 worst stations 0.49 stations with >1 turbidity series 6

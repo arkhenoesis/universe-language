@@ -1,0 +1,7 @@
+all lost days: 277 stations mean 1.01 sd 0.079; 27 practice stations sd 0.076
+mud lost, temperature there: 277 stations mean 1.01 sd 0.085; 27 practice stations sd 0.071
+both lost: 277 stations mean 1.09 sd 0.174; 27 practice stations sd 0.204
+gaps up to 1 days: 277 stations mean 1.02 sd 0.155; 27 practice stations sd 0.227
+gaps up to 7 days: 277 stations mean 1.03 sd 0.090; 27 practice stations sd 0.078
+gaps up to 90 days: 277 stations mean 1.04 sd 0.072; 27 practice stations sd 0.086
+days with estimated flow left out: 277 stations mean 1.03 sd 0.082; 27 practice stations sd 0.086

@@ -1,0 +1,47 @@
+stations 27 share of the scatter of log turbidity the rule explains: min/median/max [0.19 0.49 0.79]
+share of mud / of water on the top 5 % days of flow, median station [0.68 0.33]
+
+no link: share lost, all stations: days 9.8 water 9.9 mud true 9.9 mud by rule, straight 8.5, curved 11.8
+ factor over days: water 1.01; mud true 1.01; rule straight 0.87; curved 1.20 | error of rule factor (rule - truth), sd over 12 draws: straight 0.05 curved 0.06 bias -0.14 0.19
+ rule on both sides (lost days and all days): straight 1.02 curved 1.02, sd of the error 0.04 0.05
+   error of the mud total, percent, median station (5 to 95 %): leave out -8.3 (-24 to -1)
+   error of the mud total, percent, median station (5 to 95 %): scale up by days +0.8 (-9 to +6)
+   error of the mud total, percent, median station (5 to 95 %): line between neighbours -1.4 (-13 to +1)
+   error of the mud total, percent, median station (5 to 95 %): rule, straight -0.4 (-9 to +3)
+   error of the mud total, percent, median station (5 to 95 %): rule, curved +0.7 (-2 to +12)
+
+R about 1.5: share lost, all stations: days 9.8 water 11.1 mud true 12.1 mud by rule, straight 10.7, curved 14.9
+ factor over days: water 1.14; mud true 1.24; rule straight 1.10; curved 1.53 | error of rule factor (rule - truth), sd over 12 draws: straight 0.04 curved 0.05 bias -0.14 0.29
+ rule on both sides (lost days and all days): straight 1.28 curved 1.30, sd of the error 0.03 0.03
+   error of the mud total, percent, median station (5 to 95 %): leave out -10.6 (-27 to -1)
+   error of the mud total, percent, median station (5 to 95 %): scale up by days -1.1 (-14 to +3)
+   error of the mud total, percent, median station (5 to 95 %): line between neighbours -2.1 (-17 to +2)
+   error of the mud total, percent, median station (5 to 95 %): rule, straight -0.8 (-10 to +8)
+   error of the mud total, percent, median station (5 to 95 %): rule, curved +1.4 (-2 to +17)
+
+R about 2: share lost, all stations: days 9.8 water 12.5 mud true 14.4 mud by rule, straight 12.6, curved 17.5
+ factor over days: water 1.28; mud true 1.47; rule straight 1.29; curved 1.79 | error of rule factor (rule - truth), sd over 12 draws: straight 0.06 curved 0.08 bias -0.18 0.32
+ rule on both sides (lost days and all days): straight 1.49 curved 1.54, sd of the error 0.06 0.06
+   error of the mud total, percent, median station (5 to 95 %): leave out -13.2 (-32 to -1)
+   error of the mud total, percent, median station (5 to 95 %): scale up by days -3.9 (-15 to +2)
+   error of the mud total, percent, median station (5 to 95 %): line between neighbours -2.4 (-18 to +1)
+   error of the mud total, percent, median station (5 to 95 %): rule, straight -1.2 (-12 to +9)
+   error of the mud total, percent, median station (5 to 95 %): rule, curved +2.2 (-3 to +18)
+
+R about 3: share lost, all stations: days 9.5 water 14.5 mud true 18.1 mud by rule, straight 15.7, curved 22.5
+ factor over days: water 1.52; mud true 1.90; rule straight 1.65; curved 2.37 | error of rule factor (rule - truth), sd over 12 draws: straight 0.04 curved 0.06 bias -0.25 0.47
+ rule on both sides (lost days and all days): straight 1.93 curved 2.05, sd of the error 0.05 0.07
+   error of the mud total, percent, median station (5 to 95 %): leave out -16.9 (-38 to -2)
+   error of the mud total, percent, median station (5 to 95 %): scale up by days -8.6 (-26 to +1)
+   error of the mud total, percent, median station (5 to 95 %): line between neighbours -4.0 (-24 to +2)
+   error of the mud total, percent, median station (5 to 95 %): rule, straight -1.6 (-17 to +12)
+   error of the mud total, percent, median station (5 to 95 %): rule, curved +3.6 (-2 to +22)
+
+muddiest 1 % of days: share lost, all stations: days 9.6 water 11.8 mud true 17.9 mud by rule, straight 12.4, curved 18.1
+ factor over days: water 1.23; mud true 1.86; rule straight 1.29; curved 1.88 | error of rule factor (rule - truth), sd over 12 draws: straight 0.07 curved 0.08 bias -0.57 0.02
+ rule on both sides (lost days and all days): straight 1.50 curved 1.62, sd of the error 0.07 0.07
+   error of the mud total, percent, median station (5 to 95 %): leave out -17.0 (-37 to -2)
+   error of the mud total, percent, median station (5 to 95 %): scale up by days -7.8 (-26 to +2)
+   error of the mud total, percent, median station (5 to 95 %): line between neighbours -4.4 (-26 to +1)
+   error of the mud total, percent, median station (5 to 95 %): rule, straight -4.2 (-21 to +3)
+   error of the mud total, percent, median station (5 to 95 %): rule, curved -0.7 (-8 to +17)
