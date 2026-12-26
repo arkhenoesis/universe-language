@@ -1,0 +1,30 @@
+
+empty days >= 1 : pairs same family 67 other family 11
+  forgotten      cannot tell 97%  same family yes, other ? 2%  forgotten 1%  nest 0%
+  nest .1        cannot tell 77%  same family yes, other ? 21%  fixed sides 1%  forgotten 0%  nest 0%
+  nest .2        same family yes, other ? 65%  cannot tell 33%  fixed sides 1%  nest 1%
+  nest .4        same family yes, other ? 95%  fixed sides 3%  nest 2%  cannot tell 0%
+  fixed .2       same family yes, other ? 56%  cannot tell 32%  fixed sides 12%
+  fixed .4       same family yes, other ? 52%  fixed sides 48%  cannot tell 0%
+  between .4/.2  same family yes, other ? 83%  fixed sides 17%  cannot tell 0%  nest 0%
+  nest .4, places drift 0.5 deg a day more: same family yes, other ? 96%  fixed sides 2%  nest 2%  cannot tell 0%
+
+empty days >= 3 : pairs same family 27 other family 5
+  forgotten      cannot tell 98%  same family yes, other ? 2%
+  nest .1        cannot tell 89%  same family yes, other ? 11%  fixed sides 0%
+  nest .2        cannot tell 64%  same family yes, other ? 35%  fixed sides 1%
+  nest .4        same family yes, other ? 82%  cannot tell 16%  fixed sides 2%
+  fixed .2       cannot tell 65%  same family yes, other ? 32%  fixed sides 4%
+  fixed .4       same family yes, other ? 62%  fixed sides 25%  cannot tell 14%
+  between .4/.2  same family yes, other ? 76%  cannot tell 15%  fixed sides 9%
+  nest .4, places drift 0.5 deg a day more: same family yes, other ? 80%  cannot tell 18%  fixed sides 3%
+
+empty days >= 10 : pairs same family 8 other family 2
+  forgotten      cannot tell 97%  same family yes, other ? 3%  fixed sides 0%
+  nest .1        cannot tell 93%  same family yes, other ? 6%  fixed sides 1%
+  nest .2        cannot tell 82%  same family yes, other ? 16%  fixed sides 2%
+  nest .4        cannot tell 52%  same family yes, other ? 43%  fixed sides 6%
+  fixed .2       cannot tell 82%  same family yes, other ? 14%  fixed sides 4%
+  fixed .4       cannot tell 55%  same family yes, other ? 28%  fixed sides 16%
+  between .4/.2  cannot tell 57%  same family yes, other ? 33%  fixed sides 10%
+  nest .4, places drift 0.5 deg a day more: cannot tell 67%  same family yes, other ? 30%  fixed sides 3%

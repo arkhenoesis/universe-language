@@ -1,0 +1,64 @@
+ten minima 1878-1976, border +0 deg, +0 years: A 0.146 B 0.146
+   true share 0.00:  NO LINK AS PRINTED 97 %  LINK 3 %
+   true share 0.05:  NO LINK AS PRINTED 93 %  LINK 7 %
+   true share 0.10:  NO LINK AS PRINTED 76 %  LINK 24 %
+   true share 0.15:  LINK 50 %  NO LINK AS PRINTED 50 %
+   true share 0.20:  LINK 71 %  NO LINK AS PRINTED 29 %
+   true share 0.30:  LINK 97 %  NO LINK AS PRINTED 3 %
+   true share 0.40:  LINK 100 %  NO LINK AS PRINTED 0 %
+all thirteen, border +0 deg, +0 years: A 0.141 B 0.149
+   true share 0.00:  NO LINK AS PRINTED 97 %  WEAK LINK 2 %  LINK 1 %
+   true share 0.05:  NO LINK AS PRINTED 90 %  LINK 5 %  WEAK LINK 5 %
+   true share 0.10:  NO LINK AS PRINTED 69 %  LINK 16 %  WEAK LINK 15 %
+   true share 0.15:  NO LINK AS PRINTED 40 %  LINK 39 %  WEAK LINK 21 %
+   true share 0.20:  LINK 73 %  NO LINK AS PRINTED 14 %  WEAK LINK 13 %
+   true share 0.30:  LINK 97 %  WEAK LINK 2 %  NO LINK AS PRINTED 1 %
+   true share 0.40:  LINK 100 %
+ten minima 1878-1976, border +2 deg, +0 years: A 0.143 B 0.149
+   true share 0.00:  NO LINK AS PRINTED 97 %  LINK 2 %  WEAK LINK 1 %
+   true share 0.05:  NO LINK AS PRINTED 87 %  LINK 9 %  WEAK LINK 4 %
+   true share 0.10:  NO LINK AS PRINTED 71 %  LINK 20 %  WEAK LINK 9 %
+   true share 0.15:  LINK 45 %  NO LINK AS PRINTED 40 %  WEAK LINK 14 %
+   true share 0.20:  LINK 64 %  NO LINK AS PRINTED 23 %  WEAK LINK 12 %
+   true share 0.30:  LINK 97 %  WEAK LINK 2 %  NO LINK AS PRINTED 1 %
+   true share 0.40:  LINK 100 %
+all thirteen, border +2 deg, +0 years: A 0.136 B 0.151
+   true share 0.00:  NO LINK AS PRINTED 97 %  WEAK LINK 2 %  LINK 1 %
+   true share 0.05:  NO LINK AS PRINTED 84 %  WEAK LINK 14 %  LINK 2 %
+   true share 0.10:  NO LINK AS PRINTED 55 %  WEAK LINK 30 %  LINK 15 %
+   true share 0.15:  WEAK LINK 38 %  LINK 35 %  NO LINK AS PRINTED 27 %
+   true share 0.20:  LINK 66 %  WEAK LINK 28 %  NO LINK AS PRINTED 6 %
+   true share 0.30:  LINK 97 %  WEAK LINK 3 %
+   true share 0.40:  LINK 100 %  WEAK LINK 0 %
+ten minima 1878-1976, border -2 deg, +0 years: A 0.145 B 0.145
+   true share 0.00:  NO LINK AS PRINTED 97 %  LINK 3 %  CANNOT TELL 0 %
+   true share 0.05:  NO LINK AS PRINTED 86 %  LINK 14 %
+   true share 0.10:  NO LINK AS PRINTED 72 %  LINK 28 %  CANNOT TELL 0 %
+   true share 0.15:  NO LINK AS PRINTED 51 %  LINK 49 %
+   true share 0.20:  LINK 76 %  NO LINK AS PRINTED 24 %
+   true share 0.30:  LINK 97 %  NO LINK AS PRINTED 3 %  CANNOT TELL 0 %
+   true share 0.40:  LINK 100 %  NO LINK AS PRINTED 0 %
+all thirteen, border -2 deg, +0 years: A 0.140 B 0.146
+   true share 0.00:  NO LINK AS PRINTED 97 %  WEAK LINK 2 %  LINK 1 %
+   true share 0.05:  NO LINK AS PRINTED 91 %  WEAK LINK 5 %  LINK 4 %
+   true share 0.10:  NO LINK AS PRINTED 62 %  LINK 22 %  WEAK LINK 16 %
+   true share 0.15:  LINK 46 %  NO LINK AS PRINTED 39 %  WEAK LINK 15 %
+   true share 0.20:  LINK 72 %  NO LINK AS PRINTED 17 %  WEAK LINK 11 %
+   true share 0.30:  LINK 97 %  WEAK LINK 2 %  NO LINK AS PRINTED 1 %
+   true share 0.40:  LINK 100 %
+ten minima 1878-1976, border +0 deg, +0.4 years: A 0.143 B 0.149
+   true share 0.00:  NO LINK AS PRINTED 97 %  LINK 2 %  WEAK LINK 1 %
+   true share 0.05:  NO LINK AS PRINTED 87 %  LINK 9 %  WEAK LINK 4 %
+   true share 0.10:  NO LINK AS PRINTED 71 %  LINK 20 %  WEAK LINK 9 %
+   true share 0.15:  LINK 45 %  NO LINK AS PRINTED 40 %  WEAK LINK 14 %
+   true share 0.20:  LINK 64 %  NO LINK AS PRINTED 23 %  WEAK LINK 12 %
+   true share 0.30:  LINK 97 %  WEAK LINK 2 %  NO LINK AS PRINTED 1 %
+   true share 0.40:  LINK 100 %
+all thirteen, border +0 deg, +0.4 years: A 0.136 B 0.151
+   true share 0.00:  NO LINK AS PRINTED 97 %  WEAK LINK 2 %  LINK 1 %
+   true share 0.05:  NO LINK AS PRINTED 84 %  WEAK LINK 14 %  LINK 2 %
+   true share 0.10:  NO LINK AS PRINTED 55 %  WEAK LINK 30 %  LINK 15 %
+   true share 0.15:  WEAK LINK 38 %  LINK 35 %  NO LINK AS PRINTED 27 %
+   true share 0.20:  LINK 66 %  WEAK LINK 28 %  NO LINK AS PRINTED 6 %
+   true share 0.30:  LINK 97 %  WEAK LINK 3 %
+   true share 0.40:  LINK 100 %  WEAK LINK 0 %

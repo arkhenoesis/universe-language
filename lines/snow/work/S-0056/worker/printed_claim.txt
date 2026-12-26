@@ -1,0 +1,2 @@
+21/22 old 4 new 9 within 25 deg: 7 | share of the circle covered 0.50, by chance 4.5, chance of as many or more 0.10
+22/23 old 8 new 8 within 25 deg: 8 | share of the circle covered 0.66, by chance 5.3, chance of as many or more 0.04

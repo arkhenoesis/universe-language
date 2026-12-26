@@ -1,0 +1,24 @@
+
+lag 0-14 days, 30 deg: pairs about 601; no link: share near 0.1632 +- 0.0164 (upper 2.5 % line 0.1946)
+   p=0.03: share near 0.1693 (0.4 sigma), seen in   7 %
+   p=0.05: share near 0.1738 (0.7 sigma), seen in  14 %
+   p=0.10: share near 0.1875 (1.5 sigma), seen in  37 %
+   p=0.20: share near 0.2084 (2.8 sigma), seen in  81 %
+   p=0.40: share near 0.2572 (5.7 sigma), seen in  99 %
+   p=0.10 but 20 degrees beside the old place: seen in  17 %
+
+lag 0-14 days, 20 deg: pairs about 604; no link: share near 0.1078 +- 0.0147 (upper 2.5 % line 0.1373)
+   p=0.03: share near 0.1161 (0.6 sigma), seen in   9 %
+   p=0.05: share near 0.1220 (1.0 sigma), seen in  13 %
+   p=0.10: share near 0.1326 (1.7 sigma), seen in  37 %
+   p=0.20: share near 0.1582 (3.4 sigma), seen in  91 %
+   p=0.40: share near 0.2078 (6.8 sigma), seen in 100 %
+   p=0.10 but 20 degrees beside the old place: seen in  10 %
+
+lag 0-27 days, 30 deg: pairs about 1159; no link: share near 0.1656 +- 0.0131 (upper 2.5 % line 0.1915)
+   p=0.03: share near 0.1690 (0.3 sigma), seen in   5 %
+   p=0.05: share near 0.1720 (0.5 sigma), seen in  10 %
+   p=0.10: share near 0.1791 (1.0 sigma), seen in  21 %
+   p=0.20: share near 0.1937 (2.1 sigma), seen in  56 %
+   p=0.40: share near 0.2209 (4.2 sigma), seen in  99 %
+   p=0.10 but 20 degrees beside the old place: seen in   7 %

@@ -1,0 +1,17 @@
+groups 41304 days with groups 44376 missing days 134
+spells without any group: 1289 days 7448
+spells                                           562   329   173   166    37    18     4 | all  1289 | >=3 days  727 | >=10  225
+last died on disc                                344   194   101   104    28    10     2 | all   783 | >=3 days  439 | >=10  144
+next born on disc                                334   213   112   104    26    13     3 | all   805 | >=3 days  471 | >=10  146
+both                                             224   129    67    62    17     7     2 | all   508 | >=3 days  284 | >=10   88
+both, old place in view                          156    55     7     3    11     2     0 | all   234 | >=3 days   78 | >=10   16
+in view: old->old                                 35    18     2     2     7     1     0 | all    65 | >=3 days   30 | >=10   10
+in view: old->new                                  6     4     1     0     1     0     0 | all    12 | >=3 days    6 | >=10    1
+in view: new->old                                  6     4     2     0     1     1     0 | all    14 | >=3 days    8 | >=10    2
+in view: new->new                                 40    15     1     0     2     0     0 | all    58 | >=3 days   18 | >=10    2
+in view, same hemisphere                          92    26     3     2     7     1     0 | all   131 | >=3 days   39 | >=10   10
+in view, same hemisphere, latitude within 7       55    14     0     1     5     0     0 | all    75 | >=3 days   20 | >=10    6
+in view, same hem., old->old                      18     7     1     2     5     0     0 | all    33 | >=3 days   15 | >=10    7
+in view, same hem., new->new                      26    11     0     0     1     0     0 | all    38 | >=3 days   12 | >=10    1
+in view, same hem., old->new                       2     1     1     0     0     0     0 | all     4 | >=3 days    2 | >=10    0
+bins of empty days: [(1, 2), (3, 5), (6, 9), (10, 20), (21, 35), (36, 60), (61, 999)]

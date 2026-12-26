@@ -1,0 +1,6 @@
+lag 0-14, 20 deg               pairs   474, no link 0.1093 +- 0.0167, line 0.1460 | seen: p=0.10:  26 %  p=0.15:  48 %  p=0.20:  67 %  p=0.40: 100 %
+latitude apart 6, 20 deg       pairs   489, no link 0.1086 +- 0.0158, line 0.1405 | seen: p=0.10:  42 %  p=0.15:  67 %  p=0.20:  91 %  p=0.40: 100 %
+latitude apart 14, 20 deg      pairs   396, no link 0.1090 +- 0.0186, line 0.1466 | seen: p=0.10:  27 %  p=0.15:  47 %  p=0.20:  74 %  p=0.40:  99 %
+late lag 60-200 days, 20 deg   pairs  4865, no link 0.1112 +- 0.0065, line 0.1227 | seen: 
+other hemisphere, 20 deg       pairs   471, no link 0.1089 +- 0.0156, line 0.1383 | seen: p=0.10:  37 %  p=0.15:  65 %  p=0.20:  88 %  p=0.40: 100 %
+known nests, 1.5-3 years before minimum: near share, same hemisphere and latitude within 5: 0.162 of 4449 pairs; opposite hemispheres 0.105 of 7355; even chance 0.111
