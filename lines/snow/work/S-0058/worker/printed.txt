@@ -1,0 +1,3 @@
+1998-2009, one look: R 1.131, log R over sd 2.24 (sd 0.0551)
+Monday to Sunday: 0.972 1.026 1.022 1.096 1.076 0.928 0.880
+hours reported per day, Monday to Sunday: 23.43 23.48 23.46 23.49 23.47 23.45 23.39

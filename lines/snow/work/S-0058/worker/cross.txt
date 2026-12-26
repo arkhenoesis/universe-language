@@ -1,0 +1,6 @@
+clean turns a year (4 days of one direction, then 4 of the other): 2 0 0 2 4 23 19 15 24 29 22 19 17 21 32 26 27 29 22 11 11 16 29 19 30 24 25 22 19 18 17 16 23 21 20
+day +1 against days -4 to -2, +3, +4: turns 654, middle 1.011, sd of log 0.0385; 1.96 sd = 1.078
+
+real	0m4.901s
+user	0m4.726s
+sys	0m0.084s

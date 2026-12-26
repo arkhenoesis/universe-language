@@ -1,0 +1,4 @@
+printed 1998-2009  summers 12 | sd of log R: false week of 6 days 0.0377, of 8 days 0.0560 | 1.64 sd = 1.096, 1.96 sd = 1.116
+test 1990-1997     summers 8 | sd of log R: false week of 6 days 0.0471, of 8 days 0.0535 | 1.64 sd = 1.092, 1.96 sd = 1.111
+test 2010-2024     summers 15 | sd of log R: false week of 6 days 0.0283, of 8 days 0.0490 | 1.64 sd = 1.084, 1.96 sd = 1.101
+test, both         summers 23 | sd of log R: false week of 6 days 0.0249, of 8 days 0.0361 | 1.64 sd = 1.061, 1.96 sd = 1.073

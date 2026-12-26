@@ -70,7 +70,7 @@ Read this first, then the last record. How we work: [practice/way.md](../../../p
 
 The way of working since S-0012 is the default for every line, in `main`. This line keeps only its differences, in [WAY.md](../WAY.md). The owner let the research go on on 25 December 2026, after a pause for the way of working and the website.
 
-**Now: S-0058:** the main worker chooses the next question; a critic reads the conclusion of S-0057. Last look back: [LOOKBACK-11.md](LOOKBACK-11.md); next one after S-0060.
+**Now: S-0058:** do summer storms in the south-eastern USA know the day of the week? At the [gate](S-0058/orchestrator/gate.md); a critic attacks the plan. Last look back: [LOOKBACK-11.md](LOOKBACK-11.md); next one after S-0060.
 
 **Waits for the owner:** four closed works for the paper cards ([list](S-0054/record.md)); which paper goes into work first (the lead advises the electrical sheets); whether we prepare a short letter to the authors of the 16 groups of meteors (S-0052); whether corrected pages get a line "Corrected by ..." from the tool (S-0027; a change in `main`); whether the public website says "a missing perfect copy makes it final" (`site/words.json`, now without "perfect"); whether the trade question (S-0022) may be followed; whether we write corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records become public; whether an outside expert is asked, about which proof first (the lead says: [gentle filters](S-0041/package/note.md), then the [network test](S-0046/package/note.md) and the [package on the sheet](S-0015/package/note.md)), and whom; and two papers that refuse our programs (Koon and others 2013, Tang 2026).
 

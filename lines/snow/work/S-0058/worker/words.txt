@@ -1,0 +1,14 @@
+border that 95 of 100 worlds without a cycle stay under: R 1.062
+SEEN AGAIN: R at least 1.062 | NOT SEEN AGAIN: R under 1.03 | else CANNOT TELL
+true ratio | false week 6: seen, cannot tell, not seen | false week 8: the same
+1.00                               | 0.01 0.10 0.89 | 0.05 0.16 0.80
+1.03                               | 0.10 0.39 0.50 | 0.20 0.29 0.51
+1.06                               | 0.47 0.41 0.12 | 0.48 0.31 0.21
+1.09                               | 0.85 0.14 0.01 | 0.76 0.18 0.06
+1.13                               | 1.00 0.00 0.00 | 0.96 0.04 0.00
+1.16                               | 1.00 0.00 0.00 | 0.99 0.01 0.00
+1.13, differs by summer (sd 0.15)  | 0.97 0.03 0.01 | 0.93 0.06 0.01
+1.13, half of it a day later       | 0.80 0.18 0.02 | 0.87 0.11 0.02
+1.13, all of it a day later        | 0.21 0.45 0.34 | 0.71 0.21 0.08
+1.09, half of it a day later       | 0.47 0.40 0.12 | 0.60 0.26 0.13
+printed years, clock moved: thunder written a day too late 1.110, half a day 1.120; as it is 1.131; half a day too early 1.088, a day 1.047
