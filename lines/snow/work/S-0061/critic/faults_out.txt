@@ -1,0 +1,15 @@
+middle jump at the mark over middle jump at other years 1.37
+real jumps: middle [0.22 0.26] share over 1 C [0.025 0.048]
+--- real temperatures, made digits
+digits of another station, own gaps: marks 247, K 0.982 +- 0.049 | lower limit over 1: 0, over 1.15: 0, upper under 1: 10 of 100
+one digit break at an even year, own gaps: marks 53, K 0.985 +- 0.120 | lower limit over 1: 1, over 1.15: 0, upper under 1: 6 of 100
+digits drift slowly, strongest border (cut 8): marks 645, K 0.989 +- 0.033 | lower limit over 1: 1, over 1.15: 0, upper under 1: 9 of 100
+--- real digits, made temperatures
+made jumps: middle [0.22 0.22] share over 1 C [0.022 0.023]
+plain: marks 334, K 1.016 +- 0.042 | lower limit over 1: 7, over 1.15: 0, upper under 1: 1 of 100
+years with few values 2.5 times as noisy: marks 334, K 1.054 +- 0.041 | lower limit over 1: 19, over 1.15: 0, upper under 1: 0 of 100
+network change 1984-1989 and 1995-2010 at 60 of 100 stations: marks 334, K 1.018 +- 0.043 | lower limit over 1: 6, over 1.15: 0, upper under 1: 0 of 100
+neighbours all break in the marked year, own station not: marks 334, K 1.317 +- 0.050 | lower limit over 1: 100, over 1.15: 86, upper under 1: 0 of 100
+ changes of the main hour 748 | returns after a gap of a year or more 832
+step of sd 0.8 C at each change of the hour, no other link: marks 334, K 1.113 +- 0.047 | lower limit over 1: 52, over 1.15: 0, upper under 1: 0 of 100
+step of sd 0.8 C at each return after a gap: marks 334, K 1.100 +- 0.045 | lower limit over 1: 52, over 1.15: 0, upper under 1: 0 of 100

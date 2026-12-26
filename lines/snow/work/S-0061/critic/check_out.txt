@@ -1,0 +1,33 @@
+middle distance of neighbours km 98
+--- 1. as the worker
+cut 25: n 264 K 1.39 (1.29 to 1.52; 42 squares) | over 1 C 15.7 against 6.4 percent
+  years shuffled between stations 1.002 +- 0.046 highest 1.2
+  middle of ratios v/o 1.2 | ratio of medians 1.2 | without the 5 percent largest v 1.22 | signed mean of jumps max,min [-0.07 -0.01]
+cut 40: n 165 K 1.52 (1.38 to 1.68; 39 squares) | over 1 C 20.5 against 6.0 percent
+  years shuffled between stations 1.006 +- 0.06 highest 1.22
+  middle of ratios v/o 1.35 | ratio of medians 1.36 | without the 5 percent largest v 1.34 | signed mean of jumps max,min [-0.06  0.01]
+--- comparison years
+ at least 4 years away 1.385; at least 6 years away 1.393; at least 8 years away 1.387; at least 10 years away 1.386;
+each jump divided by the mean of all stations in that year: n 264 K 1.38 (1.29 to 1.48; 42 squares)
+ end years: marks within 8 years of the first or last usable border 157 of 334 K there 1.29 else 1.47
+ year drawn from the same station usable borders 0.997 +- 0.042
+--- 4. choices made after seeing
+ window 3 cut 15 n 473 K 1.31; window 3 cut 25 n 257 K 1.44; window 3 cut 40 n 149 K 1.50;
+ window 4 cut 15 n 557 K 1.30; window 4 cut 25 n 334 K 1.39; window 4 cut 40 n 205 K 1.52;
+ window 5 cut 15 n 585 K 1.24; window 5 cut 25 n 373 K 1.36; window 5 cut 40 n 235 K 1.44;
+ window 6 cut 15 n 606 K 1.21; window 6 cut 25 n 376 K 1.29; window 6 cut 40 n 253 K 1.37;
+ neighbours 3 K 1.38; neighbours 6 K 1.39; neighbours 10 K 1.43; neighbours 15 K 1.45;
+ max only 1.43 min only 1.37 range 1.37 mean of max and min, sign kept 1.44
+ halves of the map (squares of 5 degrees at random): form chosen best on one half (12 forms), K on that half and on the other
+  chosen half 1.546 other half 1.48 all 1.511 | locked form, other half 1.392 sd 0.058
+   east 212 1.48;   west 122 1.26;   north 163 1.42;   south 171 1.37;
+--- 5. error by square; and by neighbours shared
+  0.01 degrees: 264 squares, sd of log K 0.0455
+  1 degrees: 218 squares, sd of log K 0.0459
+  2.5 degrees: 114 squares, sd of log K 0.0417
+  5 degrees: 42 squares, sd of log K 0.0405
+  10 degrees: 17 squares, sd of log K 0.0507
+  15 degrees: 13 squares, sd of log K 0.0463
+  calendar years drawn: 54, sd of log K 0.0448
+--- density of neighbours: K with neighbours from a random part
+  part 0.25: distance 201 km, K 1.39;  part 0.5: distance 138 km, K 1.41;  part 1: distance 98 km, K 1.39;

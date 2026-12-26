@@ -1,0 +1,11 @@
+(Words of the choice; made with an earlier state of size.py: knows if lower limit over 1.15, a little if over 1, does not if upper under 1.15.)
+practice, the rest (hour the same, 8 full years, not 1984-1989): n 181 K 1.26 (1.17 to 1.37)
+practice, zero check: 3 nearest neighbours in the marked year of the station: n 811 K 1.01 (0.95 to 1.08)
+test places 2431 middle distance of 6 neighbours km 56 squares of 5 degrees 67
+world | K mean, sd | knows | a little | does not | cannot tell | rest: lower limit over 1 | "knows" and rest holds | n used
+no link | 1.020, 0.026 | 0 | 14 | 86 | 0 | 5 | 0 | 792 | mean K inside the limits 95
+true about 1.1 | 1.121, 0.031 | 0 | 100 | 0 | 0 | 92 | 0 | 796 | mean K inside the limits 89
+true about 1.2 | 1.203, 0.030 | 43 | 57 | 0 | 0 | 100 | 43 | 791 | mean K inside the limits 95
+true about 1.4 | 1.389, 0.034 | 100 | 0 | 0 | 0 | 100 | 100 | 792 | mean K inside the limits 95
+only 1984-1989, strong | 1.219, 0.035 | 39 | 61 | 0 | 0 | 5 | 4 | 786 | mean K inside the limits 94
+only where the hour moved, strong | 1.288, 0.039 | 92 | 8 | 0 | 0 | 4 | 4 | 795 | mean K inside the limits 96

@@ -1,0 +1,11 @@
+practice, the rest (hour the same, 8 full years, not 1984-1989): n 181 K 1.26 (1.17 to 1.37)
+practice, zero check: 3 nearest neighbours in the marked year of the station: n 811 K 1.01 (0.95 to 1.08)
+test places 2431 middle distance of 6 neighbours km 56 squares of 5 degrees 67
+world | K mean, sd | knows | only with known changes | a little | does not | cannot tell | rest: lower limit over 1 | "knows" and rest holds | n used
+no link | 1.020, 0.026 | 0 | 0 | 0 | 99 | 1 | 5 | 0 | 792 | mean K inside the limits 95
+true about 1.1 | 1.121, 0.031 | 0 | 1 | 61 | 24 | 14 | 92 | 0 | 796 | mean K inside the limits 89
+true about 1.2 | 1.203, 0.030 | 43 | 0 | 57 | 0 | 0 | 100 | 43 | 791 | mean K inside the limits 95
+true about 1.3 | 1.297, 0.032 | 98 | 0 | 2 | 0 | 0 | 100 | 98 | 792 | mean K inside the limits 93
+true about 1.4 | 1.391, 0.032 | 100 | 0 | 0 | 0 | 0 | 100 | 100 | 790 | mean K inside the limits 96
+only 1984-1989, strong | 1.220, 0.041 | 4 | 93 | 1 | 0 | 2 | 5 | 4 | 792 | mean K inside the limits 93
+only where the hour moved, strong | 1.290, 0.046 | 6 | 94 | 0 | 0 | 0 | 6 | 6 | 791 | mean K inside the limits 92

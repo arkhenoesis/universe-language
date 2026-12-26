@@ -1,0 +1,2 @@
+files 811
+source flags ['0', '6', '7', 'H', 'K', 'X', 'other'] rain days by source [2595018, 1324, 0, 0, 67, 2, 6184] max+min days by source [30458241, 11662, 0, 0, 1046, 18, 68623]

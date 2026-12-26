@@ -1,0 +1,9 @@
+cut 25, over 0.5 C: marked 0.513 (0.453 to 0.580), other years 0.330, more by 0.183 (0.129 to 0.244), times 1.55 (1.389 to 1.743), n 263
+cut 25, over 1 C: marked 0.156 (0.117 to 0.201), other years 0.060, more by 0.096 (0.061 to 0.135), times 2.60 (1.951 to 3.439), n 263
+cut 40, over 0.5 C: marked 0.537 (0.469 to 0.617), other years 0.326, more by 0.210 (0.140 to 0.294), times 1.64 (1.413 to 1.905), n 164
+cut 40, over 1 C: marked 0.201 (0.149 to 0.267), other years 0.056, more by 0.145 (0.098 to 0.205), times 3.61 (2.700 to 4.744), n 164
+part of a jump that lasts (slope of the change in years 5 to 10 on the jump), mark in the very year
+ marked 0.86 (0.748 to 0.970), not marked 0.67 (0.633 to 0.713), difference 0.19 (0.080 to 0.291)
+ jump 0.5 to 1 C: over 0.5 C still there after: marked 0.59 (n 73), not marked 0.49, difference -0.021 to 0.198
+ jump 1 to 9 C: over 0.5 C still there after: marked 0.84 (n 32), not marked 0.69, difference 0.040 to 0.261
+ borders usable 26568 with a jump over 0.5 that lasts 5907 of these marked 63 | of all large jumps over 1 C that last, marked within 1 year: 0.045
