@@ -1,0 +1,6 @@
+mile 0->61: days 919 salt 744 -> 753; rise 6; rise = -36 + 50*(12000 cfs/flow); mean flow 15025
+mile 0->88: days 1885 salt 723 -> 809; rise 86; rise = -12 + 107*(12000 cfs/flow); mean flow 14048
+mile 61->88: days 739 salt 712 -> 785; rise 67; rise = 7 + 78*(12000 cfs/flow); mean flow 15287
+88 226 0
+mile 0->226: days 413 salt 807 -> 902; rise 95; rise = -32 + 135*(12000 cfs/flow); mean flow 13148
+mile 61->226: days 150 salt 878 -> 964; rise 92; rise = 56 + 28*(12000 cfs/flow); mean flow 11936

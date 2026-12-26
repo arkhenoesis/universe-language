@@ -1,0 +1,20 @@
+flood cut 1000000000 cfs, mile 88: n 73 gap 0.29 +- 0.10; salt 0.0051 +- 0.0005; gain 0.132; noise of one block after flow is taken out 0.0043; days kept 2008-26: 1.00
+flood cut 1000000000 cfs, mile 226: n 19 gap 2.32 +- 0.32; salt 0.0043 +- 0.0012; gain 0.097; noise of one block after flow is taken out 0.0048; days kept 2008-26: 1.00
+flood cut   1000 cfs, mile 88: n 68 gap 0.23 +- 0.11; salt 0.0049 +- 0.0005; gain 0.123; noise of one block after flow is taken out 0.0039; days kept 2008-26: 0.93
+flood cut   1000 cfs, mile 226: n 16 gap 2.21 +- 0.31; salt 0.0048 +- 0.0013; gain 0.107; noise of one block after flow is taken out 0.0051; days kept 2008-26: 0.93
+flood cut    300 cfs, mile 88: n 56 gap 0.19 +- 0.11; salt 0.0048 +- 0.0005; gain 0.121; noise of one block after flow is taken out 0.0032; days kept 2008-26: 0.82
+flood cut    300 cfs, mile 226: n 14 gap 2.19 +- 0.33; salt 0.0055 +- 0.0014; gain 0.128; noise of one block after flow is taken out 0.0053; days kept 2008-26: 0.82
+flood cut    100 cfs, mile 88: n 50 gap 0.18 +- 0.11; salt 0.0051 +- 0.0006; gain 0.126; noise of one block after flow is taken out 0.0032; days kept 2008-26: 0.73
+flood cut    100 cfs, mile 226: n 11 gap 2.35 +- 0.33; salt 0.0060 +- 0.0016; gain 0.136; noise of one block after flow is taken out 0.0053; days kept 2008-26: 0.73
+flood cut     30 cfs, mile 88: n 44 gap 0.18 +- 0.12; salt 0.0052 +- 0.0006; gain 0.124; noise of one block after flow is taken out 0.0032; days kept 2008-26: 0.63
+flood cut     30 cfs, mile 226: n 8 gap 2.42 +- 0.46; salt 0.0053 +- 0.0020; gain 0.132; noise of one block after flow is taken out 0.0053; days kept 2008-26: 0.63
+mile 88 all waves of 14.0 days: gap  0.11 +- 0.15  likeness 0.68  windows 99
+mile 88 all waves of  9.3 days: gap  0.37 +- 0.10  likeness 0.63  windows 99
+mile 88 all waves of  7.0 days: gap  0.24 +- 0.08  likeness 0.71  windows 99
+mile 88 all waves of  5.6 days: gap  0.35 +- 0.09  likeness 0.60  windows 99
+mile 88 all waves of  4.7 days: gap  0.41 +- 0.08  likeness 0.54  windows 99
+mile 226 all waves of 14.0 days: gap  2.94 +- 0.59  likeness 0.46  windows 22
+mile 226 all waves of  9.3 days: gap  3.11 +- 0.30  likeness 0.60  windows 22
+mile 226 all waves of  7.0 days: gap  2.76 +- 0.16  likeness 0.79  windows 22
+mile 226 all waves of  5.6 days: gap  2.46 +- 0.14  likeness 0.66  windows 22
+mile 226 all waves of  4.7 days: gap -1.90 +- 0.38  likeness 0.51  windows 22
