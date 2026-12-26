@@ -1,0 +1,4 @@
+signal>=10: test stars 325, 5.5 GB; practice stars opened 31; usable expected 63, truly silent 42
+signal>=12: test stars 270, 4.6 GB; practice stars opened 28; usable expected 58, truly silent 39
+signal>=15: test stars 216, 3.7 GB; practice stars opened 26; usable expected 50, truly silent 33
+signal>=20: test stars 161, 2.9 GB; practice stars opened 23; usable expected 42, truly silent 28
