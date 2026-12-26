@@ -9,7 +9,7 @@ potential: 2
 novelty: 3
 soundness: 3
 readiness: 4
-odds: 55
+odds: 52
 weeks: 4
 waits_for: ["unread-works", "outside-reader", "yes"]
 overlaps: ["many-contacts-on-a-sheet-obey-one-law"]
@@ -39,6 +39,8 @@ People who make and measure thin films and semiconductors; applied mathematician
 The strongest objection: *an expert may say "obvious" or "known since the 1990s".* Works on weighting functions for uneven sheets come close, and two of them were read as summaries only. Practical people may add that real contacts have size and sheets have holes; the theorem covers neither. All checks were made by models of one maker.
 
 ## Is it in print
+
+**The step that could kill it was done on 26 December 2026** (line snow, S-0054). arXiv:2408.15195 was read in full: it bounds another quantity. The bound does not follow from Dirichlet's principle or from the duality of Keller and Dykhne alone; it follows in half a page from two known tools, stream coordinates and the lemma on critical points (Alessandrini 1987). A referee may say: true, neat, short. A further neighbour to name: Lampard and Cutkosky 1960 (doi 10.1049/pi-c.1960.0017), not read. **Still closed to us, and decisive:** Koon and others 2013 and 2014.
 
 **Day:** 26 December 2026; two rounds in the research line and 1 look-up here. **Words:** van der Pauw, inhomogeneous, bound, minimum, maximum, conductivity, four contacts, rim.
 

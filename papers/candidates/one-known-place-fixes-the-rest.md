@@ -9,7 +9,7 @@ potential: 3
 novelty: 3
 soundness: 3
 readiness: 3
-odds: 26
+odds: 24
 weeks: 9
 waits_for: ["unread-works", "outside-reader", "text", "yes"]
 overlaps: ["size-and-shape-from-one-place", "law-from-energy-levels-alone", "dimension-from-signal-times", "which-moment-is-now-from-a-record"]
@@ -39,6 +39,8 @@ People who study how space may arise from quantum links; people who identify qua
 The strongest objection: *the ideas are near to known ones:* controlling and learning a chain from its end is known since about 2009, and the uniqueness of divisions since 2017. An expert may see the theorem as "the algebra seen by the known place, taken apart". Exact knowledge of the law is assumed; nothing is said about noise.
 
 ## Is it in print
+
+**The step that could kill it was done on 26 December 2026** (line snow, S-0054). arXiv:0903.0612 was read in full: it assumes that the net is known. To be named: Burgarth and Yuasa, arXiv:1104.0583 (complete records fix a controllable system up to a turn), and Kato and Yamamoto, arXiv:1305.0418 (one place, unknown net: our question, with simulations and no theorem).
 
 **Day:** 26 December 2026, 3 look-ups, more in the records. **Words:** tensor product structure, locality from the spectrum, k-local, dual, indirect Hamiltonian tomography, one-site access.
 
