@@ -1,0 +1,7 @@
+errors of the gaps (days): [0.07 0.17 0.15]
+salt springs, mile 61       step 0: slope seen 1.00; then 'springs' (x0 30..90) 0.998, 'dam' (x0 -50..15) 0.000; middle x0 61, half width 7 miles
+salt springs, mile 61       step 1: slope seen 1.00; then 'springs' (x0 30..90) 0.942, 'dam' (x0 -50..15) 0.005; middle x0 61, half width 18 miles
+dam, mile -15               step 0: slope seen 1.00; then 'springs' (x0 30..90) 0.000, 'dam' (x0 -50..15) 0.977; middle x0 -15, half width 13 miles
+dam, mile -15               step 1: slope seen 1.00; then 'springs' (x0 30..90) 0.004, 'dam' (x0 -50..15) 0.892; middle x0 -15, half width 21 miles
+thins on the spot, no gap   step 0: slope seen 0.00; then 'springs' (x0 30..90) 0.000, 'dam' (x0 -50..15) 0.000; middle x0 nan, half width nan miles
+thins on the spot, no gap   step 1: slope seen 0.00; then 'springs' (x0 30..90) 0.000, 'dam' (x0 -50..15) 0.000; middle x0 nan, half width nan miles

@@ -1,0 +1,8 @@
+Norcross                                      wave later than Norcross by -0.00 +- 0.00 d (n 247)  salt gap 0.10 +- 0.07 d  mean salt 65 uS/cm
+                                              first half 0.04 +- 0.09, second half 0.22 +- 0.12
+Powers Ferry                                  wave later than Norcross by 0.64 +- 0.06 d (n 107)  salt gap 0.57 +- 0.06 d  mean salt 82 uS/cm
+                                              first half nan +- nan, second half 0.57 +- 0.06
+Atlanta                                       wave later than Norcross by 0.48 +- 0.03 d (n 247)  salt gap 0.82 +- 0.04 d  mean salt 81 uS/cm
+                                              first half 0.90 +- 0.05, second half 0.69 +- 0.07
+Fairburn (below Atlanta's treatment plants)   wave later than Norcross by 0.80 +- 0.06 d (n 247)  salt gap 0.42 +- 0.02 d  mean salt 134 uS/cm
+                                              first half 0.47 +- 0.02, second half 0.24 +- 0.08

@@ -1,0 +1,40 @@
+788 stations with >= 1000 days of flow; wave > 1 % and > 5 errors: {6: np.int64(0), 7: np.int64(35), 8: np.int64(0)}
+rivers' basins (8 digits): 27  practice 15  test 20
+5039 dams with hydropower or more than 10000 acre-feet and a river's name
+group     height errors salt_days  km  hydro  station | dam
+test      0.116   7.6   2665     1  yes  01433005 NY MONGAUP R BELOW SWINGING BRIDGE RESERVOIR NY | Swinging Bridge
+test      0.096   9.5   4806     2  yes  01433500 NY MONGAUP RIVER NEAR MONGAUP NY | Rio
+test      0.026   5.1   2546    86  no   01438500 PA Delaware River at Montague NJ | Downsville Dam
+test      0.036   5.7   4621    12  yes  02169000 SC SALUDA RIVER NEAR COLUMBIA  SC | Saluda Spillway
+test      0.109   7.4   2350     0  no   02292900 FL CALOOSAHATCHEE RIVER AT S-79  NR.OLGA  FLA | W.P. Franklin Lock and Dam
+practice  0.201  18.3   1244     1  yes  02334430 GA CHATTAHOOCHEE RIVER AT BUFORD DAM  NEAR BUFORD | Buford Dam
+practice  0.167  19.7   8631    17  yes  02335000 GA CHATTAHOOCHEE RIVER NEAR NORCROSS  GA | Morgan Falls
+practice  0.099  10.3   3820     -  -    02335880 GA CHATT R AT POWERS FY AND I-285 NR ATLANTA  GA | 
+practice  0.145  16.4   8304    14  yes  02336000 GA CHATTAHOOCHEE RIVER AT ATLANTA  GA | Morgan Falls
+practice  0.104  12.7  16512    44  yes  02337170 GA CHATTAHOOCHEE RIVER NEAR FAIRBURN  GA | Morgan Falls
+practice  0.121  13.4   5930     1  yes  023432415 AL CHATTAHOOCHEE R .36 MI DS WFG DAM NR FT GAINES | Walter F. George Lock and Da
+practice  0.154  13.1   3407     1  no   02343805 GA CHATTAHOOCHEE RIVER AT MILE 46 NEAR COLUMBIA   | George W. Andrews Lock and D
+test      0.075  11.8  17115    22  yes  02397530 AL COOSA RIVER AT STATE LINE  AL/GA | Weiss - Saddle Dike A
+practice  0.052   6.8   4818     0  no   03072655 PA Monongahela River near Masontown  PA | Grays Landing Lock and Dam
+practice  0.049   5.9   6355    13  no   03075070 PA Monongahela River at Elizabeth  PA | John P. Murtha Locks and Dam
+test      0.164   8.8   8357     4  yes  03430200 TN STONES RIVER AT US HWY 70 NEAR DONELSON  TN | J. Percy Priest Dam
+practice  0.011   5.2   5809   293  no   06934500 MO Missouri River at Hermann  MO | Wyandotte County Lake Dam
+practice  0.024   5.3  11033    11  no   07099970 CO ARKANSAS RIVER AT MOFFAT STREET AT PUEBLO  CO | Pueblo Dam
+practice  0.060   9.8   2734     -  -    07194933 AR Spring Creek at Hwy 112 nr Springdale  AR | 
+test      0.018   5.3   6531    14  no   08211200 TX Nueces Rv at Bluntzer  TX | Wesley E Seale Dam
+practice  0.043  28.0  12437    12  yes  09380000 AZ COLORADO RIVER AT LEES FERRY  AZ | Glen Canyon Dam
+practice  0.096  40.7  11284     0  no   09429490 CA COLORADO RIVER ABOVE IMPERIAL DAM  AZ-CA | Imperial Diversion Dam
+practice  0.015   6.9   1124     3  no   09510000 AZ VERDE RIVER BELOW BARTLETT DAM  AZ | Bartlett Dam
+test      0.016   7.7   9131    31  no   10348200 NV TRUCKEE RV NR SPARKS  NV | Stampede Dam
+test      0.016   6.7   9963    74  no   10351700 NV TRUCKEE RV NR NIXON  NV | Stampede Dam
+test      0.020   5.3  10467    24  no   10301500 NV WALKER RV NR WABUSKA  NV | Weber
+test      0.015   5.6   1281    94  yes  12510500 WA YAKIMA RIVER AT KIONA  WA | Roza Diversion Dam
+test      0.011   8.8   3610    69  yes  11463980 CA RUSSIAN R A DIGGER BEND NR HEALDSBURG CA | Coyote Valley Dam
+test      0.028  10.2  11962     -  -    11261100 CA SALT SLOUGH A HWY 165 NR STEVINSON CA | 
+test      0.015   7.2   9168   114  no   11261500 CA SAN JOAQUIN R A FREMONT FORD BRIDGE CA | Friant Dam
+test      0.015   7.1   4498   119  no   11273400 CA SAN JOAQUIN R AB MERCED R NR NEWMAN CA | Friant Dam
+test      0.015   8.0   9366   125  no   11274550 CA SAN JOAQUIN R NR CROWS LANDING CA | Friant Dam
+test      0.014   5.6   6632    27  no   11290000 CA TUOLUMNE R A MODESTO CA | Modesto Reservoir
+test      0.022   5.6   4346    41  no   11133000 CA SANTA YNEZ R A NARROWS NR LOMPOC CA | Bradbury Dam
+test      0.021   7.5   8376     1  no   11074000 CA SANTA ANA R BL PRADO DAM CA | Prado Dam
+{'no dam of that name within 300 km': 3, '0-10 km': 11, '10-50 km': 13, '50-300 km': 8}

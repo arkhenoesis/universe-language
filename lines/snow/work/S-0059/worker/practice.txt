@@ -1,0 +1,49 @@
+site       river km err(flow) | week: flow, salt height (errors) gap +- error in days; n blocks of 4 weeks
+02334430 CHATTAHOOCHEE RIVER AT BUFORD DAM  NEAR BUFORD  GA
+      6: flow 0.0047 ( 0.4)  salt 0.0021 ( 2.5)  gap  0.83 +- 2.36  n 46
+      7: flow 0.0772 ( 6.3)  salt 0.0037 ( 4.1)  gap  2.70 +- 0.27  n 38
+      8: flow 0.0185 ( 1.5)  salt 0.0012 ( 1.2)  gap  4.00 +- 0.99  n 33
+02335000 CHATTAHOOCHEE RIVER NEAR NORCROSS  GA
+      6: flow 0.0085 ( 1.2)  salt 0.0009 ( 0.9)  gap  0.03 +- 0.85  n 254
+      7: flow 0.1587 (18.0)  salt 0.0126 (11.1)  gap  0.10 +- 0.07  n 214
+      8: flow 0.0024 ( 0.3)  salt 0.0005 ( 0.4)  gap -1.62 +- 5.43  n 188
+02335880 CHATT R AT POWERS FY AND I-285 NR ATLANTA  GA
+      6: flow 0.0212 ( 2.1)  salt 0.0056 ( 2.4)  gap  0.38 +- 0.24  n 114
+      7: flow 0.1016 (10.2)  salt 0.0235 ( 9.3)  gap  0.57 +- 0.06  n 97
+      8: flow 0.0101 ( 0.9)  salt 0.0032 ( 1.1)  gap -1.15 +- 1.65  n 82
+02336000 CHATTAHOOCHEE RIVER AT ATLANTA  GA
+      6: flow 0.0109 ( 1.4)  salt 0.0038 ( 2.1)  gap  0.53 +- 0.41  n 237
+      7: flow 0.1320 (13.8)  salt 0.0286 (13.4)  gap  0.82 +- 0.04  n 203
+      8: flow 0.0036 ( 0.4)  salt 0.0021 ( 0.9)  gap  1.73 +- 2.94  n 174
+02337170 CHATTAHOOCHEE RIVER NEAR FAIRBURN  GA
+      6: flow 0.0073 ( 1.0)  salt 0.0041 ( 1.2)  gap  0.27 +- 0.29  n 255
+      7: flow 0.1107 (12.8)  salt 0.0448 (11.0)  gap  0.42 +- 0.02  n 216
+      8: flow 0.0166 ( 1.7)  salt 0.0093 ( 2.0)  gap  0.40 +- 0.22  n 187
+023432415 CHATTAHOOCHEE R .36 MI DS WFG DAM NR FT GAINES  GA
+      6: flow 0.0191 ( 2.4)  salt 0.0002 ( 0.9)  gap  1.03 +- 0.96  n 225
+      7: flow 0.1209 (12.3)  salt 0.0010 ( 3.3)  gap  1.17 +- 0.34  n 188
+      8: flow 0.0041 ( 0.4)  salt 0.0001 ( 0.3)  gap -1.00 +- 4.85  n 165
+02343805 CHATTAHOOCHEE RIVER AT MILE 46 NEAR COLUMBIA  ALA
+      6: flow 0.0348 ( 1.5)  salt 0.0021 ( 1.7)  gap -1.38 +- 0.85  n 30
+      7: flow 0.0748 ( 2.9)  salt 0.0007 ( 0.5)  gap -0.28 +- 2.30  n 27
+      8: flow 0.0157 ( 0.6)  salt 0.0015 ( 0.9)  gap  2.03 +- 3.25  n 23
+07099970 ARKANSAS RIVER AT MOFFAT STREET AT PUEBLO  CO
+      6: flow 0.0053 ( 0.6)  salt 0.0011 ( 0.8)  gap -0.83 +- 1.70  n 49
+      7: flow 0.0163 ( 1.5)  salt 0.0039 ( 2.0)  gap -0.21 +- 0.69  n 37
+      8: flow 0.0108 ( 0.9)  salt 0.0041 ( 1.6)  gap -0.21 +- 0.99  n 27
+07194933 Spring Creek at Hwy 112 nr Springdale  AR
+      6: flow 0.0129 ( 1.9)  salt 0.0035 ( 1.5)  gap  0.29 +- 0.45  n 106
+      7: flow 0.0548 ( 7.3)  salt 0.0268 ( 9.9)  gap -2.80 +- 0.24  n 92
+      8: flow 0.0029 ( 0.3)  salt 0.0011 ( 0.3)  gap -0.06 +- 3.33  n 80
+09380000 COLORADO RIVER AT LEES FERRY  AZ
+      6: flow 0.0010 ( 0.7)  salt 0.0004 ( 1.5)  gap -2.63 +- 1.39  n 249
+      7: flow 0.0436 (25.5)  salt 0.0013 ( 4.5)  gap  3.49 +- 0.23  n 214
+      8: flow 0.0025 ( 1.2)  salt 0.0002 ( 0.5)  gap  3.80 +- 2.46  n 182
+09429490 COLORADO RIVER ABOVE IMPERIAL DAM  AZ-CA
+      6: flow 0.0027 ( 0.6)  salt 0.0011 ( 0.9)  gap  1.46 +- 1.58  n 136
+      7: flow 0.1215 (37.0)  salt 0.0239 (18.3)  gap  0.19 +- 0.05  n 114
+      8: flow 0.0008 ( 0.1)  salt 0.0004 ( 0.2)  gap  1.24 +- 10.68  n 99
+09510000 VERDE RIVER BELOW BARTLETT DAM  AZ
+      6: flow 0.0095 ( 2.7)  salt 0.0001 ( 0.7)  gap -1.58 +- 1.63  n 38
+      7: flow 0.0069 ( 1.5)  salt 0.0003 ( 1.2)  gap -2.94 +- 1.04  n 30
+      8: flow 0.0053 ( 1.1)  salt 0.0003 ( 1.2)  gap  3.12 +- 1.94  n 27

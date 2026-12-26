@@ -1,0 +1,5 @@
+50 lists; 1281 stations with >= 1000 daily salt values and flow in the same years; 334 of them ended before October 2007
+   02110815 1989-2000 flow wave 0.049 (8 errors) salt days 14064 WACCAMAW R NR HAGLEY LAND. NR PAWLEYS ISLAND, SC
+   11113900 1969-1987 flow wave 0.022 (7 errors) salt days 4688 SATICOY DIV NR SATICOY
+   11272500 1985-1994 flow wave 0.029 (6 errors) salt days 2609 MERCED R NR STEVINSON CA
+28 looked at; with a steady wave in flow of 6, 7, 8 days: {6: 0, 7: 3, 8: 0}

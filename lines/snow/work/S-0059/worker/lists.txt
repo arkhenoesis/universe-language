@@ -1,0 +1,8 @@
+50 lists; 1822 stations
+  1822  conductance, instantaneous
+  1256  and flow, instantaneous
+  1242  and temperature too
+  1011  daily means of flow and conductance
+   811  both >= 1000 days
+   552  both >= 2500 days
+    56  name says dam, reservoir, lake or power
