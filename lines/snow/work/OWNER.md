@@ -2,6 +2,18 @@
 
 The newest question stands on top, at most 150 words each. The work goes on without waiting. "Turn" or "stop" is always possible.
 
+## S-0059: a ruler for a river (set aside, 26 December 2026)
+
+**Question.** Below a dam the water runs lower at weekends. This dip runs down the river faster than the water. Where salt springs join, low water is saltier. Does the gap between "low" and "salty" show how far away the springs are?
+
+**Answer.** None yet. The new data are on a site that gives our programs nothing. It may be a fault, or a filter against programs. We do not go round it.
+
+**A hint.** Older years give mile 62 to 64. The springs are at mile 61. But our rule was made on these years, so this is no test.
+
+**You can help:** load four files in your browser. The plan and the program are ready.
+
+[All of it](S-0059/record.md).
+
 ## S-0058: do storms know the day of the week? (done, 26 December 2026)
 
 **Question.** Nature has no week. Some papers say: in the south-eastern USA there are more summer storms in midweek, because dirt from people feeds them. They used mostly 1998 to 2009. We counted thunder in 23 other summers.
