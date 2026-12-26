@@ -1,0 +1,40 @@
+== practice years
+all days, dam's mark left in      | gaps mile 87: 0.28 +- 0.10 (n 73), mile 226: 2.23 +- 0.34 (n 18) | x0 58 (43..70) | speed 48 (43..54) | line 67 (58..75)
+locked rules (two gauges)         | gaps mile 87: 0.23 +- 0.07 (n 54), mile 226: 2.21 +- 0.30 (n 13) | x0 62 (50..72) | speed 48 (44..54) | line 71 (64..76)
+wanted: gaps 0.27 and 2.27 within 0.05, x0 64 within 3: yes yes yes
+
+== false weeks and flow clock, flow of the new years
+usable days 5302 of 6940
+mile | week of 6, 7, 8 days: wave in flow (errors), blocks
+   0 | 6: 0.0019 (1.6), 168; 7: 0.0423 (25.7), 184; 8: 0.0018 (0.9), 161
+  61 | no flow of the new years on disk
+  87 | 6: 0.0019 (1.6), 169; 7: 0.0410 (26.3), 182; 8: 0.0019 (0.9), 161
+ 166 | no flow of the new years on disk
+ 226 | 6: 0.0012 (1.1), 169; 7: 0.0399 (25.6), 183; 8: 0.0018 (0.8), 161
+flow clock at mile 87, all usable days: 0.99 +- 0.02 days after Lees Ferry
+flow clock at mile 226, all usable days: 1.88 +- 0.03 days after Lees Ferry
+
+== computer river with a known answer: springs at mile 61, water about 47 miles a day. NOT DATA
+mile 87: blocks 183, salt wave 0.0045 (21.1 errors), mark left in 0.0038 (12.4)
+   week of 6, flow: 0.0017 (1.4)
+   week of 6, salt: 0.0003 (1.0)
+   week of 8, flow: 0.0017 (0.8)
+   week of 8, salt: 0.0001 (0.3)
+mile 226: blocks 181, salt wave 0.0047 (16.8 errors), mark left in 0.0040 (12.6)
+   week of 6, flow: 0.0018 (1.6)
+   week of 6, salt: 0.0002 (0.9)
+   week of 8, flow: 0.0016 (0.7)
+   week of 8, salt: 0.0001 (0.4)
+not worthless
+locked rules                      | gaps mile 87: 0.27 +- 0.03 (n 183), mile 166: 1.44 +- 0.05 (n 182), mile 226: 2.36 +- 0.05 (n 181) | x0 64 (62..67) | speed 47 (46..48) | line 69 (67..71)
+WORD: points to the springs | error of x0 2
+salt wave at mile 61: 0.0045 +- 0.0002
+salt wave at mile 87: 0.0045 +- 0.0002
+flow clock {61: 0.81, 87: 1.04, 166: 1.62, 226: 1.92}
+
+second numbers, no verdict
+all changes                       | gaps mile 87: 0.27 +- 0.02 (n 183), mile 166: 1.32 +- 0.06 (n 182), mile 226: 2.31 +- 0.03 (n 181) | x0 65 (63..67) | speed 48 (47..49) | line 70 (68..71)
+flood border 100                  | gaps mile 87: 0.27 +- 0.03 (n 159), mile 166: 1.45 +- 0.05 (n 160), mile 226: 2.38 +- 0.05 (n 159) | x0 66 (63..68) | speed 46 (45..47) | line 69 (67..72)
+flood border none                 | gaps mile 87: 0.27 +- 0.03 (n 232), mile 166: 1.40 +- 0.04 (n 232), mile 226: 2.29 +- 0.04 (n 231) | x0 64 (62..67) | speed 47 (47..48) | line 69 (66..71)
+blocks of 8 weeks                 | gaps mile 87: 0.28 +- 0.02 (n 95), mile 166: 1.44 +- 0.05 (n 95), mile 226: 2.36 +- 0.04 (n 95) | x0 64 (62..66) | speed 47 (46..48) | line 68 (67..70)
+dam's mark left in                | gaps mile 87: 0.15 +- 0.08 (n 183), mile 166: 1.34 +- 0.08 (n 182), mile 226: 2.24 +- 0.07 (n 181) | x0 74 (68..80) | speed 47 (45..48) | line 77 (72..82)

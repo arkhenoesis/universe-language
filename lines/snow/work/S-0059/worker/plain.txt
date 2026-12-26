@@ -1,0 +1,7 @@
+== practice years
+mile 87: all days, mark in 0.26, out 0.30 (2003 days) | days out as locked, mark in 0.19, out 0.26 (1598 days)
+mile 226: all days, mark in 2.38, out 2.46 (548 days) | days out as locked, mark in 2.32, out 2.40 (421 days)
+== computer river, NOT DATA
+mile 87: all days, mark in 0.24, out 0.34 (6778 days) | days out as locked, mark in 0.21, out 0.33 (5222 days)
+mile 166: all days, mark in 1.40, out 1.48 (6802 days) | days out as locked, mark in 1.40, out 1.48 (5241 days)
+mile 226: all days, mark in 2.22, out 2.32 (6772 days) | days out as locked, mark in 2.23, out 2.34 (5219 days)
