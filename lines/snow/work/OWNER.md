@@ -8,11 +8,11 @@ The newest question stands on top, at most 150 words each. The work goes on with
 
 **Answer.** Yes. In that year the temperature jump is 1.34 times as large as in other years. Jumps over 1 °C come in 14 of 100 such years, against 7.
 
-**What for.** People who repair climate records get a hint from the station's own rain column.
+**What for.** Mostly to know it. For people who repair climate records it adds nothing measurable to comparing neighbours.
 
-**Honest limit.** A hint, not a detector: 86 of 100 marked years hold no large jump. We do not know what changed.
+**Honest limit.** A hint, not a detector: 86 of 100 marked years hold no large jump. We do not know what changed. Missing days make a part of the link.
 
-**Checked.** Plan pushed first; 2,431 fresh stations; three programs agree. A critic still reads the conclusion.
+**Checked.** Plan pushed first; 2,431 fresh stations; four programs agree. A critic mended our words.
 
 [All of it](S-0061/record.md).
 

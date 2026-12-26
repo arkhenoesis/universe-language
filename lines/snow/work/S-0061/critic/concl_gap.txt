@@ -1,0 +1,42 @@
+## the rest (worker), by the emptiest of the 8 years (days with rain and both temperatures)
+every year 0+ days                                                 usable  516  K 1.230 (1.16 to 1.30)
+every year 300+ days                                               usable  350  K 1.129 (1.05 to 1.21)
+   a year under 300 days                                           usable  166  K 1.436 (1.28 to 1.58)
+every year 315+ days                                               usable  305  K 1.120 (1.04 to 1.21)
+   a year under 315 days                                           usable  211  K 1.381 (1.25 to 1.51)
+every year 330+ days                                               usable  238  K 1.045 (0.96 to 1.14)
+   a year under 330 days                                           usable  278  K 1.382 (1.29 to 1.49)
+every year 345+ days                                               usable  141  K 0.967 (0.84 to 1.12)
+   a year under 345 days                                           usable  375  K 1.326 (1.25 to 1.41)
+every year 355+ days                                               usable   98  K 0.958 (0.81 to 1.15)
+   a year under 355 days                                           usable  418  K 1.290 (1.22 to 1.36)
+## only one side asked for
+rain 330+ in every year                                            usable  338  K 1.144 (1.05 to 1.24)
+   not so                                                          usable  178  K 1.388 (1.26 to 1.54)
+temperature 330+ in every year                                     usable  259  K 1.079 (0.99 to 1.17)
+   not so                                                          usable  257  K 1.376 (1.27 to 1.48)
+## difference of log K, full (330+) against gappy, whole rest, squares of 5 degrees
+  the rest: K gappy over K full 1.32 (1.18 to 1.48)
+  all marks: K gappy over K full 1.35 (1.23 to 1.47)
+## comparison years held to the same fullness
+the rest, mark and comparison years all 300+ days                  usable  342  K 1.202 (1.11 to 1.30)
+the rest, mark and comparison years all with a year under 300      usable  124  K 1.273 (1.11 to 1.47)
+the rest, mark and comparison years all 330+ days                  usable  226  K 1.162 (1.07 to 1.27)
+the rest, mark and comparison years all with a year under 330      usable  252  K 1.259 (1.14 to 1.36)
+## how much would the known things alone give? jump size by class, unmarked borders, each over its station mean
+  expected K from hour, gaps and 1984 to 1989 alone: 1.061
+K over the expected, all marks                                     usable  824  K 1.263 (1.21 to 1.32)
+K over the expected, the rest                                      usable  515  K 1.265 (1.19 to 1.34)
+  unmarked borders, hour same, emptiest year 0 to 0 days: jump over the station mean 1.07 (395)
+  unmarked borders, hour same, emptiest year 1 to 199 days: jump over the station mean 1.12 (2995)
+  unmarked borders, hour same, emptiest year 200 to 299 days: jump over the station mean 1.06 (12087)
+  unmarked borders, hour same, emptiest year 300 to 329 days: jump over the station mean 1.01 (12021)
+  unmarked borders, hour same, emptiest year 330 to 349 days: jump over the station mean 0.93 (16119)
+  unmarked borders, hour same, emptiest year 350 to 366 days: jump over the station mean 0.87 (29516)
+## cut 40, the rest, full years
+change 40+, 330+ days                                              usable  120  K 1.022 (0.92 to 1.15)
+change 40+, a year under 330                                       usable  174  K 1.493 (1.36 to 1.64)
+## second number
+the rest, every year 330+                                          usable  238  marked 7.6, other 6.9, more 0.6 (-2.1 to 3.4), ratio 1.09 (0.73 to 1.53)
+the rest, a year under 330                                         usable  278  marked 15.1, other 7.4, more 7.7 (4.0 to 11.4), ratio 2.05 (1.52 to 2.59)
+the rest, every year 300+                                          usable  350  marked 8.9, other 7.0, more 1.8 (-0.7 to 4.4), ratio 1.26 (0.91 to 1.67)

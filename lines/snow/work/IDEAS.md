@@ -83,6 +83,10 @@ Each with where it came from. Nothing here is a claim.
 | **The silence travels:** the times of the last words of weather stations alone give a hurricane's speed and side ([dreamer, S-0060](S-0060/dreamer/page.md)) | fell at the gate of S-0061: the path from silences misses by 146 km, a blind guess by 69 |
 | **The bank of a hole:** the strip without one spin direction beside gaps in the asteroid belt, by size: sunlight or collisions? (dreamer, S-0060) | favourite of the dreamer; asteroid families imitate it |
 | Blanks of old radio sounders by day as a list of flares before satellites; the full-Moon dent in moth catches under city light (dreamer, S-0060) | doors not tried |
+| **How a star falls silent:** do most pulsars fade slowly into a silence and wake with a bang? Play the record backwards ([dreamer, S-0061](S-0061/dreamer/page.md)) | favourite; the large set lies on Zenodo, which refuses this network |
+| **The hole in a protein:** is the piece before a hole blurred otherwise than the piece after it, because people build in one direction? (dreamer, S-0061) | one test file came; the chain itself has a direction and may imitate it |
+| **Life forgets the last step first:** in rows of steps where no step has a second job, does the last one still break first? (dreamer, S-0061) | doors not tried |
+| Eye estimates of variable stars gather at the numbers printed on the map (dreamer, S-0061) | the large list bars AI programs: closed for us |
 | What is noticed only because it repeated quickly has a longer next gap ("the third comes late"; dreamer, S-0057) | a known kind of choice effect; ask where it misleads somebody |
 | Do bursts of northern lights answer to the ratio of new to old supply, like an eye? (dreamer, S-0055) | needs another index than AL; flattening under strong wind can imitate it |
 | Can the shape of a flood tell whether it came from rain or from a lake behind ice? (dreamer, S-0055) | known for rivers; the general rule is the open part |

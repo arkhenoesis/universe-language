@@ -1,0 +1,80 @@
+## main number
+marked 958
+K by the rule                                                      usable  826  K 1.338 (1.27 to 1.40)
+jump over 1 C                                                      usable  826  marked 13.8, other 7.0, more 6.8 (4.7 to 8.7), ratio 1.96 (1.64 to 2.27)
+## (a) gaps and thin years
+all 8 temperature years present, mark and comparison               usable  642  K 1.287 (1.22 to 1.36)
+330+ days of maximum and minimum in each of 8 years                usable  323  K 1.281 (1.17 to 1.38)
+330+ days of rain reports in each of 8 years                       usable  460  K 1.251 (1.17 to 1.33)
+both                                                               usable  292  K 1.233 (1.14 to 1.32)
+both, and rain days even (0.7 of usual)                            usable  236  K 1.208 (1.11 to 1.32)
+  share of borders with a year under 330 days (rain or temperature): marked 68 other 43
+## (b) rounding by the archive; source flag
+  values that no whole hundredth of an inch gives, percent of rain days, by decade: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+  marks with over 1 percent such values in the 8 years: 0 of 958
+marks with none of them at all                                     usable  826  K 1.338 (1.27 to 1.40)
+  source flag not 0, percent of rain days by decade: [0.09, 0.05, 0.09, 0.16, 0.24, 0.13, 0.35] | marks where the flag changes on over 10 percent of days: 3
+marks where the source flag stays                                  usable  824  K 1.337 (1.27 to 1.40)
+marks where the source flag changes                                usable 2: too few
+## (c) neighbours
+  marks with a neighbour of 6 whose own mark lies within a year: 140 of 958
+six neighbours without a digit change of 25+ within 4 years        usable  826  K 1.336 (1.27 to 1.39)
+six neighbours without a digit change of 10+ within 4 years        usable  826  K 1.345 (1.28 to 1.40)
+  the same, jump over 1 C                                          usable  826  marked 15.5, other 7.2, more 8.3 (5.5 to 10.9), ratio 2.15 (1.73 to 2.57)
+  stations that never have a change of 10: 306
+six neighbours that never have a digit change of 10                usable  770  K 1.314 (1.25 to 1.38)
+## (d) the same calendar years at stations without a mark
+  all unmarked stations: their jump in the marked calendar years over that in the comparison years 1.010
+  K after division by all unmarked stations, year by year          usable  826  K 1.325 (1.26 to 1.38)
+  30 nearest unmarked stations: their jump in the marked calendar years over that in the comparison years 1.024
+  K after division by 30 nearest unmarked stations, year by year   usable  826  K 1.312 (1.25 to 1.37)
+marks 1962 to 1999 only                                            usable  546  K 1.429 (1.34 to 1.51)
+comparison years 5 to 10 years away: usable 804, K 1.318 (1.26 to 1.38)
+comparison years 8 to 16 years away: usable 807, K 1.308 (1.25 to 1.37)
+comparison years 16 to 60 years away: usable 808, K 1.351 (1.28 to 1.41)
+## (e) dose: each station at its own largest digit change, by its size
+G-9 from -99 to 3                                                  usable 17: too few
+G-9 from 3 to 10                                                   usable  143  K 0.888 (0.75 to 1.04)
+G-9 from 10 to 25                                                  usable 1014  K 1.155 (1.10 to 1.21)
+G-9 from 25 to 40                                                  usable  340  K 1.210 (1.14 to 1.28)
+G-9 from 40 to 80                                                  usable  292  K 1.362 (1.22 to 1.52)
+G-9 from 80 to 1000000000.0                                        usable  194  K 1.528 (1.37 to 1.70)
+  jump over 1 C, under 10                                          usable  160  marked 6.2, other 8.1, more -1.8 (-5.7 to 2.3), ratio 0.77 (0.32 to 1.32)
+smallest third of the change per rain day                          usable  282  K 1.137 (1.05 to 1.22)
+middle third                                                       usable  275  K 1.340 (1.21 to 1.49)
+largest third                                                      usable  269  K 1.538 (1.39 to 1.67)
+## the rest, own reading
+as the worker (hour of maximum)                                    usable  516  K 1.230 (1.16 to 1.30)
+hour of the rain known and the same too                            usable  508  K 1.230 (1.15 to 1.31)
+and hour of the minimum                                            usable  508  K 1.230 (1.15 to 1.31)
+and 330+ days of all three in each of 8 years                      usable  235  K 1.052 (0.97 to 1.15)
+and source flag the same                                           usable  235  K 1.052 (0.97 to 1.15)
+worker, no neighbour marked in 1984 to 1989                        usable  384  K 1.217 (1.14 to 1.29)
+hours known, no neighbour marked in 1984 to 1989                   usable  379  K 1.218 (1.14 to 1.29)
+hours known, no neighbour marked within 4 years                    usable  320  K 1.211 (1.12 to 1.31)
+second number, the rest as the worker                              usable  516  marked 11.6, other 7.2, more 4.5 (2.3 to 6.7), ratio 1.62 (1.31 to 1.94)
+second number, strictest rest                                      usable  235  marked 7.7, other 6.9, more 0.7 (-2.1 to 3.5), ratio 1.10 (0.73 to 1.55)
+second number, hour moved over 30 percent                          usable  135  marked 21.5, other 6.3, more 15.1 (7.8 to 22.9), ratio 3.38 (2.12 to 4.98)
+the rest (worker), clean neighbours (10)                           usable  516  K 1.228 (1.16 to 1.30)
+strictest rest, clean neighbours (10)                              usable  235  K 1.056 (0.98 to 1.14)
+the rest, comparison years held to the same rule                   usable  508  K 1.320 (1.24 to 1.40)
+## sign (a look)
+  maximum, all marks: mean signed jump minus own other years -0.033 C (-0.069 to -0.002); warmer 49 of 100, other years 52; of jumps over 0.5: 103 warmer, 124 colder
+  maximum, hour moved: mean signed jump minus own other years -0.210 C (-0.290 to -0.117); warmer 34 of 100, other years 53; of jumps over 0.5: 14 warmer, 36 colder
+  maximum, the rest: mean signed jump minus own other years -0.003 C (-0.049 to +0.037); warmer 52 of 100, other years 52; of jumps over 0.5: 57 warmer, 63 colder
+  minimum, all marks: mean signed jump minus own other years -0.058 C (-0.097 to -0.020); warmer 49 of 100, other years 51; of jumps over 0.5: 123 warmer, 163 colder
+  minimum, hour moved: mean signed jump minus own other years -0.138 C (-0.311 to +0.019); warmer 44 of 100, other years 52; of jumps over 0.5: 25 warmer, 39 colder
+  minimum, the rest: mean signed jump minus own other years -0.049 C (-0.102 to +0.001); warmer 49 of 100, other years 51; of jumps over 0.5: 74 warmer, 93 colder
+  mean of both, all marks: mean signed jump minus own other years -0.049 C (-0.075 to -0.023); warmer 48 of 100, other years 53; of jumps over 0.5: 60 warmer, 107 colder
+  mean of both, hour moved: mean signed jump minus own other years -0.171 C (-0.273 to -0.073); warmer 39 of 100, other years 53; of jumps over 0.5: 13 warmer, 33 colder
+  mean of both, the rest: mean signed jump minus own other years -0.028 C (-0.070 to +0.009); warmer 50 of 100, other years 52; of jumps over 0.5: 33 warmer, 57 colder
+  maximum minus minimum, all marks: mean signed jump minus own other years +0.029 C (-0.022 to +0.078); warmer 52 of 100, other years 50; of jumps over 0.5: 180 warmer, 168 colder
+  maximum minus minimum, hour moved: mean signed jump minus own other years -0.065 C (-0.255 to +0.104); warmer 44 of 100, other years 49; of jumps over 0.5: 28 warmer, 36 colder
+  maximum minus minimum, the rest: mean signed jump minus own other years +0.048 C (-0.008 to +0.111); warmer 52 of 100, other years 50; of jumps over 0.5: 107 warmer, 96 colder
+## use
+  jump 0.3 to 0.5 C: share still there (over half, years 5 to 10 on each side): marked 53 of 100 (257), other years 58 (10790); more by -6 (-12 to 1)
+  jump 0.5 to 1 C: share still there (over half, years 5 to 10 on each side): marked 59 of 100 (305), other years 62 (8503); more by -3 (-8 to 3)
+  jump 1 to 99 C: share still there (over half, years 5 to 10 on each side): marked 68 of 100 (103), other years 62 (1949); more by 6 (-3 to 17)
+  largest jump over 1 C within 4 years of the mark, by years from the mark -4..+4: [34, 18, 22, 27, 65, 37, 33, 24, 32]
+  hour moved borders as a rival sign: marks replaced by the largest change of hour (over 30 percent) usable 1117  marked 23.4, other 5.8, more 17.6 (14.8 to 20.2), ratio 4.06 (3.08 to 5.00)
+  share of marked stations with a jump over 0.3; 0.5; 1.0 C (max or min) more than in other years, per 100: [13.5, 16.5, 6.8]
