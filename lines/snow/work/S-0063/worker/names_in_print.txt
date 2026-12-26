@@ -1,0 +1,9 @@
+# Comets and print. Lines "closed": somebody set visits side by side, or a page of ours opened a file. Never in the test.
+# Sosa and Fernandez, cometary masses from non-gravitational forces, arXiv 0811.0745 (visits joined, "no change")
+closed 1 2 6 9 10 19 22 45 46 67 81
+# Rickman and others 1991 on Tempel 2; Festou and others 1991 on d'Arrest; Hartley 2, arXiv 2508.20215; Wirtanen, arXiv 2103.13486
+closed 6 10 46 103
+# opened by our dreamer; broken into pieces; great outburst
+closed 88 73 17
+# "one": shape or brightness of one visit or a joined curve in Ferrin's atlas, arXiv 0909.3498, or other pages met. Marked in the test.
+one 21 26 28 29 32 39 65 85 101 107 109 133 96 12 94

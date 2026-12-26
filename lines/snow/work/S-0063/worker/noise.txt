@@ -1,0 +1,24 @@
+practice comets 10 visits 43
+error of one visit (chance choice of observers), magnitudes: middle 0.22, 10 to 90 percent 0.12 to 0.54
+size of one arrow, sign turned by coin: root mean square 1.52, middle of the size 1.08
+test comets with 2+ visits: 16 [(4, 3), (8, 2), (11, 2), (21, 5), (24, 5), (37, 2), (41, 3), (49, 2), (62, 4), (63, 2), (68, 2), (71, 4), (118, 3), (123, 2), (144, 2), (217, 3)] visits 46
+of these seen once from each side: 7 [4, 24, 37, 63, 68, 71, 118]
+share of the squared size that is noise of one visit: 0.06
+practice no habit: middle -0.04, 1 in 100 above 0.31
+   planted share 0.3: found in 36 of 100; 90 of 100 values lie in -0.03 to 0.52
+   planted share 0.5: found in 76 of 100; 90 of 100 values lie in 0.14 to 0.69
+   planted share 0.6: found in 92 of 100; 90 of 100 values lie in 0.25 to 0.75
+   planted share 0.7: found in 98 of 100; 90 of 100 values lie in 0.41 to 0.83
+   planted share 0.8: found in 100 of 100; 90 of 100 values lie in 0.55 to 0.88
+test no habit: middle -0.03, 1 in 100 above 0.40
+   planted share 0.3: found in 26 of 100; 90 of 100 values lie in -0.05 to 0.56
+   planted share 0.5: found in 70 of 100; 90 of 100 values lie in 0.16 to 0.70
+   planted share 0.6: found in 87 of 100; 90 of 100 values lie in 0.31 to 0.77
+   planted share 0.7: found in 97 of 100; 90 of 100 values lie in 0.44 to 0.82
+   planted share 0.8: found in 100 of 100; 90 of 100 values lie in 0.59 to 0.89
+test, other side only no habit: middle -0.10, 1 in 100 above 0.72
+   planted share 0.3: found in 5 of 100; 90 of 100 values lie in -0.47 to 0.72
+   planted share 0.5: found in 15 of 100; 90 of 100 values lie in -0.21 to 0.81
+   planted share 0.6: found in 24 of 100; 90 of 100 values lie in -0.08 to 0.86
+   planted share 0.7: found in 37 of 100; 90 of 100 values lie in 0.09 to 0.90
+   planted share 0.8: found in 60 of 100; 90 of 100 values lie in 0.30 to 0.93

@@ -87,7 +87,7 @@ Each with where it came from. Nothing here is a claim.
 | **The hole in a protein:** is the piece before a hole blurred otherwise than the piece after it, because people build in one direction? (dreamer, S-0061) | one test file came; the chain itself has a direction and may imitate it |
 | **Life forgets the last step first:** in rows of steps where no step has a second job, does the last one still break first? (dreamer, S-0061) | doors not tried |
 | Eye estimates of variable stars gather at the numbers printed on the map (dreamer, S-0061) | the large list bars AI programs: closed for us |
-| **A comet keeps its own arrow:** brighter before or after the Sun, the same at each visit, also seen from the other side? ([dreamer, S-0062](S-0062/dreamer/page.md)) | favourite; read the data policy of the comet database first; no observers' names kept |
+| **A comet keeps its own arrow:** brighter before or after the Sun, the same at each visit, also seen from the other side? ([dreamer, S-0062](S-0062/dreamer/page.md)) | taken up as S-0063 |
 | **The lake forgets when it froze** after a hard winter (dreamer, S-0062) | door not tried |
 | **The coin that people bend:** lists of crystals prefer the twin named first, also for substances without a hand? (dreamer, S-0062) | life's one hand imitates it; door not tried |
 | Second records of J1646-6831 and J1741-0840: weaker after a silence again? (S-0062) | one record each on the owners' server; other telescopes not looked at |

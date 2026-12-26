@@ -1,0 +1,2 @@
+practice comets 10 visits 43 : root mean square of G 0.94; share of G that comes back -0.35
+test comets 16 visits 46 : root mean square of G 0.57; share of G that comes back 0.05
