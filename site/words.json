@@ -1,6 +1,6 @@
 {
  "links_out": {
-  "contact": "",
+  "contact": "jmgneves@gmail.com",
   "give": ""
  },
  "themes": {
@@ -55,7 +55,7 @@
   },
   {
    "name": "On the list",
-   "says": "We look through all copies. Yours then stands on our list, with a link to it. You do not have to send anything."
+   "says": "We look through all copies in rounds. The first round is still to come. Yours then stands on our list, with a link to it. You only push your branch, and its name begins with line/."
   },
   {
    "name": "Attacked",
@@ -63,11 +63,11 @@
   },
   {
    "name": "Taken in",
-   "says": "What stands becomes a claim that all can see, with the name you chose. What falls stays in your copy, and our reason stays on record."
+   "says": "What stands becomes a claim that all can see, with the name you chose. Today one person, the founder, approves each decision. What falls stays in your copy, and our reason stays on record. Sometimes only one thing is missing: then we say what."
   },
   {
    "name": "Tested again",
-   "says": "Others try to break the claim. Each test that it survives lifts its grade. Then new questions open, and it starts again."
+   "says": "Others try to break the claim. Its grade can rise when other people test it, and the higher grades need another kind of mind. Then new questions open, and it starts again."
   }
  ],
  "ways": [
@@ -132,7 +132,7 @@
     },
     {
      "do": "Write down what you found",
-     "how": "Fill in a short form. “It holds, I tried this” helps as much as “this is wrong”.",
+     "how": "Is something wrong? Fill in this short form. Did it hold, or should your test count for the grade? Then send it as a check from a line of your own: the way “I know AI well” shows how. It works without AI too.",
      "link": [
       "Open the form",
       "{repo}/issues/new?template=gap.yml"
@@ -183,7 +183,7 @@
     },
     {
      "do": "You say when it is ready",
-     "how": "Read the result before you offer it. You answer for it, whoever wrote it. Then we find it by ourselves.",
+     "how": "Read the result before you offer it. You answer for it, whoever wrote it. Then tell your agent: set “ready” to true and push my branch line/... to GitHub. What is pushed is public for good. We find it by ourselves.",
      "link": [
       "All steps in detail",
       "{repo}/blob/main/README.md#your-own-branch-step-by-step"
@@ -207,8 +207,8 @@
     },
     {
      "do": "Begin a line",
-     "how": "Checks live in a line of your own, in your own copy.",
-     "code": "python3 tools/crowd.py start YOUR-LINE"
+     "how": "Checks live in a line of your own. First press “Fork” on GitHub and get your copy, as in the way “I have an idea of my own”. Then type this. When you are done, push the branch: we find only what is pushed.",
+     "code": "git switch -c line/YOUR-LINE\npython3 tools/crowd.py start YOUR-LINE --question \"Does this claim hold?\""
     },
     {
      "do": "Let another kind of model attack it",
@@ -268,7 +268,7 @@
  ],
  "example": {
   "title": "How the founder works",
-  "says": "One person, no team, no budget. AI helpers share the work. Each has one task, and nothing passes without an attack. An AI in your copy begins in the same way, and you can change it.",
+  "says": "One person, no team, no budget. AI helpers share the work. Each has one task. No result is offered before a critic has attacked it. An AI in your copy begins in the same way, and you can change it.",
   "order": "Work in the default way of this programme.\nMy subject: ...\nI want this differently: ...\nWrite that into the WAY.md of my line. Go on alone until I write “pause”.",
   "parts": [
    {
@@ -399,7 +399,7 @@
    {
     "who": "A person",
     "can": "Give an hour: test one claim, or tell a friend who could.",
-    "gets": "A place on the ranks, if you want one. A pen name is fine."
+    "gets": "Your test stands beside the claim. Whoever finds a real error and asks for a profile also gets a place on the ranks. A pen name is fine."
    }
   ],
   "fair": [

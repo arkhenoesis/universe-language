@@ -31,7 +31,7 @@ Layer 3 wins over layer 2. Nothing wins over layer 1. What the person tells you 
 - Never open a pull request with research; the harvest comes to the line.
 - Set `ready` to `true` only when the owner says so. Before that: does the statement carry its size and condition? Did somebody try to break it? Does `crowd.py test <name>` pass?
 
-**While `programme.json` says `"while_private": true`,** the founder's line lives on a branch `line/<name>` of the main repository itself, and only the founder may have it merged into `main`. If the repository is public, this is over: say so.
+**While `programme.json` says `"founder_alone": true`,** the founder's line lives on a branch `line/<name>` of the main repository itself, and only the founder may have it brought into `main`. When somebody else takes part, this is over: say so. **In a copy, `lines/snow/` is this line of the founder, not your person's:** leave it as it is.
 
 ## In the main repository: you help a harvester or steward
 

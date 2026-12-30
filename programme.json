@@ -10,7 +10,7 @@
   "stewards": ["joaomgneves"],
   "harvesters": ["joaomgneves"],
   "mode": "shadow",
-  "while_private": true,
+  "founder_alone": true,
   "focus": [],
   "themes": {
     "why-quantum": "Why does nature follow quantum rules, and why with complex numbers?",

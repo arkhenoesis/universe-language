@@ -549,14 +549,14 @@ class Crowd(unittest.TestCase):
         self.line("poet", {})
         self.assertEqual(self.scan()[1], {}, "decided notes are not read again before they change")
 
-    def test_lines_lie_in_main_only_while_it_is_private(self):
+    def test_lines_lie_in_main_only_while_the_founder_is_alone(self):
         (self.main / "lines/snow").mkdir(parents=True)
         for value in (None, False, "true"):
-            self.config["while_private"] = value
+            self.config["founder_alone"] = value
             self.save_config()
             with self.assertRaises(Problem):
                 self.store()
-        self.config["while_private"] = True
+        self.config["founder_alone"] = True
         self.save_config()
         self.store()
 
@@ -834,7 +834,7 @@ class Crowd(unittest.TestCase):
         self.assertEqual((own / ".gitignore").read_text(), "*.tmp\n*.local.md\n")
 
     def test_the_founders_line_survives_the_opening(self):
-        """GOVERNANCE.md, While this repository is private: the one command that keeps the folder in the line."""
+        """GOVERNANCE.md, While the founder works here alone: the one command that keeps the folder in the line."""
         self.assertIn("git merge -s ours", (TOOLS.parent / "GOVERNANCE.md").read_text())
         repo, tool = self.copy(branch="main")
         self.git(repo, "add", "-A")

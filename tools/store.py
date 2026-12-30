@@ -356,7 +356,7 @@ class Store:
             for p in (self.root / "record" / folder).glob("*/"):
                 need(not p.is_dir() or p.name in have, f"record/{folder}/{p.name}: no decision admitted this")
         self._pages(everything)
-        need(self.config.get("while_private") is True or not (self.root / "lines").exists(), "lines/ belongs in your fork, never on the main branch of the programme")
+        need(self.config.get("founder_alone") is True or not (self.root / "lines").exists(), "lines/ belongs in your fork, never on the main branch of the programme")
 
     def by_hand(self):
         return [p for p in [self.root / "knowledge/UNDERSTANDING.md", *sorted((self.root / "knowledge/themes").glob("*.md"))] if p.exists()]

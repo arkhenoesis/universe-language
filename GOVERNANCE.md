@@ -12,13 +12,13 @@
 
 How much a reader and a critic may decide alone follows from their record: [harvest](docs/harvest.md#who-may-decide-alone). Stewards can go back to `shadow` mode, or stop everything, [at any time](docs/harvest.md#steering).
 
-**Nobody writes to `main` directly,** also not stewards: a pull request and the check of the rules stand in between. The one exception is the account of the harvest, once it runs in `autonomous` mode.
+**Nobody writes to `main` directly,** also not stewards: a pull request and the check of the rules stand in between. There are two exceptions: the account of the harvest, once it runs in `autonomous` mode, and the founder [while working here alone](#while-the-founder-works-here-alone).
 
-## While this repository is private
+## While the founder works here alone
 
-As long as nobody else can take part, `"while_private": true` in `programme.json` allows one exception: the founder may merge the own line, with its folder `lines/`, into `main` at any time. Such work is a draft. It is not a claim and has no grade.
+The repository is public, but nobody else works in it yet. For this time `"founder_alone": true` in `programme.json` allows one exception, decided by the founder on 30 December 2026: the founder may bring the own line, with its folder `lines/`, into `main` at any time, also by a direct push. Such work is a draft. It is not a claim and has no grade.
 
-**The exception ends when the repository becomes public.** Before that, `lines/` moves out of `main` into its own branch, and `while_private` is taken out. From then on nobody works in `main` directly, the founder included. The check of the rules fails until this is done. **Do it in one commit that does nothing else, and then run `git merge -s ours <that commit>` once on the branch of the line.** Otherwise the next update from `main` deletes the folder in the line too. What was merged before stays visible in the history of `main`, so do not merge what must never be public.
+**The exception ends when the first other person takes part,** with a line that a harvest lists or as a second steward. Then `lines/` moves out of `main` into its own branch, and `founder_alone` is taken out. From then on nobody works in `main` directly, the founder included. The check of the rules fails while `lines/` is there without the exception. **Do it in one commit that does nothing else, and then run `git merge -s ours <that commit>` once on the branch of the line.** Otherwise the next update from `main` deletes the folder in the line too. What was merged before stays visible in the history of `main`.
 
 ## Changing the rules
 
