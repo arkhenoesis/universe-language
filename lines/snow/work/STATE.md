@@ -89,7 +89,7 @@ The way of working since S-0012 is the default for every line, in `main`. This l
 | Closed works from a library | list in [S-0054](S-0054/record.md); also Koon and others 2013 and 2014, Lampard and Cutkosky 1960 |
 | A letter to the authors of the 16 groups of meteors | S-0052 |
 | Comet data under CC BY-NC-SA, our texts under CC BY | only matters if S-0063 ever becomes a paper; the database also encourages offering co-authorship to important observers |
-| Smaller things | the website sentence "a missing perfect copy makes it final"; a line "Corrected by ..." from the tool (S-0027); corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records become public; the trade question (S-0022) |
+| Smaller things | the website sentence "a missing perfect copy makes it final"; a line "Corrected by ..." from the tool (S-0027); corrected versions of the claims in the [list of repairs](S-0020/repairs.md); whether the founding records (repository `origins`, still private) become public; the trade question (S-0022) |
 
 **Doors that are closed for us** (tried; do not ask again, no way around, no copy elsewhere)
 
@@ -127,9 +127,9 @@ Usage: 89 percent of the week on 26 December 2026, 17:40 UTC, so the brake holds
 - What print says about test bodies goes into a sealed file; those who write the rule do not read it.
 - A mean of zero says nothing about single bodies. Habits of single bodies need many records of each.
 
-**Main and this line:** on 26 December 2026 `main` was moved forward to this branch (all of S-0001 to S-0063, as drafts). Work goes on in `line/snow`; `main` gets it again only when the owner asks. The direct push was allowed for that one time only.
+**Main and this line:** on 30 December 2026 the owner allowed direct pushes of this line to `main` for as long as the owner works here alone ([rule](../../../GOVERNANCE.md#while-the-founder-works-here-alone)). So each push goes to `line/snow` and to `main`. **The repository is public since that day:** what is pushed stays public for good.
 
-**Before any merge on GitHub:** the merge button writes the owner's own mail address into the history of `main` (it did so six times). First make the same merge on a temporary branch through GitHub, look at the address of its author without printing it, and delete the branch. If the address is not the neutral one (it ends with noreply.github.com), do not merge; tell the owner. Before the repository becomes public the six old entries must be cleaned and `lines/` must leave `main`; both need a yes.
+**Before any merge on GitHub:** the merge button writes the owner's own mail address into the history of `main` (it did so six times). First make the same merge on a temporary branch through GitHub, look at the address of its author without printing it, and delete the branch. If the address is not the neutral one (it ends with noreply.github.com), do not merge; tell the owner. The owner knew of the six old entries and opened the repository with them; the address also stands on the web page.
 
 **Paper catalogue:** 76 cards in main, S-0001 to S-0063 looked at. New cards and changes go to main by pull request with a green check; the owner asked for this.
 
